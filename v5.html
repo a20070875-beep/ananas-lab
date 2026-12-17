@@ -1,0 +1,3426 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>مختبر البطل أناناس — الإصدار السحابي V5 🍍☁️</title>
+  <!-- Google Fonts: Cairo for modern Arabic UI, Amiri for crystal-clear Tashkeel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-light: #14b8a6;
+      --gold: #f59e0b;
+      --gold-dark: #b45309;
+      --gold-soft: #fef3c7;
+      --coral: #f97316;
+      --blue: #0284c7;
+      --blue-soft: #e0f2fe;
+      --green: #16a34a;
+      --green-soft: #dcfce7;
+      --purple: #7c3aed;
+      --purple-soft: #ede9fe;
+      --red: #dc2626;
+      --red-soft: #fee2e2;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --card-bg: #ffffff;
+      --shadow-card: 0 12px 28px -6px rgba(15, 118, 110, 0.14), 0 4px 10px -4px rgba(15, 118, 110, 0.08);
+      --radius-xl: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(155deg, #e0f2fe 0%, #fef9c3 52%, #dcfce7 100%);
+      color: var(--text-dark);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Confetti Layer */
+    #confettiLayer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 250;
+      overflow: hidden;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      animation: confettiFall 1.1s ease-out forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translateY(-10px) rotate(0deg) scale(1); opacity: 1; }
+      100% { transform: translateY(85vh) rotate(540deg) scale(0.7); opacity: 0; }
+    }
+
+    /* Sticky Top Control Bar */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 70;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+      border-bottom: 3px solid #fde68a;
+    }
+
+    .mode-strip {
+      background: #f0fdfa;
+      border-bottom: 1px solid #ccfbf1;
+      padding: 7px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 7px;
+    }
+
+    .mode-strip.test-mode {
+      background: #fef3c7;
+      border-bottom: 2px solid #f59e0b;
+    }
+
+    .mode-banner-text {
+      width: 100%;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #92400e;
+      background: #fde68a;
+      padding: 4px 10px;
+      border-radius: 10px;
+    }
+
+    .mode-btn, .cloud-pill, .reset-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: transform 0.14s ease, background 0.2s;
+    }
+
+    .mode-btn {
+      border: 2px solid #0f766e;
+      background: #ffffff;
+      color: #0f766e;
+    }
+
+    .mode-btn.is-test {
+      border-color: #d97706;
+      background: #f59e0b;
+      color: #ffffff;
+    }
+
+    .cloud-pill {
+      border: 2px solid #94a3b8;
+      background: #f8fafc;
+      color: #334155;
+    }
+
+    .cloud-pill.synced {
+      border-color: #16a34a;
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .cloud-pill.saving {
+      border-color: #0284c7;
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .cloud-pill.offline {
+      border-color: #ea580c;
+      background: #ffedd5;
+      color: #9a3412;
+    }
+
+    .reset-btn {
+      border: 2px solid #fca5a5;
+      background: #ffffff;
+      color: #b91c1c;
+    }
+
+    .mode-btn:active, .cloud-pill:active, .reset-btn:active { transform: scale(0.96); }
+
+    /* Hero Bar */
+    .hero-bar {
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mascot-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #f59e0b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 0.96rem;
+      font-weight: 900;
+      color: var(--primary);
+      display: block;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .hero-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .star-pill {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #f59e0b;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-weight: 900;
+      font-size: 0.88rem;
+      color: #92400e;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: transform 0.2s ease;
+    }
+
+    .star-pill.pop { transform: scale(1.22); }
+
+    .pct-pill {
+      background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+      border: 2px solid #16a34a;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-weight: 900;
+      font-size: 0.84rem;
+      color: #166534;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .sfx-btn {
+      background: #f1f5f9;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 4px 9px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    /* 5-Tab Persistent Free Navigation */
+    .nav-tabs {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 5px;
+      padding: 5px 8px 9px;
+      background: #ffffff;
+    }
+
+    .nav-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 7px 3px;
+      border-radius: 14px;
+      border: 2px solid #e2e8f0;
+      background: #f8fafc;
+      color: var(--text-dark);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.74rem;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      text-align: center;
+    }
+
+    .nav-tab:active { transform: scale(0.96); }
+
+    .nav-tab.active {
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: #ffffff;
+      border-color: #0f766e;
+      box-shadow: 0 4px 10px rgba(15, 118, 110, 0.28);
+    }
+
+    .tab-badge {
+      font-size: 0.67rem;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #334155;
+      font-weight: 800;
+    }
+
+    .nav-tab.active .tab-badge {
+      background: rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+    }
+
+    /* Main Container */
+    .app-container {
+      max-width: 850px;
+      margin: 14px auto 48px;
+      padding: 0 12px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius-xl);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-card);
+      border: 3px solid #ffffff;
+      animation: fadeUp 0.24s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .island-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.86rem;
+    }
+
+    .pill-arabic { background: #ccfbf1; color: #0f766e; }
+    .pill-write { background: #ede9fe; color: #6d28d9; }
+    .pill-math { background: #ffedd5; color: #c2410c; }
+    .pill-english { background: #e0f2fe; color: #0369a1; }
+    .pill-report { background: #fef3c7; color: #b45309; }
+
+    .step-pill {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      background: #f1f5f9;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    /* Curriculum & Objective Strip */
+    .curriculum-strip {
+      background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      border: 2px solid #cbd5e1;
+      border-right: 6px solid #0f766e;
+      border-radius: 16px;
+      padding: 9px 12px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      line-height: 1.55;
+    }
+
+    .curr-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .curr-tag {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 900;
+    }
+
+    .tag-noor { background: #ccfbf1; color: #0f766e; }
+    .tag-g3 { background: #dbeafe; color: #1d4ed8; }
+    .tag-found { background: #fef3c7; color: #b45309; }
+    .tag-exam { background: #fce7f3; color: #be185d; }
+
+    .curr-lesson { font-weight: 900; color: #0f172a; }
+    .curr-obj { font-weight: 700; color: #475569; margin-top: 2px; }
+
+    /* Question Dots */
+    .dots-bar {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .q-dot {
+      width: 31px;
+      height: 31px;
+      border-radius: 50%;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+      color: #475569;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.8rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.14s;
+    }
+
+    .q-dot.current {
+      border-color: #0f766e;
+      background: #0f766e;
+      color: #ffffff;
+      transform: scale(1.12);
+    }
+
+    .q-dot.done-ok { border-color: #16a34a; background: #dcfce7; color: #166534; }
+    .q-dot.done-mid { border-color: #eab308; background: #fef9c3; color: #854d0e; }
+    .q-dot.done-help { border-color: #ef4444; background: #fee2e2; color: #991b1b; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 10px 15px;
+      border-radius: 15px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+      user-select: none;
+    }
+
+    .btn:active { transform: translateY(2px) scale(0.98); }
+    .btn-full { width: 100%; }
+    .btn-sm { padding: 6px 11px; font-size: 0.8rem; border-radius: 12px; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: #ffffff;
+      box-shadow: 0 4px 0 #0d5c56;
+    }
+
+    .btn-blue {
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      color: #ffffff;
+      box-shadow: 0 4px 0 #0369a1;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f59e0b, #f97316);
+      color: #ffffff;
+      box-shadow: 0 4px 0 #c2410c;
+    }
+
+    .btn-green {
+      background: linear-gradient(135deg, #16a34a, #22c55e);
+      color: #ffffff;
+      box-shadow: 0 4px 0 #15803d;
+    }
+
+    .btn-purple {
+      background: linear-gradient(135deg, #7c3aed, #8b5cf6);
+      color: #ffffff;
+      box-shadow: 0 4px 0 #5b21b6;
+    }
+
+    .btn-outline {
+      background: #f8fafc;
+      color: var(--text-dark);
+      border: 2px solid #cbd5e1;
+      box-shadow: 0 3px 0 #cbd5e1;
+    }
+
+    .btn-outline:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-simplify {
+      background: linear-gradient(135deg, #fef08a, #fde047);
+      color: #854d0e;
+      border: 2px solid #eab308;
+      box-shadow: 0 4px 0 #ca8a04;
+      font-size: 0.94rem;
+      padding: 10px 16px;
+    }
+
+    .btn-speaker {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 2px solid #38bdf8;
+      box-shadow: 0 3px 0 #0284c7;
+      padding: 9px 14px;
+    }
+
+    .action-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 11px 0;
+    }
+
+    .prev-next-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 13px;
+      border-top: 2px dashed #e2e8f0;
+    }
+
+    /* Interactive Teaching Studio Panel */
+    .studio-panel {
+      background: linear-gradient(180deg, #fffbeb 0%, #fefce8 100%);
+      border: 3px solid #f59e0b;
+      border-radius: 22px;
+      padding: 15px 13px;
+      margin: 13px 0;
+      animation: fadeUp 0.22s ease;
+    }
+
+    .studio-title {
+      font-size: 0.96rem;
+      font-weight: 900;
+      color: #92400e;
+      text-align: center;
+      margin: 0 0 10px;
+    }
+
+    .parent-script {
+      margin-top: 10px;
+      background: #ffffff;
+      border-right: 5px solid #0f766e;
+      border-radius: 12px;
+      padding: 8px 11px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.55;
+    }
+
+    .trick-bubble {
+      background: #e0f2fe;
+      border: 2px solid #38bdf8;
+      border-radius: 14px;
+      padding: 8px 11px;
+      margin-top: 9px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #075985;
+      text-align: center;
+    }
+
+    /* Live Teacher Control Panel */
+    .teacher-control {
+      margin-top: 12px;
+      background: #ffffff;
+      border: 2px dashed #6366f1;
+      border-radius: 16px;
+      padding: 11px;
+    }
+
+    .tc-title {
+      font-size: 0.83rem;
+      font-weight: 900;
+      color: #4338ca;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tc-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 6px;
+    }
+
+    .tc-input, .tc-select {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 6px 10px;
+      border-radius: 10px;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+      color: #0f172a;
+      text-align: center;
+    }
+
+    .tc-input:focus, .tc-select:focus {
+      outline: none;
+      border-color: #6366f1;
+      background: #ffffff;
+    }
+
+    /* Noor Al-Bayan Word Display */
+    .noor-hero-box {
+      background: linear-gradient(180deg, #f0fdfa 0%, #ccfbf1 100%);
+      border: 3px solid #14b8a6;
+      border-radius: 22px;
+      padding: 16px 14px;
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    .noor-word {
+      font-family: 'Amiri', serif;
+      font-size: clamp(3.2rem, 11vw, 4.9rem);
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.4;
+    }
+
+    .train-track {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    .train-track.merged { gap: 0px; }
+
+    .train-car {
+      font-family: 'Amiri', serif;
+      font-size: 2.15rem;
+      font-weight: 700;
+      padding: 7px 15px;
+      border-radius: 15px;
+      border: 3px solid;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .train-car:active { transform: scale(0.94); }
+    .car-0 { background: #ccfbf1; border-color: #0f766e; color: #0f766e; }
+    .car-1 { background: #ffedd5; border-color: #ea580c; color: #c2410c; }
+    .car-2 { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+    .car-3 { background: #ede9fe; border-color: #7c3aed; color: #6d28d9; }
+    .car-stop { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+
+    /* Writing Canvas with Color Pens & Trace Toggle */
+    .canvas-wrap {
+      background: #ffffff;
+      border: 3px dashed #8b5cf6;
+      border-radius: 18px;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    .canvas-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .pen-colors {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pen-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 2px #cbd5e1;
+      cursor: pointer;
+      transition: transform 0.14s;
+    }
+
+    .pen-dot.active {
+      box-shadow: 0 0 0 3px #0f172a;
+      transform: scale(1.14);
+    }
+
+    .canvas-stage {
+      position: relative;
+      width: 100%;
+      height: 185px;
+      border-radius: 12px;
+      border: 2px solid #e2e8f0;
+      overflow: hidden;
+      background: repeating-linear-gradient(
+        to bottom,
+        #ffffff 0px,
+        #ffffff 42px,
+        #e2e8f0 43px,
+        #ffffff 44px
+      );
+    }
+
+    .canvas-trace-ghost {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Amiri', serif;
+      font-size: 5.2rem;
+      color: rgba(139, 92, 246, 0.22);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    #drawCanvas {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 185px;
+      touch-action: none;
+      cursor: crosshair;
+      display: block;
+    }
+
+    /* Parent Assessment Panel */
+    .parent-panel {
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 12px;
+      margin-top: 12px;
+    }
+
+    .parent-panel-title {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 9px;
+    }
+
+    .eval-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .eval-btn {
+      padding: 10px 6px;
+      border-radius: 14px;
+      border: 3px solid transparent;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.82rem;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      transition: transform 0.14s, box-shadow 0.14s;
+    }
+
+    .eval-btn:active { transform: scale(0.95); }
+    .eval-fast { background: #dcfce7; color: #166534; border-color: #86efac; }
+    .eval-slow { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+    .eval-help { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+    .eval-btn.selected { box-shadow: 0 0 0 3px #0f766e; transform: scale(1.03); }
+
+    /* Questions & Choices */
+    .q-title {
+      font-size: 1.18rem;
+      font-weight: 900;
+      text-align: center;
+      margin: 6px 0 11px;
+      line-height: 1.5;
+    }
+
+    .visual-stage {
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 13px;
+      margin: 10px 0;
+      text-align: center;
+    }
+
+    .big-eq {
+      font-size: 2.25rem;
+      font-weight: 900;
+      color: #c2410c;
+      direction: ltr;
+      display: inline-block;
+      letter-spacing: 2px;
+    }
+
+    .choices-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+      gap: 10px;
+      margin: 13px 0;
+    }
+
+    .choice-btn {
+      background: #ffffff;
+      border: 3px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 13px 10px;
+      font-family: inherit;
+      font-weight: 900;
+      font-size: 1.16rem;
+      color: var(--text-dark);
+      cursor: pointer;
+      text-align: center;
+      box-shadow: 0 4px 0 #cbd5e1;
+      transition: all 0.14s ease;
+    }
+
+    .choice-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #cbd5e1; }
+    .choice-btn.correct { background: #dcfce7; border-color: #22c55e; color: #166534; box-shadow: 0 4px 0 #16a34a; }
+    .choice-btn.wrong { background: #ffedd5; border-color: #fb923c; color: #9a3412; box-shadow: 0 4px 0 #ea580c; }
+
+    .feedback-bar {
+      border-radius: 14px;
+      padding: 10px 13px;
+      margin-top: 10px;
+      font-weight: 800;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .fb-ok { background: #dcfce7; color: #166534; border: 2px solid #4ade80; }
+    .fb-try { background: #e0f2fe; color: #075985; border: 2px solid #38bdf8; }
+
+    /* Virtual Manipulatives */
+    .houses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 10px 0;
+      direction: rtl;
+    }
+
+    .houses-grid.two-rooms {
+      grid-template-columns: repeat(2, 1fr);
+      max-width: 440px;
+      margin: 10px auto;
+    }
+
+    .num-house {
+      border-radius: 18px;
+      padding: 10px 6px;
+      text-align: center;
+      border: 3px solid;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .house-ones { background: #dcfce7; border-color: #16a34a; }
+    .house-tens { background: #fef3c7; border-color: #f59e0b; }
+    .house-hundreds { background: #e0f2fe; border-color: #0284c7; }
+    .house-highlight {
+      transform: scale(1.04);
+      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.45);
+    }
+
+    .house-roof {
+      font-size: 0.75rem;
+      font-weight: 900;
+      margin-bottom: 4px;
+      padding: 2px 6px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.85);
+      display: inline-block;
+    }
+
+    .house-digit { font-size: 2.05rem; font-weight: 900; line-height: 1.1; margin: 4px 0; }
+    .house-gift { font-size: 0.75rem; font-weight: 800; color: #334155; }
+
+    .money-bank {
+      background: #ffffff;
+      border: 2px dashed #f59e0b;
+      border-radius: 16px;
+      padding: 10px;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .notes-row {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 7px 0;
+    }
+
+    .egp-note {
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-weight: 900;
+      font-size: 0.84rem;
+      border: 2px solid;
+      cursor: pointer;
+      transition: transform 0.14s;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .egp-100 { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+    .egp-100.counted { background: #0284c7; color: #ffffff; transform: translateY(-3px) scale(1.05); }
+    .egp-10 { background: #fef3c7; border-color: #d97706; color: #92400e; }
+    .egp-10.counted { background: #f59e0b; color: #ffffff; transform: translateY(-3px) scale(1.05); }
+
+    .egp-coin {
+      width: 31px;
+      height: 31px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      border: 2px solid #b45309;
+      color: #78350f;
+      font-weight: 900;
+      font-size: 0.74rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .egp-coin.counted { background: #16a34a; color: #ffffff; border-color: #15803d; transform: scale(1.1); }
+
+    .live-counter-pill {
+      display: inline-block;
+      background: #0f766e;
+      color: #ffffff;
+      padding: 5px 15px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .plates-row {
+      display: flex;
+      justify-content: center;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    .plate-card {
+      background: #ffffff;
+      border: 3px solid #f59e0b;
+      border-radius: 18px;
+      min-width: 98px;
+      min-height: 86px;
+      padding: 7px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .plate-card.filled { background: #fef3c7; border-color: #d97706; transform: scale(1.03); }
+
+    /* English LTR, Zipper & Bricks */
+    .ltr-box {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .zipper-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 22px;
+      margin: 12px 0;
+      transition: gap 0.4s ease;
+    }
+
+    .zipper-row.zipped { gap: 2px; }
+
+    .zip-tile {
+      background: #e0f2fe;
+      border: 3px solid #0284c7;
+      border-radius: 14px;
+      padding: 8px 16px;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .zip-letter { font-size: 2rem; font-weight: 900; color: #0369a1; display: block; }
+    .zip-ar { font-size: 0.8rem; font-weight: 800; color: #475569; font-family: 'Cairo', sans-serif; }
+
+    .brick-zone {
+      min-height: 60px;
+      background: #f0f9ff;
+      border: 3px dashed #38bdf8;
+      border-radius: 16px;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 11px 0;
+    }
+
+    .word-brick {
+      font-weight: 900;
+      font-size: 1.18rem;
+      padding: 8px 15px;
+      border-radius: 14px;
+      border: 3px solid;
+      cursor: pointer;
+      transition: transform 0.14s, opacity 0.2s;
+    }
+
+    .word-brick.used { opacity: 0.35; pointer-events: none; }
+    .brick-blue { background: #dbeafe; border-color: #2563eb; color: #1e40af; }
+    .brick-green { background: #dcfce7; border-color: #16a34a; color: #166534; }
+    .brick-orange { background: #ffedd5; border-color: #ea580c; color: #9a3412; }
+
+    /* Report Dashboard & History Table */
+    .overall-hero {
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .pct-ring {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pct-ring-inner {
+      width: 86px;
+      height: 86px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #0f766e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+    }
+
+    .baseline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    .base-card {
+      background: #f8fafc;
+      border: 2px solid #cbd5e1;
+      border-radius: 18px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .base-pct { font-size: 1.48rem; font-weight: 900; color: var(--primary); margin: 2px 0; }
+
+    .bar-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 6px 0;
+    }
+
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.5s ease; }
+
+    .pace-tag {
+      display: inline-block;
+      font-size: 0.73rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-top: 4px;
+    }
+
+    .pace-down { background: #fee2e2; color: #991b1b; }
+    .pace-steady { background: #fef3c7; color: #92400e; }
+    .pace-turbo { background: #dcfce7; color: #166534; }
+
+    .obstacle-box {
+      background: #fff7ed;
+      border: 2px solid #fb923c;
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+
+    .history-box {
+      background: #f0f9ff;
+      border: 2px solid #38bdf8;
+      border-radius: 18px;
+      padding: 13px;
+      margin: 14px 0;
+    }
+
+    .history-table-wrap {
+      overflow-x: auto;
+      margin-top: 8px;
+    }
+
+    .history-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .history-table th, .history-table td {
+      padding: 8px 6px;
+      text-align: center;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .history-table th {
+      background: #0284c7;
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .growth-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #4ade80;
+    }
+
+    .report-textarea {
+      width: 100%;
+      min-height: 175px;
+      border-radius: 14px;
+      border: 2px solid #cbd5e1;
+      padding: 10px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.83rem;
+      margin-top: 10px;
+      background: #f8fafc;
+      color: #0f172a;
+      resize: vertical;
+    }
+
+    .toast-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 300;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.86rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+      display: none;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    /* Modals (No alert/confirm) */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(4px);
+      z-index: 160;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-overlay.open { display: flex; }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 20px;
+      max-width: 480px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      border: 3px solid #fde68a;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.22);
+    }
+
+    .field-group {
+      text-align: right;
+      margin-bottom: 11px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    .field-input {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 12px;
+      border: 2px solid #cbd5e1;
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+
+    .field-input:focus {
+      outline: none;
+      border-color: #0f766e;
+      background: #ffffff;
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f0fdfa;
+      border: 2px solid #99f6e4;
+      border-radius: 14px;
+      padding: 9px 12px;
+      margin-bottom: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #0f766e;
+    }
+
+    .modal-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 560px) {
+      .nav-tab { font-size: 0.65rem; padding: 6px 2px; }
+      .eval-grid { grid-template-columns: 1fr; }
+      .card { padding: 14px 11px; }
+      .houses-grid { gap: 5px; }
+      .house-digit { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="confettiLayer"></div>
+  <div class="toast-bar" id="toastBar"></div>
+
+  <!-- Sticky Top Control Bar & 5 Free Navigation Tabs -->
+  <header class="sticky-header">
+    <div class="mode-strip" id="modeStrip">
+      <button class="mode-btn" id="modeBtn" onclick="toggleMode()">🍍 وضع اللعب الفعلي لأنس</button>
+      <button class="cloud-pill" id="cloudPill" onclick="openCloudModal()">☁️ غير مربوط</button>
+      <button class="reset-btn" onclick="openResetModal()">🔄 تصفير وبدء جلسة جديدة</button>
+      <div class="mode-banner-text" id="testBanner" style="display:none;">
+        🧪 أنت في «وضع تجربة ولي الأمر» — لا يُحتسب ولا يُرسل للسحابة إطلاقًا!
+      </div>
+    </div>
+
+    <div class="hero-bar">
+      <div class="hero-brand">
+        <div class="mascot-circle" aria-hidden="true">
+          <!-- Custom Pineapple Hero Mascot SVG -->
+          <svg viewBox="0 0 64 64" width="34" height="34">
+            <path d="M18 40 L8 56 L22 52 Z" fill="#ef4444"/>
+            <path d="M46 40 L56 56 L42 52 Z" fill="#ef4444"/>
+            <path d="M32 6 L25 20 L32 17 L39 20 Z" fill="#16a34a"/>
+            <path d="M22 10 L26 22 L32 18 Z" fill="#22c55e"/>
+            <path d="M42 10 L38 22 L32 18 Z" fill="#22c55e"/>
+            <ellipse cx="32" cy="39" rx="16" ry="19" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+            <circle cx="26" cy="35" r="2.8" fill="#0f172a"/>
+            <circle cx="38" cy="35" r="2.8" fill="#0f172a"/>
+            <path d="M26 43 Q32 49 38 43" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title">🍍 مختبر البطل أناناس — الإصدار السحابي V5</span>
+          <span class="brand-sub" id="heroStudentSub">الطالب: أنس (أناناس) • حفظ تلقائي عبر الأجهزة</span>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="pct-pill" id="overallPctPill">📊 التقييم العام: 0%</div>
+        <div class="star-pill" id="starPill">⭐ <span id="starCount">0</span></div>
+        <button class="sfx-btn" id="sfxBtn" onclick="toggleSFX()" title="المؤثرات الصوتية">🔊</button>
+      </div>
+    </div>
+
+    <!-- 5 Persistent Free Navigation Tabs -->
+    <nav class="nav-tabs" aria-label="التنقل الحر بين المراحل">
+      <button class="nav-tab" id="tab_arabic" onclick="switchTab('arabic')">
+        <span>🏝️ نور البيان</span>
+        <span class="tab-badge" id="b_arabic">0/6</span>
+      </button>
+      <button class="nav-tab" id="tab_write" onclick="switchTab('write')">
+        <span>✍️ الكتابة</span>
+        <span class="tab-badge" id="b_write">0/4</span>
+      </button>
+      <button class="nav-tab" id="tab_math" onclick="switchTab('math')">
+        <span>🧮 الحساب</span>
+        <span class="tab-badge" id="b_math">0/5</span>
+      </button>
+      <button class="nav-tab" id="tab_english" onclick="switchTab('english')">
+        <span>🔤 الإنجليزي</span>
+        <span class="tab-badge" id="b_english">0/4</span>
+      </button>
+      <button class="nav-tab" id="tab_report" onclick="switchTab('report')">
+        <span>📊 خط الأساس والسجل</span>
+        <span class="tab-badge" id="b_report">0/19</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="app-container">
+    <div id="stageRoot"></div>
+  </main>
+
+  <!-- Cloud Auto-Sync Settings Modal -->
+  <div class="modal-overlay" id="cloudModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+        <h3 style="margin:0; color:var(--primary); font-size:1.05rem;">☁️ إعدادات الحفظ التلقائي عبر الأجهزة</h3>
+        <button class="btn btn-outline btn-sm" onclick="closeCloudModal()">✕</button>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">🍍 اسم الطالب (لتوحيد السجل عبر كل الأجهزة):</label>
+        <input class="field-input" id="cfgStudent" placeholder="أنس (أناناس)" />
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">📝 عنوان الجلسة الحالية:</label>
+        <input class="field-input" id="cfgSession" placeholder="التشخيص الشامل / خط الأساس" />
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">🔗 رابط السحابة (Google Apps Script Web App URL أو Webhook):</label>
+        <input class="field-input ltr-box" id="cfgUrl" placeholder="https://script.google.com/macros/s/.../exec" />
+      </div>
+
+      <label class="toggle-row">
+        <span>⚡ الحفظ التلقائي المستمر (Auto-Save) مع كل إجابة</span>
+        <input type="checkbox" id="cfgAutoSave" style="width:20px; height:20px; accent-color:#0f766e;" />
+      </label>
+
+      <div class="modal-btns">
+        <button class="btn btn-primary" onclick="saveCloudConfig()">💾 حفظ الإعدادات</button>
+        <button class="btn btn-blue" onclick="testCloudConnection()">🧪 اختبار الاتصال</button>
+      </div>
+
+      <div class="modal-btns">
+        <button class="btn btn-gold" onclick="loadFromCloud(true)">📥 استرجاع التقدم الآن</button>
+        <button class="btn btn-green" onclick="syncToCloud('final_session', true)">☁️ حفظ الآن في السجل</button>
+      </div>
+
+      <button class="btn btn-purple btn-full" style="margin-top:10px;" onclick="copyShareableWhatsAppLink()">
+        🔗 نسخ رابط جاهز لواتساب (يحمل رابط السحابة تلقائيًا)
+      </button>
+
+      <div id="cloudModalMsg" style="margin-top:10px; font-size:0.82rem; font-weight:800; text-align:center; color:#0f766e;"></div>
+    </div>
+  </div>
+
+  <!-- Custom Reset Modal -->
+  <div class="modal-overlay" id="resetModal" role="dialog" aria-modal="true">
+    <div class="modal-box" style="text-align:center;">
+      <div style="font-size:2.4rem;">🔄🍍</div>
+      <h3 style="margin:6px 0; color:var(--primary);">تصفير وبدء جلسة جديدة لأنس؟</h3>
+      <p style="margin:0; font-size:0.88rem; color:var(--text-muted); line-height:1.6;">
+        سيتم تصفير إجابات هذه الجلسة فقط والانتقال إلى <strong>«🍍 وضع اللعب الفعلي لأنس»</strong> (مع الاحتفاظ بإعدادات السحابة وسجل الجلسات السابقة).
+      </p>
+      <div class="modal-btns">
+        <button class="btn btn-gold" onclick="confirmReset()">نعم، ابدأ جلسة جديدة</button>
+        <button class="btn btn-outline" onclick="closeResetModal()">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. CLOUD AUTO-SYNC CONFIGURATION (EDIT DEFAULT_CLOUD_URL IF DESIRED)
+       ========================================================================= */
+    const DEFAULT_CLOUD_URL = ""; // ضع رابط Google Apps Script Web App هنا لتثبيته في الملف دائمًا
+
+    const STORAGE_KEYS = {
+      CONFIG: 'ananas_v5_cloud_config',
+      STATE: 'ananas_v5_local_state',
+      QUEUE: 'ananas_v5_offline_queue',
+      HISTORY: 'ananas_v5_cloud_history'
+    };
+
+    let cloudConfig = {
+      url: DEFAULT_CLOUD_URL,
+      studentName: 'أنس (أناناس)',
+      sessionTitle: 'التشخيص الشامل / خط الأساس',
+      autoSave: true
+    };
+
+    let cloudStatus = 'unlinked'; // 'unlinked' | 'synced' | 'saving' | 'offline'
+    let cloudHistory = [];
+    let autoSaveTimer = null;
+
+    function loadCloudConfig() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.CONFIG) || '{}');
+        cloudConfig = {
+          url: saved.url || DEFAULT_CLOUD_URL || '',
+          studentName: saved.studentName || 'أنس (أناناس)',
+          sessionTitle: saved.sessionTitle || 'التشخيص الشامل / خط الأساس',
+          autoSave: saved.autoSave !== undefined ? saved.autoSave : true
+        };
+      } catch (e) {}
+
+      // Override from URL query params (?sync=...&student=...)
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const qSync = params.get('sync');
+        const qStudent = params.get('student');
+        if (qSync) cloudConfig.url = qSync.trim();
+        if (qStudent) cloudConfig.studentName = qStudent.trim();
+        if (qSync || qStudent) {
+          localStorage.setItem(STORAGE_KEYS.CONFIG, JSON.stringify(cloudConfig));
+        }
+      } catch (e) {}
+
+      try {
+        cloudHistory = JSON.parse(localStorage.getItem(STORAGE_KEYS.HISTORY) || '[]');
+      } catch (e) { cloudHistory = []; }
+
+      cloudStatus = cloudConfig.url ? (navigator.onLine ? 'synced' : 'offline') : 'unlinked';
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toastBar');
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(el._t);
+      el._t = setTimeout(() => { el.style.display = 'none'; }, 3400);
+    }
+
+    function updateCloudPillUI() {
+      const pill = document.getElementById('cloudPill');
+      const sub = document.getElementById('heroStudentSub');
+      if (sub) sub.textContent = `الطالب: ${cloudConfig.studentName} • ${cloudConfig.sessionTitle}`;
+      if (!pill) return;
+      pill.className = 'cloud-pill';
+      if (!cloudConfig.url) {
+        pill.textContent = '☁️ غير مربوط';
+      } else if (cloudStatus === 'saving') {
+        pill.classList.add('saving');
+        pill.textContent = '⏳ جارٍ الحفظ...';
+      } else if (cloudStatus === 'offline') {
+        pill.classList.add('offline');
+        pill.textContent = '📴 حفظ محلي بانتظار الإنترنت';
+      } else {
+        pill.classList.add('synced');
+        pill.textContent = '🟢 مربوط ومُزامَن';
+      }
+    }
+
+    function openCloudModal() {
+      playPop();
+      document.getElementById('cfgStudent').value = cloudConfig.studentName;
+      document.getElementById('cfgSession').value = cloudConfig.sessionTitle;
+      document.getElementById('cfgUrl').value = cloudConfig.url;
+      document.getElementById('cfgAutoSave').checked = cloudConfig.autoSave;
+      document.getElementById('cloudModalMsg').textContent = '';
+      document.getElementById('cloudModal').classList.add('open');
+    }
+
+    function closeCloudModal() {
+      playPop();
+      document.getElementById('cloudModal').classList.remove('open');
+    }
+
+    function saveCloudConfig() {
+      playChime();
+      cloudConfig.studentName = document.getElementById('cfgStudent').value.trim() || 'أنس (أناناس)';
+      cloudConfig.sessionTitle = document.getElementById('cfgSession').value.trim() || 'التشخيص الشامل / خط الأساس';
+      cloudConfig.url = document.getElementById('cfgUrl').value.trim();
+      cloudConfig.autoSave = document.getElementById('cfgAutoSave').checked;
+      localStorage.setItem(STORAGE_KEYS.CONFIG, JSON.stringify(cloudConfig));
+      cloudStatus = cloudConfig.url ? (navigator.onLine ? 'synced' : 'offline') : 'unlinked';
+      updateCloudPillUI();
+      document.getElementById('cloudModalMsg').textContent = '✅ تم حفظ إعدادات السحابة بنجاح!';
+      if (cloudConfig.url) loadFromCloud(false);
+    }
+
+    function buildCloudPayload(mode) {
+      const m = computeMetrics();
+      const deviceInfo = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'موبايل/تابلت' : 'كمبيوتر';
+      return {
+        timestamp: new Date().toISOString(),
+        studentName: cloudConfig.studentName,
+        sessionTitle: cloudConfig.sessionTitle,
+        overallPct: m.overallPct,
+        arabicPct: m.arPct,
+        arabicLevel: `L${m.readLvl} (ص ${m.startPage})`,
+        writingPct: m.wrPct,
+        writingLevel: `L${m.writeLvl}`,
+        mathPct: m.maPct,
+        mathLevel: `L${m.mathLvl}`,
+        englishPct: m.enPct,
+        englishLevel: `L${m.engLvl}`,
+        stars: m.stars,
+        obstacles: m.obstacles.join(' | ') || 'لا توجد عقبات',
+        deviceInfo: deviceInfo,
+        stateJson: JSON.stringify(state),
+        mode: mode // 'autosave' | 'final_session'
+      };
+    }
+
+    function scheduleAutoSave() {
+      // Save locally always (except test mode)
+      if (!state.parentTestMode) {
+        try { localStorage.setItem(STORAGE_KEYS.STATE, JSON.stringify(state)); } catch (e) {}
+      }
+      if (state.parentTestMode || !cloudConfig.url || !cloudConfig.autoSave) return;
+      clearTimeout(autoSaveTimer);
+      autoSaveTimer = setTimeout(() => {
+        syncToCloud('autosave', false);
+      }, 2500);
+    }
+
+    async function syncToCloud(mode = 'autosave', verbose = false) {
+      if (state.parentTestMode) {
+        if (verbose) showToast('🧪 أنت في وضع التجربة — بدّل لوضع أنس للحفظ في السحابة.');
+        return;
+      }
+      if (!cloudConfig.url) {
+        if (verbose) {
+          showToast('☁️ أضف رابط Google Sheet أولًا من زر السحابة بالأعلى.');
+          openCloudModal();
+        }
+        return;
+      }
+
+      const payload = buildCloudPayload(mode);
+      if (!navigator.onLine) {
+        localStorage.setItem(STORAGE_KEYS.QUEUE, JSON.stringify(payload));
+        cloudStatus = 'offline';
+        updateCloudPillUI();
+        if (verbose) showToast('📴 لا يوجد إنترنت الآن — تم الحفظ محليًا وسيُرفع تلقائيًا عند عودة الاتصال.');
+        return;
+      }
+
+      cloudStatus = 'saving';
+      updateCloudPillUI();
+      try {
+        const res = await fetch(cloudConfig.url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        localStorage.removeItem(STORAGE_KEYS.QUEUE);
+        cloudStatus = 'synced';
+        updateCloudPillUI();
+
+        if (mode === 'final_session') {
+          playFanfare();
+          burstConfetti();
+          showToast('✅ تم حفظ الجلسة رسميًا في السجل المركزي (Google Sheet)!');
+          // Refresh history shortly after save
+          setTimeout(() => loadFromCloud(false, true), 900);
+        } else if (verbose) {
+          showToast('🟢 تمت المزامنة السحابية بنجاح!');
+        }
+      } catch (err) {
+        localStorage.setItem(STORAGE_KEYS.QUEUE, JSON.stringify(payload));
+        cloudStatus = 'offline';
+        updateCloudPillUI();
+        if (verbose) showToast('⚠️ تعذّر الاتصال بالسحابة — تم الحفظ في قائمة الانتظار المحلية.');
+      }
+    }
+
+    async function loadFromCloud(verbose = false, historyOnly = false) {
+      if (!cloudConfig.url) {
+        if (verbose) showToast('☁️ لم يتم ربط رابط السحابة بعد.');
+        return;
+      }
+      if (!navigator.onLine) {
+        cloudStatus = 'offline';
+        updateCloudPillUI();
+        if (verbose) showToast('📴 لا يوجد اتصال بالإنترنت لاسترجاع البيانات.');
+        return;
+      }
+
+      cloudStatus = 'saving';
+      updateCloudPillUI();
+      try {
+        const sep = cloudConfig.url.includes('?') ? '&' : '?';
+        const url = `${cloudConfig.url}${sep}action=load&student=${encodeURIComponent(cloudConfig.studentName)}`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+
+        if (Array.isArray(data.history)) {
+          cloudHistory = data.history;
+          localStorage.setItem(STORAGE_KEYS.HISTORY, JSON.stringify(cloudHistory));
+        }
+
+        if (!historyOnly && data.latestStateJson) {
+          try {
+            const parsed = JSON.parse(data.latestStateJson);
+            if (parsed && parsed.arabic && parsed.math && parsed.english) {
+              state = parsed;
+              state.parentTestMode = false;
+              localStorage.setItem(STORAGE_KEYS.STATE, JSON.stringify(state));
+            }
+          } catch (e) {}
+        }
+
+        cloudStatus = 'synced';
+        updateCloudPillUI();
+        renderAll();
+        if (verbose) {
+          playChime();
+          const msg = `✅ تم استرجاع أحدث تقدم وسجل الجلسات (${cloudHistory.length} جلسة)!`;
+          document.getElementById('cloudModalMsg').textContent = msg;
+          showToast(msg);
+        }
+      } catch (err) {
+        cloudStatus = 'offline';
+        updateCloudPillUI();
+        if (verbose) {
+          const msg = '⚠️ لم نتمكن من قراءة السحابة — تأكد من نشر السكربت بصلاحية (Anyone).';
+          document.getElementById('cloudModalMsg').textContent = msg;
+          showToast(msg);
+        }
+      }
+    }
+
+    async function testCloudConnection() {
+      const urlVal = document.getElementById('cfgUrl').value.trim();
+      const msgEl = document.getElementById('cloudModalMsg');
+      if (!urlVal) {
+        msgEl.textContent = '⚠️ الصق رابط Google Apps Script أولًا ثم اضغط اختبار.';
+        return;
+      }
+      msgEl.textContent = '⏳ جارٍ اختبار الاتصال بالجدول...';
+      try {
+        const sep = urlVal.includes('?') ? '&' : '?';
+        const res = await fetch(`${urlVal}${sep}action=load&student=${encodeURIComponent(cloudConfig.studentName)}`);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        playChime();
+        msgEl.textContent = '🟢 الاتصال ناجح 100%! اضغط «💾 حفظ الإعدادات» للبدء.';
+      } catch (e) {
+        playBoop();
+        msgEl.textContent = '❌ تعذّر الاتصال — تأكد من صحة الرابط وصلاحية الوصول (Anyone).';
+      }
+    }
+
+    function copyShareableWhatsAppLink() {
+      playPop();
+      const msgEl = document.getElementById('cloudModalMsg');
+      const isHttp = window.location.protocol === 'http:' || window.location.protocol === 'https:';
+      if (!isHttp) {
+        msgEl.textContent = 'ℹ️ الملف مفتوح محليًا من الجهاز. ارفعه أولًا على Netlify Drop أو GitHub Pages ثم انسخ الرابط الجاهز لواتساب.';
+        return;
+      }
+      const base = window.location.origin + window.location.pathname;
+      const params = new URLSearchParams();
+      if (cloudConfig.url) params.set('sync', cloudConfig.url);
+      if (cloudConfig.studentName) params.set('student', cloudConfig.studentName);
+      const fullUrl = params.toString() ? `${base}?${params.toString()}` : base;
+
+      const tmp = document.createElement('textarea');
+      tmp.value = fullUrl;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(tmp);
+      playChime();
+      msgEl.textContent = '✅ تم نسخ الرابط الجاهز لواتساب! أي جهاز يفتحه سيتصل بالسحابة تلقائيًا.';
+      showToast('🔗 تم نسخ رابط واتساب السحابي بنجاح!');
+    }
+
+    window.addEventListener('online', () => {
+      const queued = localStorage.getItem(STORAGE_KEYS.QUEUE);
+      if (queued && cloudConfig.url) {
+        showToast('🟢 عاد الإنترنت! جارٍ رفع الحفظ المحلي للسحابة...');
+        syncToCloud('autosave', false);
+      } else {
+        cloudStatus = cloudConfig.url ? 'synced' : 'unlinked';
+        updateCloudPillUI();
+      }
+    });
+
+    window.addEventListener('offline', () => {
+      if (cloudConfig.url) {
+        cloudStatus = 'offline';
+        updateCloudPillUI();
+      }
+    });
+
+    /* =========================================================================
+       2. WEB AUDIO API — SHORT CHEERFUL SFX ONLY (STRICTLY ZERO MUSIC)
+       ========================================================================= */
+    let sfxEnabled = true;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function toggleSFX() {
+      sfxEnabled = !sfxEnabled;
+      document.getElementById('sfxBtn').textContent = sfxEnabled ? '🔊' : '🔇';
+      if (sfxEnabled) playPop();
+    }
+
+    function playPop() {
+      if (!sfxEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(460, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(680, ctx.currentTime + 0.055);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.065);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(); osc.stop(ctx.currentTime + 0.07);
+      } catch (e) {}
+    }
+
+    function playChime() {
+      if (!sfxEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        [660, 880].forEach((f, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(f, now + i * 0.08);
+          gain.gain.setValueAtTime(0.13, now + i * 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.16);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(now + i * 0.08); osc.stop(now + i * 0.08 + 0.17);
+        });
+      } catch (e) {}
+    }
+
+    function playBoop() {
+      if (!sfxEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(360, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(280, ctx.currentTime + 0.11);
+        gain.gain.setValueAtTime(0.09, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.13);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(); osc.stop(ctx.currentTime + 0.14);
+      } catch (e) {}
+    }
+
+    function playFanfare() {
+      if (!sfxEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        [587, 784, 1046].forEach((f, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(f, now + i * 0.09);
+          gain.gain.setValueAtTime(0.13, now + i * 0.09);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.09 + 0.2);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(now + i * 0.09); osc.stop(now + i * 0.09 + 0.22);
+        });
+      } catch (e) {}
+    }
+
+    function speakText(text, lang) {
+      playPop();
+      try {
+        if (!('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = lang || 'ar-SA';
+        u.rate = (lang && lang.startsWith('ar')) ? 0.82 : 0.86;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+
+    function burstConfetti() {
+      const layer = document.getElementById('confettiLayer');
+      const colors = ['#f59e0b', '#14b8a6', '#22c55e', '#38bdf8', '#f97316', '#a855f7'];
+      for (let i = 0; i < 20; i++) {
+        const p = document.createElement('div');
+        p.className = 'confetti-piece';
+        p.style.left = Math.random() * 100 + 'vw';
+        p.style.top = '-12px';
+        p.style.background = colors[i % colors.length];
+        p.style.animationDelay = (Math.random() * 0.22) + 's';
+        layer.appendChild(p);
+        setTimeout(() => p.remove(), 1350);
+      }
+    }
+
+    function renderCurriculumBadge(meta) {
+      return `
+        <div class="curriculum-strip">
+          <div class="curr-header">
+            <span class="curr-lesson">📚 اسم الدرس: ${meta.lesson}</span>
+            <span class="curr-tag ${meta.tagClass}">${meta.tag}</span>
+          </div>
+          <div class="curr-obj">🎯 الهدف التعليمي: ${meta.objective}</div>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       3. CURRICULUM DATA — 19 ITEMS ACROSS 4 AXES
+       ========================================================================= */
+    const NOOR_CARDS = [
+      {
+        level: 1, page: 9, word: 'بَصَمَ',
+        tag: 'تأسيس نور البيان', tagClass: 'tag-noor',
+        lesson: 'نور البيان - الوحدة 1 (ص 9): حركة الفتح',
+        objective: 'قراءة كلمة ثلاثية مفتوحة الحروف تجميعًا سريعًا دون تقطيع بطيء.',
+        defaultSyllables: 'بَ/صَ/مَ', bridgeSyllables: 'بَ/صَ',
+        varied: ['بَ/صَ/مَ', 'كَ/تَ/بَ', 'جَ/لَ/سَ', 'ذَ/هَ/بَ', 'قَ/رَ/أَ'],
+        trick: '🗣️ افتح فمك في كل عربة، اجمع أول عربتين (بَصَـ) ثم ضم الثالثة (مَ) ← بَصَمَ!',
+        script: 'للمشرف: قل لأنس يضغط على كل عربة ويقرأها، ثم اضغط «🚂 ادمج القطار» ليقرأ الكلمة كاملة.'
+      },
+      {
+        level: 2, page: 14, word: 'رَكِبَ',
+        tag: 'تأسيس نور البيان', tagClass: 'tag-noor',
+        lesson: 'نور البيان - الوحدة 1 (ص 14): حركة الكسر',
+        objective: 'التمييز الصوتي الدقيق بين الفتح والكسر داخل الكلمة وقراءتها متصلة.',
+        defaultSyllables: 'رَ/كِ/بَ', bridgeSyllables: 'رَ/كِ',
+        varied: ['رَ/كِ/بَ', 'سَ/مِ/عَ', 'شَ/رِ/بَ', 'ضَ/حِ/كَ', 'لَ/عِ/بَ'],
+        trick: '😊 ابتسم قليلًا عند الكسرة (كِ) وانزل بصوتك، ثم اجمع (رَكِـ) + (بَ) ← رَكِبَ!',
+        script: 'للمشرف: قل لأنس يركز على الابتسامة في الحرف المكسور (كِ) ولا يمد الكسرة.'
+      },
+      {
+        level: 3, page: 20, word: 'شُرِحَ',
+        tag: 'تأسيس نور البيان', tagClass: 'tag-noor',
+        lesson: 'نور البيان - الوحدة 1 (ص 20): حركة الضم',
+        objective: 'ضم الشفتين عند الحرف المضموم والانتقال السلس بين الضم والكسر والفتح.',
+        defaultSyllables: 'شُ/رِ/حَ', bridgeSyllables: 'شُ/رِ',
+        varied: ['شُ/رِ/حَ', 'كُ/تِ/بَ', 'فُ/تِ/حَ', 'رُ/زِ/قَ', 'حُ/مِ/دَ'],
+        trick: '😮 ضم شفتيك سريعًا في (شُ) ثم اكسر (رِ) ← (شُرِ) ثم افتح (حَ) ← شُرِحَ!',
+        script: 'للمشرف: نبه أنس أن الضمة قصيرة وليست مدًا بالواو، واجعله يقرأ (شُرِ) كمقطع سريع.'
+      },
+      {
+        level: 4, page: 24, word: 'قَامَ',
+        tag: 'تأسيس نور البيان', tagClass: 'tag-noor',
+        lesson: 'نور البيان - الوحدة 2 (ص 24): المد بالألف',
+        objective: 'إطالة صوت المد بالألف حركتين والتمييز بين الفتحة القصيرة والمد.',
+        defaultSyllables: 'قَا/مَ', bridgeSyllables: 'قَمَ/⬅️/قَامَ',
+        varied: ['قَا/مَ', 'نَا/مَ', 'صَا/مَ', 'بَا/عَ', 'قَا/لَ'],
+        trick: '🤸 اسحب يدك كأستك مطاطي! (قَمَ) قصيرة، أما (قَامَ) فنطيل الصوت حركتين!',
+        script: 'للمشرف: قل لأنس حرف المد بالألف يمسك يد الحرف المفتوح قبله في نفس العربة (قَا).'
+      },
+      {
+        level: 4, page: 28, word: 'قِيلَ',
+        tag: 'تأسيس نور البيان', tagClass: 'tag-noor',
+        lesson: 'نور البيان - الوحدة 2 (ص 28): المد بالياء',
+        objective: 'إطالة صوت المد بالياء حركتين والتمييز بين الكسرة القصيرة والمد بالياء.',
+        defaultSyllables: 'قِي/لَ', bridgeSyllables: 'قِلَ/⬅️/قِيلَ',
+        varied: ['قِي/لَ', 'نِي/لَ', 'فِي/لُ', 'سِي/رَ', 'بِي/عَ'],
+        trick: '😊🤸 ابتسم واطل صوت الكسرة حركتين مع الياء (قِي) ثم (لَ) ← قِيلَ!',
+        script: 'للمشرف: لاحظ مع أنس أن الياء المدية ليس عليها حركة والحرف قبلها مكسور.'
+      },
+      {
+        level: 5, page: 40, word: 'يَغْفِرُ',
+        tag: 'منهج الصف الثالث', tagClass: 'tag-g3',
+        lesson: 'نور البيان - الوحدة 3 (ص 40): السكون (إشارة قف ✋)',
+        objective: 'قراءة المقطع الساكن دفعة واحدة بدمج الحرف الساكن مع المتحرك قبله.',
+        defaultSyllables: 'يَغْـ ✋/فِـ/رُ', bridgeSyllables: 'يَغْـ ✋',
+        varied: ['يَغْـ ✋/فِـ/رُ', 'يَلْـ ✋/عَ/بُ', 'مَدْ ✋/رَ/سَ/ةُ', 'أَسْـ ✋/مَ/عُ', 'نَكْـ ✋/تُ/بُ'],
+        trick: '✋ السكون = إشارة قف حمراء! الحرف الساكن خواف لا يُقرأ وحده بل يمسك يد صاحبه (يَغْـ)!',
+        script: 'للمشرف: ارفع يدك كإشارة قف ✋ مع أنس عند (يَغْـ) ثم أكمل (فِـ / رُ) ← يَغْفِرُ.'
+      }
+    ];
+
+    const WRITE_ITEMS = [
+      {
+        level: 2, word: 'كَتَبَ',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الإملاء (نور البيان ص 9): كتابة كلمات الفتح',
+        objective: 'ربط صوت الحرف المفتوح بشكله الصحيح متصلًا في أول ووسط وآخر الكلمة.',
+        varied: ['كَتَبَ', 'جَلَسَ', 'قَرَأَ', 'ذَهَبَ'],
+        trick: '✍️ انطق الحرف واكتبه بيدك فورًا: كَـ ثم تَـ ثم بَ ← كَتَبَ.',
+        script: 'للمشرف: دع أنس يتدرب بإصبعه على السبورة (مع خيار الشفافية لو أراد) ثم يكتبها بالقلم في كراسته.'
+      },
+      {
+        level: 2, word: 'سَمِعَ',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الإملاء (نور البيان ص 16): كتابة الفتح والكسر',
+        objective: 'كتابة الكلمة مضبوطة بالفتحة والكسرة مع تشبيك الحروف بشكل سليم.',
+        varied: ['سَمِعَ', 'شَرِبَ', 'رَكِبَ', 'لَعِبَ'],
+        trick: '😊 تذكر وضع الكسرة تحت الميم (مِ) والابتسام عند نطقها!',
+        script: 'للمشرف: أملِ الكلمة بوضوح ولاحظ هل يضع الكسرة تحت الحرف الصحيح.'
+      },
+      {
+        level: 3, word: 'نَامَ',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الإملاء (نور البيان ص 24): كتابة المد بالألف',
+        objective: 'كتابة ألف المد بعد الحرف المفتوح عند إطالة الصوت حركتين.',
+        varied: ['نَامَ', 'قَامَ', 'صَامَ', 'قَالَ'],
+        trick: '🤸 عندما يطول صوت الفتحة حركتين نكتب بعدها ألف مد (نَا) ثم (مَ)!',
+        script: 'للمشرف: أطل صوت (نَا) قليلًا أثناء الإملاء ليكتشف أنس وجود ألف المد بنفسه.'
+      },
+      {
+        level: 4, word: 'مِنْ',
+        tag: 'منهج الصف الثالث', tagClass: 'tag-g3',
+        lesson: 'تأسيس الإملاء (نور البيان ص 39): كتابة المقطع الساكن',
+        objective: 'كتابة الحرف الساكن مع الحرف المتحرك قبله وضبط السكون.',
+        varied: ['مِنْ', 'عَنْ', 'هَلْ', 'قُلْ'],
+        trick: '✋ نقف فجأة على النون الساكنة: مِـ + نْ ← مِنْ!',
+        script: 'للمشرف: اجعل أنس ينطق الكلمة ويرفع يده عند السكون قبل أن يكتبها.'
+      }
+    ];
+
+    const MATH_ITEMS = [
+      {
+        level: 1, skill: 'القيمة المكانية وقيمة الرقم (352)',
+        tag: 'منهج الصف الثالث', tagClass: 'tag-g3',
+        lesson: 'تأسيس الحساب + منهج ثالثة: القيمة المكانية وقيمة الرقم',
+        objective: 'تحديد قيمة الرقم حسب بيته (آحاد بلا صفر، عشرات بصفر واحد، مئات بصفرين).',
+        question: 'في العدد 352، ما قيمة الرقم 5؟',
+        eq: '352', options: ['5', '50', '500'], answer: '50', lab: 'houses',
+        origNum: 352, origRoom: 'tens',
+        bridgeNum: 52, bridgeRoom: 'tens',
+        varied: [52, 58, 154, 352, 450, 259]
+      },
+      {
+        level: 2, skill: 'الجمع بالحمل (27 + 15)',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الحساب (مدخل الفصل 4): الجمع بإعادة التجميع (الحمل)',
+        objective: 'فهم تحويل 10 جنيهات من الآحاد إلى ورقة عشرة واحدة في بيت العشرات.',
+        question: 'ما ناتج الجمع: 27 + 15 = ؟',
+        eq: '27 + 15 = ؟', options: ['32', '42', '41'], answer: '42', lab: 'carry',
+        origA: 27, origB: 15, bridgeA: 17, bridgeB: 5,
+        varied: [[17, 5], [27, 15], [38, 14], [29, 16]]
+      },
+      {
+        level: 2, skill: 'الطرح بالاستلاف (42 - 18)',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الحساب (مدخل الفصل 4): الطرح بإعادة التجميع (الاستلاف)',
+        objective: 'فهم فك ورقة عشرة من بيت العشرات إلى 10 جنيهات عند صغر رقم الآحاد.',
+        question: 'ما ناتج الطرح: 42 - 18 = ؟',
+        eq: '42 - 18 = ؟', options: ['24', '34', '26'], answer: '24', lab: 'borrow',
+        origA: 42, origB: 18, bridgeA: 22, bridgeB: 8,
+        varied: [[22, 8], [32, 18], [42, 18], [51, 17]]
+      },
+      {
+        level: 3, skill: 'الضرب البصري وخواصه (3 × 4)',
+        tag: 'منهج الصف الثالث', tagClass: 'tag-g3',
+        lesson: 'منهج ثالثة - الفصل 1: مفهوم الضرب وخاصية الإبدال',
+        objective: 'تمثيل الضرب كمجموعات متساوية وعدّ قفزي وإدراك أن 3×4 = 4×3.',
+        question: 'معنا 3 أطباق، في كل طبق 4 حبات أناناس (3 × 4 = ؟)',
+        eq: '3 × 4 = ؟', options: ['7', '12', '16'], answer: '12', lab: 'multiply',
+        origP: 3, origK: 4, bridgeP: 2, bridgeK: 4,
+        varied: [[2, 4], [3, 4], [3, 5], [4, 2], [5, 3]]
+      },
+      {
+        level: 4, skill: 'قراءة الساعة (3:30)',
+        tag: 'منهج الصف الثالث', tagClass: 'tag-g3',
+        lesson: 'منهج ثالثة - الفصل 2: قراءة الوقت بالخمسات',
+        objective: 'قراءة الساعة بتمييز عقرب الساعات القصير والعدّ بالخمسات لعقرب الدقائق.',
+        question: 'العقرب القصير عند 3 والطويل عند 6.. كم الساعة الآن؟',
+        eq: '', options: ['3:00', '3:30', '6:03'], answer: '3:30', lab: 'clock',
+        origH: 3, origM: 30, bridgeH: 3, bridgeM: 0,
+        varied: [[3, 0], [3, 30], [4, 15], [6, 30]]
+      }
+    ];
+
+    const ENGLISH_ITEMS = [
+      {
+        level: 1, skill: 'أصوات الحروف (Phonics: b, d, g, m, s)',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الإنجليزي (Phonics): أصوات الحروف الأساسية',
+        objective: 'الربط بين صوت الحرف الإنجليزي (سْ) وشكله الصحيح (s).',
+        question: 'اضغط 🔊 واستمع: أي حرف يبدأ به صوت «سْ» مثل ☀️ Sun؟',
+        speak: 'sss, sun', emoji: '☀️', options: ['b', 'd', 'g', 'm', 's'], answer: 's', lab: 'sounds'
+      },
+      {
+        level: 2, skill: 'دمج كلمات من 3 حروف (CVC: cat / pen)',
+        tag: 'تأسيس أساسي', tagClass: 'tag-found',
+        lesson: 'تأسيس الإنجليزي (Phonics): دمج الكلمات القصيرة (CVC)',
+        objective: 'دمج ثلاثة أصوات متتالية من اليسار لليمين لقراءة كلمة قصيرة.',
+        question: 'استمع وادمج الأصوات c - a - t لتكوين الكلمة الصحيحة 🐱:',
+        speak: 'cat', emoji: '🐱', options: ['cat', 'pen', 'cut'], answer: 'cat', lab: 'zipper',
+        origWord: 'cat', varied: ['cat', 'pen', 'hat', 'mat', 'ten', 'dog']
+      },
+      {
+        level: 4, skill: 'محقق الترقيم (Punctuation — 4 درجات)',
+        tag: 'تدريب امتحان', tagClass: 'tag-exam',
+        lesson: 'منهج ثالثة إنجليزي: علامات الترقيم (4 درجات مضمونة بالامتحان)',
+        objective: 'تطبيق الحرف الكبير في البداية والأسماء والبلاد ووضع النقطة بالنهاية.',
+        question: 'أي جملة مكتوبة بعلامات الترقيم الصحيحة 100%؟',
+        speak: 'Anas lives in Egypt.',
+        options: ['anas lives in egypt', 'Anas lives in Egypt.', 'Anas lives in egypt?'],
+        answer: 'Anas lives in Egypt.', lab: 'punct',
+        origSent: 'anas lives in egypt',
+        varied: ['anas lives in egypt', 'where is anas', 'i like egypt', 'is he happy']
+      },
+      {
+        level: 5, skill: 'ترتيب الجملة الإنجليزية (Rearrange)',
+        tag: 'تدريب امتحان', tagClass: 'tag-exam',
+        lesson: 'منهج ثالثة إنجليزي: ترتيب الجملة (الفاعل + الفعل + التكملة)',
+        objective: 'تكوين جملة إنجليزية صحيحة بترتيب البطل ثم الفعل ثم التكملة.',
+        question: 'رتّب المكعبات الملونة بالترتيب لتكوين جملة صحيحة:',
+        type: 'bricks',
+        bricks: [
+          { text: 'apples.', color: 'brick-orange', role: 'التكملة' },
+          { text: 'I', color: 'brick-blue', role: 'البطل' },
+          { text: 'like', color: 'brick-green', role: 'الفعل' }
+        ],
+        answer: 'I like apples.', lab: 'bricks',
+        variedSentences: [
+          [{ text: 'I', color: 'brick-blue' }, { text: 'like', color: 'brick-green' }, { text: 'apples.', color: 'brick-orange' }],
+          [{ text: 'Anas', color: 'brick-blue' }, { text: 'plays', color: 'brick-green' }, { text: 'football.', color: 'brick-orange' }],
+          [{ text: 'We', color: 'brick-blue' }, { text: 'love', color: 'brick-green' }, { text: 'Egypt.', color: 'brick-orange' }],
+          [{ text: 'She', color: 'brick-blue' }, { text: 'can', color: 'brick-green' }, { text: 'read.', color: 'brick-orange' }]
+        ]
+      }
+    ];
+
+    /* =========================================================================
+       4. STATE MANAGEMENT
+       ========================================================================= */
+    let state = {};
+    let currentPenColor = '#0f766e';
+    let showTraceGhost = true;
+
+    function createBlankState(testMode = false) {
+      return {
+        activeTab: 'arabic',
+        parentTestMode: testMode,
+        idx: { arabic: 0, write: 0, math: 0, english: 0 },
+        arabic: NOOR_CARDS.map(c => ({
+          status: null, labOpen: false, hintUsed: false,
+          syllables: c.defaultSyllables, merged: false, variedIdx: 0
+        })),
+        write: WRITE_ITEMS.map(w => ({
+          status: null, labOpen: false, hintUsed: false,
+          activeWord: w.word, variedIdx: 0
+        })),
+        math: MATH_ITEMS.map(m => ({
+          selected: null, correct: null, labOpen: false, hintUsed: false,
+          num: m.origNum || 352, room: m.origRoom || 'tens', counted: [],
+          a: m.origA || 27, b: m.origB || 15, regrouped: false, borrowed: false,
+          p: m.origP || 3, k: m.origK || 4, platesFilled: [false, false, false, false, false, false],
+          h: m.origH || 3, min: m.origM || 30,
+          variedIdx: 0
+        })),
+        english: ENGLISH_ITEMS.map(e => ({
+          selected: null, correct: null, labOpen: false, hintUsed: false,
+          picked: [],
+          zipWord: e.origWord || 'cat', zipStage: 0,
+          punctSent: e.origSent || 'anas lives in egypt',
+          brickSentIdx: 0, testLetter: 's', variedIdx: 0
+        }))
+      };
+    }
+
+    function initFreshState(testMode = false) {
+      state = createBlankState(testMode);
+      if (!testMode) {
+        try { localStorage.setItem(STORAGE_KEYS.STATE, JSON.stringify(state)); } catch (e) {}
+      }
+      renderAll();
+    }
+
+    /* =========================================================================
+       5. PERCENTAGE & BASELINE ENGINE
+       ========================================================================= */
+    function computeMetrics() {
+      const arScores = state.arabic.map(r => r.status === 'fast' ? 100 : r.status === 'slow' ? 50 : r.status === 'help' ? 0 : null);
+      const arDone = arScores.filter(v => v !== null);
+      const arPct = arDone.length ? Math.round(arDone.reduce((a, b) => a + b, 0) / NOOR_CARDS.length) : 0;
+
+      const wrScores = state.write.map(r => r.status === 'fast' ? 100 : r.status === 'slow' ? 50 : r.status === 'help' ? 0 : null);
+      const wrDone = wrScores.filter(v => v !== null);
+      const wrPct = wrDone.length ? Math.round(wrDone.reduce((a, b) => a + b, 0) / WRITE_ITEMS.length) : 0;
+
+      const maDone = state.math.filter(r => r.selected !== null);
+      const maOk = state.math.filter(r => r.correct === true).length;
+      const maPct = Math.round((maOk / MATH_ITEMS.length) * 100);
+
+      const enDone = state.english.filter(r => r.selected !== null);
+      const enOk = state.english.filter(r => r.correct === true).length;
+      const enPct = Math.round((enOk / ENGLISH_ITEMS.length) * 100);
+
+      const totalItems = NOOR_CARDS.length + WRITE_ITEMS.length + MATH_ITEMS.length + ENGLISH_ITEMS.length;
+      const totalPoints =
+        arScores.reduce((s, v) => s + (v || 0), 0) +
+        wrScores.reduce((s, v) => s + (v || 0), 0) +
+        maOk * 100 + enOk * 100;
+      const overallPct = Math.round(totalPoints / totalItems);
+
+      let stars = 0;
+      state.arabic.forEach(a => { if (a.status === 'fast') stars += 3; else if (a.status === 'slow') stars += 2; else if (a.status === 'help') stars += 1; });
+      state.write.forEach(w => { if (w.status === 'fast') stars += 3; else if (w.status === 'slow') stars += 2; else if (w.status === 'help') stars += 1; });
+      stars += maOk * 3 + enOk * 3;
+
+      let readLvl = 1, startPage = 6;
+      for (let i = 0; i < NOOR_CARDS.length; i++) {
+        if (state.arabic[i].status === 'fast') {
+          readLvl = Math.min(8, NOOR_CARDS[i].level + 1);
+          startPage = (i + 1 < NOOR_CARDS.length) ? NOOR_CARDS[i + 1].page : 50;
+        } else if (state.arabic[i].status !== null) {
+          readLvl = NOOR_CARDS[i].level;
+          startPage = NOOR_CARDS[i].page;
+          break;
+        }
+      }
+
+      const writeLvl = Math.max(1, Math.min(5, Math.ceil((wrPct / 100) * 5) || 1));
+      const mathLvl = Math.max(1, Math.min(6, maOk + 1));
+      const engLvl = Math.max(1, Math.min(6, enOk + 1));
+
+      const paceFor = (pct) => {
+        if (pct >= 80) return { text: '🚀 وضع التربو', cls: 'pace-turbo', color: '#16a34a' };
+        if (pct >= 50) return { text: '✅ خط أساسي', cls: 'pace-steady', color: '#f59e0b' };
+        return { text: '🪜 نزول درجة وتبسيط', cls: 'pace-down', color: '#ef4444' };
+      };
+
+      const obstacles = [];
+      NOOR_CARDS.forEach((c, i) => {
+        const r = state.arabic[i];
+        if (r.status === 'help' || r.status === 'slow') obstacles.push(`${c.lesson} — (${c.word})`);
+      });
+      WRITE_ITEMS.forEach((w, i) => {
+        const r = state.write[i];
+        if (r.status === 'help' || r.status === 'slow') obstacles.push(`${w.lesson} — (${w.word})`);
+      });
+      MATH_ITEMS.forEach((m, i) => {
+        const r = state.math[i];
+        if (r.correct === false || (r.correct === true && r.hintUsed)) obstacles.push(`${m.lesson}${r.hintUsed ? ' (بمساعدة 💡)' : ''}`);
+      });
+      ENGLISH_ITEMS.forEach((e, i) => {
+        const r = state.english[i];
+        if (r.correct === false || (r.correct === true && r.hintUsed)) obstacles.push(`${e.lesson}${r.hintUsed ? ' (بمساعدة 💡)' : ''}`);
+      });
+
+      return {
+        arPct, wrPct, maPct, enPct, overallPct, stars,
+        doneCount: arDone.length + wrDone.length + maDone.length + enDone.length,
+        arDoneCount: arDone.length, wrDoneCount: wrDone.length, maDoneCount: maDone.length, enDoneCount: enDone.length,
+        readLvl, startPage, writeLvl, mathLvl, engLvl,
+        arPace: paceFor(arPct), wrPace: paceFor(wrPct), maPace: paceFor(maPct), enPace: paceFor(enPct),
+        obstacles
+      };
+    }
+
+    function popStar() {
+      const el = document.getElementById('starPill');
+      el.classList.remove('pop');
+      void el.offsetWidth;
+      el.classList.add('pop');
+      setTimeout(() => el.classList.remove('pop'), 240);
+    }
+
+    function toggleMode() { playPop(); state.parentTestMode = !state.parentTestMode; renderAll(); }
+    function switchTab(tab) {
+      playPop();
+      state.activeTab = tab;
+      renderAll();
+      if (tab === 'report' && cloudConfig.url && !state.parentTestMode) {
+        syncToCloud('autosave', false);
+      }
+    }
+    function openResetModal() { playPop(); document.getElementById('resetModal').classList.add('open'); }
+    function closeResetModal() { playPop(); document.getElementById('resetModal').classList.remove('open'); }
+    function confirmReset() { playChime(); document.getElementById('resetModal').classList.remove('open'); initFreshState(false); }
+
+    function syncHeader() {
+      const m = computeMetrics();
+      const strip = document.getElementById('modeStrip');
+      const btn = document.getElementById('modeBtn');
+      const banner = document.getElementById('testBanner');
+
+      if (state.parentTestMode) {
+        strip.classList.add('test-mode');
+        btn.classList.add('is-test');
+        btn.textContent = '🧪 وضع تجربة ولي الأمر (لا يُحفظ)';
+        banner.style.display = 'block';
+      } else {
+        strip.classList.remove('test-mode');
+        btn.classList.remove('is-test');
+        btn.textContent = '🍍 وضع اللعب الفعلي لأنس (يُحفظ تلقائيًا)';
+        banner.style.display = 'none';
+      }
+
+      updateCloudPillUI();
+      document.getElementById('starCount').textContent = m.stars;
+      document.getElementById('overallPctPill').textContent = `📊 التقييم العام: ${m.overallPct}%`;
+
+      document.getElementById('b_arabic').textContent = `${m.arDoneCount}/${NOOR_CARDS.length}`;
+      document.getElementById('b_write').textContent = `${m.wrDoneCount}/${WRITE_ITEMS.length}`;
+      document.getElementById('b_math').textContent = `${m.maDoneCount}/${MATH_ITEMS.length}`;
+      document.getElementById('b_english').textContent = `${m.enDoneCount}/${ENGLISH_ITEMS.length}`;
+      document.getElementById('b_report').textContent = `${m.doneCount}/19`;
+
+      ['arabic', 'write', 'math', 'english', 'report'].forEach(t => {
+        document.getElementById('tab_' + t).classList.toggle('active', state.activeTab === t);
+      });
+    }
+
+    function renderAll() {
+      syncHeader();
+      const root = document.getElementById('stageRoot');
+      if (state.activeTab === 'arabic') renderArabic(root);
+      else if (state.activeTab === 'write') { renderWrite(root); setupDrawingCanvas(); }
+      else if (state.activeTab === 'math') renderMath(root);
+      else if (state.activeTab === 'english') renderEnglish(root);
+      else renderReport(root);
+    }
+
+    /* =========================================================================
+       6. TAB 1: 🏝️ NOOR AL-BAYAN READING LAB
+       ========================================================================= */
+    function renderArabic(root) {
+      const i = state.idx.arabic;
+      const card = NOOR_CARDS[i];
+      const rec = state.arabic[i];
+      const parts = rec.syllables.split('/').map(s => s.trim()).filter(Boolean);
+
+      const dots = NOOR_CARDS.map((_, idx) => {
+        const r = state.arabic[idx];
+        let c = 'q-dot';
+        if (idx === i) c += ' current';
+        else if (r.status === 'fast') c += ' done-ok';
+        else if (r.status === 'slow') c += ' done-mid';
+        else if (r.status === 'help') c += ' done-help';
+        return `<button class="${c}" onclick="jumpIdx('arabic', ${idx})">${idx + 1}</button>`;
+      }).join('');
+
+      root.innerHTML = `
+        <section class="card">
+          <div class="card-top">
+            <span class="island-pill pill-arabic">🏝️ نور البيان (القراءة)</span>
+            <span class="step-pill">بطاقة ${i + 1} من ${NOOR_CARDS.length}</span>
+          </div>
+          ${renderCurriculumBadge(card)}
+          <div class="dots-bar">${dots}</div>
+
+          <div class="noor-hero-box">
+            <div class="noor-word">${card.word}</div>
+          </div>
+
+          <div class="action-row">
+            <button class="btn btn-simplify" onclick="toggleLab('arabic', ${i})">💡 اشرح لي ببساطة</button>
+            <button class="btn btn-speaker" onclick="speakText('${card.word}', 'ar-SA')">🔊 استمع للكلمة</button>
+          </div>
+
+          ${rec.labOpen ? `
+            <div class="studio-panel">
+              <div class="studio-title">🚂 قطار المقاطع التفاعلي — اضغط على كل عربة ثم ادمجها!</div>
+              <div class="train-track ${rec.merged ? 'merged' : ''}">
+                ${parts.map((p, pi) => {
+                  const isStop = p.includes('✋') || p.includes('ْ');
+                  const cls = isStop ? 'car-stop' : 'car-' + (pi % 4);
+                  return `<button class="train-car ${cls}" onclick="speakText('${p.replace(/✋|ـ/g,'')}', 'ar-SA')">${p}</button>`;
+                }).join(rec.merged ? '' : '<span style="font-size:1.2rem;">⬅️</span>')}
+              </div>
+
+              <div class="action-row">
+                <button class="btn btn-primary btn-sm" onclick="toggleArabicMerge(${i})">
+                  ${rec.merged ? '✂️ فك العربات من جديد' : '🚂 ادمج عربات القطار واقرأ الكلمة!'}
+                </button>
+                <button class="btn btn-purple btn-sm" onclick="applyArabicBridge(${i})">
+                  🌟 جسر تمهيدي أسهل (${card.bridgeSyllables.replace(/\//g, ' ')})
+                </button>
+              </div>
+
+              <div class="trick-bubble">${card.trick}</div>
+              <div class="parent-script">👨‍👦 ${card.script}</div>
+
+              <div class="teacher-control">
+                <div class="tc-title">
+                  <span>🎛️ تحكم ولي الأمر — عدّل المقاطع أو نوّع الأمثلة</span>
+                  <button class="btn btn-outline btn-sm" onclick="resetArabicLab(${i})">↩️ العودة للأصل</button>
+                </div>
+                <div class="tc-row">
+                  <input class="tc-input" id="arSylInput" value="${rec.syllables}" style="min-width:185px;" />
+                  <button class="btn btn-primary btn-sm" onclick="applyCustomArabic(${i})">✅ طبّق</button>
+                  <button class="btn btn-gold btn-sm" onclick="cycleArabicVaried(${i})">🎲 مثال آخر من نفس النوع</button>
+                </div>
+              </div>
+            </div>
+          ` : ''}
+
+          <div class="parent-panel">
+            <div class="parent-panel-title">👨‍👦 بعد سماع قراءة أنس بصوته، اختر التقييم المناسب:</div>
+            <div class="eval-grid">
+              <button class="eval-btn eval-fast ${rec.status === 'fast' ? 'selected' : ''}" onclick="rateParent('arabic', ${i}, 'fast')">
+                <span style="font-size:1.25rem;">🌟</span><span>قرأها فورًا (100%)</span>
+              </button>
+              <button class="eval-btn eval-slow ${rec.status === 'slow' ? 'selected' : ''}" onclick="rateParent('arabic', ${i}, 'slow')">
+                <span style="font-size:1.25rem;">🐢</span><span>بتهجّي بطيء (50%)</span>
+              </button>
+              <button class="eval-btn eval-help ${rec.status === 'help' ? 'selected' : ''}" onclick="rateParent('arabic', ${i}, 'help')">
+                <span style="font-size:1.25rem;">🔴</span><span>تعثّر (0%)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="prev-next-row">
+            <button class="btn btn-outline" onclick="stepIdx('arabic', -1)" ${i === 0 ? 'disabled' : ''}>➡️ السابق</button>
+            ${i < NOOR_CARDS.length - 1
+              ? `<button class="btn btn-primary" onclick="stepIdx('arabic', 1)">التالي ⬅️</button>`
+              : `<button class="btn btn-purple" onclick="switchTab('write')">انتقل للكتابة والإملاء ✍️</button>`
+            }
+          </div>
+        </section>
+      `;
+    }
+
+    function toggleArabicMerge(i) {
+      const rec = state.arabic[i];
+      rec.merged = !rec.merged;
+      if (rec.merged) speakText(rec.syllables.replace(/\/|✋|ـ/g, ''), 'ar-SA');
+      else playPop();
+      renderAll();
+    }
+    function applyArabicBridge(i) { playPop(); state.arabic[i].syllables = NOOR_CARDS[i].bridgeSyllables; state.arabic[i].merged = false; renderAll(); }
+    function applyCustomArabic(i) { const v = document.getElementById('arSylInput').value.trim(); if (!v) return; playPop(); state.arabic[i].syllables = v; state.arabic[i].merged = false; renderAll(); }
+    function cycleArabicVaried(i) { playPop(); const rec = state.arabic[i]; const list = NOOR_CARDS[i].varied; rec.variedIdx = (rec.variedIdx + 1) % list.length; rec.syllables = list[rec.variedIdx]; rec.merged = false; renderAll(); }
+    function resetArabicLab(i) { playPop(); state.arabic[i].syllables = NOOR_CARDS[i].defaultSyllables; state.arabic[i].merged = false; renderAll(); }
+
+    /* =========================================================================
+       7. TAB 2: ✍️ WRITING & DICTATION + INTERACTIVE TOUCH WHITEBOARD
+       ========================================================================= */
+    function renderWrite(root) {
+      const i = state.idx.write;
+      const item = WRITE_ITEMS[i];
+      const rec = state.write[i];
+
+      const dots = WRITE_ITEMS.map((_, idx) => {
+        const r = state.write[idx];
+        let c = 'q-dot';
+        if (idx === i) c += ' current';
+        else if (r.status === 'fast') c += ' done-ok';
+        else if (r.status === 'slow') c += ' done-mid';
+        else if (r.status === 'help') c += ' done-help';
+        return `<button class="${c}" onclick="jumpIdx('write', ${idx})">${idx + 1}</button>`;
+      }).join('');
+
+      const penColors = ['#0f766e', '#0284c7', '#dc2626', '#7c3aed', '#0f172a'];
+
+      root.innerHTML = `
+        <section class="card">
+          <div class="card-top">
+            <span class="island-pill pill-write">✍️ الكتابة والإملاء</span>
+            <span class="step-pill">تحدي ${i + 1} من ${WRITE_ITEMS.length}</span>
+          </div>
+          ${renderCurriculumBadge(item)}
+          <div class="dots-bar">${dots}</div>
+
+          <div class="noor-hero-box" style="background:linear-gradient(180deg,#f5f3ff,#ede9fe); border-color:#8b5cf6;">
+            <div class="noor-word" style="font-size:clamp(2.8rem, 10vw, 4.3rem);">${rec.activeWord}</div>
+          </div>
+
+          <div class="action-row">
+            <button class="btn btn-speaker" onclick="speakText('${rec.activeWord}', 'ar-SA')">🔊 استمع للكلمة</button>
+            <button class="btn btn-simplify" onclick="toggleLab('write', ${i})">💡 اشرح لي ببساطة</button>
+            <button class="btn btn-gold btn-sm" onclick="cycleWriteVaried(${i})">🎲 كلمة بديلة</button>
+          </div>
+
+          ${rec.labOpen ? `
+            <div class="studio-panel">
+              <div class="studio-title">💡 تبسيط الإملاء والكتابة</div>
+              <div class="trick-bubble">${item.trick}</div>
+              <div class="parent-script">👨‍👦 ${item.script}</div>
+              <div class="teacher-control">
+                <div class="tc-title">
+                  <span>🎛️ تحكم ولي الأمر — غيّر كلمة الإملاء</span>
+                  <button class="btn btn-outline btn-sm" onclick="resetWriteWord(${i})">↩️ الأصل</button>
+                </div>
+                <div class="tc-row">
+                  <input class="tc-input" id="wrCustomInput" value="${rec.activeWord}" style="width:155px;" />
+                  <button class="btn btn-purple btn-sm" onclick="applyCustomWrite(${i})">✅ طبّق</button>
+                </div>
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- Interactive Touch Whiteboard (Color Pens + Trace Toggle + Clear) -->
+          <div class="canvas-wrap">
+            <div class="canvas-toolbar">
+              <div class="pen-colors">
+                <span style="font-size:0.78rem; font-weight:800; color:#6d28d9;">🎨 القلم:</span>
+                ${penColors.map(col => `
+                  <button class="pen-dot ${currentPenColor === col ? 'active' : ''}" style="background:${col};" onclick="setPenColor('${col}')"></button>
+                `).join('')}
+              </div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <button class="btn btn-outline btn-sm" onclick="toggleTraceGhost()">${showTraceGhost ? '👁️ إخفاء الشفافية' : '👁️ إظهار الشفافية'}</button>
+                <button class="btn btn-outline btn-sm" onclick="clearDrawingCanvas()">🧹 مسح</button>
+              </div>
+            </div>
+            <div class="canvas-stage">
+              ${showTraceGhost ? `<div class="canvas-trace-ghost">${rec.activeWord}</div>` : ''}
+              <canvas id="drawCanvas"></canvas>
+            </div>
+          </div>
+
+          <div class="parent-panel">
+            <div class="parent-panel-title">👨‍👦 قيّم كتابة أنس (على السبورة أو في كراسته):</div>
+            <div class="eval-grid">
+              <button class="eval-btn eval-fast ${rec.status === 'fast' ? 'selected' : ''}" onclick="rateParent('write', ${i}, 'fast')">
+                <span style="font-size:1.25rem;">🌟</span><span>كتبها صح وحده (100%)</span>
+              </button>
+              <button class="eval-btn eval-slow ${rec.status === 'slow' ? 'selected' : ''}" onclick="rateParent('write', ${i}, 'slow')">
+                <span style="font-size:1.25rem;">✍️</span><span>بمساعدة / نقل (50%)</span>
+              </button>
+              <button class="eval-btn eval-help ${rec.status === 'help' ? 'selected' : ''}" onclick="rateParent('write', ${i}, 'help')">
+                <span style="font-size:1.25rem;">🔴</span><span>يحتاج تأسيس (0%)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="prev-next-row">
+            <button class="btn btn-outline" onclick="stepIdx('write', -1)" ${i === 0 ? 'disabled' : ''}>➡️ السابق</button>
+            ${i < WRITE_ITEMS.length - 1
+              ? `<button class="btn btn-purple" onclick="stepIdx('write', 1)">التالي ⬅️</button>`
+              : `<button class="btn btn-gold" onclick="switchTab('math')">انتقل لمختبر الحساب 🧮</button>`
+            }
+          </div>
+        </section>
+      `;
+    }
+
+    function setPenColor(col) { playPop(); currentPenColor = col; renderAll(); }
+    function toggleTraceGhost() { playPop(); showTraceGhost = !showTraceGhost; renderAll(); }
+    function cycleWriteVaried(i) { playPop(); const rec = state.write[i]; const list = WRITE_ITEMS[i].varied; rec.variedIdx = (rec.variedIdx + 1) % list.length; rec.activeWord = list[rec.variedIdx]; renderAll(); }
+    function applyCustomWrite(i) { const v = document.getElementById('wrCustomInput').value.trim(); if (!v) return; playPop(); state.write[i].activeWord = v; renderAll(); }
+    function resetWriteWord(i) { playPop(); state.write[i].activeWord = WRITE_ITEMS[i].word; renderAll(); }
+
+    let isDrawing = false;
+    function setupDrawingCanvas() {
+      const canvas = document.getElementById('drawCanvas');
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      canvas.width = Math.max(280, Math.floor(rect.width));
+      canvas.height = 185;
+      const ctx = canvas.getContext('2d');
+      ctx.lineWidth = 4.5;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.strokeStyle = currentPenColor;
+
+      const getPos = (e) => {
+        const r = canvas.getBoundingClientRect();
+        const touch = e.touches ? e.touches[0] : e;
+        return { x: touch.clientX - r.left, y: touch.clientY - r.top };
+      };
+      const start = (e) => { isDrawing = true; ctx.strokeStyle = currentPenColor; const p = getPos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); };
+      const move = (e) => { if (!isDrawing) return; e.preventDefault(); const p = getPos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); };
+      const stop = () => { isDrawing = false; };
+
+      canvas.onmousedown = start; canvas.onmousemove = move; window.onmouseup = stop;
+      canvas.ontouchstart = start; canvas.ontouchmove = move; canvas.ontouchend = stop;
+    }
+
+    function clearDrawingCanvas() {
+      playPop();
+      const canvas = document.getElementById('drawCanvas');
+      if (!canvas) return;
+      canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+    /* =========================================================================
+       8. TAB 3: 🧮 MATH VIRTUAL TACTILE LAB
+       ========================================================================= */
+    function arabicNumberReadout(n) {
+      const ones = ['', 'واحد', 'اثنان', 'ثلاثة', 'أربعة', 'خمسة', 'ستة', 'سبعة', 'ثمانية', 'تسعة'];
+      const tens = ['', 'عشرة', 'عشرون', 'ثلاثون', 'أربعون', 'خمسون', 'ستون', 'سبعون', 'ثمانون', 'تسعون'];
+      const huns = ['', 'مائة', 'مائتان', 'ثلاثمائة', 'أربعمائة', 'خمسمائة', 'ستمائة', 'سبعمائة', 'ثمانمائة', 'تسعمائة'];
+      const h = Math.floor(n / 100), t = Math.floor((n % 100) / 10), o = n % 10;
+      const parts = [];
+      if (h) parts.push(huns[h]);
+      if (o) parts.push(ones[o]);
+      if (t) parts.push(tens[t]);
+      return parts.join(' و') || 'صفر';
+    }
+
+    function renderAnalogClock(h, m) {
+      const hourAngle = ((h % 12) + m / 60) * 30;
+      const minAngle = m * 6;
+      const hx = 100 + Math.sin(hourAngle * Math.PI / 180) * 44;
+      const hy = 100 - Math.cos(hourAngle * Math.PI / 180) * 44;
+      const mx = 100 + Math.sin(minAngle * Math.PI / 180) * 64;
+      const my = 100 - Math.cos(minAngle * Math.PI / 180) * 64;
+
+      return `
+        <svg viewBox="0 0 200 200" width="164" height="164" aria-label="ساعة تفاعلية">
+          <circle cx="100" cy="100" r="88" fill="#ffffff" stroke="#0f766e" stroke-width="6"/>
+          ${[12,1,2,3,4,5,6,7,8,9,10,11].map((n, idx) => {
+            const rad = (idx * 30 - 90) * Math.PI / 180;
+            return `<text x="${100 + Math.cos(rad) * 68}" y="${106 + Math.sin(rad) * 68}" text-anchor="middle" font-size="16" font-weight="900" fill="#1e293b">${n}</text>`;
+          }).join('')}
+          <line x1="100" y1="100" x2="${hx}" y2="${hy}" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+          <line x1="100" y1="100" x2="${mx}" y2="${my}" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="100" cy="100" r="6" fill="#f59e0b"/>
+        </svg>
+      `;
+    }
+
+    function renderMathLab(item, rec, idx) {
+      if (item.lab === 'houses') {
+        const n = Math.max(10, Math.min(999, parseInt(rec.num, 10) || 352));
+        const h = Math.floor(n / 100), t = Math.floor((n % 100) / 10), o = n % 10;
+        const room = rec.room;
+        const targetCount = room === 'hundreds' ? h : room === 'tens' ? t : o;
+        const unitVal = room === 'hundreds' ? 100 : room === 'tens' ? 10 : 1;
+        const countedCount = rec.counted.filter(Boolean).length;
+        const liveTotal = countedCount * unitVal;
+        const spoken = arabicNumberReadout(n);
+
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">🏠 قصة بيوت الأرقام + لعبة النقود التفاعلية (العدد: ${n})</div>
+            <div class="action-row" style="margin-top:0;">
+              <button class="btn btn-purple btn-sm" onclick="applyMathBridge(${idx})">
+                🌟 مثال أسهل مطابق: 52 (تبقى الـ 5 في بيت العشرات = 50!)
+              </button>
+              <button class="btn btn-speaker btn-sm" onclick="speakText('${spoken}', 'ar-SA')">🔊 اسمع النطق</button>
+            </div>
+
+            <div class="houses-grid ${h === 0 ? 'two-rooms' : ''}">
+              <div class="num-house house-ones ${room === 'ones' ? 'house-highlight' : ''}">
+                <div class="house-roof">🏠 بيت الآحاد</div>
+                <div class="house-digit">${o}</div>
+                <div class="house-gift">بلا هدية ← <strong>${o}</strong></div>
+              </div>
+              <div class="num-house house-tens ${room === 'tens' ? 'house-highlight' : ''}">
+                <div class="house-roof">🏡 بيت العشرات</div>
+                <div class="house-digit" style="color:#b45309;">${t}</div>
+                <div class="house-gift">هدية صفر (0) ← <strong>${t * 10}</strong></div>
+              </div>
+              ${h > 0 ? `
+                <div class="num-house house-hundreds ${room === 'hundreds' ? 'house-highlight' : ''}">
+                  <div class="house-roof">🏰 بيت المئات</div>
+                  <div class="house-digit" style="color:#0369a1;">${h}</div>
+                  <div class="house-gift">هديتان (00) ← <strong>${h * 100}</strong></div>
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="money-bank">
+              <div style="font-size:0.83rem; font-weight:800; color:#92400e;">
+                💵 اضغط على أوراق البيت المُظلّل وعدّها بصوت عالٍ (${targetCount} × ${unitVal} جنيه):
+              </div>
+              <div class="notes-row">
+                ${Array(targetCount).fill(0).map((_, ni) => {
+                  const isOn = Boolean(rec.counted[ni]);
+                  if (unitVal === 100) return `<button class="egp-note egp-100 ${isOn ? 'counted' : ''}" onclick="tapHouseNote(${idx}, ${ni}, ${targetCount}, ${unitVal})">💵 100 ج</button>`;
+                  if (unitVal === 10) return `<button class="egp-note egp-10 ${isOn ? 'counted' : ''}" onclick="tapHouseNote(${idx}, ${ni}, ${targetCount}, ${unitVal})">💵 10 ج</button>`;
+                  return `<button class="egp-coin ${isOn ? 'counted' : ''}" onclick="tapHouseNote(${idx}, ${ni}, ${targetCount}, ${unitVal})">1ج</button>`;
+                }).join('')}
+              </div>
+              <div class="live-counter-pill">عدّ النقود الآن: ${liveTotal} جنيه (القيمة الكاملة: ${targetCount * unitVal})</div>
+            </div>
+
+            <div class="trick-bubble">🗣️ خدعة النطق بصوت عالٍ: «<strong>${spoken}</strong>»!</div>
+            <div class="parent-script">👨‍👦 للمشرف: اطلب من أنس نطق العدد بصوت عالٍ واسأله: الرقم في البيت المُظلّل نطقناه ${targetCount} أم ${targetCount * unitVal}؟</div>
+
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ لوحة تحكم ولي الأمر — غيّر العدد أو البيت فورًا</span>
+                <button class="btn btn-outline btn-sm" onclick="resetMathLab(${idx})">↩️ العودة لـ 352</button>
+              </div>
+              <div class="tc-row">
+                <input type="number" min="10" max="999" class="tc-input" id="mNumIn" value="${n}" style="width:88px;" />
+                <select class="tc-select" id="mRoomSel">
+                  <option value="ones" ${room === 'ones' ? 'selected' : ''}>بيت الآحاد</option>
+                  <option value="tens" ${room === 'tens' ? 'selected' : ''}>بيت العشرات</option>
+                  <option value="hundreds" ${room === 'hundreds' ? 'selected' : ''}>بيت المئات</option>
+                </select>
+                <button class="btn btn-primary btn-sm" onclick="applyCustomHouses(${idx})">✅ طبّق</button>
+                <button class="btn btn-gold btn-sm" onclick="cycleMathVaried(${idx})">🎲 مثال آخر من نفس النوع</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'carry') {
+        const a = rec.a, b = rec.b;
+        const onesSum = (a % 10) + (b % 10);
+        const tensSum = Math.floor(a / 10) + Math.floor(b / 10);
+        const canCarry = onesSum >= 10;
+        const remOnes = rec.regrouped && canCarry ? onesSum - 10 : onesSum;
+        const finalTens = rec.regrouped && canCarry ? tensSum + 1 : tensSum;
+
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">🎁 معمل تجميع الـ 10 جنيهات (${a} + ${b})</div>
+            <div class="action-row" style="margin-top:0;">
+              <button class="btn btn-purple btn-sm" onclick="applyMathBridge(${idx})">🌟 جسر تمهيدي أسهل: 17 + 5</button>
+            </div>
+            <div class="houses-grid two-rooms">
+              <div class="num-house house-ones">
+                <div class="house-roof">🏠 بيت الآحاد (${a % 10} + ${b % 10})</div>
+                <div style="margin:6px 0; display:flex; flex-wrap:wrap; gap:3px; justify-content:center;">
+                  ${Array(remOnes).fill('<span class="egp-coin" style="width:24px;height:24px;font-size:0.66rem;">1</span>').join('')}
+                </div>
+                <div class="house-gift">${rec.regrouped && canCarry ? `تبقى <strong>${remOnes}</strong> فقط!` : `${onesSum} جنيهًا`}</div>
+              </div>
+              <div class="num-house house-tens">
+                <div class="house-roof">🏡 بيت العشرات (${Math.floor(a / 10)} + ${Math.floor(b / 10)})</div>
+                <div class="notes-row">
+                  ${Array(tensSum).fill('<span class="egp-note egp-10" style="padding:4px 7px;">10ج</span>').join('')}
+                  ${rec.regrouped && canCarry ? '<span class="egp-note egp-10 counted" style="padding:4px 7px;">🎁 10ج</span>' : ''}
+                </div>
+                <div class="house-gift">المجموع: <strong>${finalTens * 10}</strong></div>
+              </div>
+            </div>
+            <div class="action-row">
+              <button class="btn btn-gold btn-sm" onclick="toggleMathFlag(${idx}, 'regrouped')">
+                ${rec.regrouped ? '🔄 أعد الجنيهات للآحاد' : '🎁 اجمع 10 جنيهات وحوّلها لورقة عشرة!'}
+              </button>
+            </div>
+            <div class="trick-bubble">💡 الناتج النهائي: ${remOnes} آحاد + ${finalTens * 10} عشرات = <strong>${a + b}</strong>!</div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — عدّل رقمي الجمع</span>
+                <button class="btn btn-outline btn-sm" onclick="resetMathLab(${idx})">↩️ 27 + 15</button>
+              </div>
+              <div class="tc-row">
+                <input type="number" min="10" max="89" class="tc-input" id="mAIn" value="${a}" style="width:70px;" />
+                <strong>+</strong>
+                <input type="number" min="1" max="89" class="tc-input" id="mBIn" value="${b}" style="width:70px;" />
+                <button class="btn btn-primary btn-sm" onclick="applyCustomPair(${idx})">✅ طبّق</button>
+                <button class="btn btn-gold btn-sm" onclick="cycleMathVaried(${idx})">🎲 مثال آخر</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'borrow') {
+        const a = rec.a, b = rec.b;
+        const aO = a % 10, aT = Math.floor(a / 10);
+        const bO = b % 10, bT = Math.floor(b / 10);
+        const curO = rec.borrowed ? aO + 10 : aO;
+        const curT = rec.borrowed ? aT - 1 : aT;
+
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">⚡ قصة الجار الكريم (${a} - ${b})</div>
+            <div class="action-row" style="margin-top:0;">
+              <button class="btn btn-purple btn-sm" onclick="applyMathBridge(${idx})">🌟 جسر تمهيدي أسهل: 22 - 8</button>
+            </div>
+            <div class="houses-grid two-rooms">
+              <div class="num-house house-ones">
+                <div class="house-roof">🏠 بيت الآحاد (${curO} - ${bO})</div>
+                <div class="house-digit">${curO}</div>
+                <div class="house-gift">${rec.borrowed ? `${curO} - ${bO} = <strong>${curO - bO}</strong> ✅` : `${aO} أصغر من ${bO}! نطرق باب الجار`}</div>
+              </div>
+              <div class="num-house house-tens">
+                <div class="house-roof">🏡 الجار الكريم (${curT} - ${bT})</div>
+                <div class="house-digit">${curT}</div>
+                <div class="house-gift">${rec.borrowed ? `${curT} - ${bT} = <strong>${curT - bT}</strong> عشرات ✅` : `معه ${aT} ورقات عشرة`}</div>
+              </div>
+            </div>
+            <div class="action-row">
+              <button class="btn btn-gold btn-sm" onclick="toggleMathFlag(${idx}, 'borrowed')">
+                ${rec.borrowed ? '🔄 أعد الورقة للجار' : '⚡ فك ورقة الـ 10 إلى 10 جنيهات!'}
+              </button>
+            </div>
+            <div class="trick-bubble">🖐️ عدّ على أصابعك من ${bO} إلى ${aO + 10} تجد (${aO + 10 - bO})، والناتج الكامل: <strong>${a - b}</strong>!</div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — عدّل رقمي الطرح</span>
+                <button class="btn btn-outline btn-sm" onclick="resetMathLab(${idx})">↩️ 42 - 18</button>
+              </div>
+              <div class="tc-row">
+                <input type="number" min="11" max="99" class="tc-input" id="mAIn" value="${a}" style="width:70px;" />
+                <strong>−</strong>
+                <input type="number" min="1" max="89" class="tc-input" id="mBIn" value="${b}" style="width:70px;" />
+                <button class="btn btn-primary btn-sm" onclick="applyCustomPair(${idx})">✅ طبّق</button>
+                <button class="btn btn-gold btn-sm" onclick="cycleMathVaried(${idx})">🎲 مثال آخر</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'multiply') {
+        const p = rec.p, k = rec.k;
+        const filledCount = rec.platesFilled.slice(0, p).filter(Boolean).length;
+        const total = filledCount * k;
+        const jumps = Array(p).fill(0).map((_, ji) => (ji + 1) * k).join(' ⬅️ ');
+
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">🍍 معمل أطباق الأناناس (${p} × ${k})</div>
+            <div class="action-row" style="margin-top:0;">
+              <button class="btn btn-purple btn-sm" onclick="applyMathBridge(${idx})">🌟 جسر أسهل: 2 × 4</button>
+              <button class="btn btn-gold btn-sm" onclick="flipMultiply(${idx})">🔄 اقلب الأطباق (${k} × ${p})</button>
+            </div>
+            <div class="plates-row">
+              ${Array(p).fill(0).map((_, pi) => `
+                <button class="plate-card ${rec.platesFilled[pi] ? 'filled' : ''}" onclick="tapPlate(${idx}, ${pi})">
+                  <div style="font-size:0.74rem; font-weight:800; color:#64748b;">طبق ${pi + 1}</div>
+                  <div style="font-size:1.22rem; margin-top:4px;">${rec.platesFilled[pi] ? '🍍'.repeat(k) : '➕ اضغط'}</div>
+                </button>
+              `).join('')}
+            </div>
+            <div style="text-align:center;"><div class="live-counter-pill">المجموع الحالي: ${total} حبة أناناس 🍍</div></div>
+            <div class="trick-bubble">🦘 العدّ القفزي: <strong>${jumps}</strong> (= ${p * k})!</div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — غيّر الأطباق والحبات</span>
+                <button class="btn btn-outline btn-sm" onclick="resetMathLab(${idx})">↩️ 3 × 4</button>
+              </div>
+              <div class="tc-row">
+                <span>أطباق:</span>
+                <button class="btn btn-outline btn-sm" onclick="stepMul(${idx}, 'p', -1)">−</button>
+                <strong>${p}</strong>
+                <button class="btn btn-outline btn-sm" onclick="stepMul(${idx}, 'p', 1)">+</button>
+                <span style="margin-right:8px;">حبات:</span>
+                <button class="btn btn-outline btn-sm" onclick="stepMul(${idx}, 'k', -1)">−</button>
+                <strong>${k}</strong>
+                <button class="btn btn-outline btn-sm" onclick="stepMul(${idx}, 'k', 1)">+</button>
+                <button class="btn btn-gold btn-sm" onclick="cycleMathVaried(${idx})">🎲 مثال آخر</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'clock') {
+        const h = rec.h, min = rec.min;
+        const mStr = min < 10 ? '0' + min : '' + min;
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">⏰ معمل الساعة التفاعلية (${h}:${mStr})</div>
+            <div class="action-row" style="margin-top:0;">
+              <button class="btn btn-purple btn-sm" onclick="applyMathBridge(${idx})">🌟 جسر أسهل: 3:00 بالضبط</button>
+            </div>
+            <div style="text-align:center;">
+              ${renderAnalogClock(h, min)}
+              <div class="action-row">
+                <button class="btn btn-primary btn-sm" onclick="stepClockVal(${idx}, 1, 0)">+1 ساعة 🔴</button>
+                <button class="btn btn-gold btn-sm" onclick="stepClockVal(${idx}, 0, 5)">+5 دقائق 🔵</button>
+              </div>
+              <div class="live-counter-pill ltr-box">⏰ ${h}:${mStr}</div>
+            </div>
+            <div class="trick-bubble">🔴 الأخ القصير للساعات (${h}) + 🔵 الأخ الطويل يقفز خمسات (${min} دقيقة)!</div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — اضبط أي وقت</span>
+                <button class="btn btn-outline btn-sm" onclick="resetMathLab(${idx})">↩️ 3:30</button>
+              </div>
+              <div class="tc-row">
+                <select class="tc-select" onchange="setClockDirect(${idx}, this.value, null)">
+                  ${[1,2,3,4,5,6,7,8,9,10,11,12].map(hr => `<option value="${hr}" ${hr === h ? 'selected' : ''}>الساعة ${hr}</option>`).join('')}
+                </select>
+                <select class="tc-select" onchange="setClockDirect(${idx}, null, this.value)">
+                  ${[0,5,10,15,20,25,30,35,40,45,50,55].map(mn => `<option value="${mn}" ${mn === min ? 'selected' : ''}>${mn} دقيقة</option>`).join('')}
+                </select>
+                <button class="btn btn-gold btn-sm" onclick="cycleMathVaried(${idx})">🎲 مثال آخر</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      return '';
+    }
+
+    function renderMath(root) {
+      const i = state.idx.math;
+      const item = MATH_ITEMS[i];
+      const rec = state.math[i];
+
+      const dots = MATH_ITEMS.map((_, idx) => {
+        const r = state.math[idx];
+        let c = 'q-dot';
+        if (idx === i) c += ' current';
+        else if (r.correct === true) c += ' done-ok';
+        else if (r.correct === false) c += ' done-help';
+        return `<button class="${c}" onclick="jumpIdx('math', ${idx})">${idx + 1}</button>`;
+      }).join('');
+
+      root.innerHTML = `
+        <section class="card">
+          <div class="card-top">
+            <span class="island-pill pill-math">🧮 الحساب (المختبر الملموس)</span>
+            <span class="step-pill">سؤال ${i + 1} من ${MATH_ITEMS.length}</span>
+          </div>
+          ${renderCurriculumBadge(item)}
+          <div class="dots-bar">${dots}</div>
+
+          <div class="q-title">${item.question}</div>
+          <div class="visual-stage">
+            ${item.lab === 'clock' ? renderAnalogClock(3, 30) : `<div class="big-eq">${item.eq}</div>`}
+          </div>
+
+          <div class="action-row">
+            <button class="btn btn-simplify" onclick="toggleLab('math', ${i})">💡 اشرح لي ببساطة</button>
+          </div>
+
+          ${rec.labOpen ? renderMathLab(item, rec, i) : ''}
+
+          <div class="choices-grid">
+            ${item.options.map(opt => {
+              let cls = 'choice-btn';
+              if (rec.selected === opt) cls += (opt === item.answer ? ' correct' : ' wrong');
+              return `<button class="${cls}" onclick="answerChoice('math', ${i}, '${opt}')">${opt}</button>`;
+            }).join('')}
+          </div>
+
+          ${rec.selected !== null ? (rec.correct
+            ? `<div class="feedback-bar fb-ok">🌟 بطل الحساب أناناس! الإجابة (${item.answer}) صحيحة تمامًا!</div>`
+            : `<div class="feedback-bar fb-try">💡 محاولة جميلة! افتح «💡 اشرح لي ببساطة» وجرب اللعب بالملموس ثم اختر مرة أخرى.</div>`
+          ) : ''}
+
+          <div class="prev-next-row">
+            <button class="btn btn-outline" onclick="stepIdx('math', -1)" ${i === 0 ? 'disabled' : ''}>➡️ السابق</button>
+            ${i < MATH_ITEMS.length - 1
+              ? `<button class="btn btn-gold" onclick="stepIdx('math', 1)">التالي ⬅️</button>`
+              : `<button class="btn btn-primary" onclick="switchTab('english')">انتقل لمعمل الإنجليزي 🔤</button>`
+            }
+          </div>
+        </section>
+      `;
+    }
+
+    function tapHouseNote(idx, ni, total, unitVal) {
+      const rec = state.math[idx];
+      rec.counted[ni] = !rec.counted[ni];
+      const cnt = rec.counted.slice(0, total).filter(Boolean).length;
+      if (cnt > 0) speakText(String(cnt * unitVal), 'ar-SA');
+      else playPop();
+      if (cnt === total) playChime();
+      renderAll();
+    }
+    function applyCustomHouses(idx) {
+      playPop();
+      state.math[idx].num = Math.max(10, Math.min(999, parseInt(document.getElementById('mNumIn').value, 10) || 352));
+      state.math[idx].room = document.getElementById('mRoomSel').value;
+      state.math[idx].counted = [];
+      renderAll();
+    }
+    function applyCustomPair(idx) {
+      playPop();
+      const a = Math.max(10, Math.min(99, parseInt(document.getElementById('mAIn').value, 10) || 27));
+      const b = Math.max(1, Math.min(89, parseInt(document.getElementById('mBIn').value, 10) || 15));
+      state.math[idx].a = a;
+      state.math[idx].b = (MATH_ITEMS[idx].lab === 'borrow' && b >= a) ? Math.max(1, a - 1) : b;
+      state.math[idx].regrouped = false; state.math[idx].borrowed = false;
+      renderAll();
+    }
+    function toggleMathFlag(idx, key) { playPop(); state.math[idx][key] = !state.math[idx][key]; if (state.math[idx][key]) playChime(); renderAll(); }
+    function tapPlate(idx, pi) { playPop(); state.math[idx].platesFilled[pi] = !state.math[idx].platesFilled[pi]; renderAll(); }
+    function flipMultiply(idx) { playPop(); const rec = state.math[idx]; const t = rec.p; rec.p = rec.k; rec.k = t; rec.platesFilled = [true,true,true,true,true,true]; renderAll(); }
+    function stepMul(idx, key, delta) { playPop(); state.math[idx][key] = Math.max(2, Math.min(6, state.math[idx][key] + delta)); state.math[idx].platesFilled = [false,false,false,false,false,false]; renderAll(); }
+    function stepClockVal(idx, dh, dm) { playPop(); const rec = state.math[idx]; let tm = rec.min + dm; let h = rec.h + dh; if (tm >= 60) { tm -= 60; h += 1; } if (h > 12) h = 1; rec.h = h; rec.min = tm; renderAll(); }
+    function setClockDirect(idx, hVal, mVal) { playPop(); if (hVal !== null) state.math[idx].h = parseInt(hVal, 10); if (mVal !== null) state.math[idx].min = parseInt(mVal, 10); renderAll(); }
+    function applyMathBridge(idx) {
+      playPop(); const item = MATH_ITEMS[idx], rec = state.math[idx];
+      if (item.lab === 'houses') { rec.num = item.bridgeNum; rec.room = item.bridgeRoom; rec.counted = []; }
+      else if (item.lab === 'carry') { rec.a = item.bridgeA; rec.b = item.bridgeB; rec.regrouped = false; }
+      else if (item.lab === 'borrow') { rec.a = item.bridgeA; rec.b = item.bridgeB; rec.borrowed = false; }
+      else if (item.lab === 'multiply') { rec.p = item.bridgeP; rec.k = item.bridgeK; rec.platesFilled = [false,false,false,false,false,false]; }
+      else if (item.lab === 'clock') { rec.h = item.bridgeH; rec.min = item.bridgeM; }
+      renderAll();
+    }
+    function cycleMathVaried(idx) {
+      playPop(); const item = MATH_ITEMS[idx], rec = state.math[idx];
+      rec.variedIdx = (rec.variedIdx + 1) % item.varied.length;
+      const v = item.varied[rec.variedIdx];
+      if (item.lab === 'houses') { rec.num = v; rec.room = 'tens'; rec.counted = []; }
+      else if (item.lab === 'carry' || item.lab === 'borrow') { rec.a = v[0]; rec.b = v[1]; rec.regrouped = false; rec.borrowed = false; }
+      else if (item.lab === 'multiply') { rec.p = v[0]; rec.k = v[1]; rec.platesFilled = [false,false,false,false,false,false]; }
+      else if (item.lab === 'clock') { rec.h = v[0]; rec.min = v[1]; }
+      renderAll();
+    }
+    function resetMathLab(idx) {
+      playPop(); const item = MATH_ITEMS[idx], rec = state.math[idx];
+      if (item.lab === 'houses') { rec.num = item.origNum; rec.room = item.origRoom; rec.counted = []; }
+      else if (item.lab === 'carry' || item.lab === 'borrow') { rec.a = item.origA; rec.b = item.origB; rec.regrouped = false; rec.borrowed = false; }
+      else if (item.lab === 'multiply') { rec.p = item.origP; rec.k = item.origK; rec.platesFilled = [false,false,false,false,false,false]; }
+      else if (item.lab === 'clock') { rec.h = item.origH; rec.min = item.origM; }
+      renderAll();
+    }
+
+    /* =========================================================================
+       9. TAB 4: 🔤 ENGLISH PHONICS & SENTENCE LAB
+       ========================================================================= */
+    function formatPunctInspector(raw) {
+      const clean = (raw || 'anas lives in egypt').trim();
+      const isQ = /^(what|where|when|who|is|are|do|can)\b/i.test(clean);
+      const words = clean.split(/\s+/);
+      const fixedWords = words.map((w, wi) => {
+        const lower = w.toLowerCase().replace(/[.?!]$/, '');
+        if (wi === 0 || lower === 'i' || lower === 'anas' || lower === 'egypt' || lower === 'ahmed') {
+          return `<span style="background:#fef08a; padding:1px 6px; border-radius:8px; border:2px solid #eab308;">👑 ${lower.charAt(0).toUpperCase()}</span>${lower.slice(1)}`;
+        }
+        return lower;
+      });
+      const guard = isQ ? '?' : '.';
+      return `${fixedWords.join(' ')}<span style="background:#dcfce7; padding:1px 7px; border-radius:8px; border:2px solid #16a34a;">🛡️ ${guard}</span>`;
+    }
+
+    function renderEnglishLab(item, rec, idx) {
+      if (item.lab === 'sounds') {
+        const samples = [
+          { l: 'b', ar: 'بْ', ex: 'Ball ⚽', sp: 'buh, ball' },
+          { l: 'd', ar: 'دْ', ex: 'Dog 🐶', sp: 'duh, dog' },
+          { l: 'g', ar: 'جْ', ex: 'Goat 🐐', sp: 'guh, goat' },
+          { l: 'm', ar: 'مْ', ex: 'Moon 🌙', sp: 'mmm, moon' },
+          { l: 's', ar: 'سْ', ex: 'Sun ☀️', sp: 'sss, sun' }
+        ];
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">🔊 معمل أصوات الحروف — اضغط على كل حرف واسمع صوته!</div>
+            <div class="action-row ltr-box">
+              ${samples.map(s => `
+                <button class="zip-tile" onclick="speakText('${s.sp}', 'en-US')">
+                  <span class="zip-letter">${s.l}</span>
+                  <span class="zip-ar">${s.ar} — ${s.ex}</span>
+                </button>
+              `).join('')}
+            </div>
+            <div class="teacher-control">
+              <div class="tc-title"><span>🎛️ تحكم ولي الأمر — جرّب نطق أي حرف</span></div>
+              <div class="tc-row">
+                <input class="tc-input ltr-box" id="enLetterIn" value="${rec.testLetter}" maxlength="1" style="width:65px;" />
+                <button class="btn btn-primary btn-sm" onclick="testCustomLetter(${idx})">🔊 انطق الحرف</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'zipper') {
+        const w = (rec.zipWord || 'cat').toLowerCase().padEnd(3, 'a').slice(0, 3);
+        const st = rec.zipStage;
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">🤐 سحّاب الأصوات السحري (Phonics Zipper: ${w})</div>
+            <div class="zipper-row ltr-box ${st === 2 ? 'zipped' : ''}">
+              <button class="zip-tile" onclick="speakText('${w[0]}', 'en-US')"><span class="zip-letter">${w[0]}</span></button>
+              ${st === 1
+                ? `<button class="zip-tile" style="background:#fef3c7; border-color:#f59e0b;" onclick="speakText('${w.slice(1)}', 'en-US')"><span class="zip-letter">${w.slice(1)}</span></button>`
+                : `<button class="zip-tile" onclick="speakText('${w[1]}', 'en-US')"><span class="zip-letter">${w[1]}</span></button>
+                   <button class="zip-tile" onclick="speakText('${w[2]}', 'en-US')"><span class="zip-letter">${w[2]}</span></button>`
+              }
+            </div>
+            <div class="action-row">
+              <button class="btn btn-purple btn-sm" onclick="setZipStage(${idx}, 1)">🌟 ادمج آخر حرفين (${w.slice(1)})</button>
+              <button class="btn btn-gold btn-sm" onclick="setZipStage(${idx}, 2)">🤐 اسحب السحّاب كاملًا (${w})!</button>
+            </div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — غيّر كلمة الـ CVC</span>
+                <button class="btn btn-outline btn-sm" onclick="resetEnglishLab(${idx})">↩️ cat</button>
+              </div>
+              <div class="tc-row">
+                <input class="tc-input ltr-box" id="enZipIn" value="${w}" maxlength="3" style="width:90px;" />
+                <button class="btn btn-primary btn-sm" onclick="applyCustomZip(${idx})">✅ طبّق</button>
+                <button class="btn btn-gold btn-sm" onclick="cycleEnglishVaried(${idx})">🎲 مثال آخر</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'punct') {
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">👑 التاج الكبير (Capital) + 🛡️ حارس النهاية (.)</div>
+            <div class="visual-stage ltr-box" style="font-size:1.45rem; font-weight:900;">
+              ${formatPunctInspector(rec.punctSent)}
+            </div>
+            <div class="trick-bubble">👑 التاج الكبير: أول حرف بالجملة + أسماء الناس والبلاد (Anas / Egypt) + (I).<br/>🛡️ حارس النهاية: نقطة (.) للجملة، وعلامة استفهام (?) للسؤال!</div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — اكتب جملة لفحص ترقيمها</span>
+                <button class="btn btn-outline btn-sm" onclick="resetEnglishLab(${idx})">↩️ الأصل</button>
+              </div>
+              <div class="tc-row">
+                <input class="tc-input ltr-box" id="enPunctIn" value="${rec.punctSent}" style="min-width:190px;" />
+                <button class="btn btn-primary btn-sm" onclick="applyCustomPunct(${idx})">✅ افحص</button>
+                <button class="btn btn-gold btn-sm" onclick="cycleEnglishVaried(${idx})">🎲 مثال آخر</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.lab === 'bricks') {
+        const sent = item.variedSentences[rec.brickSentIdx];
+        return `
+          <div class="studio-panel">
+            <div class="studio-title">🧱 مكعبات الجملة الملونة (أزرق ← أخضر ← برتقالي)</div>
+            <div class="action-row ltr-box">
+              <span class="word-brick brick-blue" style="pointer-events:none;">1. 🔵 البطل (${sent[0].text})</span>
+              <span>➡️</span>
+              <span class="word-brick brick-green" style="pointer-events:none;">2. 🟢 الفعل (${sent[1].text})</span>
+              <span>➡️</span>
+              <span class="word-brick brick-orange" style="pointer-events:none;">3. 🟠 التكملة (${sent[2].text})</span>
+            </div>
+            <div class="teacher-control">
+              <div class="tc-title">
+                <span>🎛️ تحكم ولي الأمر — نوّع الجمل</span>
+                <button class="btn btn-outline btn-sm" onclick="resetEnglishLab(${idx})">↩️ الأصل</button>
+              </div>
+              <div class="tc-row">
+                <button class="btn btn-gold btn-sm" onclick="cycleEnglishVaried(${idx})">🎲 جملة أخرى للتدريب</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      return '';
+    }
+
+    function renderEnglish(root) {
+      const i = state.idx.english;
+      const item = ENGLISH_ITEMS[i];
+      const rec = state.english[i];
+
+      const dots = ENGLISH_ITEMS.map((_, idx) => {
+        const r = state.english[idx];
+        let c = 'q-dot';
+        if (idx === i) c += ' current';
+        else if (r.correct === true) c += ' done-ok';
+        else if (r.correct === false) c += ' done-help';
+        return `<button class="${c}" onclick="jumpIdx('english', ${idx})">${idx + 1}</button>`;
+      }).join('');
+
+      let bodyHtml = '';
+      if (item.type === 'bricks') {
+        bodyHtml = `
+          <div class="action-row">
+            <button class="btn btn-simplify" onclick="toggleLab('english', ${i})">💡 اشرح لي ببساطة</button>
+            <button class="btn btn-outline btn-sm" onclick="resetBricks(${i})">🔄 إعادة الترتيب</button>
+          </div>
+          ${rec.labOpen ? renderEnglishLab(item, rec, i) : ''}
+          <div class="brick-zone ltr-box">
+            ${rec.picked.length === 0
+              ? '<span style="color:#64748b; font-weight:700;">اضغط المكعبات بالأسفل بالترتيب...</span>'
+              : rec.picked.map(b => `<span class="word-brick ${b.color}" style="pointer-events:none;">${b.text}</span>`).join('')}
+          </div>
+          <div class="action-row ltr-box">
+            ${item.bricks.map((b, bi) => {
+              const isUsed = rec.picked.some(p => p.text === b.text);
+              return `<button class="word-brick ${b.color} ${isUsed ? 'used' : ''}" onclick="pickBrick(${i}, ${bi})">${b.text}</button>`;
+            }).join('')}
+          </div>
+        `;
+      } else {
+        bodyHtml = `
+          ${item.emoji ? `<div style="font-size:3.4rem; text-align:center;">${item.emoji}</div>` : ''}
+          <div class="action-row">
+            <button class="btn btn-speaker" onclick="speakText('${item.speak}', 'en-US')">🔊 استمع</button>
+            <button class="btn btn-simplify" onclick="toggleLab('english', ${i})">💡 اشرح لي ببساطة</button>
+          </div>
+          ${rec.labOpen ? renderEnglishLab(item, rec, i) : ''}
+          <div class="choices-grid ltr-box">
+            ${item.options.map(opt => {
+              let cls = 'choice-btn';
+              if (rec.selected === opt) cls += (opt === item.answer ? ' correct' : ' wrong');
+              return `<button class="${cls}" onclick="answerChoice('english', ${i}, '${opt}')">${opt}</button>`;
+            }).join('')}
+          </div>
+        `;
+      }
+
+      root.innerHTML = `
+        <section class="card">
+          <div class="card-top">
+            <span class="island-pill pill-english">🔤 الإنجليزي (معمل الفونيكس)</span>
+            <span class="step-pill">سؤال ${i + 1} من ${ENGLISH_ITEMS.length}</span>
+          </div>
+          ${renderCurriculumBadge(item)}
+          <div class="dots-bar">${dots}</div>
+          <div class="q-title">${item.question}</div>
+          ${bodyHtml}
+          ${rec.selected !== null ? (rec.correct
+            ? `<div class="feedback-bar fb-ok">🌟 Great Job أناناس! إجابة ممتازة!</div>`
+            : `<div class="feedback-bar fb-try">💡 محاولة رائعة! افتح «💡 اشرح لي ببساطة» وجرب مرة أخرى.</div>`
+          ) : ''}
+          <div class="prev-next-row">
+            <button class="btn btn-outline" onclick="stepIdx('english', -1)" ${i === 0 ? 'disabled' : ''}>➡️ السابق</button>
+            ${i < ENGLISH_ITEMS.length - 1
+              ? `<button class="btn btn-primary" onclick="stepIdx('english', 1)">التالي ⬅️</button>`
+              : `<button class="btn btn-gold" onclick="switchTab('report')">عرض خط الأساس والسجل السحابي 📊</button>`
+            }
+          </div>
+        </section>
+      `;
+    }
+
+    function testCustomLetter(idx) { const l = (document.getElementById('enLetterIn').value || 's').trim(); state.english[idx].testLetter = l; speakText(l, 'en-US'); }
+    function setZipStage(idx, st) { state.english[idx].zipStage = st; const w = state.english[idx].zipWord; if (st === 1) speakText(w.slice(1), 'en-US'); else if (st === 2) speakText(w, 'en-US'); else playPop(); renderAll(); }
+    function applyCustomZip(idx) { const v = (document.getElementById('enZipIn').value || 'cat').trim().toLowerCase(); if (v.length < 3) return; playPop(); state.english[idx].zipWord = v.slice(0, 3); state.english[idx].zipStage = 0; renderAll(); }
+    function applyCustomPunct(idx) { const v = (document.getElementById('enPunctIn').value || 'anas lives in egypt').trim(); playPop(); state.english[idx].punctSent = v; renderAll(); }
+    function cycleEnglishVaried(idx) {
+      playPop(); const item = ENGLISH_ITEMS[idx], rec = state.english[idx];
+      if (item.lab === 'zipper') { rec.variedIdx = (rec.variedIdx + 1) % item.varied.length; rec.zipWord = item.varied[rec.variedIdx]; rec.zipStage = 0; }
+      else if (item.lab === 'punct') { rec.variedIdx = (rec.variedIdx + 1) % item.varied.length; rec.punctSent = item.varied[rec.variedIdx]; }
+      else if (item.lab === 'bricks') { rec.brickSentIdx = (rec.brickSentIdx + 1) % item.variedSentences.length; }
+      renderAll();
+    }
+    function resetEnglishLab(idx) {
+      playPop(); const item = ENGLISH_ITEMS[idx], rec = state.english[idx];
+      if (item.lab === 'zipper') { rec.zipWord = item.origWord; rec.zipStage = 0; }
+      else if (item.lab === 'punct') { rec.punctSent = item.origSent; }
+      else if (item.lab === 'bricks') { rec.brickSentIdx = 0; }
+      renderAll();
+    }
+
+    function pickBrick(idx, brickIdx) {
+      const item = ENGLISH_ITEMS[idx];
+      const rec = state.english[idx];
+      const brick = item.bricks[brickIdx];
+      if (rec.picked.some(p => p.text === brick.text)) return;
+      playPop();
+      rec.picked.push(brick);
+      if (rec.picked.length === item.bricks.length) {
+        rec.selected = rec.picked.map(p => p.text).join(' ');
+        rec.correct = (rec.selected === item.answer);
+        if (rec.correct) { playChime(); popStar(); burstConfetti(); speakText('I like apples', 'en-US'); }
+        else playBoop();
+        scheduleAutoSave();
+      }
+      renderAll();
+    }
+
+    function resetBricks(idx) { playPop(); const rec = state.english[idx]; rec.picked = []; rec.selected = null; rec.correct = null; renderAll(); }
+
+    /* =========================================================================
+       10. SHARED INTERACTION HELPERS (TRIGGER AUTO-SAVE)
+       ========================================================================= */
+    function jumpIdx(axis, idx) { playPop(); state.idx[axis] = idx; renderAll(); }
+    function stepIdx(axis, delta) { playPop(); state.idx[axis] += delta; renderAll(); }
+
+    function toggleLab(axis, idx) {
+      const rec = state[axis][idx];
+      rec.labOpen = !rec.labOpen;
+      if (rec.labOpen) rec.hintUsed = true;
+      playPop();
+      renderAll();
+    }
+
+    function rateParent(axis, idx, status) {
+      state[axis][idx].status = status;
+      playChime();
+      popStar();
+      if (status === 'fast') burstConfetti();
+      scheduleAutoSave();
+      renderAll();
+    }
+
+    function answerChoice(axis, idx, opt) {
+      const list = axis === 'math' ? MATH_ITEMS : ENGLISH_ITEMS;
+      const rec = state[axis][idx];
+      rec.selected = opt;
+      rec.correct = (opt === list[idx].answer);
+      if (rec.correct) { playChime(); popStar(); burstConfetti(); }
+      else playBoop();
+      scheduleAutoSave();
+      renderAll();
+    }
+
+    /* =========================================================================
+       11. TAB 5: 📊 BASELINE, CLOUD SESSION HISTORY & GROWTH DELTA
+       ========================================================================= */
+    function buildReportText(m) {
+      const modeTag = state.parentTestMode ? ' [⚠️ وضع تجربة ولي الأمر]' : ' [🍍 وضع اللعب الفعلي لأنس]';
+      return `📊 بطاقة خط الأساس والتقييم المئوي — ${cloudConfig.studentName}${modeTag}
+📝 الجلسة: ${cloudConfig.sessionTitle}
+🏆 التقييم العام: ${m.overallPct}% | ⭐ مجموع النجوم: ${m.stars} نجمة
+
+1) القراءة ونور البيان: ${m.arPct}% | المستوى L${m.readLvl}/8 | صفحة البداية: ص ${m.startPage} | الوتيرة: ${m.arPace.text}
+2) الكتابة والإملاء: ${m.wrPct}% | المستوى L${m.writeLvl}/5 | الوتيرة: ${m.wrPace.text}
+3) الرياضيات (الحساب): ${m.maPct}% | المستوى L${m.mathLvl}/6 | الوتيرة: ${m.maPace.text}
+4) اللغة الإنجليزية: ${m.enPct}% | المستوى L${m.engLvl}/6 | الوتيرة: ${m.enPace.text}
+
+📦 صندوق العقبات (الدروس التي تحتاج تثبيتًا):
+${m.obstacles.length ? m.obstacles.map(o => '- ' + o).join('\n') : '- لا توجد عقبات مسجلة بعد!'}
+
+🚀 ابدأ جلسة اليوم لأناناس بناءً على خط الأساس هذا!`;
+    }
+
+    function renderReport(root) {
+      const m = computeMetrics();
+      const text = buildReportText(m);
+      const ringBg = `conic-gradient(#f59e0b ${m.overallPct * 3.6}deg, rgba(255,255,255,0.22) 0deg)`;
+
+      // Compute Growth Delta vs First Recorded Session in Cloud History
+      let growthHtml = '';
+      if (cloudHistory.length > 0) {
+        const firstPct = Number(cloudHistory[0].overallPct || 0);
+        const delta = m.overallPct - firstPct;
+        const sign = delta >= 0 ? `+${delta}%` : `${delta}%`;
+        growthHtml = `<span class="growth-badge">📈 التطور مقارنة بأول جلسة: ${sign}</span>`;
+      }
+
+      root.innerHTML = `
+        <section class="card">
+          <div class="card-top">
+            <span class="island-pill pill-report">📊 خط الأساس والسجل التراكمي (%)</span>
+            <span class="step-pill">⭐ ${m.stars} نجمة</span>
+          </div>
+
+          ${state.parentTestMode ? `
+            <div style="background:#fef3c7; border:2px solid #f59e0b; color:#92400e; padding:9px 13px; border-radius:14px; font-weight:800; text-align:center; margin-bottom:12px;">
+              ⚠️ أنت في «وضع تجربة ولي الأمر» — لن تُرسل هذه النتيجة للسحابة!
+            </div>
+          ` : ''}
+
+          <div class="overall-hero">
+            <div class="pct-ring" style="background:${ringBg};">
+              <div class="pct-ring-inner">
+                <span style="font-size:1.55rem; line-height:1;">${m.overallPct}%</span>
+                <span style="font-size:0.7rem; color:#475569;">التقييم العام</span>
+              </div>
+            </div>
+            <div style="text-align:right; flex:1; min-width:200px;">
+              <div style="font-size:1.18rem; font-weight:900;">🍍 ملخص جاهزية ${cloudConfig.studentName}</div>
+              <div style="font-size:0.86rem; opacity:0.95; margin-top:4px;">
+                أنجز <strong>${m.doneCount}</strong> من أصل <strong>19</strong> تحديًا • نقطة البداية بنور البيان: <strong>ص ${m.startPage}</strong>.
+              </div>
+              <div style="margin-top:6px;">${growthHtml}</div>
+            </div>
+          </div>
+
+          <div class="baseline-grid">
+            <div class="base-card">
+              <div style="font-weight:800; font-size:0.84rem;">🏝️ نور البيان</div>
+              <div class="base-pct">${m.arPct}%</div>
+              <div class="bar-track"><div class="bar-fill" style="width:${m.arPct}%; background:${m.arPace.color};"></div></div>
+              <div style="font-size:0.76rem; color:#475569; font-weight:800;">L${m.readLvl}/8 • ص ${m.startPage}</div>
+              <span class="pace-tag ${m.arPace.cls}">${m.arPace.text}</span>
+            </div>
+            <div class="base-card">
+              <div style="font-weight:800; font-size:0.84rem;">✍️ الكتابة</div>
+              <div class="base-pct">${m.wrPct}%</div>
+              <div class="bar-track"><div class="bar-fill" style="width:${m.wrPct}%; background:${m.wrPace.color};"></div></div>
+              <div style="font-size:0.76rem; color:#475569; font-weight:800;">L${m.writeLvl}/5</div>
+              <span class="pace-tag ${m.wrPace.cls}">${m.wrPace.text}</span>
+            </div>
+            <div class="base-card">
+              <div style="font-weight:800; font-size:0.84rem;">🧮 الحساب</div>
+              <div class="base-pct">${m.maPct}%</div>
+              <div class="bar-track"><div class="bar-fill" style="width:${m.maPct}%; background:${m.maPace.color};"></div></div>
+              <div style="font-size:0.76rem; color:#475569; font-weight:800;">L${m.mathLvl}/6</div>
+              <span class="pace-tag ${m.maPace.cls}">${m.maPace.text}</span>
+            </div>
+            <div class="base-card">
+              <div style="font-weight:800; font-size:0.84rem;">🔤 الإنجليزي</div>
+              <div class="base-pct">${m.enPct}%</div>
+              <div class="bar-track"><div class="bar-fill" style="width:${m.enPct}%; background:${m.enPace.color};"></div></div>
+              <div style="font-size:0.76rem; color:#475569; font-weight:800;">L${m.engLvl}/6</div>
+              <span class="pace-tag ${m.enPace.cls}">${m.enPace.text}</span>
+            </div>
+          </div>
+
+          <div class="obstacle-box">
+            <div style="font-weight:900; color:#9a3412; margin-bottom:6px;">📦 صندوق العقبات (الدروس التي تحتاج تثبيتًا):</div>
+            ${m.obstacles.length
+              ? `<ul style="margin:0; padding-right:18px; font-size:0.84rem; font-weight:700; line-height:1.7;">${m.obstacles.map(o => `<li>${o}</li>`).join('')}</ul>`
+              : `<div style="font-size:0.84rem; font-weight:700; color:#475569;">لم تُسجل عقبات بعد!</div>`
+            }
+          </div>
+
+          <!-- Cloud Session History Timeline -->
+          <div class="history-box">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px;">
+              <strong style="color:#0369a1; font-size:0.94rem;">📜 سجل الجلسات السابقة (من Google Sheet)</strong>
+              <button class="btn btn-blue btn-sm" onclick="loadFromCloud(true, true)">🔄 تحديث السجل</button>
+            </div>
+            ${cloudHistory.length ? `
+              <div class="history-table-wrap">
+                <table class="history-table">
+                  <thead>
+                    <tr>
+                      <th>التاريخ</th>
+                      <th>الجلسة</th>
+                      <th>العام %</th>
+                      <th>عربي %</th>
+                      <th>حساب %</th>
+                      <th>إنجليزي %</th>
+                      <th>⭐</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${cloudHistory.slice().reverse().map(row => `
+                      <tr>
+                        <td>${String(row.timestamp || '').slice(0, 10)}</td>
+                        <td>${row.sessionTitle || 'جلسة'}</td>
+                        <td><strong>${row.overallPct ?? 0}%</strong></td>
+                        <td>${row.arabicPct ?? 0}%</td>
+                        <td>${row.mathPct ?? 0}%</td>
+                        <td>${row.englishPct ?? 0}%</td>
+                        <td>${row.stars ?? 0}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            ` : `
+              <div style="font-size:0.83rem; font-weight:700; color:#475569; margin-top:8px;">
+                ${cloudConfig.url ? 'لا توجد جلسات محفوظة بعد في السجل — اضغط «☁️ حفظ هذه الجلسة رسميًا» لتسجيل أول جلسة!' : 'اربط Google Sheet من زر السحابة ☁️ بالأعلى لتظهر هنا كل جلسات أنس وتطوره من أي جهاز.'}
+              </div>
+            `}
+          </div>
+
+          <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:10px; margin-top:12px;">
+            <button class="btn btn-blue btn-full" onclick="syncToCloud('final_session', true)">
+              ☁️ حفظ هذه الجلسة رسميًا في Google Sheet
+            </button>
+            <button class="btn btn-green btn-full" onclick="copyBaselineReport()">
+              📋 نسخ تقرير خط الأساس لإرساله للمعلم
+            </button>
+          </div>
+
+          <textarea class="report-textarea" id="reportArea" readonly>${text}</textarea>
+        </section>
+      `;
+    }
+
+    function copyBaselineReport() {
+      playPop();
+      const area = document.getElementById('reportArea');
+      area.select();
+      area.setSelectionRange(0, 99999);
+      try { document.execCommand('copy'); } catch (e) {}
+      playFanfare();
+      showToast('✅ تم نسخ التقرير! الصقه الآن في المحادثة.');
+    }
+
+    /* =========================================================================
+       12. APP BOOTSTRAP (RESTORE LOCAL STATE + AUTO-LOAD FROM CLOUD)
+       ========================================================================= */
+    window.onload = function () {
+      loadCloudConfig();
+      let restored = null;
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.STATE);
+        if (raw) restored = JSON.parse(raw);
+      } catch (e) {}
+
+      if (restored && restored.arabic && restored.math && restored.english) {
+        state = restored;
+      } else {
+        state = createBlankState(false);
+      }
+      renderAll();
+
+      // Auto-load latest progress & session history from Cloud across devices
+      if (cloudConfig.url && navigator.onLine) {
+        loadFromCloud(false);
+      }
+    };
+  </script>
+</body>
+</html>
