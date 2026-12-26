@@ -1,0 +1,95 @@
+{
+  "id": "foundation.noor-04-sukoon-qamar",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "السكون ✋ واللام القمرية 🌙",
+  "parentTitle": "نور البيان ٤: المقطع الساكن واللام القمرية",
+  "goal": "أن يقرأ أنس الساكن مع ما قبله كمقطع واحد، ويميز اللام القمرية التي تنطق وتكتب.",
+  "paperTask": "اكتب في كراستك: اَلْقَمَرُ — بَيْتُ.",
+  "story": [
+    { "icon": "✋", "title": "المحطة ١: إشارة قف الحمراء للسكون", "text": "الحرف الساكن خجول لا يمشي وحده! يمسك يد الحرف المتحرك قبله ويتوقفان معًا: اَلْـ ✋ / يَغْـ ✋.", "audioKey": "noor4.s1" },
+    { "icon": "🌙", "title": "المحطة ٢: اللام القمرية الصريحة", "text": "فوق اللام القمرية سكون واضح، لذا ننطقها بصوت مسموع: اَلْـقَمَرُ، اَلْـبَابُ.", "audioKey": "noor4.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "اَلْقَمَرُ",
+      "icon": "🌙",
+      "meaning": "القمر المضيء في السماء",
+      "tip": "اللام عليها سكون ✋ — تُنطق مع الألف: اَلْـ!",
+      "cutHint": "الساكن مع ما قبله: اَلْ / قَ / مَ / رُ.",
+      "syllablesText": "اَلْ / قَ / مَ / رُ",
+      "correctCuts": [1, 2, 3],
+      "audioKey": "noor4.w.alqamar",
+      "train": [
+        { "text": "اَلْـ", "tag": "sukoon", "audioKey": "noor4.c.al" },
+        { "text": "قَ", "tag": "fatha", "audioKey": "noor4.c.qa" },
+        { "text": "مَ", "tag": "fatha", "audioKey": "noor4.c.ma" },
+        { "text": "رُ", "tag": "damma", "audioKey": "noor4.c.ru" }
+      ],
+      "letters": [
+        { "text": "اَ", "tag": "fatha" },
+        { "text": "لْ", "tag": "sukoon" },
+        { "text": "قَ", "tag": "fatha" },
+        { "text": "مَ", "tag": "fatha" },
+        { "text": "رُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "اَلْ", "audioKey": "noor4.c.al" },
+        { "text": "قَ", "audioKey": "noor4.c.qa" },
+        { "text": "مَ", "audioKey": "noor4.c.ma" },
+        { "text": "رُ", "audioKey": "noor4.c.ru" }
+      ]
+    },
+    {
+      "word": "بَيْتُ",
+      "icon": "🏠",
+      "meaning": "المنزل الجميل",
+      "tip": "الياء الساكنة تقف مع الباء: بَيْـ ✋ / تُ.",
+      "cutHint": "الساكن مع ما قبله: بَيْ / تُ.",
+      "syllablesText": "بَيْ / تُ",
+      "correctCuts": [1],
+      "audioKey": "noor4.w.baytu",
+      "train": [
+        { "text": "بَيْـ", "tag": "sukoon", "audioKey": "noor4.c.bay" },
+        { "text": "تُ", "tag": "damma", "audioKey": "noor4.c.tu" }
+      ],
+      "letters": [
+        { "text": "بَ", "tag": "fatha" },
+        { "text": "يْ", "tag": "sukoon" },
+        { "text": "تُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "بَيْ", "audioKey": "noor4.c.bay" },
+        { "text": "تُ", "audioKey": "noor4.c.tu" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: اللام القمرية (اَلْقَمَرُ)", "wordIndex": 0 },
+    { "label": "مثال ٢: المقطع الساكن (بَيْتُ)", "wordIndex": 1 }
+  ],
+  "questions": [
+    { "prompt": "كيف نقطّع كلمة «بَيْتُ»؟", "options": ["بَ / يْ / تُ", "بَيْ / تُ", "بَ / يْتُ"], "answerIndex": 1, "explain": "الحرف الساكن يمسك يد الحرف المتحرك قبله.", "audioKey": "noor4.q1" },
+    { "prompt": "هل تُنطق اللام القمرية في «اَلْقَمَرُ»؟", "options": ["نعم، نسمعها واضحة", "لا، لا تُنطق"], "answerIndex": 0, "explain": "اللام القمرية فوقها سكون وتُكتب وتُنطق واضحة.", "audioKey": "noor4.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor4.title", "goal": "noor4.goal", "labHint": "noor4.lab" },
+  "ttsTexts": {
+    "noor4.title": "السكون واللام القمرية.",
+    "noor4.goal": "هدفنا أن نقرأ المقطع الساكن معًا ونميّز اللام القمرية.",
+    "noor4.lab": "خلي بالك! الحرف الساكن عليه إشارة قف، اجمعه دايمًا مع الحرف اللي قبله!",
+    "noor4.s1": "الحرف الساكن مبيمشيش لوحده أبدًا.. بيمسك إيد الحرف المتحرك اللي قبله!",
+    "noor4.s2": "اللام القمرية فوقها سكون واضح، عشان كده بننطقها في كلمة: اَلْقَمَرُ!",
+    "noor4.w.alqamar": "اَلْقَمَرُ.",
+    "noor4.w.baytu": "بَيْتُ.",
+    "noor4.c.al": "اَلْ",
+    "noor4.c.qa": "قَ",
+    "noor4.c.ma": "مَ",
+    "noor4.c.ru": "رُ",
+    "noor4.c.bay": "بَيْ",
+    "noor4.c.tu": "تُ",
+    "noor4.q1": "كيف نقطّع كلمة بَيْتُ؟",
+    "noor4.q2": "هل تُنطق اللام القمرية في اَلْقَمَرُ؟"
+  }
+}

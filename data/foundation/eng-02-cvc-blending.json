@@ -1,0 +1,61 @@
+{
+  "id": "foundation.eng-02-cvc-blending",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "CVC Blending Zipper (cat, bed, pig, dog, sun) 🤐",
+  "parentTitle": "تأسيس الإنجليزي ٢: دمج وإملاء كلمات ٣ حروف (CVC)",
+  "goal": "أن يدمج أنس ٣ أصوات من اليسار لليمين ويتمكّن من إملاء كلمات CVC لكل الحركات القصيرة.",
+  "paperTask": "Write in your notebook: cat — bed — pig — dog — sun.",
+  "story": [
+    { "icon": "🤐", "title": "سحّاب الدمج السحري", "text": "في الإنجليزي نبدأ من اليسار لليمين! نضع كل صوت في صندوق، ثم نسحب السحّاب فتنطق الكلمة: c - a - t ← cat!", "audioKey": "eng2.s1" }
+  ],
+  "labType": "phonics",
+  "soundCards": [],
+  "blendingWords": [
+    { "word": "cat", "icon": "🐱", "meaningAr": "قطة", "audioKey": "eng2.w.cat", "phonemes": [{ "text": "c", "audioKey": "eng2.p.c" }, { "text": "a", "audioKey": "eng1.p.a" }, { "text": "t", "audioKey": "eng2.p.t" }] },
+    { "word": "bed", "icon": "🛏️", "meaningAr": "سرير", "audioKey": "eng2.w.bed", "phonemes": [{ "text": "b", "audioKey": "eng2.p.b" }, { "text": "e", "audioKey": "eng1.p.e" }, { "text": "d", "audioKey": "eng2.p.d" }] },
+    { "word": "pig", "icon": "🐷", "meaningAr": "خنزير صغير (كلمة منهجية)", "audioKey": "eng2.w.pig", "phonemes": [{ "text": "p", "audioKey": "eng2.p.p" }, { "text": "i", "audioKey": "eng1.p.i" }, { "text": "g", "audioKey": "eng2.p.g" }] },
+    { "word": "dog", "icon": "🐶", "meaningAr": "كلب", "audioKey": "eng2.w.dog", "phonemes": [{ "text": "d", "audioKey": "eng2.p.d" }, { "text": "o", "audioKey": "eng1.p.o" }, { "text": "g", "audioKey": "eng2.p.g" }] },
+    { "word": "sun", "icon": "☀️", "meaningAr": "شمس", "audioKey": "eng2.w.sun", "phonemes": [{ "text": "s", "audioKey": "eng2.p.s" }, { "text": "u", "audioKey": "eng1.p.u" }, { "text": "n", "audioKey": "eng2.p.n" }] }
+  ],
+  "minimalPairs": [
+    { "promptAr": "اسمع واختر الكلمة الصحيحة:", "audioKey": "eng2.w.bed", "options": ["bad", "bed", "bid"], "answerIndex": 1, "explainAr": "bed تحتوي صوت e القصير المفتوح قليلًا." },
+    { "promptAr": "اسمع واختر الكلمة الصحيحة:", "audioKey": "eng2.w.sun", "options": ["sun", "son", "san"], "answerIndex": 0, "explainAr": "sun فيها حرف u القصير." }
+  ],
+  "dictationWords": [
+    { "word": "cat", "icon": "🐱", "meaningAr": "قطة", "phonemes": ["c", "a", "t"], "missingIndex": 1, "missingOptions": ["a", "e", "o"], "audioKey": "eng2.w.cat" },
+    { "word": "bed", "icon": "🛏️", "meaningAr": "سرير", "phonemes": ["b", "e", "d"], "missingIndex": 1, "missingOptions": ["a", "e", "i"], "audioKey": "eng2.w.bed" },
+    { "word": "dog", "icon": "🐶", "meaningAr": "كلب", "phonemes": ["d", "o", "g"], "missingIndex": 1, "missingOptions": ["o", "u", "a"], "audioKey": "eng2.w.dog" },
+    { "word": "sun", "icon": "☀️", "meaningAr": "شمس", "phonemes": ["s", "u", "n"], "missingIndex": 1, "missingOptions": ["a", "i", "u"], "audioKey": "eng2.w.sun" }
+  ],
+  "examples": [
+    { "label": "Word 1: cat", "wordIndex": 0 },
+    { "label": "Word 2: bed", "wordIndex": 1 },
+    { "label": "Word 3: dog", "wordIndex": 3 }
+  ],
+  "questions": [
+    { "prompt": "Complete the word: c _ t (قطة)", "options": ["a", "e", "u"], "answerIndex": 0, "explain": "c-a-t spells cat.", "audioKey": "eng2.w.cat" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "eng2.title", "goal": "eng2.goal", "labHint": "eng2.lab" },
+  "ttsTexts": {
+    "eng2.title": "CVC Blending Zipper.",
+    "eng2.goal": "Blend three sounds from left to right and spell short vowel words.",
+    "eng2.lab": "Slide the zipper from left to right or tap Blend Fast to hear the word.",
+    "eng2.s1": "في الإنجليزي بنقرا من الشمال لليمين! يلا نسحب السحّاب عشان ندمج التلات أصوات مع بعض!",
+    "eng2.w.cat": "cat",
+    "eng2.w.bed": "bed",
+    "eng2.w.pig": "pig",
+    "eng2.w.dog": "dog",
+    "eng2.w.sun": "sun",
+    "eng2.p.c": "kuh",
+    "eng2.p.t": "tuh",
+    "eng2.p.b": "buh",
+    "eng2.p.d": "duh",
+    "eng2.p.p": "puh",
+    "eng2.p.g": "guh",
+    "eng2.p.s": "sss",
+    "eng2.p.n": "nnn"
+  }
+}

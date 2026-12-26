@@ -1,0 +1,3122 @@
+{
+  "version": "8",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "authMode": "standard",
+  "entries": {
+    "eng1.p.a": {
+      "hash": "5e64218d74496a0cabb4",
+      "file": "audio/eng1_p_a.mp3",
+      "text": "a, as in apple.",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng1.p.e": {
+      "hash": "b80b64b03aec336df6c8",
+      "file": "audio/eng1_p_e.mp3",
+      "text": "e, as in egg.",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng1.p.i": {
+      "hash": "3dcdd97f6e0c22dd03e3",
+      "file": "audio/eng1_p_i.mp3",
+      "text": "i, as in insect.",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng1.p.o": {
+      "hash": "e71adbfc8940f9b9cc4b",
+      "file": "audio/eng1_p_o.mp3",
+      "text": "o, as in octopus.",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng1.p.u": {
+      "hash": "78f167cf4d1d27f90e13",
+      "file": "audio/eng1_p_u.mp3",
+      "text": "u, as in umbrella.",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng2.p.b": {
+      "hash": "7e38cf63608aa906342d",
+      "file": "audio/eng2_p_b.mp3",
+      "text": "buh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng2.p.c": {
+      "hash": "daa15de2373a4b3079aa",
+      "file": "audio/eng2_p_c.mp3",
+      "text": "kuh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng2.p.d": {
+      "hash": "e3a16d3a4cf8c2ecafc1",
+      "file": "audio/eng2_p_d.mp3",
+      "text": "duh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng2.p.g": {
+      "hash": "900010bf3c0ee3e7dee8",
+      "file": "audio/eng2_p_g.mp3",
+      "text": "guh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng2.p.n": {
+      "hash": "1f301e6971524dd0a28e",
+      "file": "audio/eng2_p_n.mp3",
+      "text": "nnn",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng2.p.p": {
+      "hash": "8b752f25f2fa43ab6d05",
+      "file": "audio/eng2_p_p.mp3",
+      "text": "puh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng2.p.s": {
+      "hash": "fa386da69dae3fadb1e5",
+      "file": "audio/eng2_p_s.mp3",
+      "text": "sss",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng2.p.t": {
+      "hash": "d8a36ba105911e4b0e9a",
+      "file": "audio/eng2_p_t.mp3",
+      "text": "tuh",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng4.p.ch": {
+      "hash": "9652ae9d645c08c1e21c",
+      "file": "audio/eng4_p_ch.mp3",
+      "text": "chuh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng4.p.ck": {
+      "hash": "daa15de2373a4b3079aa",
+      "file": "audio/eng4_p_ck.mp3",
+      "text": "kuh",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "voice": "Charon"
+    },
+    "eng4.p.ph": {
+      "hash": "98aa0fa06712db2a758d",
+      "file": "audio/eng4_p_ph.mp3",
+      "text": "fff",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng4.p.sh": {
+      "hash": "e24430ebf104ef398e8c",
+      "file": "audio/eng4_p_sh.mp3",
+      "text": "shhh",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng4.p.th": {
+      "hash": "85b3698079e4c9345540",
+      "file": "audio/eng4_p_th.mp3",
+      "text": "thhh",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng4.p.wh": {
+      "hash": "b4f3bb727a41242efe48",
+      "file": "audio/eng4_p_wh.mp3",
+      "text": "wuh",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "voice": "Charon"
+    },
+    "eng1.s1": {
+      "hash": "8e1f4def977274cfdec1",
+      "file": "audio/eng1_s1.mp3",
+      "text": "الْوَجْهُ مُكَوَّنٌ مِنْ خَمْسَةِ حُرُوفٍ شَقِيَّةٍ: o لِلْوَجْهِ، a وَ e لِلْعَيْنَيْنِ، i لِلْأَنْفِ، وَ u لِلْفَمِ الْمُبْتَسِمِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.82,
+      "say": "بصّ معايا يا بطل! الوش ده متكوّن من خمس حروف شقية: o ده الوش، و a و e العينين، و i المناخير، و u البُقّ المبتسم!"
+    },
+    "eng1.s2": {
+      "hash": "e8e4c5c6d0bc17cd2667",
+      "file": "audio/eng1_s2.mp3",
+      "text": "عِنْدَمَا نَقْرَأُ الْإِنْجِلِيزِيَّةَ نَسْتَخْدِمُ صَوْتَ الْحَرْفِ النَّقِيَّ لَا اسْمَهُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.03,
+      "say": "خلي بالك.. لما بنقرا إنجليزي، بنستعمل صوت الحرف النقي مش اسمه! يلا نسمعهم مع بعض!"
+    },
+    "eng2.s1": {
+      "hash": "e10521ae72eb7da93beb",
+      "file": "audio/eng2_s1.mp3",
+      "text": "فِي الْإِنْجِلِيزِيَّةِ نَقْرَأُ مِنَ الْيَسَارِ إِلَى الْيَمِينِ، نَسْحَبُ السَّحَّابَ فَنَدْمِجُ الْأَصْوَاتَ الثَّلَاثَةَ مَعًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.9,
+      "say": "في الإنجليزي بنقرا من الشمال لليمين! يلا نسحب السحّاب عشان ندمج التلات أصوات مع بعض!"
+    },
+    "eng3.s1": {
+      "hash": "f5a7514b59b50426bd9c",
+      "file": "audio/eng3_s1.mp3",
+      "text": "حَرْفُ p يَخْرُجُ بِنَفْخَةِ هَوَاءٍ قَوِيَّةٍ مِثْلَ pen، وَحَرْفُ b ثَقِيلٌ مِثْلَ bag.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.58,
+      "say": "خلي بالك! حرف p بيطلع بنفخة هوا جامدة زي pen، إنما حرف b تقيل كده زي bag!"
+    },
+    "eng3.s2": {
+      "hash": "9e75be269b6db5b9b97a",
+      "file": "audio/eng3_s2.mp3",
+      "text": "حَرْفُ f هَوَاءٌ نَاعِمٌ مِثْلَ fan، وَحَرْفُ v فِيهِ اهْتِزَازٌ مِثْلَ النَّحْلَةِ فِي كَلِمَةِ van.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.31,
+      "say": "حرف f هوا ناعم زي fan، إنما حرف v فيه زَنّة زي النحلة في كلمة van!"
+    },
+    "eng4.s1": {
+      "hash": "932f477b9538139e1888",
+      "file": "audio/eng4_s1.mp3",
+      "text": "بَعْضُ الْحُرُوفِ مِثْلَ sh وَ ch وَ wh تُمْسِكُ يَدَ بَعْضِهَا لِتَصْنَعَ صَوْتًا وَاحِدًا فَقَطْ فِي نَفْسِ الصُّنْدُوقِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.57,
+      "say": "بصّ معايا! في حروف زي sh و ch و wh بيمسكوا إيد بعض عشان يعملوا صوت واحد بس في نفس الصندوق!"
+    },
+    "eng5.s1": {
+      "hash": "c686430af65b3ba1fdea",
+      "file": "audio/eng5_s1.mp3",
+      "text": "حَرْفُ e الصَّامِتُ فِي آخِرِ الْكَلِمَةِ يُرْسِلُ شَرَارَةً سِحْرِيَّةً لِحَرْفِ الْعِلَّةِ قَبْلَهُ فَيَقُولُ اسْمَهُ الطَّوِيلَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 14.98,
+      "say": "خلي بالك من الساحر الصغير! حرف e الساكت في آخر الكلمة بيبعت شرارة لحرف العلة اللي قبله، فيقول اسمه الطويل!"
+    },
+    "eng6.s1": {
+      "hash": "cd64172cd83f83b3810b",
+      "file": "audio/eng6_s1.mp3",
+      "text": "أَوَّلُ حَرْفٍ فِي الْجُمْلَةِ وَأَسْمَاءِ النَّاسِ وَالْمُدُنِ يَلْبَسُ تَاجًا ذَهَبِيًّا كَبِيرًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.72,
+      "say": "خلي بالك! أول حرف في الجملة وأسماء الناس والبلاد بيلبس تاج دهبي كبير!"
+    },
+    "eng6.s2": {
+      "hash": "daa921ccd4c259233261",
+      "file": "audio/eng6_s2.mp3",
+      "text": "النُّقْطَةُ تَحْرُسُ الْجُمْلَةَ الْعَادِيَّةَ، وَعَلَامَةُ الِاسْتِفْهَامِ تَحْرُسُ السُّؤَالَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.91,
+      "say": "النقطة بتحرس الجملة العادية، وعلامة الاستفهام بتحرس السؤال! كده مش هتتلخبط أبدًا!"
+    },
+    "fnd.rep.ex1": {
+      "hash": "b3af9f2866e980436bed",
+      "file": "audio/fnd_rep_ex1.mp3",
+      "text": "الْمِثَالُ الْأَوَّلُ: ثَلَاثَةٌ زَائِدَ ثَلَاثَةٍ يُسَاوِي سِتَّةً.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.39,
+      "say": "مثال واحد: تلاتة زائد تلاتة يساوي ستة."
+    },
+    "fnd.rep.ex2": {
+      "hash": "ca066ac9fe95f84c5bb9",
+      "file": "audio/fnd_rep_ex2.mp3",
+      "text": "الْمِثَالُ الثَّانِي: اثْنَانِ زَائِدَ اثْنَيْنِ زَائِدَ اثْنَيْنِ يُسَاوِي سِتَّةً.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.41,
+      "say": "مثال اتنين: اتنين زائد اتنين زائد اتنين يساوي ستة."
+    },
+    "fnd.rep.ex3": {
+      "hash": "80a4d72b6a22901f9722",
+      "file": "audio/fnd_rep_ex3.mp3",
+      "text": "الْمِثَالُ الثَّالِثُ: ثَلَاثَةٌ زَائِدَ ثَلَاثَةٍ زَائِدَ ثَلَاثَةٍ يُسَاوِي تِسْعَةً.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.0,
+      "say": "مثال تلاتة: تلاتة زائد تلاتة زائد تلاتة يساوي تسعة."
+    },
+    "fnd.rep.labhint": {
+      "hash": "dfdf0160aba3e2bdde4d",
+      "file": "audio/fnd_rep_labhint.mp3",
+      "text": "اضْغَطْ عَلَى قِطَعِ الْأَنَانَاسِ لِتَجْمَعَ كُلَّ صَفٍّ وَتَكْتَشِفَ النَّاتِجَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.37,
+      "say": "بصّ معايا يا بطل! اضغط على حبات الأناناس عشان تجمع كل صف وتعرف الناتج."
+    },
+    "fnd.rep.s1": {
+      "hash": "f3f83ca30418bdf25f7e",
+      "file": "audio/fnd_rep_s1.mp3",
+      "text": "عِنْدَ أَنَسٍ ثَلَاثُ سِلَالٍ، فِي كُلِّ سَلَّةٍ تُفَّاحَتَانِ، فَنَجْمَعُ اثْنَيْنِ زَائِدَ اثْنَيْنِ زَائِدَ اثْنَيْنِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 8.77,
+      "say": "برافو يا بطل! أنس معاه تلات سلات، وكل سلة فيها تفاحتين.. يلا نجمعهم مع بعض: اتنين زائد اتنين زائد اتنين!"
+    },
+    "fnd.rep.s2": {
+      "hash": "6f218d4e45625d7eafe6",
+      "file": "audio/fnd_rep_s2.mp3",
+      "text": "الضَّرْبُ هُوَ اخْتِصَارٌ جَمِيلٌ لِلْجَمْعِ الْمُتَكَرِّرِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.09,
+      "say": "الضرب ده اختصار ذكي وجميل للجمع المتكرر."
+    },
+    "math.u1l1.ex1": {
+      "hash": "1d69f031270af523b3ab",
+      "file": "audio/math_u1l1_ex1.mp3",
+      "text": "الْمِثَالُ الْأَوَّلُ: ثَلَاثَةُ صُفُوفٍ فِي أَرْبَعَةِ أَعْمِدَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.61,
+      "say": "مثال واحد: تلات صفوف في أربع أعمدة."
+    },
+    "math.u1l1.ex2": {
+      "hash": "19449032d46fa1e8c0ea",
+      "file": "audio/math_u1l1_ex2.mp3",
+      "text": "الْمِثَالُ الثَّانِي: صَفَّانِ فِي خَمْسَةِ أَعْمِدَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.34,
+      "say": "مثال اتنين: صفين في خمس أعمدة."
+    },
+    "math.u1l1.ex3": {
+      "hash": "3c2043f0aa8e08d93d96",
+      "file": "audio/math_u1l1_ex3.mp3",
+      "text": "الْمِثَالُ الثَّالِثُ: أَرْبَعَةُ صُفُوفٍ فِي أَرْبَعَةِ أَعْمِدَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.53,
+      "say": "مثال تلاتة: أربع صفوف في أربع أعمدة."
+    },
+    "math.u1l1.ex4": {
+      "hash": "ca40638ba1f68b1f37b4",
+      "file": "audio/math_u1l1_ex4.mp3",
+      "text": "الْمِثَالُ الرَّابِعُ: ثَلَاثَةُ صُفُوفٍ فِي سِتَّةِ أَعْمِدَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.42,
+      "say": "مثال أربعة: تلات صفوف في ست أعمدة."
+    },
+    "math.u1l1.labhint": {
+      "hash": "3256d5e1f07bd2d96775",
+      "file": "audio/math_u1l1_labhint.mp3",
+      "text": "غَيِّرْ عَدَدَ الصُّفُوفِ وَالْأَعْمِدَةِ ثُمَّ جَرِّبْ لُعْبَةَ الْخُطُوطِ الْمُتَقَاطِعَةِ وَاضْغَطْ عَلَى كُلِّ نُقْطَةِ تَقَاطُعٍ لِتَعُدَّهَا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.0,
+      "say": "بصّ يا بطل! غيّر عدد الصفوف والأعمدة، وبعدين جرّب لعبة الخطوط المتقاطعة واضغط على كل نقطة عشان تعدّها."
+    },
+    "math.u1l1.s1": {
+      "hash": "0deff144b3ce26acbd5e",
+      "file": "audio/math_u1l1_s1.mp3",
+      "text": "وَضَعَ الْبَطَلُ أَنَانَاسُ ثَلَاثَةَ صُفُوفٍ، وَفِي كُلِّ صَفٍّ أَرْبَعُ حَبَّاتِ أَنَانَاسَ مُرَتَّبَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.11,
+      "say": "البطل أناناس رتّب تلات صفوف، وفي كل صف أربع حبات أناناس حلوين جنب بعض."
+    },
+    "math.u1l1.s2": {
+      "hash": "5d6320ed7912e73afcd8",
+      "file": "audio/math_u1l1_s2.mp3",
+      "text": "فِي الطَّرِيقَةِ الْيَابَانِيَّةِ نَرْسُمُ ثَلَاثَةَ خُطُوطٍ أُفُقِيَّةٍ وَأَرْبَعَةَ خُطُوطٍ رَأْسِيَّةٍ، وَعَدَدُ نِقَاطِ التَّقَاطُعِ يُسَاوِي اثْنَيْ عَشَرَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 10.21,
+      "say": "بالطريقة اليابانية الجميلة هنرسم تلات خطوط بالعرض وأربع خطوط بالطول، وكل تقاطع يدينا نقطة.. لو عدّيناهم هنلاقيهم اتناشر!"
+    },
+    "math.u1l1.s3": {
+      "hash": "d8e9a69d49dcfd688ea8",
+      "file": "audio/math_u1l1_s3.mp3",
+      "text": "إِذَا بَدَّلْنَا الصُّفُوفَ وَالْأَعْمِدَةَ يَبْقَى النَّاتِجُ اثْنَيْ عَشَرَ لَا يَتَغَيَّرُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.9,
+      "say": "ولو بدّلنا الصفوف مكان الأعمدة، الناتج هيفضل اتناشر زي ما هو! يلا جرّبها بنفسك."
+    },
+    "noor1.lab": {
+      "hash": "8dff368b16ce1494e869",
+      "file": "audio/noor1_lab.mp3",
+      "text": "اضْغَطْ عَلَى كُلِّ حَرْفٍ لِتَسْمَعَ صَوْتَهُ بِالْفَتْحَةِ، ثُمَّ اضْغَطْ «ادْمِجِ الْكَلِمَةَ».",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.06,
+      "say": "بصّ يا بطل! اضغط على كل حرف عشان تسمع صوته بالفتحة، وبعدين اضغط ادمج الكلمة!"
+    },
+    "noor1.s1": {
+      "hash": "688c99c2b85a5e98453a",
+      "file": "audio/noor1_s1.mp3",
+      "text": "الْفَتْحَةُ شَرْطَةٌ حَمْرَاءُ صَغِيرَةٌ فَوْقَ رَأْسِ الْحَرْفِ، تَقُولُ لَنَا: افْتَحْ فَمَكَ قَلِيلًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.57,
+      "say": "بصّ معايا.. الفتحة شرطة حمراء صغيرة فوق راس الحرف، بتقولك افتح بقّك شوية وابتسم!"
+    },
+    "noor1.s2": {
+      "hash": "05dabe1bf4760a602d72",
+      "file": "audio/noor1_s2.mp3",
+      "text": "عِنْدَمَا نَجْمَعُ الْكَافَ وَالتَّاءَ وَالْبَاءَ بِالْفَتْحَةِ سَرِيعًا نَسْمَعُ كَلِمَةَ: كَتَبَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.19,
+      "say": "لما نجمع كاف وتاء وباء بالفتحة بسرعة، بنسمع الكلمة مرة واحدة: كَتَبَ! يلا جرّبها!"
+    },
+    "noor2.lab": {
+      "hash": "a5046a115c908621b4c8",
+      "file": "audio/noor2_lab.mp3",
+      "text": "انْتَبِهْ لِلْأَلْوَانِ: الْفَتْحَةُ أَحْمَرُ، وَالْكَسْرَةُ أَزْرَقُ، وَالضَّمَّةُ أَخْضَرُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.05,
+      "say": "خلي بالك من الألوان يا بطل: الفتحة أحمر، والكسرة أزرق، والضمة أخضر!"
+    },
+    "noor2.s1": {
+      "hash": "bea38d8edff21c12d3b4",
+      "file": "audio/noor2_s1.mp3",
+      "text": "الْكَسْرَةُ خَطٌّ أَزْرَقُ تَحْتَ الْحَرْفِ، نَنْزِلُ بِصَوْتِنَا لِلْأَسْفَلِ مِثْلَ: رِ، كِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.84,
+      "say": "الكسرة خط أزرق تحت الحرف، ننزل بصوتنا لتحت كأننا بنبتسم: رِ، كِ!"
+    },
+    "noor2.s2": {
+      "hash": "ea5e2a446046f440d19f",
+      "file": "audio/noor2_s2.mp3",
+      "text": "الضَّمَّةُ وَاوٌ صَغِيرَةٌ خَضْرَاءُ فَوْقَ الْحَرْفِ، نَضُمُّ شَفَتَيْنَا مِثْلَ: كُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.92,
+      "say": "والضمة واو صغيرة خضراء فوق الحرف، نضم شفايفنا لقدام كده: كُ!"
+    },
+    "noor3.lab": {
+      "hash": "80e41194e8f93dd27cfc",
+      "file": "audio/noor3_lab.mp3",
+      "text": "فِي مِقَصِّ التَّحْلِيلِ لَا تَفْصِلْ حَرْفَ الْمَدِّ عَنِ الْحَرْفِ الَّذِي قَبْلَهُ أَبَدًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.95,
+      "say": "خلي بالك في مقص التحليل.. متفصلش حرف المد عن الحرف اللي قبله أبدًا!"
+    },
+    "noor3.s1": {
+      "hash": "b01d0dc80012673ec714",
+      "file": "audio/noor3_s1.mp3",
+      "text": "الْأَلِفُ تُحِبُّ الْفَتْحَةَ مِثْلَ قَا، وَالْيَاءُ تُحِبُّ الْكَسْرَةَ مِثْلَ فِي، وَالْوَاوُ تُحِبُّ الضَّمَّةَ مِثْلَ نُو.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.89,
+      "say": "الألف بتحب الفتحة زي قَا، والياء بتحب الكسرة زي فِي، والواو بتحب الضمة زي نُو!"
+    },
+    "noor3.s2": {
+      "hash": "d193b467e37eb41f99ea",
+      "file": "audio/noor3_s2.mp3",
+      "text": "الْمَدُّ صَدِيقُ الْمَمْدُودِ، يَمْشِيَانِ مَعًا فِي مَقْطَعٍ صَوْتِيٍّ وَاحِدٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.35,
+      "say": "المد صاحب الممدود، بيمشوا مع بعض دايمًا في مقطع واحد!"
+    },
+    "noor4.lab": {
+      "hash": "ea2a281ad1b3350036d0",
+      "file": "audio/noor4_lab.mp3",
+      "text": "الْحَرْفُ السَّاكِنُ عَلَيْهِ إِشَارَةُ قِفْ، اجْمَعْهُ دَائِمًا مَعَ الْحَرْفِ الَّذِي قَبْلَهُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.33,
+      "say": "خلي بالك! الحرف الساكن عليه إشارة قف، اجمعه دايمًا مع الحرف اللي قبله!"
+    },
+    "noor4.s1": {
+      "hash": "8747b20cfd99d3fbb09b",
+      "file": "audio/noor4_s1.mp3",
+      "text": "الْحَرْفُ السَّاكِنُ لَا يَمْشِي وَحْدَهُ، بَلْ يُمْسِكُ يَدَ الْحَرْفِ الْمُتَحَرِّكِ الَّذِي قَبْلَهُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.84,
+      "say": "الحرف الساكن مبيمشيش لوحده أبدًا.. بيمسك إيد الحرف المتحرك اللي قبله!"
+    },
+    "noor4.s2": {
+      "hash": "61bb51e84faed58ea1bd",
+      "file": "audio/noor4_s2.mp3",
+      "text": "اللَّامُ الْقَمَرِيَّةُ فَوْقَهَا سُكُونٌ وَاضِحٌ، لِذَا نَنْطِقُهَا مِثْلَ كَلِمَةِ: اَلْقَمَرُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.33,
+      "say": "اللام القمرية فوقها سكون واضح، عشان كده بننطقها في كلمة: اَلْقَمَرُ!"
+    },
+    "noor5.lab": {
+      "hash": "6673627cab5017e1dc2c",
+      "file": "audio/noor5_lab.mp3",
+      "text": "التَّنْوِينُ جَرَسٌ خَفِيٌّ نَسْمَعُهُ نُونًا لَكِنْ نَكْتُبُهُ فَتْحَتَيْنِ أَوْ كَسْرَتَيْنِ أَوْ ضَمَّتَيْنِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.95,
+      "say": "بصّ معايا.. التنوين جرس خفي بنسمعه نون، بس بنكتبه فتحتين أو كسرتين أو ضمتين!"
+    },
+    "noor5.s1": {
+      "hash": "873c8738de630af0da2a",
+      "file": "audio/noor5_s1.mp3",
+      "text": "التَّنْوِينُ لَهُ صَوْتُ جَرَسٍ يُشْبِهُ النُّونَ فِي آخِرِ الْكَلِمَةِ، لَكِنَّنَا نَرْسُمُهُ حَرَكَتَيْنِ مُتَشَابِهَتَيْنِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.7,
+      "say": "التنوين ليه صوت جرس يشبه النون في آخر الكلمة، لكن بنرسمه حركتين شبه بعض!"
+    },
+    "noor5.s2": {
+      "hash": "bceff539a2c721917fe2",
+      "file": "audio/noor5_s2.mp3",
+      "text": "جَرِّبِ الْوَقْفَ بِالسُّكُونِ: كِتَابٌ تُصْبِحُ كِتَابْ، اخْتَفَتِ النُّونُ إِذَنْ هِيَ تَنْوِينٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.92,
+      "say": "يلا نجرّب نقف بالسكون: كِتَابٌ تبقى كِتَابْ.. النون اختفت؟ يبقى ده تنوين!"
+    },
+    "noor6.lab": {
+      "hash": "fde0ea5d5b2b32a60862",
+      "file": "audio/noor6_lab.mp3",
+      "text": "الشَّدَّةُ الْبَنَفْسَجِيَّةُ تَعْنِي حَرْفَيْنِ تَوْأَمًا، الْأَوَّلُ سَاكِنٌ وَالثَّانِي مُتَحَرِّكٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.58,
+      "say": "خلي بالك! الشدة البنفسجية معناها حرفين توأم، الأول ساكن والتاني متحرك!"
+    },
+    "noor6.s1": {
+      "hash": "b164793c963e09779522",
+      "file": "audio/noor6_s1.mp3",
+      "text": "الشَّدَّةُ تَوْأَمٌ مُلْتَصِقٌ مِنْ حَرْفَيْنِ، الْأَوَّلُ سَاكِنٌ وَالثَّانِي مُتَحَرِّكٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.95,
+      "say": "الشدة توأم لازقين في بعض من حرفين: الأول ساكن والتاني متحرك!"
+    },
+    "noor6.s2": {
+      "hash": "0c7f08829c64aab06af3",
+      "file": "audio/noor6_s2.mp3",
+      "text": "اللَّامُ الشَّمْسِيَّةُ نَكْتُبُهَا وَلَا نَنْطِقُهَا، بَلْ نَقْفِزُ فَوْرًا لِلْحَرْفِ الْمُشَدَّدِ بَعْدَهَا مِثْلَ: اَلشَّمْسُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.5,
+      "say": "اللام الشمسية بنكتبها بس مبننطقهاش.. بننط على طول على الحرف المشدد بعدها زي: اَلشَّمْسُ!"
+    },
+    "noor7.lab": {
+      "hash": "7e102db0519d1973d404",
+      "file": "audio/noor7_lab.mp3",
+      "text": "جَرِّبْ نُطْقَ الْكَلِمَةِ مَرَّةً بِالسُّكُونِ وَمَرَّةً بِالضَّمَّةِ لِتَعْرِفَ هَلْ هِيَ تَاءٌ مَرْبُوطَةٌ أَمْ مَفْتُوحَةٌ أَمْ هَاءٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.22,
+      "say": "يلا نعمل اختبار المحقق! جرّب الكلمة مرة بالسكون ومرة بالضمة عشان تعرف هي تاء مربوطة ولا مفتوحة ولا هاء!"
+    },
+    "noor7.s1": {
+      "hash": "d68bc0764db1c79f7a9d",
+      "file": "audio/noor7_s1.mp3",
+      "text": "ضَعْ عَلَى الْحَرْفِ الْأَخِيرِ مَرَّةً سُكُونًا وَمَرَّةً ضَمَّةً وَسَتَعْرِفُ السِّرَّ فَوْرًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.6,
+      "say": "بصّ معايا.. حط على آخر حرف مرة سكون ومرة ضمة، وهتعرف السر على طول!"
+    },
+    "noor7.s2": {
+      "hash": "af6cde398b2e9f803758",
+      "file": "audio/noor7_s2.mp3",
+      "text": "تَاءٌ مَعَ الضَّمَّةِ وَهَاءٌ مَعَ السُّكُونِ تَكُونُ تَاءً مَرْبُوطَةً، تَاءٌ دَائِمًا تَكُونُ مَفْتُوحَةً، هَاءٌ دَائِمًا تَكُونُ هَاءً بِلَا نُقْطَتَيْنِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.97,
+      "say": "لو نطقتها تاء بالضمة وهاء بالسكون تبقى تاء مربوطة.. تاء على طول تبقى مفتوحة.. هاء على طول تبقى هاء من غير نقطتين!"
+    },
+    "ui.home.welcome": {
+      "hash": "f006527e7f43dfa07fad",
+      "file": "audio/ui_home_welcome.mp3",
+      "text": "أَهْلًا بِكَ يَا بَطَلَ أَنَانَاسَ! اخْتَرْ أَيَّ مَادَّةٍ أَوْ دَرْسٍ لِتَبْدَأَ اللَّعِبَ وَالتَّعَلُّمَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.82,
+      "say": "أهلًا يا بطل أناناس! اختار أي مادة أو درس ويلا نلعب ونتعلم مع بعض."
+    },
+    "fnd.rep.goal": {
+      "hash": "f179fd5c4ed7de1eaadc",
+      "file": "audio/fnd_rep_goal.mp3",
+      "text": "هدفنا أن نربط بين جمع نفس العدد عدة مرات وبين فكرة الضرب.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.43
+    },
+    "fnd.rep.title": {
+      "hash": "a7a55f0e2f0d766cd931",
+      "file": "audio/fnd_rep_title.mp3",
+      "text": "الجمع المتكرر، خطوة التأسيس للضرب.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.37
+    },
+    "math.u1l1.goal": {
+      "hash": "b8bc7878b04ff576a35d",
+      "file": "audio/math_u1l1_goal.mp3",
+      "text": "هدفنا أن نفهم الضرب بالمصفوفات ونتحقق منه بلعبة الخطوط المتقاطعة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.55
+    },
+    "math.u1l1.title": {
+      "hash": "0a86ed30fe8aaae728fb",
+      "file": "audio/math_u1l1_title.mp3",
+      "text": "قواعد الضرب بالمصفوفات.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.95
+    },
+    "noor1.c.aa": {
+      "hash": "7c802e4cba586e318a9f",
+      "file": "audio/noor1_c_aa.mp3",
+      "text": "عَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.38
+    },
+    "noor1.c.ba": {
+      "hash": "c1dad3528ea7a8f40255",
+      "file": "audio/noor1_c_ba.mp3",
+      "text": "بَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.43
+    },
+    "noor1.c.ja": {
+      "hash": "7700ab182433f64c6b8d",
+      "file": "audio/noor1_c_ja.mp3",
+      "text": "جَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.5
+    },
+    "noor1.c.ka": {
+      "hash": "ea723967046e206d4986",
+      "file": "audio/noor1_c_ka.mp3",
+      "text": "كَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.67
+    },
+    "noor1.c.la": {
+      "hash": "43b5baf218eb826ba20d",
+      "file": "audio/noor1_c_la.mp3",
+      "text": "لَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.56
+    },
+    "noor1.c.ra": {
+      "hash": "5b669c2ee1dba94fcad8",
+      "file": "audio/noor1_c_ra.mp3",
+      "text": "رَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.51
+    },
+    "noor1.c.sa": {
+      "hash": "dfff21caf4fff7618612",
+      "file": "audio/noor1_c_sa.mp3",
+      "text": "سَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.54
+    },
+    "noor1.c.ta": {
+      "hash": "3811b059b5b042702a3b",
+      "file": "audio/noor1_c_ta.mp3",
+      "text": "تَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.39
+    },
+    "noor1.c.za": {
+      "hash": "b40d4c2088eb7cabe14c",
+      "file": "audio/noor1_c_za.mp3",
+      "text": "زَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.52
+    },
+    "noor1.goal": {
+      "hash": "48d08c276020a3c01d40",
+      "file": "audio/noor1_goal.mp3",
+      "text": "هدفنا أن ندمج الحروف المفتوحة في كلمة واحدة بسرعة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.6
+    },
+    "noor1.title": {
+      "hash": "c6f2f119d17090203add",
+      "file": "audio/noor1_title.mp3",
+      "text": "أصوات الحروف والفتحة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.41
+    },
+    "noor1.w.jalasa": {
+      "hash": "60eb175a8a134be2d325",
+      "file": "audio/noor1_w_jalasa.mp3",
+      "text": "جَلَسَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.09
+    },
+    "noor1.w.kataba": {
+      "hash": "f714be42601fb94673b5",
+      "file": "audio/noor1_w_kataba.mp3",
+      "text": "كَتَبَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.93
+    },
+    "noor1.w.zaraa": {
+      "hash": "9a439c36c04be46c27ce",
+      "file": "audio/noor1_w_zaraa.mp3",
+      "text": "زَرَعَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.57
+    },
+    "noor2.c.ba": {
+      "hash": "c03e7efbf9dc6a99cb1a",
+      "file": "audio/noor2_c_ba.mp3",
+      "text": "بَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.34
+    },
+    "noor2.c.ki": {
+      "hash": "57fa02711fe03e49e753",
+      "file": "audio/noor2_c_ki.mp3",
+      "text": "كِ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.32
+    },
+    "noor2.c.ku": {
+      "hash": "bfbaf15c4fdbfb9822a8",
+      "file": "audio/noor2_c_ku.mp3",
+      "text": "كُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.37
+    },
+    "noor2.c.ra": {
+      "hash": "479c79ceb3ad22be5ecb",
+      "file": "audio/noor2_c_ra.mp3",
+      "text": "رَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.38
+    },
+    "noor2.c.ri": {
+      "hash": "675bd38c70d7f8294e46",
+      "file": "audio/noor2_c_ri.mp3",
+      "text": "رِ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.41
+    },
+    "noor2.c.sha": {
+      "hash": "95f7f9253eddbbac98a1",
+      "file": "audio/noor2_c_sha.mp3",
+      "text": "شَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.52
+    },
+    "noor2.c.ti": {
+      "hash": "a2356a1acab3de7bb094",
+      "file": "audio/noor2_c_ti.mp3",
+      "text": "تِ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.34
+    },
+    "noor2.goal": {
+      "hash": "6dd4780857200240ad50",
+      "file": "audio/noor2_goal.mp3",
+      "text": "هدفنا أن نميّز بين الفتحة والكسرة والضمة بسهولة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.94
+    },
+    "noor2.title": {
+      "hash": "f822ef300692b005a6dc",
+      "file": "audio/noor2_title.mp3",
+      "text": "الكسرة والضمة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.42
+    },
+    "noor2.w.kutiba": {
+      "hash": "1feba03a0df88dee8b5e",
+      "file": "audio/noor2_w_kutiba.mp3",
+      "text": "كُتِبَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.55
+    },
+    "noor2.w.rakiba": {
+      "hash": "5b42e11a37470897600a",
+      "file": "audio/noor2_w_rakiba.mp3",
+      "text": "رَكِبَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.83
+    },
+    "noor2.w.shariba": {
+      "hash": "1c19b222eb705adf88ab",
+      "file": "audio/noor2_w_shariba.mp3",
+      "text": "شَرِبَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.83
+    },
+    "noor3.c.fee": {
+      "hash": "46d9ab9b6a3a3dcaa4e2",
+      "file": "audio/noor3_c_fee.mp3",
+      "text": "فِي",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.9
+    },
+    "noor3.c.lu": {
+      "hash": "d5fdc3db3058ab3dd218",
+      "file": "audio/noor3_c_lu.mp3",
+      "text": "لُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.55
+    },
+    "noor3.c.ma": {
+      "hash": "605f73ffe8a2f74e7c51",
+      "file": "audio/noor3_c_ma.mp3",
+      "text": "مَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.49
+    },
+    "noor3.c.noo": {
+      "hash": "bce96e2067ecf7b9cd97",
+      "file": "audio/noor3_c_noo.mp3",
+      "text": "نُو",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.55
+    },
+    "noor3.c.qaa": {
+      "hash": "23f7a14f3583293f94eb",
+      "file": "audio/noor3_c_qaa.mp3",
+      "text": "قَا",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.58
+    },
+    "noor3.c.ru": {
+      "hash": "4a342e0657b44c197fbf",
+      "file": "audio/noor3_c_ru.mp3",
+      "text": "رُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.78
+    },
+    "noor3.goal": {
+      "hash": "8bdfd96f0b92b41800e8",
+      "file": "audio/noor3_goal.mp3",
+      "text": "هدفنا أن نميّز بين الصوت القصير والطويل ونحفظ قاعدة المد مع الممدود.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.64
+    },
+    "noor3.title": {
+      "hash": "b021b35b78ad728fd1ec",
+      "file": "audio/noor3_title.mp3",
+      "text": "المدود الثلاثة بالألف والياء والواو.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.19
+    },
+    "noor3.w.feelu": {
+      "hash": "7d4d70acc34788666096",
+      "file": "audio/noor3_w_feelu.mp3",
+      "text": "فِيلُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.71
+    },
+    "noor3.w.nooru": {
+      "hash": "f143c348cbd8cbb6fd23",
+      "file": "audio/noor3_w_nooru.mp3",
+      "text": "نُورُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.7
+    },
+    "noor3.w.qama": {
+      "hash": "8b4c1333cfc659160454",
+      "file": "audio/noor3_w_qama.mp3",
+      "text": "قَامَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.62
+    },
+    "noor4.c.al": {
+      "hash": "314e55f4c8fbc5d0fa2a",
+      "file": "audio/noor4_c_al.mp3",
+      "text": "اَلْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.7
+    },
+    "noor4.c.bay": {
+      "hash": "92627e0b73c81c050894",
+      "file": "audio/noor4_c_bay.mp3",
+      "text": "بَيْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.93
+    },
+    "noor4.c.ma": {
+      "hash": "c8c5ab7c5966b1cf6464",
+      "file": "audio/noor4_c_ma.mp3",
+      "text": "مَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.43
+    },
+    "noor4.c.qa": {
+      "hash": "7b726c3895bb07ac0005",
+      "file": "audio/noor4_c_qa.mp3",
+      "text": "قَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.33
+    },
+    "noor4.c.ru": {
+      "hash": "4a342e0657b44c197fbf",
+      "file": "audio/noor4_c_ru.mp3",
+      "text": "رُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.43
+    },
+    "noor4.c.tu": {
+      "hash": "ade9e009d2bd0a52945e",
+      "file": "audio/noor4_c_tu.mp3",
+      "text": "تُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.3
+    },
+    "noor4.goal": {
+      "hash": "7e44217591fcd7a830a8",
+      "file": "audio/noor4_goal.mp3",
+      "text": "هدفنا أن نقرأ المقطع الساكن معًا ونميّز اللام القمرية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.56
+    },
+    "noor4.title": {
+      "hash": "44e136e8b70587799994",
+      "file": "audio/noor4_title.mp3",
+      "text": "السكون واللام القمرية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.76
+    },
+    "noor4.w.alqamar": {
+      "hash": "7cb2d135b6e66de8211f",
+      "file": "audio/noor4_w_alqamar.mp3",
+      "text": "اَلْقَمَرُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.49
+    },
+    "noor4.w.baytu": {
+      "hash": "de1740e9cb896a059b2d",
+      "file": "audio/noor4_w_baytu.mp3",
+      "text": "بَيْتُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.96
+    },
+    "noor5.c.baa": {
+      "hash": "95c9dfce681e02a9ce34",
+      "file": "audio/noor5_c_baa.mp3",
+      "text": "بَا",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.49
+    },
+    "noor5.c.bin": {
+      "hash": "0f847c159c2e53283035",
+      "file": "audio/noor5_c_bin.mp3",
+      "text": "بٍ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.66
+    },
+    "noor5.c.bun": {
+      "hash": "b0c3143fdd698b1cc4a7",
+      "file": "audio/noor5_c_bun.mp3",
+      "text": "بٌ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.69
+    },
+    "noor5.c.ki": {
+      "hash": "7e6afb54d02baf7e5740",
+      "file": "audio/noor5_c_ki.mp3",
+      "text": "كِ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.33
+    },
+    "noor5.c.la": {
+      "hash": "43b5baf218eb826ba20d",
+      "file": "audio/noor5_c_la.mp3",
+      "text": "لَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.71
+    },
+    "noor5.c.man": {
+      "hash": "8b2f36e920aeacb9040b",
+      "file": "audio/noor5_c_man.mp3",
+      "text": "مًا",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.68
+    },
+    "noor5.c.qa": {
+      "hash": "7b726c3895bb07ac0005",
+      "file": "audio/noor5_c_qa.mp3",
+      "text": "قَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.34
+    },
+    "noor5.c.taa": {
+      "hash": "5b387251b3c0a6636878",
+      "file": "audio/noor5_c_taa.mp3",
+      "text": "تَا",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.35
+    },
+    "noor5.goal": {
+      "hash": "1a9e7c8246237bb243fd",
+      "file": "audio/noor5_goal.mp3",
+      "text": "هدفنا أن نميّز صوت التنوين ونكتبه حركتين لا حرف نون.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.89
+    },
+    "noor5.title": {
+      "hash": "858ae819bdb34efa9bed",
+      "file": "audio/noor5_title.mp3",
+      "text": "التنوين الثلاثة ولعبة الجرس الخفي.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.97
+    },
+    "noor5.w.babin": {
+      "hash": "fc796ea72da8620e805e",
+      "file": "audio/noor5_w_babin.mp3",
+      "text": "بَابٍ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.79
+    },
+    "noor5.w.kitabun": {
+      "hash": "6994ed92c40e58ebfc2d",
+      "file": "audio/noor5_w_kitabun.mp3",
+      "text": "كِتَابٌ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.07
+    },
+    "noor5.w.qalaman": {
+      "hash": "d96319129f0c4c326c6c",
+      "file": "audio/noor5_w_qalaman.mp3",
+      "text": "قَلَمًا.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.88
+    },
+    "noor6.c.ash": {
+      "hash": "8dc14c9bfe8db45f69f6",
+      "file": "audio/noor6_c_ash.mp3",
+      "text": "أَشْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.65
+    },
+    "noor6.c.bat": {
+      "hash": "9ce6b623ded0aed6d03e",
+      "file": "audio/noor6_c_bat.mp3",
+      "text": "بَطْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.6
+    },
+    "noor6.c.sham": {
+      "hash": "cb8628674e78c3e505b5",
+      "file": "audio/noor6_c_sham.mp3",
+      "text": "شَمْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.59
+    },
+    "noor6.c.su": {
+      "hash": "60e09f0eefc8f5e379f1",
+      "file": "audio/noor6_c_su.mp3",
+      "text": "سُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.45
+    },
+    "noor6.c.ta": {
+      "hash": "5e318e06ba8f87ecb0d7",
+      "file": "audio/noor6_c_ta.mp3",
+      "text": "طَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.49
+    },
+    "noor6.goal": {
+      "hash": "37c7eb7b12a2e7e1d623",
+      "file": "audio/noor6_goal.mp3",
+      "text": "هدفنا أن نفك الشدة إلى حرفين توأم ونميّز اللام الشمسية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 5.51
+    },
+    "noor6.title": {
+      "hash": "1f87a802ccc423d89e92",
+      "file": "audio/noor6_title.mp3",
+      "text": "الشدة التوأم واللام الشمسية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.91
+    },
+    "noor6.w.batta": {
+      "hash": "599aa7178f0436bce1c8",
+      "file": "audio/noor6_w_batta.mp3",
+      "text": "بَطَّ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.65
+    },
+    "noor6.w.shams": {
+      "hash": "231f30e0d71494cbfff7",
+      "file": "audio/noor6_w_shams.mp3",
+      "text": "اَلشَّمْسُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.76
+    },
+    "noor7.c.bay": {
+      "hash": "2bdbd85f9dc3b5f64878",
+      "file": "audio/noor7_c_bay.mp3",
+      "text": "بَيْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.6
+    },
+    "noor7.c.hu": {
+      "hash": "9925f12ae852dfd6eccd",
+      "file": "audio/noor7_c_hu.mp3",
+      "text": "هُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.39
+    },
+    "noor7.c.mad": {
+      "hash": "057f4028f7271311b8e6",
+      "file": "audio/noor7_c_mad.mp3",
+      "text": "مَدْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.77
+    },
+    "noor7.c.ra": {
+      "hash": "479c79ceb3ad22be5ecb",
+      "file": "audio/noor7_c_ra.mp3",
+      "text": "رَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.35
+    },
+    "noor7.c.sa": {
+      "hash": "dfff21caf4fff7618612",
+      "file": "audio/noor7_c_sa.mp3",
+      "text": "سَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.84
+    },
+    "noor7.c.tu": {
+      "hash": "ade9e009d2bd0a52945e",
+      "file": "audio/noor7_c_tu.mp3",
+      "text": "تُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.52
+    },
+    "noor7.c.waj": {
+      "hash": "36ce6057f0ef840a974a",
+      "file": "audio/noor7_c_waj.mp3",
+      "text": "وَجْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.8
+    },
+    "noor7.goal": {
+      "hash": "519966770df709e4a9bb",
+      "file": "audio/noor7_goal.mp3",
+      "text": "هدفنا أن نكتشف الحرف الأخير باختبار السكون والضمة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.5
+    },
+    "noor7.title": {
+      "hash": "b4f048f037a7a766057f",
+      "file": "audio/noor7_title.mp3",
+      "text": "الفرق بين التاء المربوطة والمفتوحة والهاء.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.93
+    },
+    "noor7.w.bayt": {
+      "hash": "de1740e9cb896a059b2d",
+      "file": "audio/noor7_w_bayt.mp3",
+      "text": "بَيْتُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.65
+    },
+    "noor7.w.madrasa": {
+      "hash": "49da3d23ee62c9c3679c",
+      "file": "audio/noor7_w_madrasa.mp3",
+      "text": "مَدْرَسَةُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.19
+    },
+    "noor7.w.wajh": {
+      "hash": "51722847ff9abe330d70",
+      "file": "audio/noor7_w_wajh.mp3",
+      "text": "وَجْهُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.84
+    },
+    "ui.home.subjects": {
+      "hash": "6a9d23718984dbc878a2",
+      "file": "audio/ui_home_subjects.mp3",
+      "text": "المواد الدراسية ومسار التأسيس.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.68
+    },
+    "ui.subj.arabic": {
+      "hash": "4f3daa25304d39e2483e",
+      "file": "audio/ui_subj_arabic.mp3",
+      "text": "اللغة العربية، ثلاث وحدات مع نور البيان.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.87
+    },
+    "ui.subj.foundation": {
+      "hash": "76f52008a9c4a5643c94",
+      "file": "audio/ui_subj_foundation.mp3",
+      "text": "مسار التأسيس الموازي للعربي والرياضيات والإنجليزي.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.76
+    },
+    "ui.subj.math": {
+      "hash": "7f2f103618f4ad8ebf62",
+      "file": "audio/ui_subj_math.mp3",
+      "text": "الرياضيات بالمنهج الياباني والأرقام العربية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.65
+    },
+    "ui.subj.religion": {
+      "hash": "ed6d212a31af1dcb1e2f",
+      "file": "audio/ui_subj_religion.mp3",
+      "text": "التربية الدينية الإسلامية، ثلاث وحدات.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.57
+    },
+    "ui.tab.arabic": {
+      "hash": "a4ffc5652ee8c72f748e",
+      "file": "audio/ui_tab_arabic.mp3",
+      "text": "اللغة العربية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.54
+    },
+    "ui.tab.foundation": {
+      "hash": "50b9c2bebd8500cbc795",
+      "file": "audio/ui_tab_foundation.mp3",
+      "text": "مسار التأسيس.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.28
+    },
+    "ui.tab.home": {
+      "hash": "db707fefcef8231711c9",
+      "file": "audio/ui_tab_home.mp3",
+      "text": "الرئيسية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.9
+    },
+    "ui.tab.math": {
+      "hash": "9d2c8782ba8127279567",
+      "file": "audio/ui_tab_math.mp3",
+      "text": "الرياضيات.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.09
+    },
+    "ui.tab.religion": {
+      "hash": "e4b463540008fd7cf523",
+      "file": "audio/ui_tab_religion.mp3",
+      "text": "التربية الدينية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.54
+    },
+    "ui.tab.report": {
+      "hash": "c72e6d3cc0ae51bce6cb",
+      "file": "audio/ui_tab_report.mp3",
+      "text": "التقرير والسجل.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.54
+    },
+    "fnd.rep.q1": {
+      "hash": "b09635d4e2b076025b54",
+      "file": "audio/fnd_rep_q1.mp3",
+      "text": "كم يساوي اثنان زائد اثنان زائد اثنان؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 6.01
+    },
+    "fnd.rep.q2": {
+      "hash": "4bc411574cd1d8166d0b",
+      "file": "audio/fnd_rep_q2.mp3",
+      "text": "أي جمع متكرر يساوي ثلاثة في أربعة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 5.09
+    },
+    "math.u1l1.q1": {
+      "hash": "8aa034dd7bb66b0bb2cf",
+      "file": "audio/math_u1l1_q1.mp3",
+      "text": "في مصفوفة بها صفان وفي كل صف خمس قطع، ما ناتج الضرب؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.8
+    },
+    "math.u1l1.q2": {
+      "hash": "8aeced6b777f49aae0c2",
+      "file": "audio/math_u1l1_q2.mp3",
+      "text": "إذا كان ثلاثة في أربعة يساوي اثني عشر، فكم يساوي أربعة في ثلاثة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.81
+    },
+    "math.u1l1.q3": {
+      "hash": "8806cc6155344867cd95",
+      "file": "audio/math_u1l1_q3.mp3",
+      "text": "ثلاثة خطوط أفقية تتقاطع مع ثلاثة خطوط رأسية، كم نقطة تقاطع نحصل عليها؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.7
+    },
+    "noor1.q1": {
+      "hash": "20c023ded17bcf387dba",
+      "file": "audio/noor1_q1.mp3",
+      "text": "ما الكلمة الناتجة من دمج كَ وتَ وبَ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.64
+    },
+    "noor1.q2": {
+      "hash": "abb92c01c944904c1137",
+      "file": "audio/noor1_q2.mp3",
+      "text": "كم مقطعًا صوتيًا في كلمة زَرَعَ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.52
+    },
+    "noor2.q1": {
+      "hash": "d992720099b9496b8b21",
+      "file": "audio/noor2_q1.mp3",
+      "text": "ما حركة حرف الكاف في كلمة كُتِبَ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.51
+    },
+    "noor2.q2": {
+      "hash": "4a8a907743b28c66d841",
+      "file": "audio/noor2_q2.mp3",
+      "text": "أين توضع الكسرة دائمًا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.47
+    },
+    "noor3.q1": {
+      "hash": "5cc97abd05a339f08405",
+      "file": "audio/noor3_q1.mp3",
+      "text": "أي كلمة تحتوي مدًا بالألف؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.15
+    },
+    "noor3.q2": {
+      "hash": "7589e401da0b2561430f",
+      "file": "audio/noor3_q2.mp3",
+      "text": "ما التحليل الصحيح لكلمة فِيلُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.11
+    },
+    "noor4.q1": {
+      "hash": "67b128e1448ea0a73d5b",
+      "file": "audio/noor4_q1.mp3",
+      "text": "كيف نقطّع كلمة بَيْتُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.76
+    },
+    "noor4.q2": {
+      "hash": "d60a4c68cedaf80aebcb",
+      "file": "audio/noor4_q2.mp3",
+      "text": "هل تُنطق اللام القمرية في اَلْقَمَرُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.69
+    },
+    "noor5.q1": {
+      "hash": "e0d20fd5d38e7d9bb6ee",
+      "file": "audio/noor5_q1.mp3",
+      "text": "أي كتابة صحيحة لكلمة كتابٌ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.71
+    },
+    "noor5.q2": {
+      "hash": "8c921fd287d4fff7e9d9",
+      "file": "audio/noor5_q2.mp3",
+      "text": "كيف نكتشف أن النون في آخر الكلمة تنوين؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.5
+    },
+    "noor6.q1": {
+      "hash": "9bcebbaf35defe83a826",
+      "file": "audio/noor6_q1.mp3",
+      "text": "الشدة معناها أن الحرف أصله ماذا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.89
+    },
+    "noor6.q2": {
+      "hash": "183e5c3f3ea5f93f1deb",
+      "file": "audio/noor6_q2.mp3",
+      "text": "هل ننطق اللام في كلمة الشمس؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.61
+    },
+    "noor7.q1": {
+      "hash": "8317fbc24138ca363e04",
+      "file": "audio/noor7_q1.mp3",
+      "text": "إذا نطقنا آخر الكلمة هاءً بالسكون وتاءً بالضمة، ماذا نكتبها؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.76
+    },
+    "noor7.q2": {
+      "hash": "f499ba1e39c85009fa70",
+      "file": "audio/noor7_q2.mp3",
+      "text": "كلمة وجه آخرها هاء بالسكون وبالضمة، ما الحرف الصحيح؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.89
+    },
+    "rel.u1l1.ex1": {
+      "hash": "f32dcf72d5321dd886f8",
+      "file": "audio/rel_u1l1_ex1.mp3",
+      "text": "لنرتّب أركان الإيمان الستة كاملة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.46
+    },
+    "rel.u1l1.ex2": {
+      "hash": "1ff0fb3e2a8b6cbb78bb",
+      "file": "audio/rel_u1l1_ex2.mp3",
+      "text": "تحدي سريع: رتّب أول ثلاثة أركان من الإيمان.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.09
+    },
+    "rel.u1l1.goal": {
+      "hash": "3a2c4151146e3e060a50",
+      "file": "audio/rel_u1l1_goal.mp3",
+      "text": "هدفنا اليوم أن نحفظ أركان الإيمان الستة بالترتيب.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.14
+    },
+    "rel.u1l1.o1": {
+      "hash": "249fe3bf908274cfbbf4",
+      "file": "audio/rel_u1l1_o1.mp3",
+      "text": "الإيمان بالله.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.04
+    },
+    "rel.u1l1.o2": {
+      "hash": "ceed7f7a3a942bab99c9",
+      "file": "audio/rel_u1l1_o2.mp3",
+      "text": "الإيمان بملائكته.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.4
+    },
+    "rel.u1l1.o3": {
+      "hash": "d5725951224e0cc3c4ae",
+      "file": "audio/rel_u1l1_o3.mp3",
+      "text": "الإيمان بكتبه.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.22
+    },
+    "rel.u1l1.o4": {
+      "hash": "3a87cca541b80d3dc6d9",
+      "file": "audio/rel_u1l1_o4.mp3",
+      "text": "الإيمان برسله.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.23
+    },
+    "rel.u1l1.o5": {
+      "hash": "2574074a14d7ba1acf96",
+      "file": "audio/rel_u1l1_o5.mp3",
+      "text": "الإيمان باليوم الآخر.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.47
+    },
+    "rel.u1l1.o6": {
+      "hash": "ec231ae73ce9814efeff",
+      "file": "audio/rel_u1l1_o6.mp3",
+      "text": "الإيمان بالقدر خيره وشره.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.22
+    },
+    "rel.u1l1.order": {
+      "hash": "a49dea778c26da97a452",
+      "file": "audio/rel_u1l1_order.mp3",
+      "text": "اضغط على البطاقات لترتيب أركان الإيمان الستة بالترتيب الصحيح.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.08
+    },
+    "rel.u1l1.q1": {
+      "hash": "e90ef693cbb06a33976e",
+      "file": "audio/rel_u1l1_q1.mp3",
+      "text": "كم عدد أركان الإيمان؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.51
+    },
+    "rel.u1l1.q2": {
+      "hash": "df64c905aa36394f5b4c",
+      "file": "audio/rel_u1l1_q2.mp3",
+      "text": "ما هو أول ركن من أركان الإيمان؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.61
+    },
+    "rel.u1l1.q3": {
+      "hash": "2d9caffb09ad45153d47",
+      "file": "audio/rel_u1l1_q3.mp3",
+      "text": "القرآن الكريم مثال على الإيمان بماذا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.85
+    },
+    "rel.u1l1.s1": {
+      "hash": "5fca694ebbc3b00333ae",
+      "file": "audio/rel_u1l1_s1.mp3",
+      "text": "تخيّل أن قلب المسلم بيت جميل جدًا! وحتى يبقى قويًا وسعيدًا، يحتاج إلى ستة أعمدة ثابتة اسمها أركان الإيمان.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 9.31
+    },
+    "rel.u1l1.s2": {
+      "hash": "df2210f2b652dd4c6494",
+      "file": "audio/rel_u1l1_s2.mp3",
+      "text": "أولًا نؤمن بالله وحده، ثم بملائكته الكرام، ثم بكتبه السماوية مثل القرآن الكريم.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 7.58
+    },
+    "rel.u1l1.s3": {
+      "hash": "599ceebfd28db51cdb0f",
+      "file": "audio/rel_u1l1_s3.mp3",
+      "text": "ثم نؤمن برسله عليهم السلام، ثم باليوم الآخر، ثم بالقدر خيره وشره من الله تعالى.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 7.37
+    },
+    "rel.u1l1.title": {
+      "hash": "6dfd7197fb3711571f3b",
+      "file": "audio/rel_u1l1_title.mp3",
+      "text": "أركان الإيمان الستة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.42
+    },
+    "rel.u1l3.ex1": {
+      "hash": "af7931c76b09f5eeab26",
+      "file": "audio/rel_u1l3_ex1.mp3",
+      "text": "هيا نرتب آداب وخطوات صلاة الجمعة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.86
+    },
+    "rel.u1l3.goal": {
+      "hash": "47a95b729304061d5788",
+      "file": "audio/rel_u1l3_goal.mp3",
+      "text": "هدفنا أن نعرف آداب يوم الجمعة وخطوات صلاة الجمعة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.24
+    },
+    "rel.u1l3.o1": {
+      "hash": "fdd56a26ed7ffa531345",
+      "file": "audio/rel_u1l3_o1.mp3",
+      "text": "الاغتسال ولبس ثياب نظيفة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.19
+    },
+    "rel.u1l3.o2": {
+      "hash": "657794c421388e705591",
+      "file": "audio/rel_u1l3_o2.mp3",
+      "text": "الذهاب إلى المسجد مبكرًا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.02
+    },
+    "rel.u1l3.o3": {
+      "hash": "252eca4715c4b9139ca2",
+      "file": "audio/rel_u1l3_o3.mp3",
+      "text": "الإنصات إلى خطبتي الإمام.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.11
+    },
+    "rel.u1l3.o4": {
+      "hash": "e67f698f1ca0d710c620",
+      "file": "audio/rel_u1l3_o4.mp3",
+      "text": "صلاة ركعتين جماعة مع الإمام.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.55
+    },
+    "rel.u1l3.order": {
+      "hash": "0d57c0f4bcb8646a0291",
+      "file": "audio/rel_u1l3_order.mp3",
+      "text": "رتّب خطوات صلاة الجمعة من الأولى إلى الأخيرة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.83
+    },
+    "rel.u1l3.q1": {
+      "hash": "a5f48334bedb3cd792ef",
+      "file": "audio/rel_u1l3_q1.mp3",
+      "text": "كم عدد ركعات صلاة الجمعة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.55
+    },
+    "rel.u1l3.q2": {
+      "hash": "58b27a5a09420453f801",
+      "file": "audio/rel_u1l3_q2.mp3",
+      "text": "ماذا نفعل أثناء خطبة الجمعة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.75
+    },
+    "rel.u1l3.q3": {
+      "hash": "d24b861ec0356d88df2b",
+      "file": "audio/rel_u1l3_q3.mp3",
+      "text": "ما اليوم الذي نسميه عيد المسلمين الأسبوعي؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.38
+    },
+    "rel.u1l3.s1": {
+      "hash": "63163810a78b3b241020",
+      "file": "audio/rel_u1l3_s1.mp3",
+      "text": "يوم الجمعة أفضل أيام الأسبوع، نستعد له بالاغتسال ولبس الملابس النظيفة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 5.21
+    },
+    "rel.u1l3.s2": {
+      "hash": "c820d015e0c4e9288641",
+      "file": "audio/rel_u1l3_s2.mp3",
+      "text": "نذهب إلى المسجد مبكرين، ونجلس بهدوء لنستمع إلى خطبتي الإمام.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.43
+    },
+    "rel.u1l3.s3": {
+      "hash": "183daa4d357d311babf1",
+      "file": "audio/rel_u1l3_s3.mp3",
+      "text": "بعد الخطبتين نصلي ركعتين جماعة مع الإمام، ونكثر من الدعاء.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.21
+    },
+    "rel.u1l3.title": {
+      "hash": "531d19c633a470bb05ef",
+      "file": "audio/rel_u1l3_title.mp3",
+      "text": "صلاة الجمعة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.32
+    },
+    "rel.u1l4.ex1": {
+      "hash": "4c1cdd13154c8fe948e0",
+      "file": "audio/rel_u1l4_ex1.mp3",
+      "text": "نتعلم من القصة أن بعد الصبر يأتي فرج الله دائمًا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.98
+    },
+    "rel.u1l4.goal": {
+      "hash": "848115c1683e090f0e87",
+      "file": "audio/rel_u1l4_goal.mp3",
+      "text": "هدفنا أن نعرف سبب تسمية عام الحزن وكيف صبر النبي صلى الله عليه وسلم.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.01
+    },
+    "rel.u1l4.q1": {
+      "hash": "8c6d60e6f3cb764b4fcb",
+      "file": "audio/rel_u1l4_q1.mp3",
+      "text": "لماذا سمي هذا العام بعام الحزن؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.36
+    },
+    "rel.u1l4.q2": {
+      "hash": "9b2dd59325ef3a2c64a6",
+      "file": "audio/rel_u1l4_q2.mp3",
+      "text": "ماذا تعلمنا من موقف النبي صلى الله عليه وسلم في عام الحزن؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.22
+    },
+    "rel.u1l4.q3": {
+      "hash": "478fe9340f119ced204c",
+      "file": "audio/rel_u1l4_q3.mp3",
+      "text": "من هو عم النبي الذي كان يحميه ويسانده؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.08
+    },
+    "rel.u1l4.s1": {
+      "hash": "ad5426711cddb732e201",
+      "file": "audio/rel_u1l4_s1.mp3",
+      "text": "في السنة العاشرة من البعثة فقد النبي صلى الله عليه وسلم عمه أبا طالب وزوجته الكريمة خديجة رضي الله عنها.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 8.31
+    },
+    "rel.u1l4.s2": {
+      "hash": "d86341b39ce2115fa4bc",
+      "file": "audio/rel_u1l4_s2.mp3",
+      "text": "لأن الفقد كان في عام واحد وحزن النبي صلى الله عليه وسلم كثيرًا، سُمّي ذلك العام عام الحزن.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 8.36
+    },
+    "rel.u1l4.s3": {
+      "hash": "86e3568970d2db879e12",
+      "file": "audio/rel_u1l4_s3.mp3",
+      "text": "ورغم الحزن، صبر النبي صلى الله عليه وسلم ووثق بالله فجاءه الفرج والرحمة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.8
+    },
+    "rel.u1l4.title": {
+      "hash": "cc3290493749b43a3f29",
+      "file": "audio/rel_u1l4_title.mp3",
+      "text": "عام الحزن، الصبر عند الشدة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.75
+    },
+    "rel.u1l5.ex1": {
+      "hash": "97fd55674f2fab134f9d",
+      "file": "audio/rel_u1l5_ex1.mp3",
+      "text": "ادعُ الله دائمًا وأنت واثق أن الله يسمعك.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.57
+    },
+    "rel.u1l5.goal": {
+      "hash": "44706b717e6d12bf115a",
+      "file": "audio/rel_u1l5_goal.mp3",
+      "text": "هدفنا أن نتعلم قوة الدعاء والثقة بالله من قصة نبي الله زكريا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.84
+    },
+    "rel.u1l5.q1": {
+      "hash": "d68cd2d7655b58ea4b43",
+      "file": "audio/rel_u1l5_q1.mp3",
+      "text": "بماذا دعا نبي الله زكريا ربه؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.44
+    },
+    "rel.u1l5.q2": {
+      "hash": "cc4d1da112d78417f5e6",
+      "file": "audio/rel_u1l5_q2.mp3",
+      "text": "ما اسم الولد الصالح الذي رزق الله به زكريا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.7
+    },
+    "rel.u1l5.q3": {
+      "hash": "3acefa18cb656f37a21d",
+      "file": "audio/rel_u1l5_q3.mp3",
+      "text": "ماذا نفعل عندما نريد شيئًا خيرًا يبدو صعبًا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.83
+    },
+    "rel.u1l5.s1": {
+      "hash": "4e70d25fa2c5a7041177",
+      "file": "audio/rel_u1l5_s1.mp3",
+      "text": "كان نبي الله زكريا عليه السلام صالحًا كريمًا، وكبر سنه وهو يتمنى ولدًا صالحًا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.82
+    },
+    "rel.u1l5.s2": {
+      "hash": "68658a2f6ac6b10fcf92",
+      "file": "audio/rel_u1l5_s2.mp3",
+      "text": "لم ييأس أبدًا، بل دعا الله بهدوء وإخلاص لأنه يعلم أن الله قادر على كل شيء.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.52
+    },
+    "rel.u1l5.s3": {
+      "hash": "2a7da8497853b5172a94",
+      "file": "audio/rel_u1l5_s3.mp3",
+      "text": "فاستجاب الله دعاءه وبشّره بولد صالح اسمه يحيى عليه السلام.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.1
+    },
+    "rel.u1l5.title": {
+      "hash": "1a811e047ba044e72160",
+      "file": "audio/rel_u1l5_title.mp3",
+      "text": "نبي الله زكريا عليه السلام.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.15
+    },
+    "rel.u1l6.ex1": {
+      "hash": "494c3f3aab84ce8c521a",
+      "file": "audio/rel_u1l6_ex1.mp3",
+      "text": "أذاكر جيدًا ثم أتوكل على الله.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.77
+    },
+    "rel.u1l6.goal": {
+      "hash": "024f0dc73b2647905cf7",
+      "file": "audio/rel_u1l6_goal.mp3",
+      "text": "هدفنا أن نفهم معنى الثقة بالله ونطبقها في حياتنا ومذاكرتنا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.05
+    },
+    "rel.u1l6.q1": {
+      "hash": "b0459a4cc52c97f18729",
+      "file": "audio/rel_u1l6_q1.mp3",
+      "text": "ما معنى الثقة بالله قبل الامتحان؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.73
+    },
+    "rel.u1l6.q2": {
+      "hash": "669471f64f31e4b36a10",
+      "file": "audio/rel_u1l6_q2.mp3",
+      "text": "كيف يشعر قلب المؤمن الذي يثق بالله؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.83
+    },
+    "rel.u1l6.q3": {
+      "hash": "c8626d4427033cb8c120",
+      "file": "audio/rel_u1l6_q3.mp3",
+      "text": "إذا صعب علينا سؤال في الدرس، ماذا نقول؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.03
+    },
+    "rel.u1l6.s1": {
+      "hash": "8e89248f130c74da4e35",
+      "file": "audio/rel_u1l6_s1.mp3",
+      "text": "عندما نزرع بذرة صغيرة نسقيها ونجتهد، ثم نثق بأن الله سيخرجها نبتة جميلة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.02
+    },
+    "rel.u1l6.s2": {
+      "hash": "22997de5ae004fd9e158",
+      "file": "audio/rel_u1l6_s2.mp3",
+      "text": "الثقة بالله معناها أن نجتهد أولًا ثم نتوكل على الله.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.48
+    },
+    "rel.u1l6.s3": {
+      "hash": "8469701323b0b2d05d0d",
+      "file": "audio/rel_u1l6_s3.mp3",
+      "text": "من يثق بالله يكون قلبه مطمئنًا وشجاعًا في كل وقت.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.46
+    },
+    "rel.u1l6.title": {
+      "hash": "1f3f796f5196648aeeb3",
+      "file": "audio/rel_u1l6_title.mp3",
+      "text": "الثقة بالله، قلبي مطمئن.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.58
+    },
+    "ui.rel.u1l1": {
+      "hash": "a51d6b9acc0729299e97",
+      "file": "audio/ui_rel_u1l1.mp3",
+      "text": "أركان الإيمان.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.45
+    },
+    "ui.rel.u1l3": {
+      "hash": "531d19c633a470bb05ef",
+      "file": "audio/ui_rel_u1l3.mp3",
+      "text": "صلاة الجمعة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.19
+    },
+    "ui.rel.u1l4": {
+      "hash": "ea8a0341407ed3ef15cf",
+      "file": "audio/ui_rel_u1l4.mp3",
+      "text": "عام الحزن.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.1
+    },
+    "ui.rel.u1l5": {
+      "hash": "1a811e047ba044e72160",
+      "file": "audio/ui_rel_u1l5.mp3",
+      "text": "نبي الله زكريا عليه السلام.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.58
+    },
+    "ui.rel.u1l6": {
+      "hash": "ef185f63b025455eb1b6",
+      "file": "audio/ui_rel_u1l6.mp3",
+      "text": "الثقة بالله.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.58
+    },
+    "eng1.goal": {
+      "hash": "3603c6a7df16607ce471",
+      "file": "audio/eng1_goal.mp3",
+      "text": "Learn the difference between a letter name and its pure reading sound.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.97
+    },
+    "eng1.lab": {
+      "hash": "56cecf5b0aa29e5d115b",
+      "file": "audio/eng1_lab.mp3",
+      "text": "Tap Name to hear the letter name, then tap Sound to hear its pure phonics sound.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.09
+    },
+    "eng1.n.a": {
+      "hash": "3c77a4fa6dc7b9c8ef45",
+      "file": "audio/eng1_n_a.mp3",
+      "text": "The letter name is A.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.89
+    },
+    "eng1.n.e": {
+      "hash": "674942663172220dde0a",
+      "file": "audio/eng1_n_e.mp3",
+      "text": "The letter name is E.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.83
+    },
+    "eng1.n.i": {
+      "hash": "85120441e5fb82f16c0c",
+      "file": "audio/eng1_n_i.mp3",
+      "text": "The letter name is I.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.92
+    },
+    "eng1.n.o": {
+      "hash": "9103006eeef2dc5d5591",
+      "file": "audio/eng1_n_o.mp3",
+      "text": "The letter name is O.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.92
+    },
+    "eng1.n.u": {
+      "hash": "fa678c54086548173e1e",
+      "file": "audio/eng1_n_u.mp3",
+      "text": "The letter name is U.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.07
+    },
+    "eng1.q1": {
+      "hash": "c9becf6e050afad93aab",
+      "file": "audio/eng1_q1.mp3",
+      "text": "Which group contains only the five vowels?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.41
+    },
+    "eng1.title": {
+      "hash": "1d09ffbbef7286f84713",
+      "file": "audio/eng1_title.mp3",
+      "text": "Pure sounds and the Vowels Face.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.27
+    },
+    "eng1.w.ant": {
+      "hash": "1146c4a0f5a3ae62e162",
+      "file": "audio/eng1_w_ant.mp3",
+      "text": "ant",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.52
+    },
+    "eng1.w.apple": {
+      "hash": "ae789efe33aa30f601ee",
+      "file": "audio/eng1_w_apple.mp3",
+      "text": "apple",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.45
+    },
+    "eng1.w.egg": {
+      "hash": "d49e62be5af2f3212ebc",
+      "file": "audio/eng1_w_egg.mp3",
+      "text": "egg",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.48
+    },
+    "eng1.w.insect": {
+      "hash": "f15199b92bce36f207cf",
+      "file": "audio/eng1_w_insect.mp3",
+      "text": "insect",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.72
+    },
+    "eng1.w.octopus": {
+      "hash": "25e9f8eb3ac05e9b3eeb",
+      "file": "audio/eng1_w_octopus.mp3",
+      "text": "octopus",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.02
+    },
+    "eng1.w.sun": {
+      "hash": "ff2afd9497e63035642e",
+      "file": "audio/eng1_w_sun.mp3",
+      "text": "sun",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.86
+    },
+    "eng1.w.umbrella": {
+      "hash": "98ce7a5ee217ec8fa1d9",
+      "file": "audio/eng1_w_umbrella.mp3",
+      "text": "umbrella",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.8
+    },
+    "eng2.goal": {
+      "hash": "78bb71541b814e32e191",
+      "file": "audio/eng2_goal.mp3",
+      "text": "Blend three sounds from left to right and spell short vowel words.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.12
+    },
+    "eng2.lab": {
+      "hash": "f4f49834fe0e3656074c",
+      "file": "audio/eng2_lab.mp3",
+      "text": "Slide the zipper from left to right or tap Blend Fast to hear the word.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.42
+    },
+    "eng2.title": {
+      "hash": "4f6b0c972f4723af84fb",
+      "file": "audio/eng2_title.mp3",
+      "text": "CVC Blending Zipper.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.48
+    },
+    "eng2.w.bed": {
+      "hash": "0012e309646fc9b44fa7",
+      "file": "audio/eng2_w_bed.mp3",
+      "text": "bed",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.88
+    },
+    "eng2.w.cat": {
+      "hash": "f81ff83261dfc5a33027",
+      "file": "audio/eng2_w_cat.mp3",
+      "text": "cat",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.87
+    },
+    "eng2.w.dog": {
+      "hash": "910672a50c79430dd4ae",
+      "file": "audio/eng2_w_dog.mp3",
+      "text": "dog",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.82
+    },
+    "eng2.w.pig": {
+      "hash": "80b69121e8485be775ea",
+      "file": "audio/eng2_w_pig.mp3",
+      "text": "pig",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.57
+    },
+    "eng2.w.sun": {
+      "hash": "ff2afd9497e63035642e",
+      "file": "audio/eng2_w_sun.mp3",
+      "text": "sun",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.74
+    },
+    "eng3.goal": {
+      "hash": "2fa17b79eb87f0899249",
+      "file": "audio/eng3_goal.mp3",
+      "text": "Tell apart p and b, f and v, and short vowels a, e, and i.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 9.29
+    },
+    "eng3.lab": {
+      "hash": "7e331b849936d8731610",
+      "file": "audio/eng3_lab.mp3",
+      "text": "Listen carefully in the Smart Ear Lab and choose the matching word.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.04
+    },
+    "eng3.title": {
+      "hash": "9613b0f8395595916ec1",
+      "file": "audio/eng3_title.mp3",
+      "text": "Tricky Sounds Lab.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.35
+    },
+    "eng3.w.bag": {
+      "hash": "29ed536ffb4533d29364",
+      "file": "audio/eng3_w_bag.mp3",
+      "text": "bag",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.93
+    },
+    "eng3.w.fan": {
+      "hash": "090efe46ca1aa7413b18",
+      "file": "audio/eng3_w_fan.mp3",
+      "text": "fan",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.98
+    },
+    "eng3.w.pan": {
+      "hash": "2ac5c7889624deeef2cb",
+      "file": "audio/eng3_w_pan.mp3",
+      "text": "pan",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.69
+    },
+    "eng3.w.pen": {
+      "hash": "334fad413be7d5cad7cb",
+      "file": "audio/eng3_w_pen.mp3",
+      "text": "pen",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.64
+    },
+    "eng3.w.pin": {
+      "hash": "705e17147f365aa59705",
+      "file": "audio/eng3_w_pin.mp3",
+      "text": "pin",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.59
+    },
+    "eng3.w.van": {
+      "hash": "b940bf03cf40e5e2ba74",
+      "file": "audio/eng3_w_van.mp3",
+      "text": "van",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.68
+    },
+    "eng4.goal": {
+      "hash": "8c36903f8b4fc2ab4f7e",
+      "file": "audio/eng4_goal.mp3",
+      "text": "Learn that two letters can make one single sound inside one box.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.95
+    },
+    "eng4.lab": {
+      "hash": "851703dcbf60984e8e57",
+      "file": "audio/eng4_lab.mp3",
+      "text": "Watch how sh, ch, wh, and ck sit together inside one Elkonin sound box.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 8.05
+    },
+    "eng4.title": {
+      "hash": "924279f54a0b4da36bd5",
+      "file": "audio/eng4_title.mp3",
+      "text": "Digraphs Team: sh, ch, th, ph, wh, and ck.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 10.14
+    },
+    "eng4.w.chair": {
+      "hash": "745db77d00ff8e1719a6",
+      "file": "audio/eng4_w_chair.mp3",
+      "text": "chair",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.66
+    },
+    "eng4.w.chat": {
+      "hash": "a463e60a2e2ef3044e9e",
+      "file": "audio/eng4_w_chat.mp3",
+      "text": "chat",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.64
+    },
+    "eng4.w.duck": {
+      "hash": "83e693ad1b6d24c1f7f1",
+      "file": "audio/eng4_w_duck.mp3",
+      "text": "duck",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.61
+    },
+    "eng4.w.phone": {
+      "hash": "62923ae3f461773bab91",
+      "file": "audio/eng4_w_phone.mp3",
+      "text": "phone",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.63
+    },
+    "eng4.w.ship": {
+      "hash": "db19be8f284e3a7e3a98",
+      "file": "audio/eng4_w_ship.mp3",
+      "text": "ship",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.59
+    },
+    "eng4.w.thumb": {
+      "hash": "0b7a4e0d6cba4da88609",
+      "file": "audio/eng4_w_thumb.mp3",
+      "text": "thumb",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.0
+    },
+    "eng4.w.whale": {
+      "hash": "c995bec5b8056b162fd3",
+      "file": "audio/eng4_w_whale.mp3",
+      "text": "whale",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.96
+    },
+    "eng4.w.when": {
+      "hash": "ea53d2fd7523cc408158",
+      "file": "audio/eng4_w_when.mp3",
+      "text": "when",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.71
+    },
+    "eng5.goal": {
+      "hash": "32e8857ad182eaabc3d8",
+      "file": "audio/eng5_goal.mp3",
+      "text": "See how silent magic e makes the vowel say its long name.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.26
+    },
+    "eng5.lab": {
+      "hash": "eb5b2edcbaa9674a2a89",
+      "file": "audio/eng5_lab.mp3",
+      "text": "Compare the short word without e and the long word with magic e.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.44
+    },
+    "eng5.title": {
+      "hash": "09ee2f2027ed97049a06",
+      "file": "audio/eng5_title.mp3",
+      "text": "Magic e Wizard.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.51
+    },
+    "eng5.w.cap": {
+      "hash": "6615cdfb96e7fb7ce902",
+      "file": "audio/eng5_w_cap.mp3",
+      "text": "cap",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.56
+    },
+    "eng5.w.cape": {
+      "hash": "d043e8b0a26fd0effe00",
+      "file": "audio/eng5_w_cape.mp3",
+      "text": "cape",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.96
+    },
+    "eng5.w.hop": {
+      "hash": "d701a1c75bf7af2c59ac",
+      "file": "audio/eng5_w_hop.mp3",
+      "text": "hop",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.79
+    },
+    "eng5.w.hope": {
+      "hash": "6b37b80ca26134d5caad",
+      "file": "audio/eng5_w_hope.mp3",
+      "text": "hope",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.54
+    },
+    "eng5.w.kit": {
+      "hash": "4eeafaa5dbdb0d832c21",
+      "file": "audio/eng5_w_kit.mp3",
+      "text": "kit",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.55
+    },
+    "eng5.w.kite": {
+      "hash": "e269c382e3c3d0dcfaf6",
+      "file": "audio/eng5_w_kite.mp3",
+      "text": "kite",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.57
+    },
+    "eng6.ex1": {
+      "hash": "26b9d64eb69126284b1c",
+      "file": "audio/eng6_ex1.mp3",
+      "text": "Anas is happy.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.41
+    },
+    "eng6.ex2": {
+      "hash": "bda49a90ce4ed1141f17",
+      "file": "audio/eng6_ex2.mp3",
+      "text": "Where is my book?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.13
+    },
+    "eng6.goal": {
+      "hash": "c8ea5bca7dedbc217f8f",
+      "file": "audio/eng6_goal.mp3",
+      "text": "Practice key Grade 3 spelling words and master Capital Letters, Periods, and Question Marks.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.5
+    },
+    "eng6.lab": {
+      "hash": "1b55e7d9cac641f1bd6e",
+      "file": "audio/eng6_lab.mp3",
+      "text": "Try all three dictation levels, then write the word once in your notebook.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.05
+    },
+    "eng6.title": {
+      "hash": "6c7a223ad131a2a526fd",
+      "file": "audio/eng6_title.mp3",
+      "text": "Exam Dictation and the Punctuation Crown.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.69
+    },
+    "eng6.w.book": {
+      "hash": "9f050b5cc56f02385058",
+      "file": "audio/eng6_w_book.mp3",
+      "text": "book",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.49
+    },
+    "eng6.w.fish": {
+      "hash": "f510e44ce1347130f1c1",
+      "file": "audio/eng6_w_fish.mp3",
+      "text": "fish",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.46
+    },
+    "eng6.w.read": {
+      "hash": "7312c363bf36e74905cd",
+      "file": "audio/eng6_w_read.mp3",
+      "text": "read",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.65
+    },
+    "eng6.w.team": {
+      "hash": "39c0072fcae6a4ae9e2b",
+      "file": "audio/eng6_w_team.mp3",
+      "text": "team",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.44
+    },
+    "ui.subj.english": {
+      "hash": "5bf191305c50ddb9259a",
+      "file": "audio/ui_subj_english.mp3",
+      "text": "English units one to six.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.29
+    },
+    "ui.tab.english": {
+      "hash": "7416260d4b2f82fc9a90",
+      "file": "audio/ui_tab_english.mp3",
+      "text": "English.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.67
+    },
+    "ar.u1l1.ex1": {
+      "hash": "ad243a2cec5683968d1f",
+      "file": "audio/ar_u1l1_ex1.mp3",
+      "text": "مُرَادِفُ الْمُثَابَرَةِ هُوَ الِاجْتِهَادُ وَالِاسْتِمْرَارُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.88,
+      "say": "خلي بالك: معنى المثابرة إنك تجتهد وتكمل وماتقفش!"
+    },
+    "ar.u1l1.s1": {
+      "hash": "1b3b82371272556366c1",
+      "file": "audio/ar_u1l1_s1.mp3",
+      "text": "زَرَعَ أَنَسٌ بَذْرَةً صَغِيرَةً فِي حَدِيقَةِ الْمَدْرَسَةِ، وَكَانَ يَسْقِيهَا كُلَّ يَوْمٍ بِصَبْرٍ وَاجْتِهَادٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.53,
+      "say": "بصّ معايا يا بطل! أنس زرع بذرة صغيرة في جنينة المدرسة، وكان بيسقيها كل يوم بصبر وشطارة!"
+    },
+    "ar.u1l1.s2": {
+      "hash": "c55aca801de6c5377288",
+      "file": "audio/ar_u1l1_s2.mp3",
+      "text": "لَمْ يَيْأَسْ أَنَسٌ حِينَ تَأَخَّرَ النُّمُوُّ، بَلْ وَاظَبَ عَلَى رِعَايَتِهَا؛ فَالْعَمَلُ مَعَ الْأَمَلِ يَصْنَعُ النَّجَاحَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.57,
+      "say": "أنس مزهقش ولا يأس لما كبرت ببطء.. لأ، فضل يهتم بيها عشان الشغل مع الأمل بيصنع النجاح!"
+    },
+    "ar.u1l1.s3": {
+      "hash": "2dc75e1adbd5114cb54f",
+      "file": "audio/ar_u1l1_s3.mp3",
+      "text": "بَعْدَ أَسَابِيعَ طَلَعَتْ وَرْدَةٌ جَمِيلَةٌ، فَابْتَسَمَ أَنَسٌ وَعَرَفَ أَنَّ الْمُثَابَرَةَ تُحَقِّقُ الْأَحْلَامَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.76,
+      "say": "وبعد أسابيع طلعت وردة جميلة جدًا، وفرح أنس وعرف إن اللي بيحاول ويكمل بيحقق حلمه!"
+    },
+    "ar.u1l2.ex1": {
+      "hash": "828c95bd1453aa5c81d5",
+      "file": "audio/ar_u1l2_ex1.mp3",
+      "text": "مَتَى تَسْتَيْقِظُ؟ الْإِجَابَةُ صَبَاحًا، لِأَنَّهَا وَقْتٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.13,
+      "say": "يلا نجرّب: لو الإجابة صباحًا، ده وقت.. يبقى السؤال بمتى!"
+    },
+    "ar.u1l2.s1": {
+      "hash": "3c0ea5d9b58d133d189a",
+      "file": "audio/ar_u1l2_s1.mp3",
+      "text": "مَتَى لِلزَّمَانِ، أَيْنَ لِلْمَكَانِ، لِمَاذَا لِلسَّبَبِ، كَيْفَ لِلْحَالِ، هَلْ لِلْإِثْبَاتِ، كَمْ لِلْعَدَدِ، وَمَا لِغَيْرِ الْعَاقِلِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 13.68,
+      "say": "بصّ معايا! دي مفاتيح الأسئلة السبعة: متى للوقت، أين للمكان، لماذا للسبب، كيف للحال، هل لنعم أو لا، كم للعدد، وما للحاجة غير العاقلة!"
+    },
+    "ar.u1l2.s2": {
+      "hash": "18e5217f935b9e65f373",
+      "file": "audio/ar_u1l2_s2.mp3",
+      "text": "هٰذَا لِلْمُفْرَدِ الْمُذَكَّرِ، هٰذِهِ لِلْمُفْرَدِ الْمُؤَنَّثِ، هٰذَانِ لِلْمُثَنَّى الْمُذَكَّرِ، هٰاتَانِ لِلْمُثَنَّى الْمُؤَنَّثِ، وَهٰؤُلَاءِ لِلْجَمْعِ الْعَاقِلِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 10.94,
+      "say": "ودول فرقة الإشارة الخمسة: هذا للولد الواحد، هذه للبنت الواحدة، هذان للاتنين الولاد، هاتان للاتنين البنات، وهؤلاء للجمع!"
+    },
+    "ar.u1l2.s3": {
+      "hash": "3af439a5d4e7bb9f67f2",
+      "file": "audio/ar_u1l2_s3.mp3",
+      "text": "انْظُرْ إِلَى الْإِجَابَةِ أَوَّلًا! إِذَا كَانَتْ وَقْتًا نَخْتَارُ مَتَى، وَإِذَا كَانَتْ عَدَدًا نَخْتَارُ كَمْ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.2,
+      "say": "سر الامتحان سهل خالص: بصّ على الإجابة الأول! لو لقيتها وقت تبقى متى، لو عدد تبقى كم!"
+    },
+    "ar.u1l3.s1": {
+      "hash": "955fbe1cd6e077c9a6a9",
+      "file": "audio/ar_u1l3_s1.mp3",
+      "text": "اللَّامُ الْقَمَرِيَّةُ فَوْقَهَا سُكُونٌ، تُكْتَبُ وَتُنْطَقُ وَاضِحَةً مِثْلَ: الْقَمَرُ وَالْمَدْرَسَةُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.12,
+      "say": "اللام القمرية واضحة خالص وفوقها سكون.. بنكتبها وبننطقها زي الْقَمَرُ والْمَدْرَسَةُ!"
+    },
+    "ar.u1l3.s2": {
+      "hash": "ba8c3ffb8a4b959d2210",
+      "file": "audio/ar_u1l3_s2.mp3",
+      "text": "اللَّامُ الشَّمْسِيَّةُ تُكْتَبُ وَلَا تُنْطَقُ، وَيَأْتِي بَعْدَهَا حَرْفٌ مُشَدَّدٌ مِثْلَ: الشَّمْسُ وَالنُّورُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.21,
+      "say": "إنما اللام الشمسية مستخبية من نور الشمس.. بنكتبها بس مبننطقهاش، وننط على الشدة زي الشَّمْسُ والنُّورُ!"
+    },
+    "ar.u1l3.s3": {
+      "hash": "025c85fc0be5ddc8ff6f",
+      "file": "audio/ar_u1l3_s3.mp3",
+      "text": "الْمَدُّ مَعَ الْمَمْدُودِ، وَالسَّاكِنُ مَعَ مَا قَبْلَهُ، وَالشَّدَّةُ تُفَكُّ إِلَى حَرْفَيْنِ: سَاكِنٍ وَمُتَحَرِّكٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.13,
+      "say": "تلات قواعد للمقص الذهبي: المد مع اللي قبله، الساكن مع اللي قبله، والشدة تتفك حرفين!"
+    },
+    "ar.u2l1.s1": {
+      "hash": "63b774c3494b156129d3",
+      "file": "audio/ar_u2l1_s1.mp3",
+      "text": "سَاعَدَ أَنَسٌ زَمِيلَهُ فِي جَمْعِ الْأَقْلَامِ الْمُبَعْثَرَةِ، فَشَعَرَ بِسَعَادَةٍ كَبِيرَةٍ فِي قَلْبِهِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.35,
+      "say": "بصّ يا بطل! أنس ساعد صاحبه ولمّ معاه الأقلام اللي وقعت، ففرح أوي وحس بسعادة في قلبه!"
+    },
+    "ar.u2l1.s2": {
+      "hash": "8de60fce140230e3f294",
+      "file": "audio/ar_u2l1_s2.mp3",
+      "text": "أَخْلَاقُنَا نُورٌ يُضِيءُ الدُّرُوبْ .. بِالصِّدْقِ وَالْحُبِّ نَفُوزُ بِالْقُلُوبْ!",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.04
+    },
+    "ar.u2l1.s3": {
+      "hash": "e96f6148a0d8b21594b5",
+      "file": "audio/ar_u2l1_s3.mp3",
+      "text": "نَكْتُبُ الْحُرُوفَ مُرَتَّبَةً عَلَى السَّطْرِ بِخَطِّ النَّسْخِ الْوَاضِحِ وَالْمُتَنَاسِقِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.74,
+      "say": "ولما تيجي تكتب بخط النسخ، خلّي الحروف حلوة ومتناسقة ومرتّبة على السطر!"
+    },
+    "ar.u2l2.s1": {
+      "hash": "058c7d672c3048e9e312",
+      "file": "audio/ar_u2l2_s1.mp3",
+      "text": "الْمُفْرَدُ وَاحِدٌ (قَلَمٌ)، وَالْمُثَنَّى اثْنَانِ (قَلَمَانِ)، وَالْجَمْعُ ثَلَاثَةٌ فَأَكْثَرُ (أَقْلَامٌ).",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 9.22,
+      "say": "سهلة خالص! المفرد حاجة واحدة زي قلم، والمثنى اتنين زي قلمان، والجمع تلاتة أو أكتر زي أقلام!"
+    },
+    "ar.u2l2.s2": {
+      "hash": "8d090275e06ff1c44a85",
+      "file": "audio/ar_u2l2_s2.mp3",
+      "text": "الِاسْمُ يَقْبَلُ الْ، أَوِ التَّنْوِينَ، أَوِ التَّاءَ الْمَرْبُوطَةَ، أَوْ يَأْتِي بَعْدَ حَرْفِ جَرٍّ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.25,
+      "say": "عشان تعرف الاسم: جرّب تحط له ألف ولام أو تنوين أو تلاقي آخره تاء مربوطة!"
+    },
+    "ar.u2l2.s3": {
+      "hash": "762b3a1a2c3bd8c33f4a",
+      "file": "audio/ar_u2l2_s3.mp3",
+      "text": "فِعْلٌ مَاضٍ حَدَثَ وَانْتَهَى مِثْلَ كَتَبَ، مُضَارِعٌ يَحْدُثُ الْآنَ مِثْلَ يَكْتُبُ، وَأَمْرٌ طَلَبٌ مِثْلَ اُكْتُبْ!",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.63,
+      "say": "والأفعال زي آلة الزمن: ماضي خلص خلاص زي كَتَبَ، مضارع بيحصل دلوقتي زي يَكْتُبُ، وأمر بطلب منك حاجة زي اُكْتُبْ!"
+    },
+    "ar.u2l3.s1": {
+      "hash": "2d9ccbba91ce95b0b3a8",
+      "file": "audio/ar_u2l3_s1.mp3",
+      "text": "التَّنْوِينُ ثَلَاثَةُ أَنْوَاعٍ: بِالْفَتْحِ مِثْلَ كِتَابًا، بِالْكَسْرِ مِثْلَ كِتَابٍ، وَبِالضَّمِّ مِثْلَ كِتَابٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.89,
+      "say": "خلي بالك! التنوين ليه تلات أنواع: فتحتين وكسرتين وضمتين.. بنسمع نون، بس إوعى تكتبها نون!"
+    },
+    "ar.u2l3.s2": {
+      "hash": "d488163a446bf4c31796",
+      "file": "audio/ar_u2l3_s2.mp3",
+      "text": "مَرَّةً هَاءً وَمَرَّةً تَاءً تَكُونُ تَاءً مَرْبُوطَةً، تَاءً دَائِمًا تَكُونُ مَفْتُوحَةً، وَهَاءً دَائِمًا بِلَا نُقْطَتَيْنِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 17.84,
+      "say": "واختبار السكون والضمة هيقولك السر: مرة هاء ومرة تاء تبقى تاء مربوطة بنقطتين!"
+    },
+    "ar.u3l1.s1": {
+      "hash": "48db92daec58c2e13c92",
+      "file": "audio/ar_u3l1_s1.mp3",
+      "text": "خَرِيطَةُ الْكَلِمَةِ لَهَا أَرْبَعَةُ أَرْكَانٍ: نَوْعُهَا، مَعْنَاهَا، مُضَادُّهَا، وَجُمْلَةٌ مُفِيدَةٌ بِهَا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.39,
+      "say": "بصّ يا بطل! خريطة الكلمة ليها أربع حاجات: نوعها، معناها، عكسها، وجملة عليها!"
+    },
+    "ar.u3l1.s2": {
+      "hash": "f4c8e9cc2e95a8a9d770",
+      "file": "audio/ar_u3l1_s2.mp3",
+      "text": "شَبَكَةُ الْمُفْرَدَاتِ تَجْمَعُ الْكَلِمَاتِ الْمُرْتَبِطَةَ بِالْكَلِمَةِ، مِثْلَ مِصْرُ: النِّيلُ، الْأَهْرَامَاتُ، الْعَلَمُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.35,
+      "say": "وشبكة المفردات زي العنكبوت، نجمع حواليها كل الكلمات اللي بتفكرنا بمصر: زي النيل والأهرامات والعلم!"
+    },
+    "ar.u3l1.s3": {
+      "hash": "054ea4f62ce983482e45",
+      "file": "audio/ar_u3l1_s3.mp3",
+      "text": "أُحِبُّ بَلَدِي مِصْرَ، وَأَجْتَهِدُ فِي دُرُوسِي لِأُسَاعِدَ فِي بِنَاءِ مُسْتَقْبَلِهِ الْجَمِيلِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.55
+    },
+    "ar.u3l2.s1": {
+      "hash": "96afa1fbf3b7bc5bc935",
+      "file": "audio/ar_u3l2_s1.mp3",
+      "text": "لَمْ لِلْمَاضِي، لَنْ لِلْمُسْتَقْبَلِ، وَلَا لِلنَّفْيِ الْعَامِّ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.63,
+      "say": "تلات حراس للنفي: لم للماضي زي إمبارح، ولن للمستقبل زي بكرة، ولا دايمًا في العموم!"
+    },
+    "ar.u3l2.s2": {
+      "hash": "566a9a2614dbf19c709e",
+      "file": "audio/ar_u3l2_s2.mp3",
+      "text": "حُرُوفُ الْجَرِّ: مِنْ، إِلَى، عَنْ، عَلَى، فِي، وَالْبَاءُ وَالْكَافُ وَاللَّامُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.76
+    },
+    "ar.u3l2.s3": {
+      "hash": "4ffd43886a2e52747d9c",
+      "file": "audio/ar_u3l2_s3.mp3",
+      "text": "الْوَاوُ لِلْمُشَارَكَةِ، وَالْفَاءُ لِلسُّرْعَةِ، وَثُمَّ لِلتَّرْتِيبِ مَعَ وَقْتٍ أَطْوَلَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.89,
+      "say": "وحروف العطف: الواو سوا مع بعض، الفاء بسرعة فورًا، وثم لما يكون في وقت طويل!"
+    },
+    "ar.u3l3.s1": {
+      "hash": "f55b7fa060d2f1fc7ce2",
+      "file": "audio/ar_u3l3_s1.mp3",
+      "text": "اللَّافِتَةُ جُمْلَةٌ قَصِيرَةٌ دَاخِلَ إِطَارٍ، تَنْصَحُنَا بِعَمَلِ خَيْرٍ مِثْلَ: حَافِظْ عَلَى نَظَافَةِ بَلَدِكَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.25,
+      "say": "بصّ يا بطل! اللافتة يعني جملة نصيحة صغيرة وحلوة جوّه برواز.. زي: حافظ على نظافة بلدك!"
+    },
+    "ar.u3l3.s2": {
+      "hash": "bb3398978a67a28265a0",
+      "file": "audio/ar_u3l3_s2.mp3",
+      "text": "اِخْتَرْ، أَكْمِلْ، حَلِّلْ، اِسْتَخْرِجْ، رَتِّبْ، أَجِبْ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.18
+    },
+    "ar.u3l3.s3": {
+      "hash": "c957df0c51382c3ad0af",
+      "file": "audio/ar_u3l3_s3.mp3",
+      "text": "أَنَا أُحِبُّ وَطَنِي مِصْرَ. حَافِظْ عَلَى نَظَافَةِ الْمَدْرَسَةِ. الْعَمَلُ وَالْأَمَلُ يَصْنَعَانِ النَّجَاحَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.59
+    },
+    "ar.u1l1.goal": {
+      "hash": "3de6eda16d6de24b42a5",
+      "file": "audio/ar_u1l1_goal.mp3",
+      "text": "أَنْ يَسْتَخْرِجَ أَنَسٌ الْفِكْرَةَ الرَّئِيسِيَّةَ وَالْمَعَانِيَ وَالْمُضَادَّ وَالْمُفْرَدَاتِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.33
+    },
+    "ar.u1l1.title": {
+      "hash": "9e388bc762af54e4047e",
+      "file": "audio/ar_u1l1_title.mp3",
+      "text": "الْعَمَلُ وَالْأَمَلُ: الْقِرَاءَةُ الْمُتَحَرِّرَةُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.2
+    },
+    "ar.u1l2.goal": {
+      "hash": "71557b01c6ce35a83c51",
+      "file": "audio/ar_u1l2_goal.mp3",
+      "text": "أَنْ يَخْتَارَ أَنَسٌ أَدَاةَ الِاسْتِفْهَامِ وَاسْمَ الْإِشَارَةِ الصَّحِيحَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.91
+    },
+    "ar.u1l2.title": {
+      "hash": "7b1592ccb31e28743016",
+      "file": "audio/ar_u1l2_title.mp3",
+      "text": "أَدَوَاتُ الِاسْتِفْهَامِ وَأَسْمَاءُ الْإِشَارَةِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.66
+    },
+    "ar.u1l3.goal": {
+      "hash": "2a12e542cfdce3b6af06",
+      "file": "audio/ar_u1l3_goal.mp3",
+      "text": "أَنْ يُحَلِّلَ أَنَسٌ الْكَلِمَاتِ وَيُمَيِّزَ اللَّامَ الشَّمْسِيَّةَ وَالْقَمَرِيَّةَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.6
+    },
+    "ar.u1l3.title": {
+      "hash": "d3bf20f2471590e91346",
+      "file": "audio/ar_u1l3_title.mp3",
+      "text": "التَّحْلِيلُ الصَّوْتِيُّ وَاللَّامُ الشَّمْسِيَّةُ وَالْقَمَرِيَّةُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.36
+    },
+    "ar.u2l1.goal": {
+      "hash": "2747ece13da49d0dfbb6",
+      "file": "audio/ar_u2l1_goal.mp3",
+      "text": "أَنْ يَفْهَمَ أَنَسٌ النَّصَّ وَالنَّشِيدَ وَيَتَدَرَّبَ عَلَى خَطِّ النَّسْخِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.32
+    },
+    "ar.u2l1.title": {
+      "hash": "cb3a92a115f06469ff13",
+      "file": "audio/ar_u2l1_title.mp3",
+      "text": "صِفَاتِي الْجَمِيلَةُ: الْقِرَاءَةُ وَالنَّشِيدُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.58
+    },
+    "ar.u2l2.goal": {
+      "hash": "3bbba78fefc5c0257a62",
+      "file": "audio/ar_u2l2_goal.mp3",
+      "text": "أَنْ يُمَيِّزَ أَنَسٌ الْعَدَدَ وَعَلَامَاتِ الِاسْمِ وَأَنْوَاعَ الْفِعْلِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.33
+    },
+    "ar.u2l2.title": {
+      "hash": "cd01e1f326892e0012cb",
+      "file": "audio/ar_u2l2_title.mp3",
+      "text": "الْمُفْرَدُ وَالْمُثَنَّى وَالْجَمْعُ وَالِاسْمُ وَالْفِعْلُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.75
+    },
+    "ar.u2l3.goal": {
+      "hash": "5c6164066ebb12fd0ca0",
+      "file": "audio/ar_u2l3_goal.mp3",
+      "text": "أَنْ يُتْقِنَ أَنَسٌ التَّنْوِينَ وَالتَّمِييزَ بَيْنَ التَّاءِ وَالْهَاءِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.16
+    },
+    "ar.u2l3.title": {
+      "hash": "dba937bf2911fd3afe21",
+      "file": "audio/ar_u2l3_title.mp3",
+      "text": "التَّنْوِينُ وَالْفَرْقُ بَيْنَ التَّاءِ الْمَرْبُوطَةِ وَالْمَفْتُوحَةِ وَالْهَاءِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.42
+    },
+    "ar.u3l1.goal": {
+      "hash": "e70344399d6e5b8dab79",
+      "file": "audio/ar_u3l1_goal.mp3",
+      "text": "أَنْ يُكَوِّنَ أَنَسٌ خَرِيطَةَ الْكَلِمَةِ وَشَبَكَةَ الْمُفْرَدَاتِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.16
+    },
+    "ar.u3l1.title": {
+      "hash": "6409309f50e0019810da",
+      "file": "audio/ar_u3l1_title.mp3",
+      "text": "أُحِبُّ بَلَدِي: خَرِيطَةُ الْكَلِمَةِ وَشَبَكَةُ الْمُفْرَدَاتِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.22
+    },
+    "ar.u3l2.goal": {
+      "hash": "9d01457edffd43d3e3df",
+      "file": "audio/ar_u3l2_goal.mp3",
+      "text": "أَنْ يَخْتَارَ أَنَسٌ أَدَاةَ النَّفْيِ وَحَرْفَ الْجَرِّ وَحَرْفَ الْعَطْفِ الصَّحِيحَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.24
+    },
+    "ar.u3l2.title": {
+      "hash": "6248e583db5541a5a284",
+      "file": "audio/ar_u3l2_title.mp3",
+      "text": "أُسْلُوبُ النَّفْيِ وَحُرُوفُ الْجَرِّ وَالْعَطْفِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.88
+    },
+    "ar.u3l3.goal": {
+      "hash": "15a5e59ea764757a08dc",
+      "file": "audio/ar_u3l3_goal.mp3",
+      "text": "أَنْ يُرَتِّبَ أَنَسٌ فِقْرَةً قَصِيرَةً وَيَفْهَمَ أَوَامِرَ الِامْتِحَانِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.66
+    },
+    "ar.u3l3.title": {
+      "hash": "f0f05dde719b9ce0ecd8",
+      "file": "audio/ar_u3l3_title.mp3",
+      "text": "التَّعْبِيرُ الْكِتَابِيُّ وَالْإِمْلَاءُ وَقَامُوسُ أَوَامِرِ الِامْتِحَانِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.77
+    },
+    "ar.u1l1.q1": {
+      "hash": "d8c60fd501748a129c63",
+      "file": "audio/ar_u1l1_q1.mp3",
+      "text": "مَا الْفِكْرَةُ الرَّئِيسِيَّةُ لِلنَّصِّ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.19
+    },
+    "ar.u1l1.q2": {
+      "hash": "08bcba646acbbc8287be",
+      "file": "audio/ar_u1l1_q2.mp3",
+      "text": "مَا مُرَادِفُ كَلِمَةِ وَاظَبَ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.96
+    },
+    "ar.u1l1.q3": {
+      "hash": "64923826d4d18e22e8d7",
+      "file": "audio/ar_u1l1_q3.mp3",
+      "text": "مَا مُضَادُّ كَلِمَةِ الْأَمَلُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.85
+    },
+    "ar.u1l1.q4": {
+      "hash": "be30c9f80b687ddbb566",
+      "file": "audio/ar_u1l1_q4.mp3",
+      "text": "مَا جَمْعُ كَلِمَةِ بَذْرَةٌ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.84
+    },
+    "ar.u1l2.q1": {
+      "hash": "ca3ae5859c19af171bb7",
+      "file": "audio/ar_u1l2_q1.mp3",
+      "text": "أَكْمِلِ السُّؤَالَ: مَا الْأَدَاةُ الْمُنَاسِبَةُ قَبْلَ تَذْهَبُ إِلَى الْمَدْرَسَةِ وَالْإِجَابَةُ صَبَاحًا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.66
+    },
+    "ar.u1l2.q2": {
+      "hash": "4830bd588522d4f93f57",
+      "file": "audio/ar_u1l2_q2.mp3",
+      "text": "أَكْمِلْ: مَا الْأَدَاةُ الْمُنَاسِبَةُ لِلسُّؤَالِ عَنْ عَدَدِ الْكُتُبِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.8
+    },
+    "ar.u1l2.q3": {
+      "hash": "8b94781e5dc1eda2d8a7",
+      "file": "audio/ar_u1l2_q3.mp3",
+      "text": "اخْتَرِ اسْمَ الْإِشَارَةِ الصَّحِيحَ لِكَلِمَةِ تِلْمِيذَانِ نَشِيطَانِ.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.06
+    },
+    "ar.u1l2.q4": {
+      "hash": "2ffbc77262777f53c9e7",
+      "file": "audio/ar_u1l2_q4.mp3",
+      "text": "اخْتَرِ اسْمَ الْإِشَارَةِ الصَّحِيحَ لِكَلِمَةِ تَلَامِيذُ مُجْتَهِدُونَ.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.37
+    },
+    "ar.u1l3.q1": {
+      "hash": "a95209d7a681f4db8d98",
+      "file": "audio/ar_u1l3_q1.mp3",
+      "text": "أَيُّ كَلِمَةٍ تَحْتَوِي لَامًا شَمْسِيَّةً؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.52
+    },
+    "ar.u1l3.q2": {
+      "hash": "5eaf8489c2667fe42e48",
+      "file": "audio/ar_u1l3_q2.mp3",
+      "text": "مَا التَّحْلِيلُ الصَّوْتِيُّ الصَّحِيحُ لِكَلِمَةِ الْعَمَلُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.95
+    },
+    "ar.u1l3.q3": {
+      "hash": "9f06be07f6e10cad516d",
+      "file": "audio/ar_u1l3_q3.mp3",
+      "text": "عِنْدَ تَحْلِيلِ الشَّدَّةِ نَفُكُّهَا إِلَى مَاذَا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.83
+    },
+    "ar.u2l1.q1": {
+      "hash": "221ae5c8dc6edded666d",
+      "file": "audio/ar_u2l1_q1.mp3",
+      "text": "مَا الصِّفَةُ الَّتِي ظَهَرَتْ فِي مَوْقِفِ أَنَسٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.47
+    },
+    "ar.u2l1.q2": {
+      "hash": "83edb6b53183d066277c",
+      "file": "audio/ar_u2l1_q2.mp3",
+      "text": "مَا مُرَادِفُ كَلِمَةِ الْمُبَعْثَرَةِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.07
+    },
+    "ar.u2l1.q3": {
+      "hash": "ac9675d1464da4f446d5",
+      "file": "audio/ar_u2l1_q3.mp3",
+      "text": "بِمَاذَا شَبَّهَ النَّشِيدُ أَخْلَاقَنَا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.28
+    },
+    "ar.u2l2.q1": {
+      "hash": "bd1e069c6d437e9d988b",
+      "file": "audio/ar_u2l2_q1.mp3",
+      "text": "مَا مُثَنَّى كَلِمَةِ تِلْمِيذٌ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.3
+    },
+    "ar.u2l2.q2": {
+      "hash": "fac86069217357b5a48b",
+      "file": "audio/ar_u2l2_q2.mp3",
+      "text": "أَيُّ كَلِمَةٍ مِنَ الْآتِي اِسْمٌ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.08
+    },
+    "ar.u2l2.q3": {
+      "hash": "9f0c01f892fc26f3cd23",
+      "file": "audio/ar_u2l2_q3.mp3",
+      "text": "مَا نَوْعُ الْفِعْلِ فِي كَلِمَةِ اُكْتُبْ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.51
+    },
+    "ar.u2l2.q4": {
+      "hash": "95fbb14e2d4e1f54d21e",
+      "file": "audio/ar_u2l2_q4.mp3",
+      "text": "مَا نَوْعُ الْفِعْلِ فِي كَلِمَةِ يَلْعَبُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.51
+    },
+    "ar.u2l3.q1": {
+      "hash": "f47d6794d0356e236605",
+      "file": "audio/ar_u2l3_q1.mp3",
+      "text": "أَيُّ كِتَابَةٍ صَحِيحَةٌ لِلْكَلِمَةِ الْمُنَوَّنَةِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.85
+    },
+    "ar.u2l3.q2": {
+      "hash": "74792396d8dcc4a0b4c3",
+      "file": "audio/ar_u2l3_q2.mp3",
+      "text": "مَا الْحَرْفُ الْأَخِيرُ الصَّحِيحُ فِي كَلِمَةِ زَهْرَة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.92
+    },
+    "ar.u2l3.q3": {
+      "hash": "1885943178dfd7b22a6b",
+      "file": "audio/ar_u2l3_q3.mp3",
+      "text": "مَا الْحَرْفُ الْأَخِيرُ الصَّحِيحُ فِي كَلِمَةِ وَجْه؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.16
+    },
+    "ar.u3l1.q1": {
+      "hash": "ba58464090378fa5689a",
+      "file": "audio/ar_u3l1_q1.mp3",
+      "text": "أَيُّ كَلِمَةٍ تَنْتَمِي إِلَى شَبَكَةِ مُفْرَدَاتِ مِصْر؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.36
+    },
+    "ar.u3l1.q2": {
+      "hash": "4653a76d4aba7d862406",
+      "file": "audio/ar_u3l1_q2.mp3",
+      "text": "فِي خَرِيطَةِ كَلِمَةِ أُحِبُّ، مَا مُضَادُّهَا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.25
+    },
+    "ar.u3l1.q3": {
+      "hash": "f899df8e911d156f41ca",
+      "file": "audio/ar_u3l1_q3.mp3",
+      "text": "مَا نَوْعُ كَلِمَةِ الْعَلَمُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.11
+    },
+    "ar.u3l2.q1": {
+      "hash": "9b8d651156882a77db4e",
+      "file": "audio/ar_u3l2_q1.mp3",
+      "text": "أَكْمِلْ بِأَدَاةِ النَّفْيِ الْمُنَاسِبَةِ: أُهْمِلَ دُرُوسِي غَدًا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.02
+    },
+    "ar.u3l2.q2": {
+      "hash": "7f92345cbc794dcde2dc",
+      "file": "audio/ar_u3l2_q2.mp3",
+      "text": "أَكْمِلْ بِأَدَاةِ النَّفْيِ الْمُنَاسِبَةِ: أُسَافِرْ أَمْسِ.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.62
+    },
+    "ar.u3l2.q3": {
+      "hash": "2d793f0319bf12fb98be",
+      "file": "audio/ar_u3l2_q3.mp3",
+      "text": "أَكْمِلْ بِحَرْفِ الْجَرِّ الْمُنَاسِبِ: وَضَعْتُ الْكِتَابَ الْحَقِيبَةِ.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.76
+    },
+    "ar.u3l2.q4": {
+      "hash": "1b202278626aa4bcfadf",
+      "file": "audio/ar_u3l2_q4.mp3",
+      "text": "أَكْمِلْ بِحَرْفِ الْعَطْفِ الْمُنَاسِبِ بَعْدَ مُرُورِ شُهُورٍ.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.25
+    },
+    "ar.u3l3.q1": {
+      "hash": "c32f72aedf86ed085a7b",
+      "file": "audio/ar_u3l3_q1.mp3",
+      "text": "مَا مَعْنَى أَمْرِ الِامْتِحَانِ اِسْتَخْرِجْ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.08
+    },
+    "ar.u3l3.q2": {
+      "hash": "009a1f3c78f28ef27784",
+      "file": "audio/ar_u3l3_q2.mp3",
+      "text": "أَيُّ جُمْلَةٍ تَصْلُحُ لَافِتَةً قَصِيرَةً؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.45
+    },
+    "ar.u3l3.q3": {
+      "hash": "a17cb305e18c45b4702a",
+      "file": "audio/ar_u3l3_q3.mp3",
+      "text": "مَا مَعْنَى أَمْرِ حَلِّلْ إِلَى مَقَاطِعَ صَوْتِيَّةٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.62
+    }
+  },
+  "engine": "gemini-4voice-batch"
+}

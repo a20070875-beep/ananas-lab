@@ -1,0 +1,91 @@
+{
+  "id": "foundation.noor-06-shadda-shams",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "الشدة التوأم 🟣 واللام الشمسية ☀️",
+  "parentTitle": "نور البيان ٦: فك الشدة واللام الشمسية",
+  "goal": "أن يفهم أنس أن الشدة حرفان توأم (الأول ساكن والثاني متحرك)، وأن اللام الشمسية تُكتب ولا تُنطق.",
+  "paperTask": "اكتب في كراستك: اَلشَّمْسُ — قِطَّةٌ.",
+  "story": [
+    { "icon": "🟣", "title": "المحطة ١: التوأم الملتصق (الشدة)", "text": "الشدة البنفسجية تعني حرفين توأم التصقا معًا! الأول ساكن والثاني متحرك: قِطَّ = قِطْ + طَ.", "audioKey": "noor6.s1" },
+    { "icon": "☀️", "title": "المحطة ٢: اللام الشمسية الخجولة", "text": "ضوء الشمس القوي يجعل اللام الشمسية تختبئ! نكتبها ولا ننطقها، ونقفز فورًا للحرف المشدد بعدها: اَشْـشَمْسُ!", "audioKey": "noor6.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "اَلشَّمْسُ",
+      "icon": "☀️",
+      "meaning": "الشمس المشرقة",
+      "tip": "اللام شمسية تُكتب ولا تُنطق، والشين عليها شدة بنفسجية!",
+      "cutHint": "نفك الشدة إلى (شْ + شَ): اَشْ / شَمْ / سُ.",
+      "shaddaSplit": "شَّ = شْ + شَ ← اَشْ / شَمْ / سُ",
+      "syllablesText": "اَشْ / شَمْ / سُ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor6.w.shams",
+      "train": [
+        { "text": "اَلشْ", "tag": "shadda", "audioKey": "noor6.c.ash" },
+        { "text": "شَمْ", "tag": "sukoon", "audioKey": "noor6.c.sham" },
+        { "text": "سُ", "tag": "damma", "audioKey": "noor6.c.su" }
+      ],
+      "letters": [
+        { "text": "اَلشْ", "tag": "shadda" },
+        { "text": "شَمْ", "tag": "sukoon" },
+        { "text": "سُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "اَلشْ", "audioKey": "noor6.c.ash" },
+        { "text": "شَمْ", "audioKey": "noor6.c.sham" },
+        { "text": "سُ", "audioKey": "noor6.c.su" }
+      ]
+    },
+    {
+      "word": "بَطَّ",
+      "icon": "🦆",
+      "meaning": "طائر البط الجميل",
+      "tip": "الطاء مشددة = توأم (طْ + طَ)!",
+      "cutHint": "بَطْ / طَ.",
+      "shaddaSplit": "طَّ = طْ + طَ ← بَطْ / طَ",
+      "syllablesText": "بَطْ / طَ",
+      "correctCuts": [0],
+      "audioKey": "noor6.w.batta",
+      "train": [
+        { "text": "بَطْ", "tag": "shadda", "audioKey": "noor6.c.bat" },
+        { "text": "طَ", "tag": "fatha", "audioKey": "noor6.c.ta" }
+      ],
+      "letters": [
+        { "text": "بَطْ", "tag": "shadda" },
+        { "text": "طَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "بَطْ", "audioKey": "noor6.c.bat" },
+        { "text": "طَ", "audioKey": "noor6.c.ta" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: اللام الشمسية (اَلشَّمْسُ)", "wordIndex": 0 },
+    { "label": "مثال ٢: الشدة التوأم (بَطَّ)", "wordIndex": 1 }
+  ],
+  "questions": [
+    { "prompt": "الشدة البنفسجية معناها أن الحرف أصله...", "options": ["حرف واحد", "حرفان توأم (ساكن + متحرك)", "ثلاثة حروف"], "answerIndex": 1, "explain": "الحرف المشدد يُفك إلى حرفين: الأول ساكن والثاني متحرك.", "audioKey": "noor6.q1" },
+    { "prompt": "هل ننطق اللام في كلمة «اَلشَّمْسُ»؟", "options": ["نعم ننطقها", "لا، نكتبها ولا ننطقها"], "answerIndex": 1, "explain": "اللام الشمسية تُكتب ولا تُنطق ونشدّد الحرف الذي بعدها.", "audioKey": "noor6.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor6.title", "goal": "noor6.goal", "labHint": "noor6.lab" },
+  "ttsTexts": {
+    "noor6.title": "الشدة التوأم واللام الشمسية.",
+    "noor6.goal": "هدفنا أن نفك الشدة إلى حرفين توأم ونميّز اللام الشمسية.",
+    "noor6.lab": "خلي بالك! الشدة البنفسجية معناها حرفين توأم، الأول ساكن والتاني متحرك!",
+    "noor6.s1": "الشدة توأم لازقين في بعض من حرفين: الأول ساكن والتاني متحرك!",
+    "noor6.s2": "اللام الشمسية بنكتبها بس مبننطقهاش.. بننط على طول على الحرف المشدد بعدها زي: اَلشَّمْسُ!",
+    "noor6.w.shams": "اَلشَّمْسُ.",
+    "noor6.w.batta": "بَطَّ.",
+    "noor6.c.ash": "أَشْ",
+    "noor6.c.sham": "شَمْ",
+    "noor6.c.su": "سُ",
+    "noor6.c.bat": "بَطْ",
+    "noor6.c.ta": "طَ",
+    "noor6.q1": "الشدة معناها أن الحرف أصله ماذا؟",
+    "noor6.q2": "هل ننطق اللام في كلمة الشمس؟"
+  }
+}

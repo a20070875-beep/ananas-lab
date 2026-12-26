@@ -1,0 +1,121 @@
+{
+  "id": "foundation.noor-05-tanween",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "التنوين الثلاثة والجرس الخفي 🔔",
+  "parentTitle": "نور البيان ٥: التنوين بالفتح والكسر والضم",
+  "goal": "أن يسمع أنس نون التنوين الساكنة في النطق فقط دون أن يكتبها نونًا في الإملاء.",
+  "paperTask": "اكتب في كراستك: كِتَابًا — كِتَابٍ — كِتَابٌ.",
+  "story": [
+    { "icon": "🔔", "title": "المحطة ١: نون كذّابة لها صوت جرس", "text": "التنوين جرس خفي يرنّ في آخر الكلمة بصوت (نْ) — لكننا نرسمه حركتين متشابهتين لا حرف نون!", "audioKey": "noor5.s1" },
+    { "icon": "🎵", "title": "المحطة ٢: اختبار حذف التنوين", "text": "جرّب أن تقرأ الكلمة بالسكون: «كِتَابٌ ← كِتَابْ»! اختفت النون؟ إذن هي تنوين وليست نونًا أصلية!", "audioKey": "noor5.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "كِتَابٌ",
+      "icon": "📕",
+      "meaning": "كتاب جميل (تنوين بالضم)",
+      "tip": "الباء عليها ضمتان = نسمع (بُنْ) ولا نكتب نونًا!",
+      "cutHint": "كِ / تَا / بٌ.",
+      "syllablesText": "كِ / تَا / بٌ",
+      "correctCuts": [0, 2],
+      "audioKey": "noor5.w.kitabun",
+      "train": [
+        { "text": "كِ", "tag": "kasra", "audioKey": "noor5.c.ki" },
+        { "text": "تَا", "tag": "madd", "audioKey": "noor5.c.taa" },
+        { "text": "بٌ", "tag": "tanween", "audioKey": "noor5.c.bun" }
+      ],
+      "letters": [
+        { "text": "كِ", "tag": "kasra" },
+        { "text": "تَ", "tag": "fatha" },
+        { "text": "ا", "tag": "madd" },
+        { "text": "بٌ", "tag": "tanween" }
+      ],
+      "syllables": [
+        { "text": "كِ", "audioKey": "noor5.c.ki" },
+        { "text": "تَا", "audioKey": "noor5.c.taa" },
+        { "text": "بٌ", "audioKey": "noor5.c.bun" }
+      ]
+    },
+    {
+      "word": "قَلَمًا",
+      "icon": "✏️",
+      "meaning": "قلم للكتابة (تنوين بالفتح)",
+      "tip": "تنوين الفتح يحمل عكازًا (ألفًا) في الآخر: مًا!",
+      "cutHint": "قَ / لَ / مًا.",
+      "syllablesText": "قَ / لَ / مًا",
+      "correctCuts": [0, 1],
+      "audioKey": "noor5.w.qalaman",
+      "train": [
+        { "text": "قَ", "tag": "fatha", "audioKey": "noor5.c.qa" },
+        { "text": "لَ", "tag": "fatha", "audioKey": "noor5.c.la" },
+        { "text": "مًا", "tag": "tanween", "audioKey": "noor5.c.man" }
+      ],
+      "letters": [
+        { "text": "قَ", "tag": "fatha" },
+        { "text": "لَ", "tag": "fatha" },
+        { "text": "مًا", "tag": "tanween" }
+      ],
+      "syllables": [
+        { "text": "قَ", "audioKey": "noor5.c.qa" },
+        { "text": "لَ", "audioKey": "noor5.c.la" },
+        { "text": "مًا", "audioKey": "noor5.c.man" }
+      ]
+    },
+    {
+      "word": "بَابٍ",
+      "icon": "🚪",
+      "meaning": "باب البيت (تنوين بالكسر)",
+      "tip": "كسرتان تحت الباء: بٍ تُنطق (بِنْ) بدون نون مكتوبة!",
+      "cutHint": "بَا / بٍ.",
+      "syllablesText": "بَا / بٍ",
+      "correctCuts": [1],
+      "audioKey": "noor5.w.babin",
+      "train": [
+        { "text": "بَا", "tag": "madd", "audioKey": "noor5.c.baa" },
+        { "text": "بٍ", "tag": "tanween", "audioKey": "noor5.c.bin" }
+      ],
+      "letters": [
+        { "text": "بَ", "tag": "fatha" },
+        { "text": "ا", "tag": "madd" },
+        { "text": "بٍ", "tag": "tanween" }
+      ],
+      "syllables": [
+        { "text": "بَا", "audioKey": "noor5.c.baa" },
+        { "text": "بٍ", "audioKey": "noor5.c.bin" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: تنوين بالضم (كِتَابٌ)", "wordIndex": 0 },
+    { "label": "مثال ٢: تنوين بالفتح (قَلَمًا)", "wordIndex": 1 },
+    { "label": "مثال ٣: تنوين بالكسر (بَابٍ)", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "أي كتابة صحيحة لكلمة «كِتَابٌ»؟", "options": ["كتابن", "كِتَابٌ", "كتابو"], "answerIndex": 1, "explain": "التنوين يُنطق نونًا ولا يُكتب نونًا أبدًا!", "audioKey": "noor5.q1" },
+    { "prompt": "كيف نكتشف أن النون في آخر الكلمة تنوين؟", "options": ["تختفي عند الوقف بالسكون", "تبقى دائمًا"], "answerIndex": 0, "explain": "كِتَابٌ عند الوقف تصبح كِتَابْ فاختفت النون!", "audioKey": "noor5.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor5.title", "goal": "noor5.goal", "labHint": "noor5.lab" },
+  "ttsTexts": {
+    "noor5.title": "التنوين الثلاثة ولعبة الجرس الخفي.",
+    "noor5.goal": "هدفنا أن نميّز صوت التنوين ونكتبه حركتين لا حرف نون.",
+    "noor5.lab": "بصّ معايا.. التنوين جرس خفي بنسمعه نون، بس بنكتبه فتحتين أو كسرتين أو ضمتين!",
+    "noor5.s1": "التنوين ليه صوت جرس يشبه النون في آخر الكلمة، لكن بنرسمه حركتين شبه بعض!",
+    "noor5.s2": "يلا نجرّب نقف بالسكون: كِتَابٌ تبقى كِتَابْ.. النون اختفت؟ يبقى ده تنوين!",
+    "noor5.w.kitabun": "كِتَابٌ.",
+    "noor5.w.qalaman": "قَلَمًا.",
+    "noor5.w.babin": "بَابٍ.",
+    "noor5.c.ki": "كِ",
+    "noor5.c.taa": "تَا",
+    "noor5.c.bun": "بٌ",
+    "noor5.c.qa": "قَ",
+    "noor5.c.la": "لَ",
+    "noor5.c.man": "مًا",
+    "noor5.c.baa": "بَا",
+    "noor5.c.bin": "بٍ",
+    "noor5.q1": "أي كتابة صحيحة لكلمة كتابٌ؟",
+    "noor5.q2": "كيف نكتشف أن النون في آخر الكلمة تنوين؟"
+  }
+}

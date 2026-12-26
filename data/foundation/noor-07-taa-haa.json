@@ -1,0 +1,121 @@
+{
+  "id": "foundation.noor-07-taa-haa",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "التاء المربوطة ة / المفتوحة ت / الهاء هـ 🔍",
+  "parentTitle": "نور البيان ٧: اختبار السكون والضمة لتمييز ة / ت / هـ",
+  "goal": "أن يفرّق أنس بثقة بين (ة) و(ت) و(هـ) في آخر الكلمة باستخدام اختبار السكون والضمة السحري.",
+  "paperTask": "اكتب في كراستك: مَدْرَسَة — بَيْت — وَجْه.",
+  "story": [
+    { "icon": "🔍", "title": "المحطة ١: حيلة المحقق أنس السرية", "text": "ضع على الحرف الأخير مرة سكونًا ومرة ضمة! ستكتشف فورًا هل هو (ة) أم (ت) أم (هـ)!", "audioKey": "noor7.s1" },
+    { "icon": "🎯", "title": "المحطة ٢: النتائج الثلاث السحرية", "text": "إذا نُطقت تاءً مع الضمة وهاءً مع السكون فهي (ة)! وإذا نُطقت تاءً دائمًا فهي (ت)! وإذا نُطقت هاءً دائمًا فهي (هـ)!", "audioKey": "noor7.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "مَدْرَسَةُ",
+      "icon": "🏫",
+      "meaning": "بالسكون: مَدْرَسَهْ | بالضمة: مَدْرَسَتُ ← تاء مربوطة (ة)",
+      "tip": "اختبار السكون والضمة: مرّة هـ ومرّة ت = ة مربوطة بنقطتين!",
+      "cutHint": "مَدْ / رَ / سَ / ةُ.",
+      "syllablesText": "مَدْ / رَ / سَ / ةُ",
+      "correctCuts": [1, 2, 3],
+      "audioKey": "noor7.w.madrasa",
+      "train": [
+        { "text": "مَدْ", "tag": "sukoon", "audioKey": "noor7.c.mad" },
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor7.c.ra" },
+        { "text": "سَ", "tag": "fatha", "audioKey": "noor7.c.sa" },
+        { "text": "ةُ", "tag": "damma", "audioKey": "noor7.c.tu" }
+      ],
+      "letters": [
+        { "text": "مَ", "tag": "fatha" },
+        { "text": "دْ", "tag": "sukoon" },
+        { "text": "رَ", "tag": "fatha" },
+        { "text": "سَ", "tag": "fatha" },
+        { "text": "ةُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "مَدْ", "audioKey": "noor7.c.mad" },
+        { "text": "رَ", "audioKey": "noor7.c.ra" },
+        { "text": "سَ", "audioKey": "noor7.c.sa" },
+        { "text": "ةُ", "audioKey": "noor7.c.tu" }
+      ]
+    },
+    {
+      "word": "بَيْتُ",
+      "icon": "🏠",
+      "meaning": "بالسكون: بَيْتْ | بالضمة: بَيْتُ ← تاء مفتوحة (ت)",
+      "tip": "تاء دائمًا في السكون والضمة = تاء مفتوحة!",
+      "cutHint": "بَيْ / تُ.",
+      "syllablesText": "بَيْ / تُ",
+      "correctCuts": [1],
+      "audioKey": "noor7.w.bayt",
+      "train": [
+        { "text": "بَيْ", "tag": "sukoon", "audioKey": "noor7.c.bay" },
+        { "text": "تُ", "tag": "damma", "audioKey": "noor7.c.tu" }
+      ],
+      "letters": [
+        { "text": "بَ", "tag": "fatha" },
+        { "text": "يْ", "tag": "sukoon" },
+        { "text": "تُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "بَيْ", "audioKey": "noor7.c.bay" },
+        { "text": "تُ", "audioKey": "noor7.c.tu" }
+      ]
+    },
+    {
+      "word": "وَجْهُ",
+      "icon": "😊",
+      "meaning": "بالسكون: وَجْهْ | بالضمة: وَجْهُ ← هاء بدون نقطتين (هـ)",
+      "tip": "هاء دائمًا في السكون والضمة = هاء بلا نقطتين!",
+      "cutHint": "وَجْ / هُ.",
+      "syllablesText": "وَجْ / هُ",
+      "correctCuts": [1],
+      "audioKey": "noor7.w.wajh",
+      "train": [
+        { "text": "وَجْ", "tag": "sukoon", "audioKey": "noor7.c.waj" },
+        { "text": "هُ", "tag": "damma", "audioKey": "noor7.c.hu" }
+      ],
+      "letters": [
+        { "text": "وَ", "tag": "fatha" },
+        { "text": "جْ", "tag": "sukoon" },
+        { "text": "هُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "وَجْ", "audioKey": "noor7.c.waj" },
+        { "text": "هُ", "audioKey": "noor7.c.hu" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: تاء مربوطة (مَدْرَسَةُ)", "wordIndex": 0 },
+    { "label": "مثال ٢: تاء مفتوحة (بَيْتُ)", "wordIndex": 1 },
+    { "label": "مثال ٣: هاء مربوطة (وَجْهُ)", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "إذا نطقنا آخر الكلمة هاءً بالسكون وتاءً بالضمة، نكتبها...", "options": ["تاء مربوطة (ة)", "تاء مفتوحة (ت)", "هاء (هـ)"], "answerIndex": 0, "explain": "مثل مدرسة: بالسكون مدرسَهْ، وبالضمة مدرسَتُ.", "audioKey": "noor7.q1" },
+    { "prompt": "كلمة «وَجْه» آخرها هاءً بالسكون وبالضمة، إذن هي...", "options": ["ة بنقطتين", "هـ بدون نقطتين", "ت مفتوحة"], "answerIndex": 1, "explain": "الهاء لا تُوضع عليها نقطتان أبدًا!", "audioKey": "noor7.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor7.title", "goal": "noor7.goal", "labHint": "noor7.lab" },
+  "ttsTexts": {
+    "noor7.title": "الفرق بين التاء المربوطة والمفتوحة والهاء.",
+    "noor7.goal": "هدفنا أن نكتشف الحرف الأخير باختبار السكون والضمة.",
+    "noor7.lab": "يلا نعمل اختبار المحقق! جرّب الكلمة مرة بالسكون ومرة بالضمة عشان تعرف هي تاء مربوطة ولا مفتوحة ولا هاء!",
+    "noor7.s1": "بصّ معايا.. حط على آخر حرف مرة سكون ومرة ضمة، وهتعرف السر على طول!",
+    "noor7.s2": "لو نطقتها تاء بالضمة وهاء بالسكون تبقى تاء مربوطة.. تاء على طول تبقى مفتوحة.. هاء على طول تبقى هاء من غير نقطتين!",
+    "noor7.w.madrasa": "مَدْرَسَةُ.",
+    "noor7.w.bayt": "بَيْتُ.",
+    "noor7.w.wajh": "وَجْهُ.",
+    "noor7.c.mad": "مَدْ",
+    "noor7.c.ra": "رَ",
+    "noor7.c.sa": "سَ",
+    "noor7.c.tu": "تُ",
+    "noor7.c.bay": "بَيْ",
+    "noor7.c.waj": "وَجْ",
+    "noor7.c.hu": "هُ",
+    "noor7.q1": "إذا نطقنا آخر الكلمة هاءً بالسكون وتاءً بالضمة، ماذا نكتبها؟",
+    "noor7.q2": "كلمة وجه آخرها هاء بالسكون وبالضمة، ما الحرف الصحيح؟"
+  }
+}

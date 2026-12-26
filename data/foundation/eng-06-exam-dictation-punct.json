@@ -1,0 +1,55 @@
+{
+  "id": "foundation.eng-06-exam-dictation-punct",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Exam Dictation & Punctuation Crown 👑",
+  "parentTitle": "تأسيس الإنجليزي ٦: إملاء كلمات الصف الثالث + التاج والحارس",
+  "goal": "أن يتقن أنس إملاء كلمات الصف الثالث الأساسية وقاعدة التاج (الحرف الكبير) والحارس (النقطة وعلامة الاستفهام).",
+  "paperTask": "Write this sentence with Crown & Guard: I like my school.",
+  "story": [
+    { "icon": "👑", "title": "قاعدة التاج (Capital Letter)", "text": "أول حرف في الجملة وأسماء الناس والمدن (مثل Anas و Egypt) يلبس تاجًا ذهبيًا كبيرًا!", "audioKey": "eng6.s1" },
+    { "icon": "🛡️", "title": "قاعدة الحارس (. أو ?)", "text": "في آخر كل جملة يقف حارس: النقطة (.) للجملة العادية، وعلامة الاستفهام (?) للسؤال مثل What / Where / When!", "audioKey": "eng6.s2" }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    { "symbol": "👑 A", "soundLabel": "Capital Start", "icon": "👑", "exampleWord": "Anas is happy.", "exampleAr": "أول الجملة حرف كبير!", "tipAr": "ابدأ دائمًا الجملة والاسم بحرف كبير.", "nameAudioKey": "eng6.ex1", "soundAudioKey": "eng6.ex1", "exampleAudioKey": "eng6.ex1" },
+    { "symbol": "🛡️ . / ?", "soundLabel": "End Guard", "icon": "❓", "exampleWord": "Where is my book?", "exampleAr": "السؤال يحرسه علامة استفهام!", "tipAr": "إذا بدأت الجملة بـ What/Where/When نضع (?).", "nameAudioKey": "eng6.ex2", "soundAudioKey": "eng6.ex2", "exampleAudioKey": "eng6.ex2" }
+  ],
+  "blendingWords": [
+    { "word": "book", "icon": "📘", "meaningAr": "كتاب", "audioKey": "eng6.w.book", "phonemes": [{ "text": "b", "audioKey": "eng2.p.b" }, { "text": "oo" }, { "text": "k", "audioKey": "eng2.p.c" }] },
+    { "word": "fish", "icon": "🐟", "meaningAr": "سمكة", "audioKey": "eng6.w.fish", "phonemes": [{ "text": "f" }, { "text": "i", "audioKey": "eng1.p.i" }, { "text": "sh", "audioKey": "eng4.p.sh" }] }
+  ],
+  "minimalPairs": [
+    { "promptAr": "هل ننهي سؤال «What is your name» بنقطة أم علامة استفهام؟", "audioKey": "eng6.ex2", "options": ["?", "."], "answerIndex": 0, "explainAr": "لأنه سؤال يبدأ بـ What، نضع الحارس (?)!" }
+  ],
+  "dictationWords": [
+    { "word": "book", "icon": "📘", "meaningAr": "كتاب", "phonemes": ["b", "o", "o", "k"], "missingIndex": 3, "missingOptions": ["k", "c", "g"], "audioKey": "eng6.w.book" },
+    { "word": "fish", "icon": "🐟", "meaningAr": "سمكة", "phonemes": ["f", "i", "sh"], "missingIndex": 0, "missingOptions": ["f", "v", "p"], "audioKey": "eng6.w.fish" },
+    { "word": "team", "icon": "🤝", "meaningAr": "فريق", "phonemes": ["t", "e", "a", "m"], "missingIndex": 0, "missingOptions": ["t", "d", "b"], "audioKey": "eng6.w.team" },
+    { "word": "read", "icon": "📖", "meaningAr": "يقرأ", "phonemes": ["r", "e", "a", "d"], "missingIndex": 3, "missingOptions": ["d", "t", "b"], "audioKey": "eng6.w.read" }
+  ],
+  "examples": [
+    { "label": "Crown rule: Anas is happy.", "wordIndex": 0 },
+    { "label": "Guard rule: Where is my book?", "wordIndex": 1 }
+  ],
+  "questions": [
+    { "prompt": "Choose the correct punctuation: Where is my bag _", "options": [".", "?"], "answerIndex": 1, "explain": "Questions with Where end with a question mark (?).", "audioKey": "eng6.ex2" },
+    { "prompt": "Which sentence wears the Capital Crown correctly?", "options": ["anas likes math.", "Anas likes math."], "answerIndex": 1, "explain": "Names and sentence starts always get a Capital letter!", "audioKey": "eng6.ex1" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "eng6.title", "goal": "eng6.goal", "labHint": "eng6.lab" },
+  "ttsTexts": {
+    "eng6.title": "Exam Dictation and the Punctuation Crown.",
+    "eng6.goal": "Practice key Grade 3 spelling words and master Capital Letters, Periods, and Question Marks.",
+    "eng6.lab": "Try all three dictation levels, then write the word once in your notebook.",
+    "eng6.s1": "خلي بالك! أول حرف في الجملة وأسماء الناس والبلاد بيلبس تاج دهبي كبير!",
+    "eng6.s2": "النقطة بتحرس الجملة العادية، وعلامة الاستفهام بتحرس السؤال! كده مش هتتلخبط أبدًا!",
+    "eng6.ex1": "Anas is happy.",
+    "eng6.ex2": "Where is my book?",
+    "eng6.w.book": "book",
+    "eng6.w.fish": "fish",
+    "eng6.w.team": "team",
+    "eng6.w.read": "read"
+  }
+}

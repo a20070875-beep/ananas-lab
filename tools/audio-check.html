@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فحص الصوتيات السريع (محلي فقط) — مختبر أناناس V8</title>
+  <style>
+    body { font-family: 'Cairo', system-ui, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 16px; }
+    .top { background: #0f766e; color: #fff; padding: 14px 18px; border-radius: 16px; margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .top h1 { margin: 0; font-size: 1.2rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    input, select, button { font-family: inherit; padding: 8px 12px; border-radius: 10px; border: 1.5px solid #cbd5e1; font-weight: 700; font-size: 0.9rem; }
+    button { background: #0284c7; color: #fff; border: none; cursor: pointer; }
+    button.play-btn { min-width: 68px; padding: 6px 10px; background: #16a34a; }
+    button.stop-btn { background: #dc2626; }
+    .stats { background: #e0f2fe; color: #0c4a6e; padding: 10px 14px; border-radius: 12px; font-weight: 800; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+    th, td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; text-align: right; vertical-align: top; font-size: 0.86rem; }
+    th { background: #f1f5f9; font-weight: 900; position: sticky; top: 0; }
+    tr.flagged { background: #fff7ed; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.76rem; font-weight: 900; }
+    .v-Orus { background: #fef3c7; color: #92400e; }
+    .v-Puck { background: #dcfce7; color: #166534; }
+    .v-Achird { background: #dbeafe; color: #1e40af; }
+    .v-Charon { background: #f3e8ff; color: #6b21a8; }
+    .say-box { margin-top: 4px; color: #b45309; font-size: 0.8rem; }
+    .warn-tag { color: #c2410c; font-weight: 900; font-size: 0.78rem; }
+    code { font-size: 0.78rem; color: #475569; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <h1>🎧 أداة فحص الصوتيات المحلية — مختبر أناناس V8</h1>
+      <small>للاستخدام المحلي والمراجعة السريعة قبل النشر فقط (لا تظهر داخل واجهة الطفل).</small>
+    </div>
+    <button class="stop-btn" id="stopBtn" type="button">⏹ إيقاف الصوت</button>
+  </div>
+
+  <div class="stats" id="statsBar">جارٍ تحميل audio/manifest.json...</div>
+
+  <div class="controls">
+    <input id="searchInput" type="search" placeholder="ابحث بالمفتاح أو النص..." style="min-width:220px;" />
+    <select id="voiceFilter">
+      <option value="">كل الأصوات</option>
+      <option value="Orus">Orus (مصري)</option>
+      <option value="Puck">Puck (نور البيان / فصحى)</option>
+      <option value="Achird">Achird (الدين والأسئلة)</option>
+      <option value="Charon">Charon (إنجليزي)</option>
+    </select>
+    <label style="display:inline-flex; align-items:center; gap:6px; background:#fff; padding:6px 10px; border-radius:10px; border:1.5px solid #cbd5e1; font-weight:800;">
+      <input type="checkbox" id="flagOnly" /> عرض الملاحظات الزمنية فقط
+    </label>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>تشغيل</th>
+        <th>المفتاح</th>
+        <th>الشخصية</th>
+        <th>المدة</th>
+        <th>النص المكتوب (text) / المنطوق (say)</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    let allEntries = [];
+    let currentAudio = null;
+
+    function stopAudio() {
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        currentAudio = null;
+      }
+    }
+
+    function durationFlag(entry) {
+      const dur = Number(entry.durationSec || 0);
+      if (dur <= 0) return '';
+      const spoken = String(entry.say || entry.text || '').replace(/[\s\u064B-\u065F.,!?؛:،ـ]+/g, '');
+      const n = Math.max(1, spoken.length);
+      if (dur < 0.16) return 'قصير جدًا';
+      const maxExp = Math.max(6.5, n * 0.28 + 3.2);
+      if (dur > maxExp) return 'أطول من المتوقع';
+      return '';
+    }
+
+    function playClip(file, hash) {
+      stopAudio();
+      const src = `../${file}${hash ? `?v=${encodeURIComponent(hash)}` : ''}`;
+      currentAudio = new Audio(src);
+      currentAudio.play().catch((err) => alert('تعذر التشغيل: ' + err.message));
+    }
+
+    function render() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const vf = document.getElementById('voiceFilter').value;
+      const flagOnly = document.getElementById('flagOnly').checked;
+
+      const filtered = allEntries.filter((e) => {
+        if (vf && e.voice !== vf) return false;
+        if (flagOnly && !e._flag) return false;
+        if (q) {
+          const hay = `${e.key} ${e.text || ''} ${e.say || ''} ${e.engine || ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const tbody = document.getElementById('rows');
+      tbody.innerHTML = filtered.map((e) => `
+        <tr class="${e._flag ? 'flagged' : ''}">
+          <td><button class="play-btn" type="button" data-file="${e.file}" data-hash="${e.hash || ''}">▶ اسمع</button></td>
+          <td><code>${e.key}</code><br/><small style="color:#64748b;">${e.engine || ''}</small></td>
+          <td><span class="badge v-${e.voice || 'Charon'}">${e.voice || '—'}</span></td>
+          <td>${e.durationSec ? `${e.durationSec}s` : '—'}${e._flag ? `<div class="warn-tag">⚠ ${e._flag}</div>` : ''}</td>
+          <td>
+            <div>${e.text || ''}</div>
+            ${e.say ? `<div class="say-box">🎙️ <strong>say:</strong> ${e.say}</div>` : ''}
+          </td>
+        </tr>
+      `).join('');
+
+      tbody.querySelectorAll('.play-btn').forEach((btn) => {
+        btn.addEventListener('click', () => playClip(btn.dataset.file, btn.dataset.hash));
+      });
+
+      const flaggedCount = allEntries.filter((e) => e._flag).length;
+      const byV = allEntries.reduce((acc, e) => { acc[e.voice] = (acc[e.voice] || 0) + 1; return acc; }, {});
+      document.getElementById('statsBar').textContent =
+        `الإجمالي: ${allEntries.length} مقطع | المعروض: ${filtered.length} | تنبيهات مدة: ${flaggedCount} | ` +
+        `Orus: ${byV.Orus || 0} • Puck: ${byV.Puck || 0} • Achird: ${byV.Achird || 0} • Charon: ${byV.Charon || 0}`;
+    }
+
+    document.getElementById('stopBtn').addEventListener('click', stopAudio);
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.getElementById('voiceFilter').addEventListener('change', render);
+    document.getElementById('flagOnly').addEventListener('change', render);
+
+    fetch('../audio/manifest.json?v=' + Date.now(), { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((m) => {
+        const entries = m.entries || {};
+        allEntries = Object.keys(entries).sort().map((key) => {
+          const item = { key, ...entries[key] };
+          item._flag = durationFlag(item);
+          return item;
+        });
+        render();
+      })
+      .catch((err) => {
+        document.getElementById('statsBar').textContent = 'تعذر تحميل manifest.json: ' + err.message;
+      });
+  </script>
+</body>
+</html>

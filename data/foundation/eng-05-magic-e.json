@@ -1,0 +1,55 @@
+{
+  "id": "foundation.eng-05-magic-e",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Magic e Wizard (cap/cape, kit/kite, hop/hope) 🪄",
+  "parentTitle": "تأسيس الإنجليزي ٥: حرف e السحري في آخر الكلمة",
+  "goal": "أن يعرف أنس أن حرف e الصامت في آخر الكلمة يجعل حرف العلة قبله يقول اسمه الطويل.",
+  "paperTask": "Write: cap → cape | kit → kite | hop → hope.",
+  "story": [
+    { "icon": "🪄", "title": "قصة الساحر الصامت (Magic e)", "text": "حرف e يجلس بهدوء في آخر الكلمة لا ينطق صوتًا، لكنه يرسل شرارة سحرية لحرف العلة قبله فيقول اسمه الطويل: cap ← cape، وkit ← kite، وhop ← hope!", "audioKey": "eng5.s1" }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    { "symbol": "cap → cape", "soundLabel": "a قصير ← A طويل", "icon": "🧢", "exampleWord": "cape", "exampleAr": "قبعة (cap) ← رداء بطل (cape)", "tipAr": "حرف e الصامت جعل حرف a يقول اسمه (إي)!", "nameAudioKey": "eng5.w.cap", "soundAudioKey": "eng5.w.cape", "exampleAudioKey": "eng5.w.cape" },
+    { "symbol": "kit → kite", "soundLabel": "i قصير ← I طويل", "icon": "🪁", "exampleWord": "kite", "exampleAr": "طائرة ورقية", "tipAr": "e السحرية حوّلت kit إلى kite!", "nameAudioKey": "eng5.w.kit", "soundAudioKey": "eng5.w.kite", "exampleAudioKey": "eng5.w.kite" },
+    { "symbol": "hop → hope", "soundLabel": "o قصير ← O طويل", "icon": "🌟", "exampleWord": "hope", "exampleAr": "أمل", "tipAr": "لاحظ كيف صار صوت o طويلًا كاسمه: hope!", "nameAudioKey": "eng5.w.hop", "soundAudioKey": "eng5.w.hope", "exampleAudioKey": "eng5.w.hope" }
+  ],
+  "blendingWords": [
+    { "word": "cape", "icon": "🦸", "meaningAr": "رداء البطل", "audioKey": "eng5.w.cape", "phonemes": [{ "text": "c", "audioKey": "eng2.p.c" }, { "text": "a_e" }, { "text": "p", "audioKey": "eng2.p.p" }] },
+    { "word": "kite", "icon": "🪁", "meaningAr": "طائرة ورقية", "audioKey": "eng5.w.kite", "phonemes": [{ "text": "k", "audioKey": "eng2.p.c" }, { "text": "i_e" }, { "text": "t", "audioKey": "eng2.p.t" }] },
+    { "word": "hope", "icon": "🌟", "meaningAr": "أمل", "audioKey": "eng5.w.hope", "phonemes": [{ "text": "h" }, { "text": "o_e" }, { "text": "p", "audioKey": "eng2.p.p" }] }
+  ],
+  "minimalPairs": [
+    { "promptAr": "اسمع الكلمة: هل هي cap (بدون e) أم cape (مع Magic e)؟", "audioKey": "eng5.w.cape", "options": ["cap", "cape"], "answerIndex": 1, "explainAr": "cape فيها صوت A الطويل بسبب Magic e!" },
+    { "promptAr": "اسمع الكلمة: هل هي kit أم kite؟", "audioKey": "eng5.w.kite", "options": ["kit", "kite"], "answerIndex": 1, "explainAr": "kite فيها حرف e السحري الصامت!" }
+  ],
+  "dictationWords": [
+    { "word": "kite", "icon": "🪁", "meaningAr": "طائرة ورقية", "phonemes": ["k", "i", "t", "e"], "missingIndex": 3, "missingOptions": ["e", "a", "o"], "audioKey": "eng5.w.kite" },
+    { "word": "cape", "icon": "🦸", "meaningAr": "رداء البطل", "phonemes": ["c", "a", "p", "e"], "missingIndex": 3, "missingOptions": ["e", "i", "u"], "audioKey": "eng5.w.cape" },
+    { "word": "hope", "icon": "🌟", "meaningAr": "أمل", "phonemes": ["h", "o", "p", "e"], "missingIndex": 1, "missingOptions": ["o", "a", "i"], "audioKey": "eng5.w.hope" }
+  ],
+  "examples": [
+    { "label": "cap → cape", "wordIndex": 0 },
+    { "label": "kit → kite", "wordIndex": 1 },
+    { "label": "hop → hope", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "Add Magic e to 'kit' → which word do you get?", "options": ["kit", "kite", "kate"], "answerIndex": 1, "explain": "kit + magic e = kite!", "audioKey": "eng5.w.kite" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "eng5.title", "goal": "eng5.goal", "labHint": "eng5.lab" },
+  "ttsTexts": {
+    "eng5.title": "Magic e Wizard.",
+    "eng5.goal": "See how silent magic e makes the vowel say its long name.",
+    "eng5.lab": "Compare the short word without e and the long word with magic e.",
+    "eng5.s1": "خلي بالك من الساحر الصغير! حرف e الساكت في آخر الكلمة بيبعت شرارة لحرف العلة اللي قبله، فيقول اسمه الطويل!",
+    "eng5.w.cap": "cap",
+    "eng5.w.cape": "cape",
+    "eng5.w.kit": "kit",
+    "eng5.w.kite": "kite",
+    "eng5.w.hop": "hop",
+    "eng5.w.hope": "hope"
+  }
+}

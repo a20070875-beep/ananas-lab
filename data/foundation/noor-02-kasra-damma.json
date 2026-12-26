@@ -1,0 +1,121 @@
+{
+  "id": "foundation.noor-02-kasra-damma",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "الكسرة 🔵 والضمة 🟢",
+  "parentTitle": "نور البيان ٢: مقارنة الحركات القصيرة الثلاث",
+  "goal": "أن يميّز أنس بين الفتحة الحمراء والكسرة الزرقاء والضمة الخضراء داخل الكلمة.",
+  "paperTask": "اكتب في كراستك: رَكِبَ — شَرِبَ — كُتِبَ.",
+  "story": [
+    { "icon": "🔵", "title": "المحطة ١: الكسرة المبتسمة", "text": "الكسرة خط أزرق تحت الحرف، ننزل بصوتنا لأسفل كأننا نبتسم: رِ — كِ — شِ!", "audioKey": "noor2.s1" },
+    { "icon": "🟢", "title": "المحطة ٢: الضمة المستديرة", "text": "الضمة واو خضراء صغيرة فوق الحرف، نضمّ شفتينا للأمام: كُ — رُ — فُ!", "audioKey": "noor2.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "رَكِبَ",
+      "icon": "🚌",
+      "meaning": "يركب الحافلة أو الدراجة",
+      "tip": "فتحة حمراء ← كسرة زرقاء ← فتحة حمراء!",
+      "cutHint": "رَ / كِ / بَ",
+      "syllablesText": "رَ / كِ / بَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor2.w.rakiba",
+      "train": [
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor2.c.ra" },
+        { "text": "كِ", "tag": "kasra", "audioKey": "noor2.c.ki" },
+        { "text": "بَ", "tag": "fatha", "audioKey": "noor2.c.ba" }
+      ],
+      "letters": [
+        { "text": "رَ", "tag": "fatha" },
+        { "text": "كِ", "tag": "kasra" },
+        { "text": "بَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "رَ", "audioKey": "noor2.c.ra" },
+        { "text": "كِ", "audioKey": "noor2.c.ki" },
+        { "text": "بَ", "audioKey": "noor2.c.ba" }
+      ]
+    },
+    {
+      "word": "شَرِبَ",
+      "icon": "🥤",
+      "meaning": "يشرب العصير أو الماء",
+      "tip": "لاحظ الكسرة الزرقاء تحت الراء: شَ - رِ - بَ.",
+      "cutHint": "شَ / رِ / بَ",
+      "syllablesText": "شَ / رِ / بَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor2.w.shariba",
+      "train": [
+        { "text": "شَ", "tag": "fatha", "audioKey": "noor2.c.sha" },
+        { "text": "رِ", "tag": "kasra", "audioKey": "noor2.c.ri" },
+        { "text": "بَ", "tag": "fatha", "audioKey": "noor2.c.ba" }
+      ],
+      "letters": [
+        { "text": "شَ", "tag": "fatha" },
+        { "text": "رِ", "tag": "kasra" },
+        { "text": "بَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "شَ", "audioKey": "noor2.c.sha" },
+        { "text": "رِ", "audioKey": "noor2.c.ri" },
+        { "text": "بَ", "audioKey": "noor2.c.ba" }
+      ]
+    },
+    {
+      "word": "كُتِبَ",
+      "icon": "📖",
+      "meaning": "الشيء المكتوب في الكتاب",
+      "tip": "ثلاث حركات مختلفة في كلمة واحدة: ضمة، كسرة، فتحة!",
+      "cutHint": "كُ / تِ / بَ",
+      "syllablesText": "كُ / تِ / بَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor2.w.kutiba",
+      "train": [
+        { "text": "كُ", "tag": "damma", "audioKey": "noor2.c.ku" },
+        { "text": "تِ", "tag": "kasra", "audioKey": "noor2.c.ti" },
+        { "text": "بَ", "tag": "fatha", "audioKey": "noor2.c.ba" }
+      ],
+      "letters": [
+        { "text": "كُ", "tag": "damma" },
+        { "text": "تِ", "tag": "kasra" },
+        { "text": "بَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "كُ", "audioKey": "noor2.c.ku" },
+        { "text": "تِ", "audioKey": "noor2.c.ti" },
+        { "text": "بَ", "audioKey": "noor2.c.ba" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: رَكِبَ", "wordIndex": 0 },
+    { "label": "مثال ٢: شَرِبَ", "wordIndex": 1 },
+    { "label": "مثال ٣: كُتِبَ", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "ما حركة حرف الكاف في كلمة «كُتِبَ»؟", "options": ["فتحة", "كسرة", "ضمة"], "answerIndex": 2, "explain": "الكاف فوقها ضمة خضراء: كُ.", "audioKey": "noor2.q1" },
+    { "prompt": "أين توضع الكسرة دائمًا؟", "options": ["فوق الحرف", "تحت الحرف", "بعد الكلمة"], "answerIndex": 1, "explain": "الكسرة الزرقاء دائمًا تحت الحرف.", "audioKey": "noor2.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor2.title", "goal": "noor2.goal", "labHint": "noor2.lab" },
+  "ttsTexts": {
+    "noor2.title": "الكسرة والضمة.",
+    "noor2.goal": "هدفنا أن نميّز بين الفتحة والكسرة والضمة بسهولة.",
+    "noor2.lab": "خلي بالك من الألوان يا بطل: الفتحة أحمر، والكسرة أزرق، والضمة أخضر!",
+    "noor2.s1": "الكسرة خط أزرق تحت الحرف، ننزل بصوتنا لتحت كأننا بنبتسم: رِ، كِ!",
+    "noor2.s2": "والضمة واو صغيرة خضراء فوق الحرف، نضم شفايفنا لقدام كده: كُ!",
+    "noor2.w.rakiba": "رَكِبَ.",
+    "noor2.w.shariba": "شَرِبَ.",
+    "noor2.w.kutiba": "كُتِبَ.",
+    "noor2.c.ra": "رَ",
+    "noor2.c.ki": "كِ",
+    "noor2.c.ba": "بَ",
+    "noor2.c.sha": "شَ",
+    "noor2.c.ri": "رِ",
+    "noor2.c.ku": "كُ",
+    "noor2.c.ti": "تِ",
+    "noor2.q1": "ما حركة حرف الكاف في كلمة كُتِبَ؟",
+    "noor2.q2": "أين توضع الكسرة دائمًا؟"
+  }
+}

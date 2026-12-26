@@ -1,0 +1,179 @@
+{
+  "version": "8",
+  "term": "الترم الأول ٢٠٢٦ / ٢٠٢٧",
+  "grade": "الصف الثالث الابتدائي المصري",
+  "governorate": "محافظة الفيوم",
+  "subjects": [
+    {
+      "id": "religion",
+      "title": "التربية الدينية الإسلامية",
+      "subtitle": "٣ وحدات • نسبة النجاح المطلوبة ٧٠٪",
+      "examDate": "٣ يناير",
+      "audioKey": "ui.subj.religion",
+      "units": [
+        {
+          "code": "u1",
+          "title": "الوحدة ١: الثقة بالله",
+          "note": "مكتملة في الدفعة الأولى",
+          "lessons": [
+            { "id": "religion.u1.l1", "code": "l1", "title": "أركان الإيمان", "path": "data/religion/u1-l1.json", "audioKey": "ui.rel.u1l1" },
+            { "id": "religion.u1.l2", "code": "l2", "title": "سورة الغاشية", "path": "data/religion/u1-l2.json", "isQuran": true, "note": "تلاوة يدوية (audio/quran/ghashiya.mp3)" },
+            { "id": "religion.u1.l3", "code": "l3", "title": "صلاة الجمعة", "path": "data/religion/u1-l3.json", "audioKey": "ui.rel.u1l3" },
+            { "id": "religion.u1.l4", "code": "l4", "title": "عام الحزن", "path": "data/religion/u1-l4.json", "audioKey": "ui.rel.u1l4" },
+            { "id": "religion.u1.l5", "code": "l5", "title": "نبي الله زكريا عليه السلام", "path": "data/religion/u1-l5.json", "audioKey": "ui.rel.u1l5" },
+            { "id": "religion.u1.l6", "code": "l6", "title": "الثقة بالله", "path": "data/religion/u1-l6.json", "audioKey": "ui.rel.u1l6" }
+          ]
+        },
+        {
+          "code": "u2",
+          "title": "الوحدة ٢: الإيمان والمحبة",
+          "lessons": [
+            { "id": "religion.u2.l1", "code": "l1", "title": "بين الإسلام والإيمان" },
+            { "id": "religion.u2.l2", "code": "l2", "title": "سورة الأعلى", "isQuran": true, "note": "تلاوة يدوية" },
+            { "id": "religion.u2.l3", "code": "l3", "title": "صلاة العيدين" },
+            { "id": "religion.u2.l4", "code": "l4", "title": "رحلة الطائف" },
+            { "id": "religion.u2.l5", "code": "l5", "title": "نبي الله عيسى عليه السلام" },
+            { "id": "religion.u2.l6", "code": "l6", "title": "المحبة" }
+          ]
+        },
+        {
+          "code": "u3",
+          "title": "الوحدة ٣: الإيمان والصداقة",
+          "lessons": [
+            { "id": "religion.u3.l1", "code": "l1", "title": "الإيمان بالله تعالى" },
+            { "id": "religion.u3.l2", "code": "l2", "title": "سورة الطارق", "isQuran": true, "note": "تلاوة يدوية" },
+            { "id": "religion.u3.l3", "code": "l3", "title": "شروط صحة الصلاة" },
+            { "id": "religion.u3.l4", "code": "l4", "title": "الإسراء والمعراج" },
+            { "id": "religion.u3.l5", "code": "l5", "title": "أبو بكر الصديق" },
+            { "id": "religion.u3.l6", "code": "l6", "title": "الصداقة" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "title": "اللغة العربية",
+      "subtitle": "٣ وحدات حيّة كاملة (٩ دروس) + تأسيس نور البيان الموازي",
+      "examDate": "٩ يناير",
+      "audioKey": "ui.subj.arabic",
+      "units": [
+        {
+          "code": "u1",
+          "title": "الوحدة ١: العمل والأمل",
+          "note": "٣ دروس حيّة ومفعّلة بالكامل",
+          "lessons": [
+            { "id": "arabic.u1.l1", "code": "l1", "title": "١. القراءة المتحررة (العمل والأمل)", "path": "data/arabic/u1-l1.json", "note": "الفكرة، المعاني، المضاد، المفردات", "audioKey": "ar.u1l1.title" },
+            { "id": "arabic.u1.l2", "code": "l2", "title": "٢. أدوات الاستفهام وأسماء الإشارة", "path": "data/arabic/u1-l2.json", "note": "متى، أين، لماذا، كيف، هل، كم، ما + هذا/هذه/هذان/هاتان/هؤلاء", "audioKey": "ar.u1l2.title" },
+            { "id": "arabic.u1.l3", "code": "l3", "title": "٣. التحليل الصوتي واللام الشمسية والقمرية", "path": "data/arabic/u1-l3.json", "note": "مرتبط بمعمل نور البيان", "audioKey": "ar.u1l3.title" }
+          ]
+        },
+        {
+          "code": "u2",
+          "title": "الوحدة ٢: صفاتي الجميلة",
+          "note": "٣ دروس حيّة ومفعّلة بالكامل",
+          "lessons": [
+            { "id": "arabic.u2.l1", "code": "l1", "title": "١. قراءة متحررة ونشيد (صفاتي الجميلة)", "path": "data/arabic/u2-l1.json", "note": "فهم النص والأناشيد وخط النسخ", "audioKey": "ar.u2l1.title" },
+            { "id": "arabic.u2.l2", "code": "l2", "title": "٢. المفرد والمثنى والجمع + الاسم والفعل", "path": "data/arabic/u2-l2.json", "note": "علامات الاسم + ماضٍ، مضارع، أمر", "audioKey": "ar.u2l2.title" },
+            { "id": "arabic.u2.l3", "code": "l3", "title": "٣. التنوين و (ة / ت / هـ)", "path": "data/arabic/u2-l3.json", "note": "مرتبط بمعمل نور البيان", "audioKey": "ar.u2l3.title" }
+          ]
+        },
+        {
+          "code": "u3",
+          "title": "الوحدة ٣: أحب بلدي",
+          "note": "٣ دروس حيّة ومفعّلة بالكامل",
+          "lessons": [
+            { "id": "arabic.u3.l1", "code": "l1", "title": "١. قراءة متحررة (خريطة الكلمة وشبكة المفردات)", "path": "data/arabic/u3-l1.json", "note": "أحب بلدي مصر", "audioKey": "ar.u3l1.title" },
+            { "id": "arabic.u3.l2", "code": "l2", "title": "٢. أسلوب النفي وحروف الجر والعطف", "path": "data/arabic/u3-l2.json", "note": "لم، لن، لا + حروف الجر + و، ف، ثم", "audioKey": "ar.u3l2.title" },
+            { "id": "arabic.u3.l3", "code": "l3", "title": "٣. التعبير الكتابي والإملاء وقاموس الامتحان", "path": "data/arabic/u3-l3.json", "note": "فقرة، لافتة، ٣ جمل إملاء، قاموس الأوامر", "audioKey": "ar.u3l3.title" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "الرياضيات (منهج ياباني)",
+      "subtitle": "٨ موضوعات بالأرقام العربية (٠-٩)",
+      "examDate": "١٠ يناير",
+      "audioKey": "ui.subj.math",
+      "units": [
+        {
+          "code": "u1",
+          "title": "دروس الرياضيات — الترم الأول",
+          "lessons": [
+            { "id": "math.u1.l1", "code": "l1", "title": "قواعد الضرب (المصفوفات)", "path": "data/math/u1-l1.json", "note": "مع لعبة الخطوط المتقاطعة + تأسيس موازٍ" },
+            { "id": "math.u1.l2", "code": "l2", "title": "الوقت والمدة (ساعة ٦٠ شرطة)" },
+            { "id": "math.u1.l3", "code": "l3", "title": "القسمة (التوزيع والنماذج الشريطية)" },
+            { "id": "math.u1.l4", "code": "l4", "title": "الجمع والطرح (أصدقاء العشرة / Sakuranbo)" },
+            { "id": "math.u1.l5", "code": "l5", "title": "الطول" },
+            { "id": "math.u1.l6", "code": "l6", "title": "تنظيم البيانات" },
+            { "id": "math.u1.l7", "code": "l7", "title": "القيمة المكانية (قصة مدينة العمالقة)" },
+            { "id": "math.u1.l8", "code": "l8", "title": "الضرب الرأسي (نموذج المساحة)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "English",
+      "subtitle": "6 Units • LTR Reading & Phonics",
+      "examDate": "١١ يناير",
+      "audioKey": "ui.subj.english",
+      "units": [
+        {
+          "code": "u1",
+          "title": "Term 1 Units",
+          "lessons": [
+            { "id": "english.u1.l1", "code": "l1", "title": "U1: Let's Learn Together (wh)" },
+            { "id": "english.u2.l1", "code": "l1", "title": "U2: My Family and I" },
+            { "id": "english.u3.l1", "code": "l1", "title": "U3: Together Is Better" },
+            { "id": "english.u4.l1", "code": "l1", "title": "U4: New Adventures" },
+            { "id": "english.u5.l1", "code": "l1", "title": "U5: Dare to Dream" },
+            { "id": "english.u6.l1", "code": "l1", "title": "U6: The Power of Stories" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "title": "مسار التأسيس الموازي",
+      "subtitle": "خطوات بسيطة تدعم العربي والرياضيات",
+      "audioKey": "ui.subj.foundation",
+      "units": [
+        {
+          "code": "math",
+          "title": "تأسيس الرياضيات",
+          "lessons": [
+            { "id": "foundation.repeated-addition", "slug": "repeated-addition", "subject": "foundation", "title": "الجمع المتكرر (مفتاح الضرب)", "path": "data/foundation/repeated-addition.json", "note": "تأسيس موازٍ لدرس المصفوفات" }
+          ]
+        },
+        {
+          "code": "noor",
+          "title": "نور البيان (معمل القراءة والإملاء والتتبع)",
+          "note": "٧ دروس حيّة ومفعّلة بالكامل",
+          "lessons": [
+            { "id": "foundation.noor-01-fatha", "slug": "noor-01-fatha", "subject": "foundation", "title": "١. أصوات الحروف والفتحة", "path": "data/foundation/noor-01-fatha.json", "note": "قطار التجميع + مقص + إملاء + سبورة تتبع", "audioKey": "noor1.title" },
+            { "id": "foundation.noor-02-kasra-damma", "slug": "noor-02-kasra-damma", "subject": "foundation", "title": "٢. الكسرة والضمة", "path": "data/foundation/noor-02-kasra-damma.json", "note": "مقارنة الحركات الثلاث", "audioKey": "noor2.title" },
+            { "id": "foundation.noor-03-madd", "slug": "noor-03-madd", "subject": "foundation", "title": "٣. المدود الثلاثة (ا / ي / و)", "path": "data/foundation/noor-03-madd.json", "note": "مقارنة القصير بالطويل", "audioKey": "noor3.title" },
+            { "id": "foundation.noor-04-sukoon-qamar", "slug": "noor-04-sukoon-qamar", "subject": "foundation", "title": "٤. السكون واللام القمرية", "path": "data/foundation/noor-04-sukoon-qamar.json", "note": "إشارة قف الحمراء", "audioKey": "noor4.title" },
+            { "id": "foundation.noor-05-tanween", "slug": "noor-05-tanween", "subject": "foundation", "title": "٥. التنوين والجرس الخفي", "path": "data/foundation/noor-05-tanween.json", "note": "الفتح والكسر والضم", "audioKey": "noor5.title" },
+            { "id": "foundation.noor-06-shadda-shams", "slug": "noor-06-shadda-shams", "subject": "foundation", "title": "٦. الشدة التوأم واللام الشمسية", "path": "data/foundation/noor-06-shadda-shams.json", "note": "فك الشدة لحرفين", "audioKey": "noor6.title" },
+            { "id": "foundation.noor-07-taa-haa", "slug": "noor-07-taa-haa", "subject": "foundation", "title": "٧. التاء المربوطة والمفتوحة والهاء", "path": "data/foundation/noor-07-taa-haa.json", "note": "اختبار السكون والضمة", "audioKey": "noor7.title" }
+          ]
+        },
+        {
+          "code": "english_foundation",
+          "title": "تأسيس الفونيكس والإملاء الإنجليزي (Synthetic Phonics)",
+          "note": "٦ دروس حيّة ومفعّلة بالكامل",
+          "lessons": [
+            { "id": "foundation.eng-01-sounds-vowels", "slug": "eng-01-sounds-vowels", "subject": "foundation", "title": "1. Pure Sounds & Vowels Face", "path": "data/foundation/eng-01-sounds-vowels.json", "note": "a, e, i, o, u", "audioKey": "eng1.title" },
+            { "id": "foundation.eng-02-cvc-blending", "slug": "eng-02-cvc-blending", "subject": "foundation", "title": "2. CVC Blending Zipper", "path": "data/foundation/eng-02-cvc-blending.json", "note": "cat, bed, pig, dog, sun", "audioKey": "eng2.title" },
+            { "id": "foundation.eng-03-tricky-sounds", "slug": "eng-03-tricky-sounds", "subject": "foundation", "title": "3. Tricky Sounds (p/b, f/v, a/e/i)", "path": "data/foundation/eng-03-tricky-sounds.json", "note": "Minimal Pairs Ear Lab", "audioKey": "eng3.title" },
+            { "id": "foundation.eng-04-digraphs", "slug": "eng-04-digraphs", "subject": "foundation", "title": "4. Digraphs (sh, ch, th, ph, wh, ck)", "path": "data/foundation/eng-04-digraphs.json", "note": "مرتبط بـ Connect 3", "audioKey": "eng4.title" },
+            { "id": "foundation.eng-05-magic-e", "slug": "eng-05-magic-e", "subject": "foundation", "title": "5. Magic e Wizard", "path": "data/foundation/eng-05-magic-e.json", "note": "cap/cape, kit/kite, hop/hope", "audioKey": "eng5.title" },
+            { "id": "foundation.eng-06-exam-dictation-punct", "slug": "eng-06-exam-dictation-punct", "subject": "foundation", "title": "6. Exam Dictation & Punctuation Crown", "path": "data/foundation/eng-06-exam-dictation-punct.json", "note": "التاج والحارس + إملاء", "audioKey": "eng6.title" }
+          ]
+        }
+      ]
+    }
+  ]
+}

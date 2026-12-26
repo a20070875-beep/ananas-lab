@@ -1,0 +1,117 @@
+{
+  "id": "foundation.noor-03-madd",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "المدود الثلاثة (ا / ي / و) 🟡",
+  "parentTitle": "نور البيان ٣: مقارنة الصوت القصير بالطويل",
+  "goal": "أن يمدّ أنس صوت الحرف الممدود (قَمَ مقابل قَامَ) ويحافظ على المد مع الممدود عند التحليل.",
+  "paperTask": "اكتب المقارنة في كراستك: قَمَ ← قَامَ.",
+  "story": [
+    { "icon": "🟡", "title": "المحطة ١: قاعدة المد الذهبية", "text": "حروف المد ثلاثة: الألف تحب الفتحة (قَا)، والياء تحب الكسرة (فِي)، والواو تحب الضمة (نُو)!", "audioKey": "noor3.s1" },
+    { "icon": "✂️", "title": "المحطة ٢: المد صديق الممدود", "text": "عند القص بالمقص، لا نفصل حرف المد عن الحرف الذي قبله أبدًا — يمشيان معًا في مقطع واحد!", "audioKey": "noor3.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "قَامَ",
+      "icon": "🧍",
+      "meaning": "وقف من مكانه",
+      "compare": "قَمَ (قصير) ← قَامَ (طويل)",
+      "tip": "مد بالألف: قَا يبقى معًا في عربة واحدة!",
+      "cutHint": "لا تقص بين القاف والألف! قَا / مَ.",
+      "syllablesText": "قَا / مَ",
+      "correctCuts": [1],
+      "audioKey": "noor3.w.qama",
+      "train": [
+        { "text": "قَا", "tag": "madd", "audioKey": "noor3.c.qaa" },
+        { "text": "مَ", "tag": "fatha", "audioKey": "noor3.c.ma" }
+      ],
+      "letters": [
+        { "text": "قَ", "tag": "fatha" },
+        { "text": "ا", "tag": "madd" },
+        { "text": "مَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "قَا", "audioKey": "noor3.c.qaa" },
+        { "text": "مَ", "audioKey": "noor3.c.ma" }
+      ]
+    },
+    {
+      "word": "فِيلُ",
+      "icon": "🐘",
+      "meaning": "حيوان الفيل الكبير",
+      "compare": "فِلُ (قصير) ← فِيلُ (طويل)",
+      "tip": "مد بالياء بعد الكسرة: فِي / لُ.",
+      "cutHint": "الياء تسكن مع الفاء المكسورة: فِي / لُ.",
+      "syllablesText": "فِي / لُ",
+      "correctCuts": [1],
+      "audioKey": "noor3.w.feelu",
+      "train": [
+        { "text": "فِي", "tag": "madd", "audioKey": "noor3.c.fee" },
+        { "text": "لُ", "tag": "damma", "audioKey": "noor3.c.lu" }
+      ],
+      "letters": [
+        { "text": "فِ", "tag": "kasra" },
+        { "text": "ي", "tag": "madd" },
+        { "text": "لُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "فِي", "audioKey": "noor3.c.fee" },
+        { "text": "لُ", "audioKey": "noor3.c.lu" }
+      ]
+    },
+    {
+      "word": "نُورُ",
+      "icon": "💡",
+      "meaning": "الضوء الجميل",
+      "compare": "نُرُ (قصير) ← نُورُ (طويل)",
+      "tip": "مد بالواو بعد الضمة: نُو / رُ.",
+      "cutHint": "الواو تبقى مع النون المضمومة: نُو / رُ.",
+      "syllablesText": "نُو / رُ",
+      "correctCuts": [1],
+      "audioKey": "noor3.w.nooru",
+      "train": [
+        { "text": "نُو", "tag": "madd", "audioKey": "noor3.c.noo" },
+        { "text": "رُ", "tag": "damma", "audioKey": "noor3.c.ru" }
+      ],
+      "letters": [
+        { "text": "نُ", "tag": "damma" },
+        { "text": "و", "tag": "madd" },
+        { "text": "رُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "نُو", "audioKey": "noor3.c.noo" },
+        { "text": "رُ", "audioKey": "noor3.c.ru" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: مد بالألف (قَمَ / قَامَ)", "wordIndex": 0 },
+    { "label": "مثال ٢: مد بالياء (فِيلُ)", "wordIndex": 1 },
+    { "label": "مثال ٣: مد بالواو (نُورُ)", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "أي كلمة تحتوي مدًا بالألف؟", "options": ["قَامَ", "قَمَ", "نُورُ"], "answerIndex": 0, "explain": "قَامَ فيها ألف مد بعد الفتحة.", "audioKey": "noor3.q1" },
+    { "prompt": "ما التحليل الصحيح لكلمة «فِيلُ»؟", "options": ["فِ / ي / لُ", "فِي / لُ", "فِ / يلُ"], "answerIndex": 1, "explain": "حرف المد يبقى دائمًا مع الحرف الممدود قبله.", "audioKey": "noor3.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor3.title", "goal": "noor3.goal", "labHint": "noor3.lab" },
+  "ttsTexts": {
+    "noor3.title": "المدود الثلاثة بالألف والياء والواو.",
+    "noor3.goal": "هدفنا أن نميّز بين الصوت القصير والطويل ونحفظ قاعدة المد مع الممدود.",
+    "noor3.lab": "خلي بالك في مقص التحليل.. متفصلش حرف المد عن الحرف اللي قبله أبدًا!",
+    "noor3.s1": "الألف بتحب الفتحة زي قَا، والياء بتحب الكسرة زي فِي، والواو بتحب الضمة زي نُو!",
+    "noor3.s2": "المد صاحب الممدود، بيمشوا مع بعض دايمًا في مقطع واحد!",
+    "noor3.w.qama": "قَامَ.",
+    "noor3.w.feelu": "فِيلُ.",
+    "noor3.w.nooru": "نُورُ.",
+    "noor3.c.qaa": "قَا",
+    "noor3.c.ma": "مَ",
+    "noor3.c.fee": "فِي",
+    "noor3.c.lu": "لُ",
+    "noor3.c.noo": "نُو",
+    "noor3.c.ru": "رُ",
+    "noor3.q1": "أي كلمة تحتوي مدًا بالألف؟",
+    "noor3.q2": "ما التحليل الصحيح لكلمة فِيلُ؟"
+  }
+}

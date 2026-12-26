@@ -1,0 +1,55 @@
+{
+  "id": "foundation.eng-03-tricky-sounds",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Tricky Sounds Lab (p/b, a/e/i, c/k/s, f/v) 👂",
+  "parentTitle": "تأسيس الإنجليزي ٣: تمييز الأصوات المتشابهة للأطفال العرب",
+  "goal": "أن يميّز أنس بدقة بين p وb، وf وv، وa وe وi بالاستماع والنفخة الهوائية.",
+  "paperTask": "Write the pairs: pen / ben — fan / van.",
+  "story": [
+    { "icon": "💨", "title": "اختبار الورقة أمام الفم (p vs b)", "text": "حرف p يخرج بنفخة هواء قوية تحرّك الورقة (pen)، بينما b صوته ثقيل من الحنجرة (bag)!", "audioKey": "eng3.s1" },
+    { "icon": "🐝", "title": "اختبار الاهتزاز (f vs v)", "text": "حرف f هواء ناعم فقط (fan)، أما v فيصنع اهتزازًا مثل النحلة (van)!", "audioKey": "eng3.s2" }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    { "symbol": "p / b", "soundLabel": "p = هواء 💨 | b = ثقيل", "icon": "🖊️", "exampleWord": "pen vs bag", "exampleAr": "قلم مقابل حقيبة", "tipAr": "ضع يدك أمام فمك: عند نطق pen ستشعر بهواء قوي!", "nameAudioKey": "eng3.w.pen", "soundAudioKey": "eng3.w.bag", "exampleAudioKey": "eng3.w.pen" },
+    { "symbol": "f / v", "soundLabel": "f = ناعم | v = اهتزاز 🐝", "icon": "🚐", "exampleWord": "fan vs van", "exampleAr": "مروحة مقابل شاحنة", "tipAr": "مع حرف v المس حلقك وستشعر برعشة خفيفة!", "nameAudioKey": "eng3.w.fan", "soundAudioKey": "eng3.w.van", "exampleAudioKey": "eng3.w.van" },
+    { "symbol": "a / e / i", "soundLabel": "pan / pen / pin", "icon": "📌", "exampleWord": "pan / pen / pin", "exampleAr": "مقلاة / قلم / دبوس", "tipAr": "a فم مفتوح أكثر، e ابتسامة متوسطة، i كسرة قصيرة سريعة!", "nameAudioKey": "eng3.w.pan", "soundAudioKey": "eng3.w.pin", "exampleAudioKey": "eng3.w.pen" }
+  ],
+  "blendingWords": [],
+  "minimalPairs": [
+    { "promptAr": "اسمع بتركيز: هل هي pen (نفخة هواء) أم ben؟", "audioKey": "eng3.w.pen", "options": ["pen", "ben"], "answerIndex": 0, "explainAr": "pen تبدأ بنفخة الهواء القوية p!" },
+    { "promptAr": "اسمع بتركيز: هل سمعت fan أم van (اهتزاز)؟", "audioKey": "eng3.w.van", "options": ["fan", "van"], "answerIndex": 1, "explainAr": "van فيها صوت v المهتز مثل النحلة!" },
+    { "promptAr": "اسمع الكلمة الوسطى: pan أم pen أم pin؟", "audioKey": "eng3.w.pin", "options": ["pan", "pen", "pin"], "answerIndex": 2, "explainAr": "pin تحتوي صوت i القصير السريع!" },
+    { "promptAr": "اسمع: bag أم pag؟", "audioKey": "eng3.w.bag", "options": ["bag", "pag"], "answerIndex": 0, "explainAr": "bag تبدأ بصوت b الثقيل!" }
+  ],
+  "dictationWords": [
+    { "word": "pen", "icon": "🖊️", "meaningAr": "قلم جاف", "phonemes": ["p", "e", "n"], "missingIndex": 0, "missingOptions": ["p", "b", "d"], "audioKey": "eng3.w.pen" },
+    { "word": "van", "icon": "🚐", "meaningAr": "شاحنة صغيرة", "phonemes": ["v", "a", "n"], "missingIndex": 0, "missingOptions": ["f", "v", "b"], "audioKey": "eng3.w.van" },
+    { "word": "pin", "icon": "📌", "meaningAr": "دبوس", "phonemes": ["p", "i", "n"], "missingIndex": 1, "missingOptions": ["a", "e", "i"], "audioKey": "eng3.w.pin" }
+  ],
+  "examples": [
+    { "label": "Pair 1: p vs b (pen/bag)", "wordIndex": 0 },
+    { "label": "Pair 2: f vs v (fan/van)", "wordIndex": 1 },
+    { "label": "Pair 3: a/e/i (pan/pen/pin)", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "Which letter makes a strong puff of air (نفخة هواء)?", "options": ["p", "b", "v"], "answerIndex": 0, "explain": "The letter p pops with a clear puff of air.", "audioKey": "eng3.w.pen" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "eng3.title", "goal": "eng3.goal", "labHint": "eng3.lab" },
+  "ttsTexts": {
+    "eng3.title": "Tricky Sounds Lab.",
+    "eng3.goal": "Tell apart p and b, f and v, and short vowels a, e, and i.",
+    "eng3.lab": "Listen carefully in the Smart Ear Lab and choose the matching word.",
+    "eng3.s1": "خلي بالك! حرف p بيطلع بنفخة هوا جامدة زي pen، إنما حرف b تقيل كده زي bag!",
+    "eng3.s2": "حرف f هوا ناعم زي fan، إنما حرف v فيه زَنّة زي النحلة في كلمة van!",
+    "eng3.w.pen": "pen",
+    "eng3.w.bag": "bag",
+    "eng3.w.fan": "fan",
+    "eng3.w.van": "van",
+    "eng3.w.pan": "pan",
+    "eng3.w.pin": "pin"
+  }
+}

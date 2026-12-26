@@ -1,0 +1,123 @@
+{
+  "id": "foundation.noor-01-fatha",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "أصوات الحروف والفتحة 🔴",
+  "parentTitle": "نور البيان ١: الفتحة والتجميع الثلاثي السريع",
+  "goal": "أن يدمج أنس حروف الكلمة الثلاثية المفتوحة في نفس واحد بسهولة دون تهجئة بطيئة.",
+  "paperTask": "اكتب في كراستك الكلمتين: كَتَبَ — زَرَعَ.",
+  "story": [
+    { "icon": "🚂", "title": "المحطة ١: عربة الفتحة الحمراء", "text": "الفتحة شرطة حمراء صغيرة فوق رأس الحرف، تقول لنا: افتح فمك قليلًا وابتسم!", "audioKey": "noor1.s1" },
+    { "icon": "⚡", "title": "المحطة ٢: القطار السريع لا يقف", "text": "عندما نركّب (كَ + تَ + بَ)، لا نقول كاف ثم تاء! بل نقولها بسرعة في قطار واحد: كَتَبَ!", "audioKey": "noor1.s2" }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "كَتَبَ",
+      "icon": "✏️",
+      "meaning": "يكتب بالقلم",
+      "tip": "كل الحروف الثلاثة عليها فتحة حمراء — اجمعها بسرعة!",
+      "cutHint": "كل حرف متحرك لوحده مقطع قصير: كَ / تَ / بَ.",
+      "syllablesText": "كَ / تَ / بَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor1.w.kataba",
+      "train": [
+        { "text": "كَ", "tag": "fatha", "audioKey": "noor1.c.ka" },
+        { "text": "تَ", "tag": "fatha", "audioKey": "noor1.c.ta" },
+        { "text": "بَ", "tag": "fatha", "audioKey": "noor1.c.ba" }
+      ],
+      "letters": [
+        { "text": "كَ", "tag": "fatha" },
+        { "text": "تَ", "tag": "fatha" },
+        { "text": "بَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "كَ", "audioKey": "noor1.c.ka" },
+        { "text": "تَ", "audioKey": "noor1.c.ta" },
+        { "text": "بَ", "audioKey": "noor1.c.ba" }
+      ]
+    },
+    {
+      "word": "زَرَعَ",
+      "icon": "🌱",
+      "meaning": "يزرع نبتة في التربة",
+      "tip": "افتح فمك مع كل حرف: زَ - رَ - عَ.",
+      "cutHint": "ثلاث حركات قصيرة = ثلاث مقاطع.",
+      "syllablesText": "زَ / رَ / عَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor1.w.zaraa",
+      "train": [
+        { "text": "زَ", "tag": "fatha", "audioKey": "noor1.c.za" },
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor1.c.ra" },
+        { "text": "عَ", "tag": "fatha", "audioKey": "noor1.c.aa" }
+      ],
+      "letters": [
+        { "text": "زَ", "tag": "fatha" },
+        { "text": "رَ", "tag": "fatha" },
+        { "text": "عَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "زَ", "audioKey": "noor1.c.za" },
+        { "text": "رَ", "audioKey": "noor1.c.ra" },
+        { "text": "عَ", "audioKey": "noor1.c.aa" }
+      ]
+    },
+    {
+      "word": "جَلَسَ",
+      "icon": "🪑",
+      "meaning": "يجلس بهدوء على الكرسي",
+      "tip": "ركّب العربات معًا دون توقف: جَلَسَ.",
+      "cutHint": "اقطع بعد كل حرف مفتوح.",
+      "syllablesText": "جَ / لَ / سَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor1.w.jalasa",
+      "train": [
+        { "text": "جَ", "tag": "fatha", "audioKey": "noor1.c.ja" },
+        { "text": "لَ", "tag": "fatha", "audioKey": "noor1.c.la" },
+        { "text": "سَ", "tag": "fatha", "audioKey": "noor1.c.sa" }
+      ],
+      "letters": [
+        { "text": "جَ", "tag": "fatha" },
+        { "text": "لَ", "tag": "fatha" },
+        { "text": "سَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "جَ", "audioKey": "noor1.c.ja" },
+        { "text": "لَ", "audioKey": "noor1.c.la" },
+        { "text": "سَ", "audioKey": "noor1.c.sa" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: كَتَبَ", "wordIndex": 0 },
+    { "label": "مثال ٢: زَرَعَ", "wordIndex": 1 },
+    { "label": "مثال ٣: جَلَسَ", "wordIndex": 2 }
+  ],
+  "questions": [
+    { "prompt": "ما الكلمة الناتجة من دمج (كَ + تَ + بَ)؟", "options": ["كَتَبَ", "جَلَسَ", "زَرَعَ"], "answerIndex": 0, "explain": "عندما نجمعها سريعًا تصبح كَتَبَ.", "audioKey": "noor1.q1" },
+    { "prompt": "كم مقطعًا صوتيًا في كلمة «زَرَعَ»؟", "options": ["مقطعان", "٣ مقاطع", "٤ مقاطع"], "answerIndex": 1, "explain": "زَ / رَ / عَ ثلاثة مقاطع قصيرة.", "audioKey": "noor1.q2" }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor1.title", "goal": "noor1.goal", "labHint": "noor1.lab" },
+  "ttsTexts": {
+    "noor1.title": "أصوات الحروف والفتحة.",
+    "noor1.goal": "هدفنا أن ندمج الحروف المفتوحة في كلمة واحدة بسرعة.",
+    "noor1.lab": "بصّ يا بطل! اضغط على كل حرف عشان تسمع صوته بالفتحة، وبعدين اضغط ادمج الكلمة!",
+    "noor1.s1": "بصّ معايا.. الفتحة شرطة حمراء صغيرة فوق راس الحرف، بتقولك افتح بقّك شوية وابتسم!",
+    "noor1.s2": "لما نجمع كاف وتاء وباء بالفتحة بسرعة، بنسمع الكلمة مرة واحدة: كَتَبَ! يلا جرّبها!",
+    "noor1.w.kataba": "كَتَبَ.",
+    "noor1.w.zaraa": "زَرَعَ.",
+    "noor1.w.jalasa": "جَلَسَ.",
+    "noor1.c.ka": "كَ",
+    "noor1.c.ta": "تَ",
+    "noor1.c.ba": "بَ",
+    "noor1.c.za": "زَ",
+    "noor1.c.ra": "رَ",
+    "noor1.c.aa": "عَ",
+    "noor1.c.ja": "جَ",
+    "noor1.c.la": "لَ",
+    "noor1.c.sa": "سَ",
+    "noor1.q1": "ما الكلمة الناتجة من دمج كَ وتَ وبَ؟",
+    "noor1.q2": "كم مقطعًا صوتيًا في كلمة زَرَعَ؟"
+  }
+}
