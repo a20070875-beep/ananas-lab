@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>مختبر البطل أناناس V9-A — الصف الثالث الابتدائي</title>
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="البطل أنس" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/icon-512.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/icons/icon-192.png" />
+  <title>مختبر البطل أناناس V9-A.1 — الصف الثالث الابتدائي</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet" />
@@ -11,33 +19,6 @@
 </head>
 <body>
   <header class="sticky-header" id="siteHeader">
-    <div class="mode-strip" id="modeStrip">
-      <button class="pill-btn mode-btn" id="modeBtn" type="button">
-        <span class="pill-ico" aria-hidden="true">🍍</span>
-        <span>وضع أنس</span>
-      </button>
-      <button class="pill-btn exam-btn" id="examBtn" type="button">
-        <span class="pill-ico" aria-hidden="true">📝</span>
-        <span>وضع الامتحان</span>
-      </button>
-      <button class="pill-btn cloud-pill" id="cloudPill" type="button">
-        <span class="pill-ico" aria-hidden="true">☁️</span>
-        <span>غير مربوط</span>
-      </button>
-      <button class="pill-btn reset-btn" id="resetBtn" type="button" title="تصفير الجلسة">
-        <span class="pill-ico" aria-hidden="true">🔄</span>
-        <span class="hide-xs">تصفير</span>
-      </button>
-      <button class="pill-btn sfx-btn" id="sfxBtn" type="button" aria-label="تبديل المؤثرات الصوتية">🔊</button>
-    </div>
-
-    <div class="banner-warn test-banner" id="testBanner" hidden>
-      🧪 أنت في «وضع تجربة ولي الأمر» — لا يُحتسب ولا يُرسل للسحابة إطلاقًا!
-    </div>
-    <div class="banner-warn exam-banner" id="examBanner" hidden>
-      📝 «وضع الامتحان» مفعّل — حاول القراءة أولًا قبل الصوت، واكتب إجابتك بخط يدك في كراسة أنس!
-    </div>
-
     <div class="hero-bar">
       <a class="brand-link" href="#/" id="brandHomeLink">
         <span class="brand-logo" aria-hidden="true">
@@ -55,14 +36,25 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong>مختبر البطل أناناس <span class="ver-tag">V9-A</span></strong>
+          <strong>مختبر البطل أناناس <span class="ver-tag">V9-A.1</span></strong>
           <small id="heroStudentSub">الصف الثالث الابتدائي • الفيوم ٢٠٢٦ / ٢٠٢٧</small>
         </span>
       </a>
       <div class="hero-stats">
+        <span class="active-mode-badge" id="activeModeBadge" hidden></span>
         <div class="stat-chip stars-chip" id="starsChip">⭐ ٠</div>
-        <a class="stat-chip report-chip" href="#/report">🏆 التقرير</a>
+        <button class="pill-btn parent-menu-btn" id="parentMenuBtn" type="button" aria-haspopup="dialog" aria-controls="parentModal" aria-label="قائمة ولي الأمر">
+          <span class="status-dot" id="parentStatusDot" aria-hidden="true"></span>
+          <span>⚙️ ولي الأمر</span>
+        </button>
       </div>
+    </div>
+
+    <div class="banner-warn test-banner" id="testBanner" hidden>
+      🧪 وضع تجربة ولي الأمر مفعّل — لا يُحتسب ولا يُرسل للسحابة!
+    </div>
+    <div class="banner-warn exam-banner" id="examBanner" hidden>
+      📝 وضع الامتحان مفعّل — اقرأ قبل الصوت واكتب بخط يدك!
     </div>
 
     <nav class="quick-nav" id="quickNav" aria-label="التنقل السريع"></nav>
@@ -73,9 +65,46 @@
   </main>
 
   <footer class="site-footer">
-    <p>مختبر البطل أناناس V9-A • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
+    <p>مختبر البطل أناناس V9-A.1 • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
     <p class="footer-note">بدون موسيقى خلفية • بدون Web Speech API • تلاوة القرآن يدوية فقط</p>
   </footer>
+
+  <!-- Parent Controls Drawer / Modal -->
+  <div class="modal-overlay" id="parentModal" role="dialog" aria-modal="true" aria-labelledby="parentModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="parentModalTitle">⚙️ لوحة ولي الأمر</h3>
+        <button class="btn btn-outline btn-icon-sm" id="closeParentModalBtn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="parent-controls-grid">
+        <button class="pill-btn mode-btn parent-ctrl-btn" id="modeBtn" type="button">
+          <span class="pill-ico" aria-hidden="true">🍍</span>
+          <span>وضع أنس</span>
+        </button>
+        <button class="pill-btn exam-btn parent-ctrl-btn" id="examBtn" type="button">
+          <span class="pill-ico" aria-hidden="true">📝</span>
+          <span>وضع الامتحان</span>
+        </button>
+        <button class="pill-btn cloud-pill parent-ctrl-btn" id="cloudPill" type="button">
+          <span class="pill-ico" aria-hidden="true">☁️</span>
+          <span>غير مربوط</span>
+        </button>
+        <a class="pill-btn report-pill parent-ctrl-btn" id="parentReportLink" href="#/report">
+          <span class="pill-ico" aria-hidden="true">🏆</span>
+          <span>التقرير</span>
+        </a>
+        <button class="pill-btn parent-ctrl-btn" id="parentExportBtn" type="button">
+          <span class="pill-ico" aria-hidden="true">📥</span>
+          <span>تصدير التقدم JSON</span>
+        </button>
+        <button class="pill-btn reset-btn parent-ctrl-btn" id="resetBtn" type="button" title="تصفير الجلسة">
+          <span class="pill-ico" aria-hidden="true">🔄</span>
+          <span>تصفير الجلسة</span>
+        </button>
+        <button class="pill-btn sfx-btn parent-ctrl-btn parent-ctrl-wide" id="sfxBtn" type="button" aria-label="تبديل المؤثرات الصوتية">🔊 المؤثرات الصوتية</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Cloud Sync Settings Modal -->
   <div class="modal-overlay" id="cloudModal" role="dialog" aria-modal="true" aria-labelledby="cloudModalTitle">

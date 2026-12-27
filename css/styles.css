@@ -2577,3 +2577,114 @@ button, input, textarea, select {
     font-size: 0.66rem;
   }
 }
+
+/* =========================================================================
+   V9-A.1: Simplified Parent Menu Button, Status Dot & Active Mode Badge
+   ========================================================================= */
+.parent-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-color: #94a3b8;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 0.82rem;
+  font-weight: 900;
+  padding: 5px 11px;
+  min-height: 34px;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #94a3b8;
+  display: inline-block;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9);
+}
+
+.status-dot.is-synced {
+  background: #16a34a;
+}
+
+.status-dot.is-saving {
+  background: #0284c7;
+}
+
+.status-dot.is-offline {
+  background: #ea580c;
+}
+
+.active-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.active-mode-badge[hidden] {
+  display: none;
+}
+
+.active-mode-badge.is-test {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1.5px solid #f59e0b;
+}
+
+.active-mode-badge.is-exam {
+  background: #e0e7ff;
+  color: #3730a3;
+  border: 1.5px solid #6366f1;
+}
+
+.parent-controls-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.parent-ctrl-btn {
+  width: 100%;
+  min-height: 48px;
+  font-size: 0.9rem;
+  border-radius: 14px;
+  justify-content: center;
+}
+
+.parent-ctrl-wide {
+  grid-column: 1 / -1;
+  margin-inline-start: 0;
+}
+
+.report-pill {
+  border-color: #99f6e4;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+}
+
+@media (max-width: 480px) {
+  .sticky-header .parent-menu-btn {
+    min-height: 26px;
+    height: 26px;
+    padding: 0 8px;
+    font-size: 0.7rem;
+    gap: 4px;
+  }
+  .sticky-header .status-dot {
+    width: 8px;
+    height: 8px;
+  }
+  .sticky-header .active-mode-badge {
+    padding: 1px 6px;
+    font-size: 0.64rem;
+  }
+  .parent-controls-grid {
+    grid-template-columns: 1fr;
+  }
+}

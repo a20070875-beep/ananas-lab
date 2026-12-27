@@ -120,6 +120,47 @@ function updateHeaderUI() {
   if (starsChip) {
     starsChip.textContent = `⭐ ${toAr(st.stars || 0)}`;
   }
+
+  // Compact active-mode reminder badge in the simplified bar so Dad never forgets Test/Exam mode is ON
+  const activeBadge = document.getElementById('activeModeBadge');
+  if (activeBadge) {
+    if (st.parentTestMode && st.examMode) {
+      activeBadge.hidden = false;
+      activeBadge.className = 'active-mode-badge is-test';
+      activeBadge.textContent = '🧪📝';
+    } else if (st.parentTestMode) {
+      activeBadge.hidden = false;
+      activeBadge.className = 'active-mode-badge is-test';
+      activeBadge.textContent = '🧪 تجربة';
+    } else if (st.examMode) {
+      activeBadge.hidden = false;
+      activeBadge.className = 'active-mode-badge is-exam';
+      activeBadge.textContent = '📝 امتحان';
+    } else {
+      activeBadge.hidden = true;
+      activeBadge.textContent = '';
+    }
+  }
+  syncParentStatusDot();
+}
+
+function syncParentStatusDot() {
+  const dot = document.getElementById('parentStatusDot');
+  const pill = document.getElementById('cloudPill');
+  if (!dot || !pill) return;
+  dot.className = 'status-dot';
+  if (pill.classList.contains('synced')) {
+    dot.classList.add('is-synced');
+    dot.title = 'السحابة متصلة';
+  } else if (pill.classList.contains('saving')) {
+    dot.classList.add('is-saving');
+    dot.title = 'جارٍ الحفظ...';
+  } else if (pill.classList.contains('offline')) {
+    dot.classList.add('is-offline');
+    dot.title = 'حفظ محلي / طابور معلّق';
+  } else {
+    dot.title = 'غير مربوط بالسحابة';
+  }
 }
 
 function renderQuickNav(route) {
@@ -869,12 +910,48 @@ function bindGlobalEvents() {
     handleRouteChange();
   });
 
-  document.getElementById('sfxBtn')?.addEventListener('click', () => {
-    const enabled = toggleSFX();
-    document.getElementById('sfxBtn').textContent = enabled ? '🔊' : '🔇';
+  const openParentModal = () => {
+    playPop();
+    syncParentStatusDot();
+    document.getElementById('parentModal')?.classList.add('open');
+  };
+  const closeParentModal = () => {
+    document.getElementById('parentModal')?.classList.remove('open');
+  };
+
+  document.getElementById('parentMenuBtn')?.addEventListener('click', openParentModal);
+  document.getElementById('closeParentModalBtn')?.addEventListener('click', () => {
+    playPop();
+    closeParentModal();
+  });
+  document.getElementById('parentModal')?.addEventListener('click', (e) => {
+    if (e.target.id === 'parentModal') closeParentModal();
+  });
+  document.getElementById('parentReportLink')?.addEventListener('click', () => {
+    playPop();
+    closeParentModal();
+  });
+  document.getElementById('parentExportBtn')?.addEventListener('click', () => {
+    closeParentModal();
+    document.getElementById('exportProgressBtn')?.click();
   });
 
-  document.getElementById('cloudPill')?.addEventListener('click', openCloudModal);
+  // Mirror cloudPill classes onto the compact corner status dot without touching cloud.js
+  const cloudPillEl = document.getElementById('cloudPill');
+  if (cloudPillEl && typeof MutationObserver !== 'undefined') {
+    const mo = new MutationObserver(() => syncParentStatusDot());
+    mo.observe(cloudPillEl, { attributes: true, attributeFilter: ['class'] });
+  }
+
+  document.getElementById('sfxBtn')?.addEventListener('click', () => {
+    const enabled = toggleSFX();
+    document.getElementById('sfxBtn').textContent = enabled ? '🔊 المؤثرات الصوتية: تعمل' : '🔇 المؤثرات الصوتية: متوقفة';
+  });
+
+  document.getElementById('cloudPill')?.addEventListener('click', () => {
+    closeParentModal();
+    openCloudModal();
+  });
   document.getElementById('closeCloudModalBtn')?.addEventListener('click', closeCloudModal);
   document.getElementById('saveCloudBtn')?.addEventListener('click', saveCloudConfigFromModal);
   document.getElementById('testCloudBtn')?.addEventListener('click', testCloudConnection);
@@ -924,6 +1001,7 @@ function bindGlobalEvents() {
 
   document.getElementById('resetBtn')?.addEventListener('click', () => {
     playPop();
+    document.getElementById('parentModal')?.classList.remove('open');
     document.getElementById('resetModal').classList.add('open');
   });
   document.getElementById('cancelResetBtn')?.addEventListener('click', () => {
@@ -963,6 +1041,9 @@ async function init() {
   await handleRouteChange();
   if (getCloudConfig().url && navigator.onLine) {
     loadFromCloud(false);
+  }
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
 }
 
