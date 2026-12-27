@@ -1,0 +1,74 @@
+{
+  "id": "english.u2.l1",
+  "subject": "english",
+  "unit": "u2",
+  "dir": "ltr",
+  "childTitle": "Unit 2: My Body & Health 💪🥗",
+  "parentTitle": "English U2 — My Body & Health (Parts & Healthy Habits)",
+  "goal": "أن يتعرف أنس على أجزاء الجسم وعادات الصحة ويركّب كلماتها من بطاقات الحروف.",
+  "paperTask": "مهمة ورقة وقلم: اكتب كلمتي hand و head في كراستك وارسم بجانب كل كلمة رمزها.",
+  "teachMePrompt": "علّم بابا أو ماما أسماء ٤ أجزاء في جسمك بالإنجليزية وأشِر إليها بيدك!",
+  "dadQuestion": "Show me your hand, Anas! How do we keep our body healthy?",
+  "foundationId": "foundation.eng-01-sounds-vowels",
+  "story": [
+    { "icon": "🖐️", "title": "Station 1: My Strong Body", "text": "Anas washes his hands and brushes his teeth every morning to stay healthy!", "audioKey": "en.u2l1.s1" },
+    { "icon": "🥛", "title": "Station 2: Healthy Food", "text": "He drinks water and milk, and eats fresh fruit every day.", "audioKey": "en.u2l1.s2" },
+    { "icon": "😴", "title": "Station 3: Sleep Well", "text": "Sleeping early gives our body strong energy for karate and school!", "audioKey": "en.u2l1.s3" }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    { "word": "hand", "icon": "🖐️", "meaningAr": "يد", "audioKey": "en.u2l1.w_hand" },
+    { "word": "head", "icon": "🙂", "meaningAr": "رأس", "audioKey": "en.u2l1.w_head" },
+    { "word": "milk", "icon": "🥛", "meaningAr": "حليب / لبن", "audioKey": "en.u2l1.w_milk" },
+    { "word": "walk", "icon": "🚶", "meaningAr": "يمشي", "audioKey": "en.u2l1.w_walk" }
+  ],
+  "examples": [
+    { "label": "Example: I wash my hands.", "audioKey": "en.u2l1.ex1" }
+  ],
+  "questions": [
+    {
+      "skillId": "english.health.milk",
+      "prompt": "We drink ___ to keep our bones strong.",
+      "options": ["milk", "desk", "bag"],
+      "answerIndex": 0,
+      "explain": "Milk (حليب) keeps our bones strong.",
+      "audioKey": "en.u2l1.q1"
+    },
+    {
+      "skillId": "english.body.hands",
+      "prompt": "I clap with my two ___.",
+      "options": ["heads", "hands", "books"],
+      "answerIndex": 1,
+      "explain": "We clap with our hands (يدين).",
+      "audioKey": "en.u2l1.q2"
+    },
+    {
+      "skillId": "english.health.habit",
+      "prompt": "Which habit is healthy?",
+      "options": ["Wash hands before eating", "Never sleep early", "Skip drinking water"],
+      "answerIndex": 0,
+      "explain": "Washing hands before eating keeps us healthy!",
+      "audioKey": "en.u2l1.q3"
+    }
+  ],
+  "audioKeys": { "title": "en.u2l1.title", "goal": "en.u2l1.goal", "labHint": "en.u2l1.labhint" },
+  "ttsTexts": {
+    "en.u2l1.title": "Unit two: My Body and Health.",
+    "en.u2l1.goal": "Learn body and health words and build them from letters.",
+    "en.u2l1.labhint": "اسمع الكلمة وركّب حروفها بالترتيب.",
+    "en.u2l1.s1": "Anas washes his hands and brushes his teeth every morning to stay healthy!",
+    "en.u2l1.s2": "He drinks water and milk, and eats fresh fruit every day.",
+    "en.u2l1.s3": "Sleeping early gives our body strong energy for karate and school!",
+    "en.u2l1.w_hand": "hand.",
+    "en.u2l1.w_head": "head.",
+    "en.u2l1.w_milk": "milk.",
+    "en.u2l1.w_walk": "walk.",
+    "en.u2l1.ex1": "I wash my hands.",
+    "en.u2l1.q1": "We drink blank to keep our bones strong.",
+    "en.u2l1.q2": "I clap with my two blank.",
+    "en.u2l1.q3": "Which habit is healthy?"
+  },
+  "ttsSay": {
+    "en.u2l1.labhint": "دوس على الصوت واسمع الكلمة كويس، وبعدين اختار الحروف بالترتيب يا بطل!"
+  }
+}

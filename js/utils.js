@@ -13,6 +13,42 @@ export function arToEnDigits(str) {
   return String(str ?? '').replace(/[٠-٩]/g, (d) => String(AR_DIGITS.indexOf(d)));
 }
 
+/**
+ * تنسيق التاريخ المحلي بصيغة YYYY-MM-DD (دون استخدام toISOString لتفادي فرق التوقيت UTC)
+ */
+export function localDateStr(d = new Date()) {
+  const dt = d instanceof Date ? d : new Date(d);
+  const y = dt.getFullYear();
+  const m = String(dt.getMonth() + 1).padStart(2, '0');
+  const day = String(dt.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+export function localDateTimeStr(d = new Date()) {
+  const dt = d instanceof Date ? d : new Date(d);
+  const hh = String(dt.getHours()).padStart(2, '0');
+  const mm = String(dt.getMinutes()).padStart(2, '0');
+  const ss = String(dt.getSeconds()).padStart(2, '0');
+  return `${localDateStr(dt)} ${hh}:${mm}:${ss}`;
+}
+
+export function addLocalDays(dateStr, days) {
+  const parts = String(dateStr || localDateStr()).split('-').map(Number);
+  const dt = new Date(parts[0] || 2026, (parts[1] || 1) - 1, parts[2] || 1);
+  dt.setDate(dt.getDate() + Number(days || 0));
+  return localDateStr(dt);
+}
+
+export function diffLocalDays(fromDateStr, toDateStr = localDateStr()) {
+  if (!fromDateStr) return 0;
+  const a = String(fromDateStr).slice(0, 10).split('-').map(Number);
+  const b = String(toDateStr).slice(0, 10).split('-').map(Number);
+  if (a.length < 3 || b.length < 3) return 0;
+  const dtA = new Date(a[0], a[1] - 1, a[2]);
+  const dtB = new Date(b[0], b[1] - 1, b[2]);
+  return Math.round((dtB.getTime() - dtA.getTime()) / 86400000);
+}
+
 export function escHtml(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')

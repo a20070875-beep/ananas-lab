@@ -1,0 +1,74 @@
+{
+  "id": "english.u5.l1",
+  "subject": "english",
+  "unit": "u5",
+  "dir": "ltr",
+  "childTitle": "Unit 5: Jobs & People 👨‍⚕️🚒",
+  "parentTitle": "English U5 — Jobs & People (Community Helpers)",
+  "goal": "أن يتعرف أنس على المهن والأشخاص بالإنجليزية ويركّب كلماتها من بطاقات الحروف.",
+  "paperTask": "مهمة ورقة وقلم: اكتب كلمتي chef و vet في كراستك ٣ مرات.",
+  "teachMePrompt": "قول لبابا نفسك تشتغل إيه لما تكبر، واعرف اسم المهنة بالإنجليزية!",
+  "dadQuestion": "Who helps sick animals, Anas? Can you spell 'vet'?",
+  "foundationId": "foundation.eng-04-digraphs",
+  "story": [
+    { "icon": "👨‍⚕️", "title": "Station 1: Helpers Everywhere", "text": "People in our town do great jobs! A vet helps sick animals.", "audioKey": "en.u5l1.s1" },
+    { "icon": "👨‍🍳", "title": "Station 2: Cooking Yummy Food", "text": "A chef works in a kitchen and cooks healthy food.", "audioKey": "en.u5l1.s2" },
+    { "icon": "🧑‍🤝‍🧑", "title": "Station 3: Working as a Team", "text": "Every job matters! We work together as a strong team.", "audioKey": "en.u5l1.s3" }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    { "word": "vet", "icon": "🩺", "meaningAr": "طبيب بيطري", "audioKey": "en.u5l1.w_vet" },
+    { "word": "chef", "icon": "👨‍🍳", "meaningAr": "طبّاخ / شيف", "audioKey": "en.u5l1.w_chef" },
+    { "word": "team", "icon": "🤝", "meaningAr": "فريق", "audioKey": "en.u5l1.w_team" },
+    { "word": "help", "icon": "🌟", "meaningAr": "يساعد", "audioKey": "en.u5l1.w_help" }
+  ],
+  "examples": [
+    { "label": "Example: A vet helps animals.", "audioKey": "en.u5l1.ex1" }
+  ],
+  "questions": [
+    {
+      "skillId": "english.jobs.vet",
+      "prompt": "A ___ helps sick animals.",
+      "options": ["chef", "vet", "team"],
+      "answerIndex": 1,
+      "explain": "A vet (طبيب بيطري) helps animals.",
+      "audioKey": "en.u5l1.q1"
+    },
+    {
+      "skillId": "english.jobs.chef",
+      "prompt": "A ___ cooks food in a restaurant.",
+      "options": ["chef", "vet", "book"],
+      "answerIndex": 0,
+      "explain": "A chef (طبّاخ) cooks yummy food.",
+      "audioKey": "en.u5l1.q2"
+    },
+    {
+      "skillId": "english.jobs.team",
+      "prompt": "We work together as one ___.",
+      "options": ["bed", "team", "fish"],
+      "answerIndex": 1,
+      "explain": "team means فريق.",
+      "audioKey": "en.u5l1.q3"
+    }
+  ],
+  "audioKeys": { "title": "en.u5l1.title", "goal": "en.u5l1.goal", "labHint": "en.u5l1.labhint" },
+  "ttsTexts": {
+    "en.u5l1.title": "Unit five: Jobs and People.",
+    "en.u5l1.goal": "Learn jobs vocabulary and build words from letter cards.",
+    "en.u5l1.labhint": "اسمع اسم المهنة وركّب حروفها بالترتيب.",
+    "en.u5l1.s1": "People in our town do great jobs! A vet helps sick animals.",
+    "en.u5l1.s2": "A chef works in a kitchen and cooks healthy food.",
+    "en.u5l1.s3": "Every job matters! We work together as a strong team.",
+    "en.u5l1.w_vet": "vet.",
+    "en.u5l1.w_chef": "chef.",
+    "en.u5l1.w_team": "team.",
+    "en.u5l1.w_help": "help.",
+    "en.u5l1.ex1": "A vet helps animals.",
+    "en.u5l1.q1": "A blank helps sick animals.",
+    "en.u5l1.q2": "A blank cooks food in a restaurant.",
+    "en.u5l1.q3": "We work together as one blank."
+  },
+  "ttsSay": {
+    "en.u5l1.labhint": "دوس Listen واسمع الكلمة كويس، وبعدين ركّبها من بطاقات الحروف يا بطل!"
+  }
+}

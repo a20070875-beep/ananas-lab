@@ -1,7 +1,7 @@
 /**
  * المنسّق الرئيسي لمختبر البطل أناناس V8 (ES Modules — بدون Build)
  */
-import { toAr, escHtml, showToast, burstConfetti, ICONS, renderSpeakBtn, renderLabeledSpeakBtn } from './utils.js';
+import { toAr, localDateStr, escHtml, showToast, burstConfetti, ICONS, renderSpeakBtn, renderLabeledSpeakBtn } from './utils.js';
 import { playPop, playChime, playFanfare, toggleSFX, stopAudio, playAudioKey, unlockAudio } from './audio.js';
 import {
   loadLocalState, getState, setParentTestMode, setExamMode,
@@ -20,6 +20,10 @@ import { renderOrderLab } from './labs/order.js';
 import { renderArrayLab } from './labs/array.js';
 import { renderNoorLab } from './labs/noor-lab.js';
 import { renderPhonicsLab } from './labs/phonics-lab.js';
+import { renderMathInteractiveLab } from './labs/math-interactive.js';
+import { renderWordBuilderLab } from './labs/word-builder.js';
+import { renderJourneyView, renderTeachMeCard } from './journey.js';
+import { computeOverallLeitnerStats } from './leitner.js';
 
 let indexData = null;
 let lessonCache = new Map();
@@ -32,7 +36,7 @@ const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=8', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9a', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -41,7 +45,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=8`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9a`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -195,10 +199,13 @@ function renderHomeView() {
         جدول امتحانات محافظة الفيوم: <strong>الدين ٣ يناير</strong> • <strong>العربي ٩ يناير</strong> •
         <strong>الرياضيات ١٠ يناير</strong> • <strong>الإنجليزي ١١ يناير</strong>.
       </p>
+      <div class="journey-cta-wrap">
+        <a class="btn btn-gold btn-lg journey-cta-btn" href="#/journey">رحلة اليوم 🚀</a>
+      </div>
       <div class="welcome-actions">
-        <a class="btn btn-gold btn-sm" href="#/religion/u1/l1">🕌 ابدأ الدين (الوحدة ١)</a>
-        <a class="btn btn-blue btn-sm" href="#/math/u1/l1">🔢 مصفوفات الضرب (الرياضيات)</a>
-        <a class="btn btn-orange btn-sm" href="#/foundation/repeated-addition">🪜 درس التأسيس: الجمع المتكرر</a>
+        <a class="btn btn-primary btn-sm" href="#/math/u5/l1">⏰ الساعة ٦٠ دقيقة</a>
+        <a class="btn btn-blue btn-sm" href="#/math/u1/l1">🔢 مصفوفات الضرب</a>
+        <a class="btn btn-purple btn-sm" href="#/english/u1/l1">🧩 English Word Builder</a>
         ${renderLabeledSpeakBtn('ui.home.welcome', 'اسمع الترحيب', 'btn btn-outline btn-sm')}
       </div>
     </section>
@@ -242,10 +249,12 @@ function renderSubjectView(subjectId) {
 
   const st = getState();
   const unitsHtml = (subj.units || []).map((u) => {
-    const lessonsHtml = (u.lessons || []).map((l) => {
+    // Strictly hide any incomplete lesson without a real data path
+    const readyLessons = (u.lessons || []).filter((l) => Boolean(l.path));
+    if (!readyLessons.length) return '';
+    const lessonsHtml = readyLessons.map((l) => {
       const prog = st.lessonProgress?.[l.id];
       const isDone = Boolean(prog?.completed);
-      const isReady = Boolean(l.path);
       const href = l.subject === 'foundation'
         ? `#/foundation/${l.slug}`
         : `#/${subj.id}/${u.code}/${l.code}`;
@@ -253,20 +262,16 @@ function renderSubjectView(subjectId) {
         ? `<span class="lesson-badge done">✅ منجز (${toAr(prog.bestScore || 100)}٪)</span>`
         : l.isQuran
           ? `<span class="lesson-badge quran">📖 تلاوة يدوية</span>`
-          : isReady
-            ? `<span class="lesson-badge ready">🎯 جاهز الآن</span>`
-            : `<span class="lesson-badge">🔜 الدفعة القادمة</span>`;
+          : `<span class="lesson-badge ready">🎯 جاهز الآن</span>`;
       return `
-        <article class="lesson-item ${isDone ? 'is-done' : isReady ? 'is-ready' : 'is-planned'}">
+        <article class="lesson-item ${isDone ? 'is-done' : 'is-ready'}">
           <div class="lesson-item-top">
             ${statusBadge}
             ${l.audioKey ? renderSpeakBtn(l.audioKey, `استمع: ${l.title}`) : ''}
           </div>
           <h4>${escHtml(l.title)}</h4>
           ${l.note ? `<small>${escHtml(l.note)}</small>` : ''}
-          ${isReady
-            ? `<a class="btn btn-primary btn-sm mt-10" href="${href}">${isDone ? '🔁 راجع الدرس' : '▶️ افتح الدرس'}</a>`
-            : `<button class="btn btn-outline btn-sm mt-10" type="button" disabled>سيُضاف قريبًا</button>`}
+          <a class="btn btn-primary btn-sm mt-10" href="${href}">${isDone ? '🔁 راجع الدرس' : '▶️ افتح الدرس'}</a>
         </article>
       `;
     }).join('');
@@ -595,8 +600,9 @@ function handleLessonComplete(lesson, result) {
       ? `<button class="btn btn-orange btn-sm mt-10" type="button" id="doneReturnBtn">↩️ ارجع الآن إلى: ${escHtml(st.foundationReturn.title)}</button>`
       : '';
     doneMount.innerHTML = `
-      <section class="card lesson-done-card mt-16">
-        <div style="font-size:2.6rem;">${'⭐'.repeat(starsEarned)}</div>
+      <section class="card lesson-done-card celebrate-card mt-16">
+        ${!st.parentTestMode ? `<img class="hero-img hero-celebrate" src="assets/images/anas_celebrate.webp" alt="البطل أنس يحتفل بالإنجاز" width="200" height="200" />` : `<div style="font-size:2.6rem;">🧪</div>`}
+        <div style="font-size:2.2rem;">${'⭐'.repeat(starsEarned)}</div>
         <h3>${st.parentTestMode ? 'انتهت تجربة ولي الأمر! 🧪' : 'أحسنت يا بطل أناناس! 🎉'}</h3>
         <p style="font-weight:800; margin:6px 0;">
           النتيجة: <strong>${toAr(result.score ?? 100)}٪</strong>
@@ -604,9 +610,11 @@ function handleLessonComplete(lesson, result) {
         </p>
         <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:10px;">
           <a class="btn btn-primary btn-sm" href="${lesson.subject === 'foundation' ? '#/foundation' : `#/${lesson.subject}`}">📚 قائمة الدروس</a>
+          <a class="btn btn-gold btn-sm" href="#/journey">🚀 رحلة اليوم</a>
           ${returnNote}
         </div>
       </section>
+      ${renderTeachMeCard(lesson)}
     `;
     const dr = document.getElementById('doneReturnBtn');
     if (dr) {
@@ -680,6 +688,30 @@ function mountLessonLab(lesson) {
     } else {
       extraMount.hidden = true;
     }
+  } else if (['division', 'placevalue', 'perimeter', 'clock', 'fractions'].includes(lesson.labType)) {
+    renderMathInteractiveLab(labMount, ctx);
+    if (Array.isArray(lesson.questions) && lesson.questions.length) {
+      extraMount.hidden = false;
+      renderQuizLab(extraMount, {
+        ...ctx,
+        heading: '📝 أسئلة سريعة للتحقق من الفهم',
+        onComplete: (res) => handleLessonComplete(lesson, res)
+      });
+    } else {
+      extraMount.hidden = true;
+    }
+  } else if (lesson.labType === 'wordbuilder') {
+    renderWordBuilderLab(labMount, ctx);
+    if (Array.isArray(lesson.questions) && lesson.questions.length) {
+      extraMount.hidden = false;
+      renderQuizLab(extraMount, {
+        ...ctx,
+        heading: '🎯 Quick Exam Check',
+        onComplete: (res) => handleLessonComplete(lesson, res)
+      });
+    } else {
+      extraMount.hidden = true;
+    }
   } else {
     extraMount.hidden = true;
     renderQuizLab(labMount, ctx);
@@ -690,12 +722,13 @@ function renderReportView() {
   document.documentElement.dir = 'rtl';
   document.documentElement.lang = 'ar';
   const m = computeMetrics(indexData);
+  const ls = computeOverallLeitnerStats();
   const history = getCloudHistory();
   const cfg = getCloudConfig();
   const st = getState();
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V8`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-A`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
     `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
@@ -715,6 +748,23 @@ function renderReportView() {
         <div class="metric-card"><div class="metric-val">${toAr(m.mathPct)}٪</div><div class="metric-lbl">الرياضيات</div></div>
         <div class="metric-card"><div class="metric-val">${toAr(m.arabicPct)}٪</div><div class="metric-lbl">العربي</div></div>
         <div class="metric-card"><div class="metric-val">${toAr(m.englishPct)}٪</div><div class="metric-lbl">الإنجليزي</div></div>
+      </div>
+
+      <div class="leitner-report-box">
+        <strong>📦 مؤشر الثبات الحقيقي (صناديق لايتنر: الأساس مقابل الآن)</strong>
+        <div class="metrics-grid" style="margin:10px 0 6px;">
+          <div class="metric-card" style="background:#fef3c7; border-color:#f59e0b;">
+            <div class="metric-val" style="color:#b45309;">${ls.overallBasePct !== null ? `${toAr(ls.overallBasePct)}٪` : '—'}</div>
+            <div class="metric-lbl">الأساس (أول ٣ محاولات دون تلميح)</div>
+          </div>
+          <div class="metric-card" style="background:#dcfce7; border-color:#22c55e;">
+            <div class="metric-val" style="color:#15803d;">${ls.overallNowPct !== null ? `${toAr(ls.overallNowPct)}٪` : '—'}</div>
+            <div class="metric-lbl">الآن (آخر ٤ مراجعات مؤجلة)</div>
+          </div>
+        </div>
+        <div class="box-pills-row">
+          ${ls.boxCounts.map((cnt, i) => `<span class="box-pill">صندوق ${toAr(i + 1)}: <strong>${toAr(cnt)}</strong></span>`).join('')}
+        </div>
       </div>
 
       <div style="background:#f0f9ff; border:2px solid #38bdf8; border-radius:16px; padding:12px; margin:14px 0;">
@@ -743,10 +793,13 @@ function renderReportView() {
         <button class="btn btn-blue btn-full" type="button" id="reportSaveCloudBtn">☁️ حفظ الجلسة في Google Sheet</button>
         <button class="btn btn-green btn-full" type="button" id="reportCopyBtn">📋 نسخ ملخص التقرير</button>
       </div>
-      <textarea id="reportTextArea" readonly class="field-input mt-10" style="min-height:110px;">${escHtml(reportText)}</textarea>
+      <textarea id="reportTextArea" readonly class="field-input mt-10" style="min-height:110px;"></textarea>
       ${st.parentTestMode ? '<p style="color:#b45309; font-weight:800; font-size:0.84rem;">🧪 أنت في وضع تجربة ولي الأمر — لن تُرسل هذه الجلسة للسحابة.</p>' : ''}
     </section>
   `;
+
+  const reportAreaEl = document.getElementById('reportTextArea');
+  if (reportAreaEl) reportAreaEl.value = reportText;
 
   document.getElementById('reportRefreshCloudBtn')?.addEventListener('click', () => loadFromCloud(true, true));
   document.getElementById('reportSaveCloudBtn')?.addEventListener('click', () => syncToCloud('final_session', true, '', indexData));
@@ -767,6 +820,7 @@ async function handleRouteChange() {
 
   try {
     if (route.name === 'home') renderHomeView();
+    else if (route.name === 'journey') await renderJourneyView(appEl, { indexData, loadLessonByPath, onFinish: () => { updateHeaderUI(); scheduleAutoSave('journey', indexData); } });
     else if (route.name === 'report') renderReportView();
     else if (route.name === 'subject') renderSubjectView(route.subject);
     else if (route.name === 'lesson' || route.name === 'foundation') await renderLessonView(route);
@@ -834,7 +888,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ananas-v8-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `ananas-v9a-backup-${localDateStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -877,11 +931,16 @@ function bindGlobalEvents() {
     document.getElementById('resetModal').classList.remove('open');
   });
   document.getElementById('confirmResetBtn')?.addEventListener('click', () => {
-    playChime();
-    resetSessionState();
+    const res = resetSessionState();
     document.getElementById('resetModal').classList.remove('open');
+    if (res && res.reset === false && res.reason === 'test-mode') {
+      playPop();
+      showToast('🧪 وضع تجربة ولي الأمر: لم يُمس التقدم الحقيقي لأنس.');
+      return;
+    }
+    playChime();
     updateHeaderUI();
-    showToast('✅ تم تصفير الجلسة والبدء من جديد لأنس!');
+    showToast('✅ تم بدء جلسة جديدة لأنس مع حفظ نسخة احتياطية للتقدم السابق.');
     handleRouteChange();
   });
 

@@ -1,55 +1,56 @@
 # عقد التواصل السحابي (CLOUD_CONTRACT.md)
 
-تم استخراج هذا العقد حرفيًا من النسخة الاحتياطية الدائمة [v7/index.html](file:///D:/ananas-lab/v7/index.html) لضمان توافق **مختبر البطل أناناس V8** بنسبة ١٠٠٪ مع نفس Google Apps Script وجدول Google Sheets دون أي كسر للتوافق.
+وثيقة المزامنة السحابية الرسمية لمنصة **مختبر البطل أناناس V9-A** مع Google Apps Script وجدول Google Sheets.
 
-> **تحذير أمني:** ممنوع تمامًا كتابة رابط Google Apps Script أو أي مفتاح API داخل الكود العام أو الملفات المرفوعة إلى GitHub. يُحفظ الرابط محليًا فقط داخل `localStorage` أو يُمرَّر عبر رابط واتساب عند الاستخدام.
+> **تحذير أمني:** ممنوع تمامًا كتابة رابط Google Apps Script أو أي مفتاح API أو رمز `cloudToken` داخل الكود العام أو الملفات المرفوعة إلى GitHub. يُحفظ الرابط محليًا فقط داخل `ananas:v1` في `localStorage`.
 
-## 1. مفاتيح التخزين المحلي (`localStorage`)
+## 1. مفاتيح التخزين المحلي (`localStorage`) — V9-A المعزولة
 
-| الغرض | مفتاح V7 الأصلي | مفتاح V8 (مع قراءة احتياطية متوافقة) |
-|---|---|---|
-| إعدادات السحابة | `ananas_v7_cloud_config` | يقرأ بالترتيب: `ananas_v8_cloud_config` → `ananas_v7_cloud_config` → `ananas_v6_cloud_config` → `ananas_v5_cloud_config`، ويحفظ في `ananas_v8_cloud_config` و`ananas_v7_cloud_config` |
-| حالة التقدم المحلي | `ananas_v7_local_state` | `ananas_v8_local_state` (مع الاحتفاظ بحالة V7 دون مسحها) |
-| قائمة الانتظار دون إنترنت | `ananas_v7_offline_queue` | `ananas_v8_offline_queue` |
-| سجل الجلسات المسترجع | `ananas_v7_cloud_history` | `ananas_v8_cloud_history` |
-
-### بنية كائن الإعدادات (`cloudConfig`)
+تُعزَل جميع بيانات التطبيق تحت مفتاح واحد موحّد: **`ananas:v1`**:
 ```json
 {
-  "url": "",
-  "studentName": "أنس (أناناس)",
-  "sessionTitle": "التقدم الشامل V8 — الصف الثالث الابتدائي",
-  "autoSave": true
+  "schema": 1,
+  "migratedFrom": "v8",
+  "migratedAt": "YYYY-MM-DD",
+  "studentId": "stu_...",
+  "state": { ... },
+  "leitner": { "schema": 1, "skills": {}, "session": { "date": "YYYY-MM-DD", "queue": [], "pos": 0, "answered": 0, "correct": 0 } },
+  "cloud": { "config": {}, "queue": [], "history": [] }
 }
 ```
+- **ترحيل آمن وتلقائي:** يقرأ التطبيق أي بيانات V8/V7 قديمة فقط إذا كان `ananas:v1` غير موجود (`raw === null`)، وينقلها تلقائيًا دون حذف أو تغيير أي معرّف درس (`lessonId`).
+- **حماية التلف (`readOnly`):** إذا فشل `JSON.parse` تُحفظ نسخة `ananas:v1:corrupt:<timestamp>`. وإذا كان رقم `schema` غير معروف يُضبط `readOnly = true` ولا تُمس البيانات الموجودة.
+- **التوقيت المحلي فقط:** جميع التواريخ بصيغة `YYYY-MM-DD` بالتوقيت المحلي للجهاز دون استخدام `toISOString()`.
 
-## 2. الاستيراد التلقائي من رابط واتساب (Query Parameters)
-عند فتح التطبيق عبر رابط مشاركة:
+## 2. رابط المشاركة عبر واتساب (`?cloud=` — بتأكيد ولي الأمر فقط)
 ```text
 https://<host>/<path>/?cloud=<APPS_SCRIPT_EXEC_URL>&student=<STUDENT_NAME>
 ```
-- يقبل المعامل `cloud` أو `sync` كرابط Google Apps Script Web App URL.
-- يقبل المعامل `student` كاسم البطل.
-- تُحفَظ القيم تلقائيًا في `localStorage` عند الفتح.
-- تُنشئ دالة `copyShareableWhatsAppLink()` نفس الصيغة تمامًا (`${origin}${pathname}?cloud=...&student=...`) مع الحفاظ على التوافق الكامل مع أي متصفح أو جهاز.
+- يقبل التطبيق **فقط** الروابط المطابقة حرفيًا لنمط:
+  `^https://script\.google\.com/macros/s/[\w-]+/exec$`
+- **تأكيد إلزامي:** لا يتم استبدال أو حفظ رابط السحابة إلا بعد موافقة ولي الأمر عبر نافذة تأكيد واضحة، ويُمسح `cloudToken` القديم تلقائيًا عند تغيير الرابط حتى لا يُرسل إلى خادم جديد.
+- **تنظيف شريط العنوان:** تُزال معاملات `?cloud=` و`?sync=` و`?student=` فورًا عبر `history.replaceState`.
+- لا يضمّن `copyShareableWhatsAppLink()` الرمز السري `cloudToken` داخل الرابط أبدًا.
 
-## 3. الحفظ في السحابة (`POST`)
+## 3. الحفظ في السحابة (`POST`) — تحقق صارم من JSON
 - **الطريقة:** `POST` إلى `cloudConfig.url`
 - **الترويسة:** `Content-Type: text/plain;charset=utf-8` (لتجنب preflight في Google Apps Script)
-- **خطة بديلة (Fallback):** في حال فشل `fetch` العادي بسبب CORS، يُعاد الإرسال باستخدام `mode: 'no-cors'`.
-- **الحالة دون إنترنت أو عند الفشل:** يُخزَّن الـ payload داخل `QUEUE` ويُعاد إرساله تلقائيًا عند عودة حدث `online`.
-- **التوقيت:** حفظ تلقائي مؤجل (`debounce`) بعد `2200ms` في وضع اللعب الفعلي، وحفظ فوري عند `mode: 'final_session'`.
+- **التحقق الصارم من الاستجابة:** لا يُعدّ الحفظ ناجحًا إلا إذا كان **`res.ok === true` و`data?.ok === true`** بعد تحليل JSON؛ حتى لا تُحذف بيانات لم تُحفظ إذا أعاد الخادم صفحة خطأ HTML بحالة HTTP 200.
+- **طابور الأوفلاين المصفوفي:** يُحتفظ بالحمولة الأصلية الكاملة (مع `eventId` و`mode: 'final_session'`) داخل `ananas:v1 → .cloud.queue` (مصفوفة حتى 50 عنصرًا). وعند نجاح إرسال عنصر، يُعاد قراءة الطابور ويُحذف **ذلك العنصر فقط** حسب `eventId` حتى لا يضيع أي حدث أُضيف أثناء الإرسال.
+- **منع امتلاء `localStorage`:** لا تُرسل كائنات `state` أو `leitner` داخل حمولة السحابة أو الطابور؛ النسخة الاحتياطية الكاملة تتم عبر زر «📥 تصدير JSON».
 - **منع الحفظ في وضع التجربة:** إذا كان `parentTestMode === true` لا يُرسَل أي شيء للسحابة ولا يُكتب في التخزين الدائم.
 
-### حقول الـ Payload (نفس حقول V7 + إضافات V8 المتوافقة)
+### حقول الـ Payload المرسلة (`POST`)
 ```json
 {
-  "version": "8",
+  "version": "9-a",
+  "studentId": "stu_...",
+  "eventId": "evt_...",
   "lessonId": "religion.u1.l1",
   "student": "أنس (أناناس)",
   "studentName": "أنس (أناناس)",
-  "sessionId": "2026-12-25_التقدم الشامل",
-  "sessionTitle": "التقدم الشامل V8 — الصف الثالث الابتدائي",
+  "sessionId": "2026-12-27_التقدم الشامل",
+  "sessionTitle": "التقدم الشامل V9-A — الصف الثالث الابتدائي",
   "overallPct": 0,
   "arabicPct": 0,
   "writingPct": 0,
@@ -57,91 +58,113 @@ https://<host>/<path>/?cloud=<APPS_SCRIPT_EXEC_URL>&student=<STUDENT_NAME>
   "englishPct": 0,
   "religionPct": 0,
   "discoverPct": 0,
-  "summary": "V8 | عربي:0% كتابة:0% حساب:0% إنجليزي:0% دين:0% اكتشف:0%",
+  "summary": "V9-A | دين:0% عربي:0% حساب:0% إنجليزي:0% تأسيس:0%",
   "obstacles": "لا توجد عقبات",
   "stars": 0,
-  "mode": "autosave",
-  "state": {}
+  "mode": "autosave"
 }
 ```
-> جميع الحقول الجديدة (`version`, `lessonId`) إضافية ولا تغيّر أسماء أو أنواع أي حقل أصلي في V7.
 
-## 4. الاسترجاع من السحابة (`GET`)
-- **الطلب:**
-```text
-GET <cloudConfig.url><?&>action=load&student=<encodeURIComponent(studentName)>
-```
-- **الاستجابة المتوقعة (JSON):**
-```json
-{
-  "history": [
-    {
-      "timestamp": "2026-12-25T20:00:00.000Z",
-      "date": "2026-12-25",
-      "overallPct": 75,
-      "arabicPct": 60,
-      "mathPct": 80,
-      "englishPct": 70
-    }
-  ],
-  "latestState": {}
-}
-```
-- يعرض جدول السجل الحقول: `timestamp || date`, `overallPct`, `arabicPct`, `mathPct`, `englishPct`.
-- **اختبار الاتصال:** نفس طلب `GET` مع التحقق من `res.ok`.
+## 4. وضع الكتابة فقط (Write-Only) والاسترجاع المشروط (`GET`)
+- **افتراضيًا: Write-Only.** طلب `action=load` معطّل ما لم يُدخل ولي الأمر رمزًا سريًا `cloudToken` محليًا في إعدادات السحابة (لا يُكتب في المستودع أبدًا).
+- يعيد `doGet` افتراضيًا: `{"ok":true,"mode":"write-only"}`.
+- عند تفعيل الاسترجاع عبر `READ_TOKEN` في Script Properties، يُدمج التقدم بأعلى قيمة فقط لكل درس دون مسح أي درس ودون استبدال `studentId` المحلي.
 
-## 5. إضافات التحصين والأمان في V8 (Pre-Publish Hardening)
-- **`studentId`**: معرّف عشوائي ثابت يُولَّد محليًا (`stu_...`) ويُحفَظ في `localStorage` (`ananas_v8_student_id`).
-- **`eventId`**: معرّف فريد لكل عملية مزامنة (`evt_...`) لمنع تكرار تسجيل نفس الحدث في Google Sheets.
-- **نموذج Google Apps Script الآمن (للكتابة فقط + `LockService` دون إرجاع بيانات أي طالب):**
+## 5. حماية Formula Injection ونموذج Google Apps Script الآمن
+- **Client + Server:** تُعقَّم كل قيمة نصية بشكل متكرر (`sanitizeDeep` في `js/cloud.js` و`safeCell` في `.gs`) بإضافة `'` قبل أي نص يبدأ بـ (`=`, `+`, `-`, `@`, `\t`, `\r`).
+- **استجابة JSON دائمة في `doPost`:** وجود `try / catch` يضمن إرجاع `{ ok: true }` أو `{ ok: false, error: ... }` دائمًا كـ JSON دون صفحة خطأ HTML أبدًا.
+
 ```javascript
+function safeCell(v) {
+  if (typeof v === 'number' || typeof v === 'boolean') return v;
+  var s = String(v === undefined || v === null ? '' : v);
+  if (/^[\s\t\r]*[=+\-@]/.test(s) || /^[\t\r]/.test(s)) {
+    return "'" + s;
+  }
+  return s;
+}
+
+function jsonOut(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
 function doPost(e) {
-  const lock = LockService.getScriptLock();
-  lock.waitLock(10000);
+  var lock = LockService.getScriptLock();
   try {
-    const body = JSON.parse(e.postData.contents || '{}');
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
-    const sheet = ss.getSheetByName('Events') || ss.insertSheet('Events');
+    lock.waitLock(10000);
+    var body = JSON.parse((e && e.postData && e.postData.contents) ? e.postData.contents : '{}');
+    var ss = SpreadsheetApp.getActiveSpreadsheet();
+    var sheet = ss.getSheetByName('Events') || ss.insertSheet('Events');
     if (sheet.getLastRow() === 0) {
       sheet.appendRow([
         'timestamp', 'version', 'studentId', 'eventId', 'lessonId',
         'overallPct', 'religionPct', 'arabicPct', 'mathPct', 'englishPct', 'stars', 'mode'
       ]);
     }
-    // منع التكرار عبر eventId
-    const evId = String(body.eventId || '');
-    if (evId) {
-      const ids = sheet.getRange(2, 4, Math.max(1, sheet.getLastRow() - 1), 1).getValues().flat();
+    var evId = safeCell(body.eventId || '');
+    if (evId && sheet.getLastRow() >= 2) {
+      var ids = sheet.getRange(2, 4, sheet.getLastRow() - 1, 1).getValues().flat();
       if (ids.includes(evId)) {
-        return ContentService.createTextOutput(JSON.stringify({ ok: true, duplicate: true }))
-          .setMimeType(ContentService.MimeType.JSON);
+        return jsonOut({ ok: true, duplicate: true });
       }
     }
+    var tz = ss.getSpreadsheetTimeZone() || 'Africa/Cairo';
+    var localStamp = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd HH:mm:ss');
     sheet.appendRow([
-      new Date().toISOString(),
-      String(body.version || '8'),
-      String(body.studentId || ''),
+      localStamp,
+      safeCell(body.version || '9-a'),
+      safeCell(body.studentId || ''),
       evId,
-      String(body.lessonId || ''),
+      safeCell(body.lessonId || ''),
       Number(body.overallPct || 0),
       Number(body.religionPct || 0),
       Number(body.arabicPct || 0),
       Number(body.mathPct || 0),
       Number(body.englishPct || 0),
       Number(body.stars || 0),
-      String(body.mode || 'autosave')
+      safeCell(body.mode || 'autosave')
     ]);
-    return ContentService.createTextOutput(JSON.stringify({ ok: true }))
-      .setMimeType(ContentService.MimeType.JSON);
+    return jsonOut({ ok: true });
+  } catch (err) {
+    return jsonOut({ ok: false, error: String(err && err.message ? err.message : err) });
   } finally {
-    lock.releaseLock();
+    try { lock.releaseLock(); } catch (e2) {}
   }
 }
 
-function doGet() {
-  // وضع الكتابة فقط: لا يُرجِع بيانات أي طالب للعموم لحماية الخصوصية
-  return ContentService.createTextOutput(JSON.stringify({ ok: true, mode: 'write-only' }))
-    .setMimeType(ContentService.MimeType.JSON);
+function doGet(e) {
+  var expected = PropertiesService.getScriptProperties().getProperty('READ_TOKEN') || '';
+  var supplied = (e && e.parameter && e.parameter.token) ? String(e.parameter.token) : '';
+  if (!expected || supplied !== expected) {
+    return jsonOut({ ok: true, mode: 'write-only' });
+  }
+  try {
+    var ss = SpreadsheetApp.getActiveSpreadsheet();
+    var sheet = ss.getSheetByName('Events');
+    if (!sheet || sheet.getLastRow() < 2) {
+      return jsonOut({ ok: true, history: [] });
+    }
+    var rows = sheet.getRange(2, 1, sheet.getLastRow() - 1, 12).getValues();
+    var history = rows.slice(-30).map(function(r) {
+      return {
+        timestamp: safeCell(r[0]),
+        version: safeCell(r[1]),
+        studentId: safeCell(r[2]),
+        eventId: safeCell(r[3]),
+        lessonId: safeCell(r[4]),
+        overallPct: Number(r[5] || 0),
+        religionPct: Number(r[6] || 0),
+        arabicPct: Number(r[7] || 0),
+        mathPct: Number(r[8] || 0),
+        englishPct: Number(r[9] || 0),
+        stars: Number(r[10] || 0),
+        mode: safeCell(r[11])
+      };
+    });
+    return jsonOut({ ok: true, history: history });
+  } catch (err) {
+    return jsonOut({ ok: false, error: String(err && err.message ? err.message : err) });
+  }
 }
 ```
-> عند استخدام وضع الكتابة فقط (Write-Only)، يعتمد التقدم الشخصي على الحفظ المحلي + زر «📥 تصدير / 📤 استيراد التقدم (JSON)» داخل إعدادات ولي الأمر.

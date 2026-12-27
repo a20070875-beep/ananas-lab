@@ -2173,3 +2173,407 @@ button, input, textarea, select {
   border-radius: 10px;
   padding: 6px 8px;
 }
+
+/* =========================================================================
+   V9-A: Hero Images, Journey CTA, Teach-Me Card, Math & English Labs
+   ========================================================================= */
+.hero-img {
+  display: block;
+  object-fit: contain;
+  border-radius: 22px;
+  margin: 0 auto 10px;
+  max-width: 100%;
+  height: auto;
+}
+
+.hero-ready {
+  width: 180px;
+  height: 180px;
+}
+
+.hero-celebrate {
+  width: 200px;
+  height: 200px;
+}
+
+.hero-teacher {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.journey-cta-wrap {
+  margin: 12px 0;
+}
+
+.journey-cta-btn {
+  width: 100%;
+  max-width: 340px;
+  font-size: 1.15rem;
+  font-weight: 900;
+  min-height: 54px;
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35);
+}
+
+.celebrate-card {
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.teach-me-card {
+  border: 3px solid #38bdf8;
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+}
+
+.teach-me-layout {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.teach-bubble {
+  flex: 1;
+  background: #fff;
+  border: 2px solid #7dd3fc;
+  border-radius: 20px;
+  padding: 14px;
+  position: relative;
+}
+
+.teach-bubble h3 {
+  margin: 0 0 6px;
+  color: #0369a1;
+  font-size: 1.1rem;
+}
+
+.teach-prompt {
+  margin: 0 0 8px;
+  font-weight: 800;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.teach-dad-q {
+  background: #fef9c3;
+  border: 1.5px solid #fde047;
+  border-radius: 12px;
+  padding: 8px 10px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #713f12;
+}
+
+/* Leitner report card */
+.leitner-report-box {
+  background: #f0fdf4;
+  border: 2px solid #4ade80;
+  border-radius: 16px;
+  padding: 12px;
+  margin: 14px 0;
+}
+
+.box-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.box-pill {
+  background: #fff;
+  border: 2px solid #86efac;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #166534;
+}
+
+/* Math Interactive Labs */
+.div-baskets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.div-basket {
+  background: #fefce8;
+  border: 2px solid #facc15;
+  border-radius: 16px;
+  padding: 10px;
+  text-align: center;
+}
+
+.div-basket-title {
+  font-size: 0.86rem;
+  font-weight: 900;
+  color: #854d0e;
+  margin-bottom: 6px;
+}
+
+.div-basket-items {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  min-height: 36px;
+}
+
+.pv-houses-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pv-house {
+  border: 2.5px solid;
+  border-radius: 16px;
+  padding: 10px 6px;
+  text-align: center;
+}
+
+.pv-house-title {
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+.pv-house-val {
+  font-size: 1.9rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.pv-house-part {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.perim-grid {
+  display: grid;
+  gap: 5px;
+  justify-content: center;
+  margin: 10px auto;
+}
+
+.perim-cell {
+  aspect-ratio: 1;
+  min-height: 38px;
+  border-radius: 10px;
+  border: 2px solid #cbd5e1;
+  background: #f8fafc;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.perim-cell.is-on {
+  background: #14b8a6;
+  border-color: #0f766e;
+}
+
+.clock60-svg {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 4px auto;
+}
+
+.clock-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.frac-display {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.05;
+}
+
+.frac-top, .frac-bot {
+  padding: 0 8px;
+}
+
+.frac-bar {
+  width: 100%;
+  height: 4px;
+  background: currentColor;
+  border-radius: 2px;
+  margin: 3px 0;
+}
+
+.frac-strip {
+  display: flex;
+  gap: 4px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.frac-slice {
+  flex: 1;
+  min-height: 58px;
+  border-radius: 12px;
+  border: 2.5px solid #cbd5e1;
+  background: #f8fafc;
+  font-weight: 900;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.frac-slice.is-on {
+  background: #f59e0b;
+  border-color: #b45309;
+  color: #fff;
+}
+
+/* Word Builder */
+.wb-listen-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #faf5ff;
+  border: 2px solid #c084fc;
+  border-radius: 16px;
+  padding: 12px 14px;
+  margin: 10px 0;
+}
+
+.wb-emoji {
+  font-size: 2.3rem;
+}
+
+.wb-meaning {
+  flex: 1;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+}
+
+.wb-meaning strong {
+  font-size: 1.15rem;
+  color: #5b21b6;
+}
+
+.wb-meaning small {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.wb-tile {
+  min-width: 48px;
+  min-height: 52px;
+  font-size: 1.45rem;
+  font-weight: 900;
+}
+
+@media (max-width: 480px) {
+  .teach-me-layout {
+    flex-direction: column;
+    text-align: center;
+  }
+  .pv-houses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-ready {
+    width: 156px;
+    height: 156px;
+  }
+  .hero-celebrate {
+    width: 168px;
+    height: 168px;
+  }
+  .hero-teacher {
+    width: 132px;
+    height: 132px;
+  }
+
+  /* Compact sticky mobile header (< 90px at 390x844) */
+  .sticky-header .mode-strip {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 4px;
+    padding: 2px 6px;
+    scrollbar-width: none;
+  }
+  .sticky-header .mode-strip::-webkit-scrollbar {
+    display: none;
+  }
+  .sticky-header .pill-btn {
+    flex: 0 0 auto;
+    min-height: 22px;
+    height: 22px;
+    padding: 0 7px;
+    font-size: 0.67rem;
+    gap: 3px;
+    border-width: 1px;
+  }
+  .sticky-header .sfx-btn {
+    padding: 0 6px;
+    font-size: 0.74rem;
+  }
+  .sticky-header .hero-bar {
+    padding: 2px 8px;
+    gap: 6px;
+    min-height: 28px;
+  }
+  .sticky-header .brand-logo {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    border-width: 1px;
+  }
+  .sticky-header .brand-logo svg {
+    width: 20px;
+    height: 20px;
+  }
+  .sticky-header .brand-text strong {
+    font-size: 0.76rem;
+    white-space: nowrap;
+    line-height: 1;
+  }
+  .sticky-header .brand-text small {
+    display: none;
+  }
+  .sticky-header .stat-chip {
+    padding: 1px 7px;
+    font-size: 0.68rem;
+    border-width: 1px;
+  }
+  .sticky-header .quick-nav {
+    padding: 2px 6px 3px;
+    gap: 4px;
+  }
+  .sticky-header .nav-tab {
+    min-height: 24px;
+    height: 24px;
+    padding: 0 8px;
+    font-size: 0.7rem;
+    gap: 4px;
+    border-radius: 9px;
+    border-width: 1px;
+  }
+  .sticky-header .tab-svg {
+    width: 15px;
+    height: 15px;
+  }
+  .sticky-header .nav-tab .mini-spk {
+    display: none;
+  }
+  .sticky-header .banner-warn {
+    padding: 2px 8px;
+    font-size: 0.66rem;
+  }
+}

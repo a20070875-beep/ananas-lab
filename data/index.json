@@ -1,5 +1,5 @@
 {
-  "version": "8",
+  "version": "9-a",
   "term": "الترم الأول ٢٠٢٦ / ٢٠٢٧",
   "grade": "الصف الثالث الابتدائي المصري",
   "governorate": "محافظة الفيوم",
@@ -7,14 +7,14 @@
     {
       "id": "religion",
       "title": "التربية الدينية الإسلامية",
-      "subtitle": "٣ وحدات • نسبة النجاح المطلوبة ٧٠٪",
+      "subtitle": "الوحدة الأولى مكتملة • نسبة النجاح المطلوبة ٧٠٪",
       "examDate": "٣ يناير",
       "audioKey": "ui.subj.religion",
       "units": [
         {
           "code": "u1",
           "title": "الوحدة ١: الثقة بالله",
-          "note": "مكتملة في الدفعة الأولى",
+          "note": "٦ دروس جاهزة للتشغيل",
           "lessons": [
             { "id": "religion.u1.l1", "code": "l1", "title": "أركان الإيمان", "path": "data/religion/u1-l1.json", "audioKey": "ui.rel.u1l1" },
             { "id": "religion.u1.l2", "code": "l2", "title": "سورة الغاشية", "path": "data/religion/u1-l2.json", "isQuran": true, "note": "تلاوة يدوية (audio/quran/ghashiya.mp3)" },
@@ -22,30 +22,6 @@
             { "id": "religion.u1.l4", "code": "l4", "title": "عام الحزن", "path": "data/religion/u1-l4.json", "audioKey": "ui.rel.u1l4" },
             { "id": "religion.u1.l5", "code": "l5", "title": "نبي الله زكريا عليه السلام", "path": "data/religion/u1-l5.json", "audioKey": "ui.rel.u1l5" },
             { "id": "religion.u1.l6", "code": "l6", "title": "الثقة بالله", "path": "data/religion/u1-l6.json", "audioKey": "ui.rel.u1l6" }
-          ]
-        },
-        {
-          "code": "u2",
-          "title": "الوحدة ٢: الإيمان والمحبة",
-          "lessons": [
-            { "id": "religion.u2.l1", "code": "l1", "title": "بين الإسلام والإيمان" },
-            { "id": "religion.u2.l2", "code": "l2", "title": "سورة الأعلى", "isQuran": true, "note": "تلاوة يدوية" },
-            { "id": "religion.u2.l3", "code": "l3", "title": "صلاة العيدين" },
-            { "id": "religion.u2.l4", "code": "l4", "title": "رحلة الطائف" },
-            { "id": "religion.u2.l5", "code": "l5", "title": "نبي الله عيسى عليه السلام" },
-            { "id": "religion.u2.l6", "code": "l6", "title": "المحبة" }
-          ]
-        },
-        {
-          "code": "u3",
-          "title": "الوحدة ٣: الإيمان والصداقة",
-          "lessons": [
-            { "id": "religion.u3.l1", "code": "l1", "title": "الإيمان بالله تعالى" },
-            { "id": "religion.u3.l2", "code": "l2", "title": "سورة الطارق", "isQuran": true, "note": "تلاوة يدوية" },
-            { "id": "religion.u3.l3", "code": "l3", "title": "شروط صحة الصلاة" },
-            { "id": "religion.u3.l4", "code": "l4", "title": "الإسراء والمعراج" },
-            { "id": "religion.u3.l5", "code": "l5", "title": "أبو بكر الصديق" },
-            { "id": "religion.u3.l6", "code": "l6", "title": "الصداقة" }
           ]
         }
       ]
@@ -92,22 +68,51 @@
     {
       "id": "math",
       "title": "الرياضيات (منهج ياباني)",
-      "subtitle": "٨ موضوعات بالأرقام العربية (٠-٩)",
+      "subtitle": "٧ دروس تفاعلية حيّة بالأرقام العربية (٠-٩)",
       "examDate": "١٠ يناير",
       "audioKey": "ui.subj.math",
       "units": [
         {
           "code": "u1",
-          "title": "دروس الرياضيات — الترم الأول",
+          "title": "الوحدة ١: الضرب والمصفوفات",
           "lessons": [
-            { "id": "math.u1.l1", "code": "l1", "title": "قواعد الضرب (المصفوفات)", "path": "data/math/u1-l1.json", "note": "مع لعبة الخطوط المتقاطعة + تأسيس موازٍ" },
-            { "id": "math.u1.l2", "code": "l2", "title": "الوقت والمدة (ساعة ٦٠ شرطة)" },
-            { "id": "math.u1.l3", "code": "l3", "title": "القسمة (التوزيع والنماذج الشريطية)" },
-            { "id": "math.u1.l4", "code": "l4", "title": "الجمع والطرح (أصدقاء العشرة / Sakuranbo)" },
-            { "id": "math.u1.l5", "code": "l5", "title": "الطول" },
-            { "id": "math.u1.l6", "code": "l6", "title": "تنظيم البيانات" },
-            { "id": "math.u1.l7", "code": "l7", "title": "القيمة المكانية (قصة مدينة العمالقة)" },
-            { "id": "math.u1.l8", "code": "l8", "title": "الضرب الرأسي (نموذج المساحة)" }
+            { "id": "math.u1.l1", "code": "l1", "title": "قواعد الضرب (المصفوفات والخطوط المتقاطعة)", "path": "data/math/u1-l1.json", "note": "مع لعبة الخطوط المتقاطعة + تأسيس موازٍ", "audioKey": "math.u1l1.title" },
+            { "id": "math.u1.l2", "code": "l2", "title": "الضرب والمصفوفات — تحدي البطل", "path": "data/math/u1-l2.json", "note": "الخاصية الإبدالية والمصفوفة بالنقر", "audioKey": "math.u1l2.title" }
+          ]
+        },
+        {
+          "code": "u2",
+          "title": "الوحدة ٢: القسمة",
+          "lessons": [
+            { "id": "math.u2.l1", "code": "l1", "title": "القسمة — التوزيع العادل", "path": "data/math/u2-l1.json", "note": "توزيع العناصر بالتساوي وعكس الضرب", "audioKey": "math.u2l1.title" }
+          ]
+        },
+        {
+          "code": "u3",
+          "title": "الوحدة ٣: الأعداد حتى الألوف",
+          "lessons": [
+            { "id": "math.u3.l1", "code": "l1", "title": "الأعداد حتى الألوف (بيوت القيمة المكانية)", "path": "data/math/u3-l1.json", "note": "آحاد، عشرات، مئات، ألوف والصيغة الممتدة", "audioKey": "math.u3l1.title" }
+          ]
+        },
+        {
+          "code": "u4",
+          "title": "الوحدة ٤: المحيط والمساحة",
+          "lessons": [
+            { "id": "math.u4.l1", "code": "l1", "title": "المحيط والمساحة (السور والبلاط)", "path": "data/math/u4-l1.json", "note": "شبكة تفاعلية بالنقر على المربعات", "audioKey": "math.u4l1.title" }
+          ]
+        },
+        {
+          "code": "u5",
+          "title": "الوحدة ٥: الوقت والساعة",
+          "lessons": [
+            { "id": "math.u5.l1", "code": "l1", "title": "الساعة ٦٠ دقيقة والعدّ بالخمسات", "path": "data/math/u5-l1.json", "note": "ساعة تفاعلية بـ ٦٠ شرطة وأرقام الخمسات", "audioKey": "math.u5l1.title" }
+          ]
+        },
+        {
+          "code": "u6",
+          "title": "الوحدة ٦: الكسور",
+          "lessons": [
+            { "id": "math.u6.l1", "code": "l1", "title": "الكسور (أجزاء متساوية)", "path": "data/math/u6-l1.json", "note": "معمل البسط والمقام بالتلوين", "audioKey": "math.u6l1.title" }
           ]
         }
       ]
@@ -115,20 +120,50 @@
     {
       "id": "english",
       "title": "English",
-      "subtitle": "6 Units • LTR Reading & Phonics",
+      "subtitle": "6 Live Units • Listen & Build Words (LTR)",
       "examDate": "١١ يناير",
       "audioKey": "ui.subj.english",
       "units": [
         {
           "code": "u1",
-          "title": "Term 1 Units",
+          "title": "Unit 1: At School",
           "lessons": [
-            { "id": "english.u1.l1", "code": "l1", "title": "U1: Let's Learn Together (wh)" },
-            { "id": "english.u2.l1", "code": "l1", "title": "U2: My Family and I" },
-            { "id": "english.u3.l1", "code": "l1", "title": "U3: Together Is Better" },
-            { "id": "english.u4.l1", "code": "l1", "title": "U4: New Adventures" },
-            { "id": "english.u5.l1", "code": "l1", "title": "U5: Dare to Dream" },
-            { "id": "english.u6.l1", "code": "l1", "title": "U6: The Power of Stories" }
+            { "id": "english.u1.l1", "code": "l1", "title": "At School (book, pen, bag, desk)", "path": "data/english/u1-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u1l1.title" }
+          ]
+        },
+        {
+          "code": "u2",
+          "title": "Unit 2: My Body & Health",
+          "lessons": [
+            { "id": "english.u2.l1", "code": "l1", "title": "My Body & Health (hand, head, milk, walk)", "path": "data/english/u2-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u2l1.title" }
+          ]
+        },
+        {
+          "code": "u3",
+          "title": "Unit 3: My Family & Home",
+          "lessons": [
+            { "id": "english.u3.l1", "code": "l1", "title": "My Family & Home (home, dad, room, bed)", "path": "data/english/u3-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u3l1.title" }
+          ]
+        },
+        {
+          "code": "u4",
+          "title": "Unit 4: Food & Animals",
+          "lessons": [
+            { "id": "english.u4.l1", "code": "l1", "title": "Food & Animals (fish, lion, rice, cake)", "path": "data/english/u4-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u4l1.title" }
+          ]
+        },
+        {
+          "code": "u5",
+          "title": "Unit 5: Jobs & People",
+          "lessons": [
+            { "id": "english.u5.l1", "code": "l1", "title": "Jobs & People (vet, chef, team, help)", "path": "data/english/u5-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u5l1.title" }
+          ]
+        },
+        {
+          "code": "u6",
+          "title": "Unit 6: Revision & Exam",
+          "lessons": [
+            { "id": "english.u6.l1", "code": "l1", "title": "Revision & Exam (read, star, play, good)", "path": "data/english/u6-l1.json", "note": "Punctuation & Spelling Review", "audioKey": "en.u6l1.title" }
           ]
         }
       ]
@@ -136,7 +171,7 @@
     {
       "id": "foundation",
       "title": "مسار التأسيس الموازي",
-      "subtitle": "خطوات بسيطة تدعم العربي والرياضيات",
+      "subtitle": "خطوات بسيطة تدعم العربي والرياضيات والإنجليزي",
       "audioKey": "ui.subj.foundation",
       "units": [
         {

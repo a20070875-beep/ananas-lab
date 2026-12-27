@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>مختبر البطل أناناس V8 — الصف الثالث الابتدائي</title>
+  <title>مختبر البطل أناناس V9-A — الصف الثالث الابتدائي</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet" />
@@ -55,7 +55,7 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong>مختبر البطل أناناس <span class="ver-tag">V8</span></strong>
+          <strong>مختبر البطل أناناس <span class="ver-tag">V9-A</span></strong>
           <small id="heroStudentSub">الصف الثالث الابتدائي • الفيوم ٢٠٢٦ / ٢٠٢٧</small>
         </span>
       </a>
@@ -73,7 +73,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>مختبر البطل أناناس V8 • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
+    <p>مختبر البطل أناناس V9-A • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
     <p class="footer-note">بدون موسيقى خلفية • بدون Web Speech API • تلاوة القرآن يدوية فقط</p>
   </footer>
 
@@ -95,6 +95,10 @@
       <div class="form-group">
         <label for="cfgUrl">🔗 رابط السحابة (Google Apps Script Web App URL):</label>
         <input class="field-input ltr-box" id="cfgUrl" placeholder="https://script.google.com/macros/s/.../exec" />
+      </div>
+      <div class="form-group">
+        <label for="cfgToken">🔒 رمز القراءة السري (اختياري — بدونه يعمل بوضع الكتابة فقط):</label>
+        <input class="field-input ltr-box" type="password" id="cfgToken" placeholder="اتركه فارغًا لوضع Write-Only" autocomplete="off" />
       </div>
       <label class="switch-row" for="cfgAutoSave">
         <span>⚡ الحفظ التلقائي المستمر مع كل إجابة</span>
@@ -143,7 +147,7 @@
 
   <div class="start-gate" id="startGate" role="dialog" aria-modal="true" aria-label="ابدأ الجلسة">
     <div class="start-gate-card">
-      <div class="start-gate-emoji" aria-hidden="true">🍍🚀</div>
+      <img class="hero-img hero-ready" src="assets/images/anas_ready.webp" alt="البطل أنس جاهز للتحدي" width="180" height="180" decoding="async" />
       <h2>أهلًا يا بطل أناناس!</h2>
       <p>اضغط الزر لتشغيل الصوت والبدء في رحلة اللعب والتعلّم.</p>
       <button class="btn btn-gold btn-lg btn-full" id="startGateBtn" type="button">يلا نبدأ 🚀</button>

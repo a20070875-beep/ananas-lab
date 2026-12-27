@@ -1,0 +1,74 @@
+{
+  "id": "english.u3.l1",
+  "subject": "english",
+  "unit": "u3",
+  "dir": "ltr",
+  "childTitle": "Unit 3: My Family & Home 👨‍👦🏠",
+  "parentTitle": "English U3 — My Family & Home (Family & Rooms Vocabulary)",
+  "goal": "أن يتقن أنس كلمات الأسرة والمنزل بالإنجليزية ويركّبها من بطاقات الحروف.",
+  "paperTask": "مهمة ورقة وقلم: اكتب كلمتي home و dad في كراستك بخط واضح.",
+  "teachMePrompt": "عرّف بابا أو ماما على غرف البيت بالإنجليزية (home, room, bed)!",
+  "dadQuestion": "Where do we sleep at home, Anas? Can you spell 'bed'?",
+  "foundationId": "foundation.eng-02-cvc-blending",
+  "story": [
+    { "icon": "🏠", "title": "Station 1: Sweet Home", "text": "Anas loves his home! He helps his dad and plays with his brother.", "audioKey": "en.u3l1.s1" },
+    { "icon": "🛏️", "title": "Station 2: My Tidy Room", "text": "In his room, Anas keeps his bed clean and tidy.", "audioKey": "en.u3l1.s2" },
+    { "icon": "❤️", "title": "Station 3: Helping Together", "text": "When everyone helps at home, our house is happy!", "audioKey": "en.u3l1.s3" }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    { "word": "home", "icon": "🏠", "meaningAr": "منزل / بيت", "audioKey": "en.u3l1.w_home" },
+    { "word": "dad", "icon": "👨", "meaningAr": "أب", "audioKey": "en.u3l1.w_dad" },
+    { "word": "room", "icon": "🚪", "meaningAr": "غرفة", "audioKey": "en.u3l1.w_room" },
+    { "word": "bed", "icon": "🛏️", "meaningAr": "سرير", "audioKey": "en.u3l1.w_bed" }
+  ],
+  "examples": [
+    { "label": "Example: I love my home.", "audioKey": "en.u3l1.ex1" }
+  ],
+  "questions": [
+    {
+      "skillId": "english.home.bed",
+      "prompt": "I sleep in my ___.",
+      "options": ["bed", "pen", "bag"],
+      "answerIndex": 0,
+      "explain": "We sleep in a bed (سرير).",
+      "audioKey": "en.u3l1.q1"
+    },
+    {
+      "skillId": "english.home.house",
+      "prompt": "I live with my family at ___.",
+      "options": ["home", "milk", "walk"],
+      "answerIndex": 0,
+      "explain": "We live at home (المنزل).",
+      "audioKey": "en.u3l1.q2"
+    },
+    {
+      "skillId": "english.family.dad",
+      "prompt": "My ___ helps me with my homework.",
+      "options": ["dad", "bed", "room"],
+      "answerIndex": 0,
+      "explain": "dad means الأب.",
+      "audioKey": "en.u3l1.q3"
+    }
+  ],
+  "audioKeys": { "title": "en.u3l1.title", "goal": "en.u3l1.goal", "labHint": "en.u3l1.labhint" },
+  "ttsTexts": {
+    "en.u3l1.title": "Unit three: My Family and Home.",
+    "en.u3l1.goal": "Learn family and home words and build them from letters.",
+    "en.u3l1.labhint": "اسمع الكلمة وركّب حروفها من اليسار لليمين.",
+    "en.u3l1.s1": "Anas loves his home! He helps his dad and plays with his brother.",
+    "en.u3l1.s2": "In his room, Anas keeps his bed clean and tidy.",
+    "en.u3l1.s3": "When everyone helps at home, our house is happy!",
+    "en.u3l1.w_home": "home.",
+    "en.u3l1.w_dad": "dad.",
+    "en.u3l1.w_room": "room.",
+    "en.u3l1.w_bed": "bed.",
+    "en.u3l1.ex1": "I love my home.",
+    "en.u3l1.q1": "I sleep in my blank.",
+    "en.u3l1.q2": "I live with my family at blank.",
+    "en.u3l1.q3": "My blank helps me with my homework."
+  },
+  "ttsSay": {
+    "en.u3l1.labhint": "اسمع الكلمة يا بطل ودوس على بطاقات الحروف بالترتيب الصح!"
+  }
+}

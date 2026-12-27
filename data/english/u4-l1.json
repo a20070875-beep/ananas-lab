@@ -1,0 +1,74 @@
+{
+  "id": "english.u4.l1",
+  "subject": "english",
+  "unit": "u4",
+  "dir": "ltr",
+  "childTitle": "Unit 4: Food & Animals 🦁🍎",
+  "parentTitle": "English U4 — Food & Animals (Vocabulary & Spelling Builder)",
+  "goal": "أن يتقن أنس أسماء الطعام والحيوانات بالإنجليزية ويركّب حروفها سماعيًا.",
+  "paperTask": "مهمة ورقة وقلم: اكتب كلمتي fish و lion في كراستك بخط واضح.",
+  "teachMePrompt": "علّم بابا أو ماما أسماء ٣ حيوانات وطعامك المفضل بالإنجليزية!",
+  "dadQuestion": "Which animal lives in water, Anas? Can you spell 'fish'?",
+  "foundationId": "foundation.eng-04-digraphs",
+  "story": [
+    { "icon": "🦁", "title": "Station 1: At the Zoo", "text": "Anas visited the zoo and saw a strong lion and a cute cat.", "audioKey": "en.u4l1.s1" },
+    { "icon": "🐟", "title": "Station 2: In the Water", "text": "In the blue water, a golden fish swam happily! S and H say sh!", "audioKey": "en.u4l1.s2" },
+    { "icon": "🍚", "title": "Station 3: Lunch Time", "text": "At lunch, Anas ate rice and fresh fruit with his family.", "audioKey": "en.u4l1.s3" }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    { "word": "fish", "icon": "🐟", "meaningAr": "سمكة", "audioKey": "en.u4l1.w_fish" },
+    { "word": "lion", "icon": "🦁", "meaningAr": "أسد", "audioKey": "en.u4l1.w_lion" },
+    { "word": "rice", "icon": "🍚", "meaningAr": "أرز", "audioKey": "en.u4l1.w_rice" },
+    { "word": "cake", "icon": "🎂", "meaningAr": "كعكة", "audioKey": "en.u4l1.w_cake" }
+  ],
+  "examples": [
+    { "label": "Example: The fish can swim.", "audioKey": "en.u4l1.ex1" }
+  ],
+  "questions": [
+    {
+      "skillId": "english.animals.fish",
+      "prompt": "A ___ swims in water.",
+      "options": ["lion", "fish", "rice"],
+      "answerIndex": 1,
+      "explain": "A fish (سمكة) swims in water.",
+      "audioKey": "en.u4l1.q1"
+    },
+    {
+      "skillId": "english.animals.lion",
+      "prompt": "The ___ is the king of the jungle.",
+      "options": ["fish", "cake", "lion"],
+      "answerIndex": 2,
+      "explain": "The lion (أسد) is the king of the jungle.",
+      "audioKey": "en.u4l1.q2"
+    },
+    {
+      "skillId": "english.food.rice",
+      "prompt": "We eat ___ for lunch.",
+      "options": ["rice", "lion", "desk"],
+      "answerIndex": 0,
+      "explain": "rice (أرز) is healthy food for lunch.",
+      "audioKey": "en.u4l1.q3"
+    }
+  ],
+  "audioKeys": { "title": "en.u4l1.title", "goal": "en.u4l1.goal", "labHint": "en.u4l1.labhint" },
+  "ttsTexts": {
+    "en.u4l1.title": "Unit four: Food and Animals.",
+    "en.u4l1.goal": "Learn food and animal words and build them from letters.",
+    "en.u4l1.labhint": "اسمع اسم الحيوان أو الطعام وركّب حروفه.",
+    "en.u4l1.s1": "Anas visited the zoo and saw a strong lion and a cute cat.",
+    "en.u4l1.s2": "In the blue water, a golden fish swam happily! S and H say sh!",
+    "en.u4l1.s3": "At lunch, Anas ate rice and fresh fruit with his family.",
+    "en.u4l1.w_fish": "fish.",
+    "en.u4l1.w_lion": "lion.",
+    "en.u4l1.w_rice": "rice.",
+    "en.u4l1.w_cake": "cake.",
+    "en.u4l1.ex1": "The fish can swim.",
+    "en.u4l1.q1": "A blank swims in water.",
+    "en.u4l1.q2": "The blank is the king of the jungle.",
+    "en.u4l1.q3": "We eat blank for lunch."
+  },
+  "ttsSay": {
+    "en.u4l1.labhint": "خلي بالك من صوت sh في fish! اسمع الكلمة وركّب حروفها من الشمال لليمين."
+  }
+}

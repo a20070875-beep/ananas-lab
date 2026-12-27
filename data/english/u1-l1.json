@@ -1,0 +1,74 @@
+{
+  "id": "english.u1.l1",
+  "subject": "english",
+  "unit": "u1",
+  "dir": "ltr",
+  "childTitle": "Unit 1: At School 🏫📚",
+  "parentTitle": "English U1 — At School (School Words & Listening Builder)",
+  "goal": "أن يسمع أنس كلمات المدرسة بالإنجليزية ويركّبها من بطاقات الحروف الصحيحة.",
+  "paperTask": "مهمة ورقة وقلم: اكتب كلمتي book و pen في كراستك ٣ مرات بخط جميل.",
+  "teachMePrompt": "علّم بابا أو ماما ٣ كلمات من المدرسة بالإنجليزية (book, pen, desk) واشرح كل واحدة!",
+  "dadQuestion": "What is this in your bag, Anas? Can you spell 'book'?",
+  "foundationId": "foundation.eng-02-cvc-blending",
+  "story": [
+    { "icon": "🏫", "title": "Station 1: Ready for School", "text": "Today Anas goes to school! He has a book, a pen, and a big bag.", "audioKey": "en.u1l1.s1" },
+    { "icon": "🪑", "title": "Station 2: Inside the Classroom", "text": "In class, Anas sits at his desk and smiles at his teacher.", "audioKey": "en.u1l1.s2" },
+    { "icon": "✏️", "title": "Station 3: Sound It Out!", "text": "Listen to each sound and put the letters in order!", "audioKey": "en.u1l1.s3" }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    { "word": "book", "icon": "📘", "meaningAr": "كتاب", "audioKey": "en.u1l1.w_book" },
+    { "word": "pen", "icon": "🖊️", "meaningAr": "قلم جاف", "audioKey": "en.u1l1.w_pen" },
+    { "word": "bag", "icon": "🎒", "meaningAr": "حقيبة مدرسية", "audioKey": "en.u1l1.w_bag" },
+    { "word": "desk", "icon": "🪑", "meaningAr": "مقعد / مكتب", "audioKey": "en.u1l1.w_desk" }
+  ],
+  "examples": [
+    { "label": "Example: This is my book.", "audioKey": "en.u1l1.ex1" }
+  ],
+  "questions": [
+    {
+      "skillId": "english.school.book",
+      "prompt": "I read a story in my ___.",
+      "options": ["book", "desk", "bag"],
+      "answerIndex": 0,
+      "explain": "We read a story in a book (كتاب).",
+      "audioKey": "en.u1l1.q1"
+    },
+    {
+      "skillId": "english.school.pen",
+      "prompt": "I write my homework with a ___.",
+      "options": ["bag", "pen", "chair"],
+      "answerIndex": 1,
+      "explain": "We write with a pen (قلم).",
+      "audioKey": "en.u1l1.q2"
+    },
+    {
+      "skillId": "english.school.bag",
+      "prompt": "Which word means 'حقيبة مدرسية'?",
+      "options": ["desk", "book", "bag"],
+      "answerIndex": 2,
+      "explain": "bag means حقيبة مدرسية.",
+      "audioKey": "en.u1l1.q3"
+    }
+  ],
+  "audioKeys": { "title": "en.u1l1.title", "goal": "en.u1l1.goal", "labHint": "en.u1l1.labhint" },
+  "ttsTexts": {
+    "en.u1l1.title": "Unit one: At School.",
+    "en.u1l1.goal": "Listen to school words and build them from letter cards.",
+    "en.u1l1.labhint": "اضغط على زر الصوت لتسمع الكلمة، ثم ركّبها من بطاقات الحروف.",
+    "en.u1l1.s1": "Today Anas goes to school! He has a book, a pen, and a big bag.",
+    "en.u1l1.s2": "In class, Anas sits at his desk and smiles at his teacher.",
+    "en.u1l1.s3": "Listen to each sound and put the letters in order!",
+    "en.u1l1.w_book": "book.",
+    "en.u1l1.w_pen": "pen.",
+    "en.u1l1.w_bag": "bag.",
+    "en.u1l1.w_desk": "desk.",
+    "en.u1l1.ex1": "This is my book.",
+    "en.u1l1.q1": "I read a story in my blank.",
+    "en.u1l1.q2": "I write my homework with a blank.",
+    "en.u1l1.q3": "Which English word matches the Arabic word?"
+  },
+  "ttsSay": {
+    "en.u1l1.labhint": "بص يا بطل! دوس زرار Listen عشان تسمع الكلمة بالإنجليزي، وبعدين اضغط على بطاقات الحروف بالترتيب من الشمال لليمين!"
+  }
+}

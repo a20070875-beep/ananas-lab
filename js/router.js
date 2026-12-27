@@ -23,6 +23,9 @@ export function parseRoute(hashStr = window.location.hash) {
   if (parts[0] === 'report') {
     return { name: 'report', parts, raw: `#/${cleaned}` };
   }
+  if (parts[0] === 'journey') {
+    return { name: 'journey', parts, raw: `#/${cleaned}` };
+  }
   if (parts[0] === 'foundation' && parts.length >= 2) {
     return {
       name: 'foundation',

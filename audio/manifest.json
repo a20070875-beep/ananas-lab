@@ -3116,6 +3116,1284 @@
       "voice": "Achird",
       "engine": "gemini:gemini-3.1-flash-tts-preview",
       "durationSec": 3.62
+    },
+    "en.u1l1.labhint": {
+      "hash": "ab5370faf216f858ac64",
+      "file": "audio/en_u1l1_labhint.mp3",
+      "text": "اضغط على زر الصوت لتسمع الكلمة، ثم ركّبها من بطاقات الحروف.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 8.33,
+      "say": "بص يا بطل! دوس زرار Listen عشان تسمع الكلمة بالإنجليزي، وبعدين اضغط على بطاقات الحروف بالترتيب من الشمال لليمين!"
+    },
+    "en.u2l1.labhint": {
+      "hash": "e1d2aa819effb3bf74da",
+      "file": "audio/en_u2l1_labhint.mp3",
+      "text": "اسمع الكلمة وركّب حروفها بالترتيب.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.61,
+      "say": "دوس على الصوت واسمع الكلمة كويس، وبعدين اختار الحروف بالترتيب يا بطل!"
+    },
+    "en.u3l1.labhint": {
+      "hash": "d5ae137f73ae64797d1d",
+      "file": "audio/en_u3l1_labhint.mp3",
+      "text": "اسمع الكلمة وركّب حروفها من اليسار لليمين.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.85,
+      "say": "اسمع الكلمة يا بطل ودوس على بطاقات الحروف بالترتيب الصح!"
+    },
+    "en.u4l1.labhint": {
+      "hash": "34fdb5b5403940d234d5",
+      "file": "audio/en_u4l1_labhint.mp3",
+      "text": "اسمع اسم الحيوان أو الطعام وركّب حروفه.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.57,
+      "say": "خلي بالك من صوت sh في fish! اسمع الكلمة وركّب حروفها من الشمال لليمين."
+    },
+    "en.u5l1.labhint": {
+      "hash": "ccbceb42be360a914e2c",
+      "file": "audio/en_u5l1_labhint.mp3",
+      "text": "اسمع اسم المهنة وركّب حروفها بالترتيب.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.49,
+      "say": "دوس Listen واسمع الكلمة كويس، وبعدين ركّبها من بطاقات الحروف يا بطل!"
+    },
+    "en.u6l1.labhint": {
+      "hash": "f28ce4ff47f553f14e59",
+      "file": "audio/en_u6l1_labhint.mp3",
+      "text": "اسمع الكلمة وركّب حروفها لمراجعة الامتحان.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.65,
+      "say": "مراجعة سريعة يا بطل! اسمع الكلمة وركّب حروفها، وافتكر إن الجملة الإنجليزية بتبدأ بحرف كبير وتنتهي بنقطة!"
+    },
+    "math.u1l2.ex1": {
+      "hash": "2d88414276f1a1cca8ea",
+      "file": "audio/math_u1l2_ex1.mp3",
+      "text": "أَرْبَعَةٌ فِي ثَلَاثَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.38
+    },
+    "math.u1l2.ex2": {
+      "hash": "d7d4199192e51779a38b",
+      "file": "audio/math_u1l2_ex2.mp3",
+      "text": "اثْنَانِ فِي سِتَّةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.55
+    },
+    "math.u1l2.ex3": {
+      "hash": "4460b7da62144ccac65e",
+      "file": "audio/math_u1l2_ex3.mp3",
+      "text": "خَمْسَةٌ فِي ثَلَاثَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.42
+    },
+    "math.u1l2.labhint": {
+      "hash": "94cda5b338cd9edb7664",
+      "file": "audio/math_u1l2_labhint.mp3",
+      "text": "جَرِّبِ الْمَصْفُوفَةَ ثُمَّ بَدِّلِ الصُّفُوفَ وَالْأَعْمِدَةَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.61,
+      "say": "يلا يا بطل! اضغط على المربعات وعدّهم، وبعدين دوس على زرار بدّل الصف والأعمدة وشوف إزاي الناتج مبيتغيرش!"
+    },
+    "math.u1l2.s1": {
+      "hash": "f6f3908ec5ffad8c086c",
+      "file": "audio/math_u1l2_s1.mp3",
+      "text": "رَتَّبَ أَنَسٌ أَرْبَعَةَ صَنَادِيقَ، وَفِي كُلِّ صُنْدُوقٍ ثَلَاثُ تُفَّاحَاتٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.88,
+      "say": "أنس رتّب أربع صناديق، جوه كل صندوق تلات تفاحات حمر.. بدل ما يعد واحدة واحدة عمل مصفوفة حلوة!"
+    },
+    "math.u1l2.s2": {
+      "hash": "015a7e325e60e6458a84",
+      "file": "audio/math_u1l2_s2.mp3",
+      "text": "لَفَّ أَنَسٌ الْمَصْفُوفَةَ فَظَلَّ النَّاتِجُ اثْنَيْ عَشَرَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.44,
+      "say": "لما لفّ الصناديق بقوا تلات صفوف في أربع أعمدة، وبرضه طلعوا اتناشر!"
+    },
+    "math.u1l2.s3": {
+      "hash": "c58067ca9df17eaad71a",
+      "file": "audio/math_u1l2_s3.mp3",
+      "text": "الضَّرْبُ يَخْتَصِرُ الْجَمْعَ الْمُتَكَرِّرَ بِسُرْعَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.47,
+      "say": "شفت إزاي؟ الضرب هو أسرع طريقة للجمع المتكرر!"
+    },
+    "math.u2l1.ex1": {
+      "hash": "0e2f453960871475db9e",
+      "file": "audio/math_u2l1_ex1.mp3",
+      "text": "اثْنَا عَشَرَ قِسْمَةَ ثَلَاثَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.86
+    },
+    "math.u2l1.ex2": {
+      "hash": "d4a96c6fc439575e7e6e",
+      "file": "audio/math_u2l1_ex2.mp3",
+      "text": "عَشَرَةٌ قِسْمَةَ اثْنَيْنِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.26
+    },
+    "math.u2l1.ex3": {
+      "hash": "d63c8d3e2b15f492a1f2",
+      "file": "audio/math_u2l1_ex3.mp3",
+      "text": "سِتَّةَ عَشَرَ قِسْمَةَ أَرْبَعَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.49
+    },
+    "math.u2l1.labhint": {
+      "hash": "255e287f913ec8ab052f",
+      "file": "audio/math_u2l1_labhint.mp3",
+      "text": "وَزِّعِ الْحَبَّاتِ عَلَى السِّلَالِ بِالتَّسَاوِي.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.9,
+      "say": "اضغط على زرار التوزيع وادي كل سلة حبة لحد ما يخلصوا كلهم بالتساوي!"
+    },
+    "math.u2l1.s1": {
+      "hash": "7215762cf566147d6630",
+      "file": "audio/math_u2l1_s1.mp3",
+      "text": "جَاءَ ثَلَاثَةُ أَصْدِقَاءَ لِزِيَارَةِ أَنَسٍ، وَمَعَهُ اثْنَتَا عَشْرَةَ حَبَّةً.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.01,
+      "say": "تلات أصحاب جم يزوروا أنس، ومعاه اتناشر حبة أناناس عايز يقسّمهم بالعدل."
+    },
+    "math.u2l1.s2": {
+      "hash": "7b193e5ec0511e9fb4d0",
+      "file": "audio/math_u2l1_s2.mp3",
+      "text": "وَزَّعَهَا بِالتَّسَاوِي فَحَصَلَتْ كُلُّ سَلَّةٍ عَلَى أَرْبَعِ حَبَّاتٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.0,
+      "say": "فضل يدي كل سلة حبة ورا حبة لحد ما كل سلة بقى فيها أربعة!"
+    },
+    "math.u2l1.s3": {
+      "hash": "e8210e78a363a573f2de",
+      "file": "audio/math_u2l1_s3.mp3",
+      "text": "الْقِسْمَةُ عَكْسُ الضَّرْبِ، فَاثْنَا عَشَرَ عَلَى ثَلَاثَةٍ يُسَاوِي أَرْبَعَةً.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.06,
+      "say": "وخلي بالك يا بطل: القسمة عكس الضرب! عشان تلاتة في أربعة باتناشر."
+    },
+    "math.u3l1.ex1": {
+      "hash": "bec8975888429d526133",
+      "file": "audio/math_u3l1_ex1.mp3",
+      "text": "أَلْفَانِ وَثَلَاثُمِائَةٍ وَخَمْسَةٌ وَأَرْبَعُونَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.24
+    },
+    "math.u3l1.ex2": {
+      "hash": "9dbb9c80a560afb4e179",
+      "file": "audio/math_u3l1_ex2.mp3",
+      "text": "أَرْبَعَةُ آلَافٍ وَاثْنَانِ وَسَبْعُونَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.8
+    },
+    "math.u3l1.ex3": {
+      "hash": "049223038d9b50aecd3f",
+      "file": "audio/math_u3l1_ex3.mp3",
+      "text": "أَلْفٌ وَخَمْسُمِائَةٍ وَتِسْعَةٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.12
+    },
+    "math.u3l1.labhint": {
+      "hash": "cc7396a227432d9eaf0a",
+      "file": "audio/math_u3l1_labhint.mp3",
+      "text": "زِدْ أَوْ نَقِّصْ كُلَّ بَيْتٍ وَشَاهِدِ الصِّيغَةَ الْمُمْتَدَّةَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.99,
+      "say": "دوس زائد أو ناقص في كل بيت، وبص تحت إزاي العدد بيتفك لصيغة ممتدة لوحده!"
+    },
+    "math.u3l1.s1": {
+      "hash": "fa1014d1984010a2e220",
+      "file": "audio/math_u3l1_s1.mp3",
+      "text": "فِي مَدِينَةِ الْأَعْدَادِ أَرْبَعَةُ بُيُوتٍ: الْآحَادُ وَالْعَشَرَاتُ وَالْمِئَاتُ وَالْأُلُوفُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.81,
+      "say": "عندنا أربع بيوت للأرقام: الآحاد، العشرات، المئات، وأكبر واحد بيت الألوف!"
+    },
+    "math.u3l1.s2": {
+      "hash": "260f491ae646b9b8ab0d",
+      "file": "audio/math_u3l1_s2.mp3",
+      "text": "الرَّقْمُ فِي بَيْتِ الْأُلُوفِ تَكُونُ قِيمَتُهُ بِالْآلَافِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.35,
+      "say": "الاتنين في بيت الآحاد باتنين بس.. لكن لما تدخل بيت الألوف بتبقى ألفين!"
+    },
+    "math.u3l1.s3": {
+      "hash": "9dba6d4342aa8f520b9e",
+      "file": "audio/math_u3l1_s3.mp3",
+      "text": "الصِّيغَةُ الْمُمْتَدَّةُ تَفُكُّ الْعَدَدَ إِلَى قِيمَةِ كُلِّ بَيْتٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.64,
+      "say": "ولما نفك العدد ونكتب قيمة كل بيت لوحده، دي اسمها الصيغة الممتدة!"
+    },
+    "math.u4l1.ex1": {
+      "hash": "1fb6dc55588a378ca58c",
+      "file": "audio/math_u4l1_ex1.mp3",
+      "text": "مُسْتَطِيلٌ اثْنَانِ فِي ثَلَاثَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.29
+    },
+    "math.u4l1.ex2": {
+      "hash": "006d14fb87e0f6929fa5",
+      "file": "audio/math_u4l1_ex2.mp3",
+      "text": "مُرَبَّعٌ ثَلَاثَةٌ فِي ثَلَاثَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.45
+    },
+    "math.u4l1.ex3": {
+      "hash": "180eef15270b0824701c",
+      "file": "audio/math_u4l1_ex3.mp3",
+      "text": "مُسْتَطِيلٌ اثْنَانِ فِي أَرْبَعَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.13
+    },
+    "math.u4l1.labhint": {
+      "hash": "cf7bf35480501d4d6907",
+      "file": "audio/math_u4l1_labhint.mp3",
+      "text": "اضْغَطْ عَلَى الْمُرَبَّعَاتِ لِتَرَى تَغَيُّرَ الْمُحِيطِ وَالْمِسَاحَةِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.48,
+      "say": "دوس على المربعات ولون الشكل، وبص فوق إزاي السور الخارجي والداخل بيتحسبوا لوحدهم!"
+    },
+    "math.u4l1.s1": {
+      "hash": "9e95c915422170c3e083",
+      "file": "audio/math_u4l1_s1.mp3",
+      "text": "الْمُحِيطُ هُوَ طُولُ السُّورِ الْخَارِجِيِّ حَوْلَ الشَّكْلِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.37,
+      "say": "المحيط هو السور اللي بيلف حوالين الشكل من برّه.. نجمع كل الأضلاع!"
+    },
+    "math.u4l1.s2": {
+      "hash": "b6d4b527fb25080076a4",
+      "file": "audio/math_u4l1_s2.mp3",
+      "text": "الْمِسَاحَةُ هِيَ عَدَدُ الْمُرَبَّعَاتِ دَاخِلَ الشَّكْلِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.83,
+      "say": "أما المساحة فهي البلاط أو المربعات اللي جوه الشكل!"
+    },
+    "math.u4l1.s3": {
+      "hash": "ec279d8f948fc4f6ad50",
+      "file": "audio/math_u4l1_s3.mp3",
+      "text": "مُسْتَطِيلٌ اثْنَانِ فِي ثَلَاثَةٍ مِسَاحَتُهُ سِتَّةٌ وَمُحِيطُهُ عَشَرَةٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.0,
+      "say": "المستطيل اتنين في تلاتة جواه ست مربعات مساحة، والسور بتاعه عشرة!"
+    },
+    "math.u5l1.ex1": {
+      "hash": "1398317699f71aad9bdc",
+      "file": "audio/math_u5l1_ex1.mp3",
+      "text": "اضْبِطِ السَّاعَةَ عَلَى الرَّابِعَةِ وَخَمْسٍ وَعِشْرِينَ دَقِيقَةً.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.87
+    },
+    "math.u5l1.ex2": {
+      "hash": "4094908706426c0d6f17",
+      "file": "audio/math_u5l1_ex2.mp3",
+      "text": "اضْبِطِ السَّاعَةَ عَلَى السَّابِعَةِ وَالنِّصْفِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.48
+    },
+    "math.u5l1.ex3": {
+      "hash": "c1d1bb9a004b56b0c8ec",
+      "file": "audio/math_u5l1_ex3.mp3",
+      "text": "اضْبِطِ السَّاعَةَ عَلَى الْعَاشِرَةِ وَالرُّبْعِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.31
+    },
+    "math.u5l1.labhint": {
+      "hash": "12485ea085548d3d1d77",
+      "file": "audio/math_u5l1_labhint.mp3",
+      "text": "حَرِّكِ الْعَقَارِبَ وَتَتَبَّعْ أَرْقَامَ الْخَمْسَاتِ الزَّرْقَاءَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.22,
+      "say": "استعمل أزرار الساعات والدقائق واضبط الساعة المطلوبة! بص على أرقام الخمسات الزرقاء برّه."
+    },
+    "math.u5l1.s1": {
+      "hash": "4a423f1ab2d97adb0fbb",
+      "file": "audio/math_u5l1_s1.mp3",
+      "text": "فِي السَّاعَةِ سِتُّونَ شَرْطَةً، وَبَيْنَ كُلِّ رَقْمَيْنِ خَمْسُ دَقَائِقَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.32,
+      "say": "الساعة فيها ستين شرطة صغيرة، وبين كل رقمين أربع شرطات صغيرة يعني خمس دقايق!"
+    },
+    "math.u5l1.s2": {
+      "hash": "0659ae69b0dcb1d0ef6e",
+      "file": "audio/math_u5l1_s2.mp3",
+      "text": "نَقْفِزُ بِالْخَمْسَاتِ: خَمْسَةٌ، عَشَرَةٌ، خَمْسَةَ عَشَرَ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.5,
+      "say": "نقفز بالخمسات: عند الواحد خمسة، عند الاتنين عشرة، وعند التلاتة خمستاشر يعني وربع!"
+    },
+    "math.u5l1.s3": {
+      "hash": "d35a7e506ed976864bec",
+      "file": "audio/math_u5l1_s3.mp3",
+      "text": "الْعَقْرَبُ الْقَصِيرُ لِلسَّاعَاتِ وَالطَّوِيلُ لِلدَّقَائِقِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.18,
+      "say": "العقرب القصير يقول لنا الساعة كام، والطويل يعد الدقايق!"
+    },
+    "math.u6l1.ex1": {
+      "hash": "f59376f81bd58945856a",
+      "file": "audio/math_u6l1_ex1.mp3",
+      "text": "مَقَامُ أَرْبَعَةٍ: الْأَرْبَاعُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.37
+    },
+    "math.u6l1.ex2": {
+      "hash": "e412cd1666a8e3787ca8",
+      "file": "audio/math_u6l1_ex2.mp3",
+      "text": "مَقَامُ اثْنَيْنِ: الْأَنْصَافُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.57
+    },
+    "math.u6l1.ex3": {
+      "hash": "778ba1506c9c47c4c7e0",
+      "file": "audio/math_u6l1_ex3.mp3",
+      "text": "مَقَامُ ثَلَاثَةٍ: الْأَثْلَاثُ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.66
+    },
+    "math.u6l1.labhint": {
+      "hash": "3f6f6bb933e616e97167",
+      "file": "audio/math_u6l1_labhint.mp3",
+      "text": "لَوِّنِ الْأَجْزَاءَ وَشَاهِدْ تَغَيُّرَ الْبَسْطِ وَالْمَقَامِ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.49,
+      "say": "دوس على الأجزاء عشان تلوّنها، وغيّر المقام وشوف البسط والمقام فوق بيتغيروا إزاي!"
+    },
+    "math.u6l1.s1": {
+      "hash": "692ff28a2ce9554112f0",
+      "file": "audio/math_u6l1_s1.mp3",
+      "text": "قَسَّمَ أَنَسٌ الْبِيتْزَا إِلَى أَرْبَعِ شَرَائِحَ مُتَسَاوِيَةٍ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.85,
+      "say": "في الكسور لازم كل الأجزاء تكون قد بعض بالظبط!"
+    },
+    "math.u6l1.s2": {
+      "hash": "e0423ca5495e5caf3908",
+      "file": "audio/math_u6l1_s2.mp3",
+      "text": "الْبَسْطُ فَوْقَ لِلْأَجْزَاءِ الْمُلَوَّنَةِ، وَالْمَقَامُ تَحْتَ لِلْكُلِّ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.22,
+      "say": "الرقم اللي فوق اسمه البسط، وده اللي لوّناه.. واللي تحت اسمه المقام، وده كل الأجزاء!"
+    },
+    "math.u6l1.s3": {
+      "hash": "8c917f311af28fb5dc72",
+      "file": "audio/math_u6l1_s3.mp3",
+      "text": "جُزْءٌ مِنِ اثْنَيْنِ نِصْفٌ، وَمِنْ ثَلَاثَةٍ ثُلْثٌ، وَمِنْ أَرْبَعَةٍ رُبْعٌ.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.43,
+      "say": "واحد من اتنين اسمه نص، وواحد من تلاتة تلت، وواحد من أربعة ربع!"
+    },
+    "math.u1l2.goal": {
+      "hash": "8a65d3a89a72f3825638",
+      "file": "audio/math_u1l2_goal.mp3",
+      "text": "أَنْ يَحْسِبَ أَنَسٌ نَاتِجَ الضَّرْبِ بِالْمَصْفُوفَاتِ وَالتَّبْدِيلِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.01
+    },
+    "math.u1l2.title": {
+      "hash": "f8c00732fb39aedc6ba3",
+      "file": "audio/math_u1l2_title.mp3",
+      "text": "الضَّرْبُ وَالْمَصْفُوفَاتُ: تَحَدِّي الْبَطَلِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.94
+    },
+    "math.u2l1.goal": {
+      "hash": "c131032cb7414fc0bbf8",
+      "file": "audio/math_u2l1_goal.mp3",
+      "text": "أَنْ يَفْهَمَ أَنَسٌ الْقِسْمَةَ كَتَوْزِيعٍ بِالتَّسَاوِي.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.38
+    },
+    "math.u2l1.title": {
+      "hash": "5674b7972e9e7cd090de",
+      "file": "audio/math_u2l1_title.mp3",
+      "text": "الْقِسْمَةُ: التَّوْزِيعُ الْعَادِلُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.38
+    },
+    "math.u3l1.goal": {
+      "hash": "0776c0653d6c2aa2a5f9",
+      "file": "audio/math_u3l1_goal.mp3",
+      "text": "أَنْ يُمَيِّزَ أَنَسٌ بَيْنَ الْآحَادِ وَالْعَشَرَاتِ وَالْمِئَاتِ وَالْأُلُوفِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.51
+    },
+    "math.u3l1.title": {
+      "hash": "b5d37e18b9d4c1512cb3",
+      "file": "audio/math_u3l1_title.mp3",
+      "text": "الْأَعْدَادُ حَتَّى الْأُلُوفِ: بُيُوتُ الْأَرْقَامِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.01
+    },
+    "math.u4l1.goal": {
+      "hash": "312a2ce158f028ce8ad9",
+      "file": "audio/math_u4l1_goal.mp3",
+      "text": "أَنْ يُفَرِّقَ أَنَسٌ بَيْنَ الْمُحِيطِ وَالْمِسَاحَةِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.09
+    },
+    "math.u4l1.title": {
+      "hash": "e0de3b42ce3ab7452c1f",
+      "file": "audio/math_u4l1_title.mp3",
+      "text": "الْمُحِيطُ وَالْمِسَاحَةُ: السُّورُ وَالْبَلَاطُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.73
+    },
+    "math.u5l1.goal": {
+      "hash": "61a60d3c83b0d55dc7e1",
+      "file": "audio/math_u5l1_goal.mp3",
+      "text": "أَنْ يَقْرَأَ أَنَسٌ السَّاعَةَ وَيَعُدَّ الدَّقَائِقَ بِالْخَمْسَاتِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.84
+    },
+    "math.u5l1.title": {
+      "hash": "b73097134afadc2bbba5",
+      "file": "audio/math_u5l1_title.mp3",
+      "text": "السَّاعَةُ سِتُّونَ دَقِيقَةً وَالْعَدُّ بِالْخَمْسَاتِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.8
+    },
+    "math.u6l1.goal": {
+      "hash": "dfd8a770b2cd677cd528",
+      "file": "audio/math_u6l1_goal.mp3",
+      "text": "أَنْ يُمَيِّزَ أَنَسٌ بَيْنَ الْبَسْطِ وَالْمَقَامِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.89
+    },
+    "math.u6l1.title": {
+      "hash": "e5b6a28c023ed68042eb",
+      "file": "audio/math_u6l1_title.mp3",
+      "text": "الْكُسُورُ: أَجْزَاءٌ مُتَسَاوِيَةٌ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.61
+    },
+    "math.u1l2.q1": {
+      "hash": "7bacefed79485268041a",
+      "file": "audio/math_u1l2_q1.mp3",
+      "text": "أَيُّ جُمْلَةِ ضَرْبٍ تُسَاوِي ثَلَاثَةً زَائِدَ ثَلَاثَةٍ زَائِدَ ثَلَاثَةٍ زَائِدَ ثَلَاثَةٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.32
+    },
+    "math.u1l2.q2": {
+      "hash": "105bf7245493b9f945a3",
+      "file": "audio/math_u1l2_q2.mp3",
+      "text": "إِذَا كَانَ خَمْسَةٌ فِي اثْنَيْنِ يُسَاوِي عَشَرَةً، فَكَمْ يُسَاوِي اثْنَانِ فِي خَمْسَةٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.21
+    },
+    "math.u1l2.q3": {
+      "hash": "1c99d8582eb6aefa44b4",
+      "file": "audio/math_u1l2_q3.mp3",
+      "text": "مَا نَاتِجُ أَرْبَعَةِ صُفُوفٍ فِي عَمُودَيْنِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.68
+    },
+    "math.u2l1.q1": {
+      "hash": "6f7b7d507156f4c3d615",
+      "file": "audio/math_u2l1_q1.mp3",
+      "text": "إِذَا وَزَّعْنَا اثْنَتَيْ عَشْرَةَ حَبَّةَ أَنَانَاسٍ عَلَى ثَلَاثِ سِلَالٍ بِالتَّسَاوِي، فَكَمْ فِي كُلِّ سَلَّةٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.81
+    },
+    "math.u2l1.q2": {
+      "hash": "ef3db917d2865b8b64b0",
+      "file": "audio/math_u2l1_q2.mp3",
+      "text": "مَا نَاتِجُ عَشَرَةٍ قِسْمَةَ اثْنَيْنِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.3
+    },
+    "math.u2l1.q3": {
+      "hash": "383b6f3bd9a5cd71d384",
+      "file": "audio/math_u2l1_q3.mp3",
+      "text": "أَيُّ حَقِيقَةِ ضَرْبٍ تُسَاعِدُنَا فِي حَلِّ خَمْسَةَ عَشَرَ قِسْمَةَ خَمْسَةٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.35
+    },
+    "math.u3l1.q1": {
+      "hash": "748924ce7e91ae2a3d79",
+      "file": "audio/math_u3l1_q1.mp3",
+      "text": "مَا قِيمَةُ الرَّقْمِ ثَلَاثَةٍ فِي الْعَدَدِ ثَلَاثَةُ آلَافٍ وَأَرْبَعُمِائَةٍ وَوَاحِدٍ وَعِشْرِينَ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.31
+    },
+    "math.u3l1.q2": {
+      "hash": "6b8a7ad8602e393a83ba",
+      "file": "audio/math_u3l1_q2.mp3",
+      "text": "أَيُّ رَقْمٍ يَسْكُنُ فِي بَيْتِ الْعَشَرَاتِ فِي الْعَدَدِ خَمْسَةُ آلَافٍ وَسِتُّمِائَةٍ وَاثْنَيْنِ وَثَمَانِينَ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.15
+    },
+    "math.u3l1.q3": {
+      "hash": "1e757d7790ef1770c360",
+      "file": "audio/math_u3l1_q3.mp3",
+      "text": "مَا الْعَدَدُ الَّذِي يُسَاوِي أَرْبَعَةَ آلَافٍ زَائِدَ مِائَتَيْنِ زَائِدَ خَمْسِينَ زَائِدَ سِتَّةٍ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.87
+    },
+    "math.u4l1.q1": {
+      "hash": "4a138f1bff279a121a70",
+      "file": "audio/math_u4l1_q1.mp3",
+      "text": "مَا الَّذِي نَقِيسُ بِهِ طُولَ السُّورِ الْخَارِجِيِّ لِلْحَدِيقَةِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.26
+    },
+    "math.u4l1.q2": {
+      "hash": "bfefa1ba258e85015540",
+      "file": "audio/math_u4l1_q2.mp3",
+      "text": "مُسْتَطِيلٌ طُولُهُ ثَلَاثَةٌ وَعَرْضُهُ اثْنَانِ، مَا مِسَاحَتُهُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.72
+    },
+    "math.u4l1.q3": {
+      "hash": "0680b4e143c32ce9fcff",
+      "file": "audio/math_u4l1_q3.mp3",
+      "text": "مُرَبَّعٌ طُولُ ضِلْعِهِ ثَلَاثَةُ وَحَدَاتٍ، مَا مُحِيطُهُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.41
+    },
+    "math.u5l1.q1": {
+      "hash": "369053d8a39475b52480",
+      "file": "audio/math_u5l1_q1.mp3",
+      "text": "كَمْ دَقِيقَةً فِي السَّاعَةِ الْكَامِلَةِ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.04
+    },
+    "math.u5l1.q2": {
+      "hash": "2e0c734838951b07eed5",
+      "file": "audio/math_u5l1_q2.mp3",
+      "text": "عِنْدَمَا يَقِفُ عَقْرَبُ الدَّقَائِقِ عِنْدَ الرَّقْمِ ثَلَاثَةٍ، كَمْ دَقِيقَةً مَضَتْ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.34
+    },
+    "math.u5l1.q3": {
+      "hash": "b74ff23044aa2714cbc5",
+      "file": "audio/math_u5l1_q3.mp3",
+      "text": "عِنْدَمَا يَقِفُ عَقْرَبُ الدَّقَائِقِ عِنْدَ الرَّقْمِ سِتَّةٍ، مَاذَا نَقُولُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.69
+    },
+    "math.u6l1.q1": {
+      "hash": "83f8e969e938f0f3cb81",
+      "file": "audio/math_u6l1_q1.mp3",
+      "text": "إِذَا لَوَّنَّا جُزْءًا وَاحِدًا مِنْ أَرْبَعَةِ أَجْزَاءٍ مُتَسَاوِيَةٍ، مَاذَا يُسَمَّى الْكَسْرُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.64
+    },
+    "math.u6l1.q2": {
+      "hash": "290fafc4011fded515a5",
+      "file": "audio/math_u6l1_q2.mp3",
+      "text": "فِي كَسْرٍ ثَلَاثَةُ أَجْزَاءٍ مُلَوَّنَةٍ مِنْ خَمْسَةٍ، أَيُّ رَقْمٍ هُوَ الْمَقَامُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.13
+    },
+    "math.u6l1.q3": {
+      "hash": "a23ea68f737ae7ac68ce",
+      "file": "audio/math_u6l1_q3.mp3",
+      "text": "أَيُّ كَسْرٍ أَكْبَرُ: النِّصْفُ أَمِ الرُّبْعُ؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.36
+    },
+    "en.u1l1.ex1": {
+      "hash": "e3315dff20997efaebb1",
+      "file": "audio/en_u1l1_ex1.mp3",
+      "text": "This is my book.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.17
+    },
+    "en.u1l1.goal": {
+      "hash": "99a82e8d1650325c40d4",
+      "file": "audio/en_u1l1_goal.mp3",
+      "text": "Listen to school words and build them from letter cards.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.39
+    },
+    "en.u1l1.q1": {
+      "hash": "bfd82d5ffed8b44d109c",
+      "file": "audio/en_u1l1_q1.mp3",
+      "text": "I read a story in my blank.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.9
+    },
+    "en.u1l1.q2": {
+      "hash": "e30fa1e7c073e864a707",
+      "file": "audio/en_u1l1_q2.mp3",
+      "text": "I write my homework with a blank.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.77
+    },
+    "en.u1l1.q3": {
+      "hash": "cbb11021d188bae5ac4d",
+      "file": "audio/en_u1l1_q3.mp3",
+      "text": "Which English word matches the Arabic word?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.35
+    },
+    "en.u1l1.s1": {
+      "hash": "2e36b650af574053fa6c",
+      "file": "audio/en_u1l1_s1.mp3",
+      "text": "Today Anas goes to school! He has a book, a pen, and a big bag.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.16
+    },
+    "en.u1l1.s2": {
+      "hash": "fc3ca88a377bacadae3c",
+      "file": "audio/en_u1l1_s2.mp3",
+      "text": "In class, Anas sits at his desk and smiles at his teacher.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.88
+    },
+    "en.u1l1.s3": {
+      "hash": "ad610129a494ef14f8a8",
+      "file": "audio/en_u1l1_s3.mp3",
+      "text": "Listen to each sound and put the letters in order!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.62
+    },
+    "en.u1l1.title": {
+      "hash": "df7a72c3ea06eb84313c",
+      "file": "audio/en_u1l1_title.mp3",
+      "text": "Unit one: At School.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.29
+    },
+    "en.u1l1.w_bag": {
+      "hash": "27caaa6c528cef0aef5e",
+      "file": "audio/en_u1l1_w_bag.mp3",
+      "text": "bag.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.69
+    },
+    "en.u1l1.w_book": {
+      "hash": "598de57b069bfa46d414",
+      "file": "audio/en_u1l1_w_book.mp3",
+      "text": "book.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.51
+    },
+    "en.u1l1.w_desk": {
+      "hash": "094f3f465b0d93cc8657",
+      "file": "audio/en_u1l1_w_desk.mp3",
+      "text": "desk.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.65
+    },
+    "en.u1l1.w_pen": {
+      "hash": "3b0664e4afcf45ba7af3",
+      "file": "audio/en_u1l1_w_pen.mp3",
+      "text": "pen.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.47
+    },
+    "en.u2l1.ex1": {
+      "hash": "3dba75a65323bc3cb639",
+      "file": "audio/en_u2l1_ex1.mp3",
+      "text": "I wash my hands.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.76
+    },
+    "en.u2l1.goal": {
+      "hash": "d7c8d0cd95fc9fb17870",
+      "file": "audio/en_u2l1_goal.mp3",
+      "text": "Learn body and health words and build them from letters.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.73
+    },
+    "en.u2l1.q1": {
+      "hash": "599c6d00b9e25e1b11f3",
+      "file": "audio/en_u2l1_q1.mp3",
+      "text": "We drink blank to keep our bones strong.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.87
+    },
+    "en.u2l1.q2": {
+      "hash": "b6126243f0be277e4512",
+      "file": "audio/en_u2l1_q2.mp3",
+      "text": "I clap with my two blank.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.38
+    },
+    "en.u2l1.q3": {
+      "hash": "bca95ddf7a156fab0689",
+      "file": "audio/en_u2l1_q3.mp3",
+      "text": "Which habit is healthy?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.38
+    },
+    "en.u2l1.s1": {
+      "hash": "8d0dd4175aaac929989d",
+      "file": "audio/en_u2l1_s1.mp3",
+      "text": "Anas washes his hands and brushes his teeth every morning to stay healthy!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.42
+    },
+    "en.u2l1.s2": {
+      "hash": "7c260570bd8ffc356221",
+      "file": "audio/en_u2l1_s2.mp3",
+      "text": "He drinks water and milk, and eats fresh fruit every day.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.92
+    },
+    "en.u2l1.s3": {
+      "hash": "481c17248fa0af1661ae",
+      "file": "audio/en_u2l1_s3.mp3",
+      "text": "Sleeping early gives our body strong energy for karate and school!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.71
+    },
+    "en.u2l1.title": {
+      "hash": "2d65fae26c21394fdf58",
+      "file": "audio/en_u2l1_title.mp3",
+      "text": "Unit two: My Body and Health.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.78
+    },
+    "en.u2l1.w_hand": {
+      "hash": "dd364924e918a1ff2233",
+      "file": "audio/en_u2l1_w_hand.mp3",
+      "text": "hand.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.33
+    },
+    "en.u2l1.w_head": {
+      "hash": "b90ed4ae4e0b4dba9050",
+      "file": "audio/en_u2l1_w_head.mp3",
+      "text": "head.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.56
+    },
+    "en.u2l1.w_milk": {
+      "hash": "05686b9f2c3dab3aef52",
+      "file": "audio/en_u2l1_w_milk.mp3",
+      "text": "milk.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.5
+    },
+    "en.u2l1.w_walk": {
+      "hash": "f9a95ce91368fe77a50a",
+      "file": "audio/en_u2l1_w_walk.mp3",
+      "text": "walk.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.58
+    },
+    "en.u3l1.ex1": {
+      "hash": "e1cd5f56ec090be755df",
+      "file": "audio/en_u3l1_ex1.mp3",
+      "text": "I love my home.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.64
+    },
+    "en.u3l1.goal": {
+      "hash": "66b0d039fce8a764d8cf",
+      "file": "audio/en_u3l1_goal.mp3",
+      "text": "Learn family and home words and build them from letters.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.73
+    },
+    "en.u3l1.q1": {
+      "hash": "3cdc66a4d9d703a6b7b7",
+      "file": "audio/en_u3l1_q1.mp3",
+      "text": "I sleep in my blank.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.81
+    },
+    "en.u3l1.q2": {
+      "hash": "e9d806496541ae7ed930",
+      "file": "audio/en_u3l1_q2.mp3",
+      "text": "I live with my family at blank.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.96
+    },
+    "en.u3l1.q3": {
+      "hash": "f634dd704f591bdefb02",
+      "file": "audio/en_u3l1_q3.mp3",
+      "text": "My blank helps me with my homework.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.11
+    },
+    "en.u3l1.s1": {
+      "hash": "0a6e6ba5da2ab8c85ec3",
+      "file": "audio/en_u3l1_s1.mp3",
+      "text": "Anas loves his home! He helps his dad and plays with his brother.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.93
+    },
+    "en.u3l1.s2": {
+      "hash": "35456b16357e22a65d1f",
+      "file": "audio/en_u3l1_s2.mp3",
+      "text": "In his room, Anas keeps his bed clean and tidy.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.9
+    },
+    "en.u3l1.s3": {
+      "hash": "38127530d3769ccda1c0",
+      "file": "audio/en_u3l1_s3.mp3",
+      "text": "When everyone helps at home, our house is happy!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.69
+    },
+    "en.u3l1.title": {
+      "hash": "695b405e2a034e2044c4",
+      "file": "audio/en_u3l1_title.mp3",
+      "text": "Unit three: My Family and Home.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.76
+    },
+    "en.u3l1.w_bed": {
+      "hash": "5b98fa3ee47f2948ced3",
+      "file": "audio/en_u3l1_w_bed.mp3",
+      "text": "bed.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.81
+    },
+    "en.u3l1.w_dad": {
+      "hash": "0cbb922154d77f9b0d9e",
+      "file": "audio/en_u3l1_w_dad.mp3",
+      "text": "dad.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.56
+    },
+    "en.u3l1.w_home": {
+      "hash": "1064978148514285a1a1",
+      "file": "audio/en_u3l1_w_home.mp3",
+      "text": "home.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.59
+    },
+    "en.u3l1.w_room": {
+      "hash": "2ff47c2568bf706e406a",
+      "file": "audio/en_u3l1_w_room.mp3",
+      "text": "room.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.61
+    },
+    "en.u4l1.ex1": {
+      "hash": "f5f3a62c5bc993a07203",
+      "file": "audio/en_u4l1_ex1.mp3",
+      "text": "The fish can swim.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.45
+    },
+    "en.u4l1.goal": {
+      "hash": "7c9a4194f77a9f2c97d4",
+      "file": "audio/en_u4l1_goal.mp3",
+      "text": "Learn food and animal words and build them from letters.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.41
+    },
+    "en.u4l1.q1": {
+      "hash": "45ed6266d2f6b4959e64",
+      "file": "audio/en_u4l1_q1.mp3",
+      "text": "A blank swims in water.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.0
+    },
+    "en.u4l1.q2": {
+      "hash": "4b8deba2db49e203c43a",
+      "file": "audio/en_u4l1_q2.mp3",
+      "text": "The blank is the king of the jungle.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.25
+    },
+    "en.u4l1.q3": {
+      "hash": "c3e0802044839534ac8b",
+      "file": "audio/en_u4l1_q3.mp3",
+      "text": "We eat blank for lunch.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.89
+    },
+    "en.u4l1.s1": {
+      "hash": "1e60b5c6f73909f35239",
+      "file": "audio/en_u4l1_s1.mp3",
+      "text": "Anas visited the zoo and saw a strong lion and a cute cat.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 5.33
+    },
+    "en.u4l1.s2": {
+      "hash": "738a5bbc9492c0723114",
+      "file": "audio/en_u4l1_s2.mp3",
+      "text": "In the blue water, a golden fish swam happily! S and H say sh!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.33
+    },
+    "en.u4l1.s3": {
+      "hash": "d7ed32007c64e567ba89",
+      "file": "audio/en_u4l1_s3.mp3",
+      "text": "At lunch, Anas ate rice and fresh fruit with his family.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 6.64
+    },
+    "en.u4l1.title": {
+      "hash": "5ca257559fe716a06464",
+      "file": "audio/en_u4l1_title.mp3",
+      "text": "Unit four: Food and Animals.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.47
+    },
+    "en.u4l1.w_cake": {
+      "hash": "2e3821434cbfc5dae94d",
+      "file": "audio/en_u4l1_w_cake.mp3",
+      "text": "cake.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.41
+    },
+    "en.u4l1.w_fish": {
+      "hash": "c094e2b059cbbe0bebc2",
+      "file": "audio/en_u4l1_w_fish.mp3",
+      "text": "fish.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.04
+    },
+    "en.u4l1.w_lion": {
+      "hash": "3af10e82c74f456df652",
+      "file": "audio/en_u4l1_w_lion.mp3",
+      "text": "lion.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.71
+    },
+    "en.u4l1.w_rice": {
+      "hash": "8d9e1e73fe911534ca59",
+      "file": "audio/en_u4l1_w_rice.mp3",
+      "text": "rice.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.75
+    },
+    "en.u5l1.ex1": {
+      "hash": "29fd3676b456ee668347",
+      "file": "audio/en_u5l1_ex1.mp3",
+      "text": "A vet helps animals.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.02
+    },
+    "en.u5l1.goal": {
+      "hash": "2f91e08332e1e81ec901",
+      "file": "audio/en_u5l1_goal.mp3",
+      "text": "Learn jobs vocabulary and build words from letter cards.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.86
+    },
+    "en.u5l1.q1": {
+      "hash": "cb0585dc07a7d0e1fd85",
+      "file": "audio/en_u5l1_q1.mp3",
+      "text": "A blank helps sick animals.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.25
+    },
+    "en.u5l1.q2": {
+      "hash": "017d4bc1d2c6885efaba",
+      "file": "audio/en_u5l1_q2.mp3",
+      "text": "A blank cooks food in a restaurant.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.74
+    },
+    "en.u5l1.q3": {
+      "hash": "aac58c477657a0cf4b1f",
+      "file": "audio/en_u5l1_q3.mp3",
+      "text": "We work together as one blank.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.89
+    },
+    "en.u5l1.s1": {
+      "hash": "4949f632901a0da2a267",
+      "file": "audio/en_u5l1_s1.mp3",
+      "text": "People in our town do great jobs! A vet helps sick animals.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.53
+    },
+    "en.u5l1.s2": {
+      "hash": "3938e0f68941ef1a93eb",
+      "file": "audio/en_u5l1_s2.mp3",
+      "text": "A chef works in a kitchen and cooks healthy food.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.86
+    },
+    "en.u5l1.s3": {
+      "hash": "3beab1967a3f3e2bc828",
+      "file": "audio/en_u5l1_s3.mp3",
+      "text": "Every job matters! We work together as a strong team.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.04
+    },
+    "en.u5l1.title": {
+      "hash": "ba601c2a4ca720f45df0",
+      "file": "audio/en_u5l1_title.mp3",
+      "text": "Unit five: Jobs and People.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.57
+    },
+    "en.u5l1.w_chef": {
+      "hash": "d0efd376fa82719cdf40",
+      "file": "audio/en_u5l1_w_chef.mp3",
+      "text": "chef.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.59
+    },
+    "en.u5l1.w_help": {
+      "hash": "ca2fba61986ff6a2cf1c",
+      "file": "audio/en_u5l1_w_help.mp3",
+      "text": "help.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.7
+    },
+    "en.u5l1.w_team": {
+      "hash": "fe7e3ca0a57cfb90953e",
+      "file": "audio/en_u5l1_w_team.mp3",
+      "text": "team.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.8
+    },
+    "en.u5l1.w_vet": {
+      "hash": "88b51e6cceb08f0dc1ad",
+      "file": "audio/en_u5l1_w_vet.mp3",
+      "text": "vet.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.64
+    },
+    "en.u6l1.ex1": {
+      "hash": "9d0046eadbb66f833383",
+      "file": "audio/en_u6l1_ex1.mp3",
+      "text": "I read a good book.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.28
+    },
+    "en.u6l1.goal": {
+      "hash": "80da5643c4294b60787b",
+      "file": "audio/en_u6l1_goal.mp3",
+      "text": "Review key words and sentence punctuation for the exam.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.62
+    },
+    "en.u6l1.q1": {
+      "hash": "41d438a832ab5496f404",
+      "file": "audio/en_u6l1_q1.mp3",
+      "text": "Which sentence has correct punctuation?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.33
+    },
+    "en.u6l1.q2": {
+      "hash": "c43b6b3f61fb57ea93e7",
+      "file": "audio/en_u6l1_q2.mp3",
+      "text": "Choose the odd word out: book, pen, lion.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.76
+    },
+    "en.u6l1.q3": {
+      "hash": "cb0585dc07a7d0e1fd85",
+      "file": "audio/en_u6l1_q3.mp3",
+      "text": "A blank helps sick animals.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.21
+    },
+    "en.u6l1.s1": {
+      "hash": "ac9ac204e68168780897",
+      "file": "audio/en_u6l1_s1.mp3",
+      "text": "Every English sentence starts with a big Capital letter!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.93
+    },
+    "en.u6l1.s2": {
+      "hash": "bf155e131b4aeeb98106",
+      "file": "audio/en_u6l1_s2.mp3",
+      "text": "At the end of a sentence, we put a period dot.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.5
+    },
+    "en.u6l1.s3": {
+      "hash": "5540352d3d87a8ca300c",
+      "file": "audio/en_u6l1_s3.mp3",
+      "text": "You are ready for the exam, Champion Anas!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.07
+    },
+    "en.u6l1.title": {
+      "hash": "99c20e80445f007dae3e",
+      "file": "audio/en_u6l1_title.mp3",
+      "text": "Unit six: Revision and Exam.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.5
+    },
+    "en.u6l1.w_good": {
+      "hash": "8cd75512e0681f906425",
+      "file": "audio/en_u6l1_w_good.mp3",
+      "text": "good.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.68
+    },
+    "en.u6l1.w_play": {
+      "hash": "d0e1a6f94a12a9dcb2f0",
+      "file": "audio/en_u6l1_w_play.mp3",
+      "text": "play.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.59
+    },
+    "en.u6l1.w_read": {
+      "hash": "4a332a459d7b5de477ba",
+      "file": "audio/en_u6l1_w_read.mp3",
+      "text": "read.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.61
+    },
+    "en.u6l1.w_star": {
+      "hash": "8777908d6fea617c4040",
+      "file": "audio/en_u6l1_w_star.mp3",
+      "text": "star.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.46
     }
   },
   "engine": "gemini-4voice-batch"

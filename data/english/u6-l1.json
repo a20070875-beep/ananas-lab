@@ -1,0 +1,74 @@
+{
+  "id": "english.u6.l1",
+  "subject": "english",
+  "unit": "u6",
+  "dir": "ltr",
+  "childTitle": "Unit 6: Revision & Exam 🏆📝",
+  "parentTitle": "English U6 — Term 1 Revision, Dictation & Punctuation",
+  "goal": "مراجعة شاملة لكلمات الوحدات ١ إلى ٥ وعلامات الترقيم (Capital Letter & Period).",
+  "paperTask": "مهمة ورقة وقلم: اكتب الجملة بحرف كبير في البداية ونقطة في النهاية: I love my school.",
+  "teachMePrompt": "علّم بابا أو ماما قاعدتين مهمتين في الإنجليزي: الحرف الكبير في أول الجملة والنقطة في آخرها!",
+  "dadQuestion": "What do we put at the start and end of an English sentence?",
+  "foundationId": "foundation.eng-06-exam-dictation-punct",
+  "story": [
+    { "icon": "👑", "title": "Station 1: The Capital Crown", "text": "Every English sentence starts with a big Capital letter!", "audioKey": "en.u6l1.s1" },
+    { "icon": "🛑", "title": "Station 2: The Period Guard", "text": "At the end of a sentence, we put a period dot.", "audioKey": "en.u6l1.s2" },
+    { "icon": "🏆", "title": "Station 3: Exam Champion", "text": "You are ready for the exam, Champion Anas!", "audioKey": "en.u6l1.s3" }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    { "word": "read", "icon": "📖", "meaningAr": "يقرأ", "audioKey": "en.u6l1.w_read" },
+    { "word": "star", "icon": "⭐", "meaningAr": "نجمة", "audioKey": "en.u6l1.w_star" },
+    { "word": "play", "icon": "⚽", "meaningAr": "يلعب", "audioKey": "en.u6l1.w_play" },
+    { "word": "good", "icon": "👍", "meaningAr": "جيد", "audioKey": "en.u6l1.w_good" }
+  ],
+  "examples": [
+    { "label": "Example: I read a good book.", "audioKey": "en.u6l1.ex1" }
+  ],
+  "questions": [
+    {
+      "skillId": "english.punct.sentence",
+      "prompt": "Which sentence has correct punctuation?",
+      "options": ["i like milk", "I like milk.", "i Like milk"],
+      "answerIndex": 1,
+      "explain": "Start with a Capital letter (I) and end with a period (.).",
+      "audioKey": "en.u6l1.q1"
+    },
+    {
+      "skillId": "english.vocab.odd_one_out",
+      "prompt": "Choose the odd word out:",
+      "options": ["book", "pen", "lion"],
+      "answerIndex": 2,
+      "explain": "book and pen are school items; lion is an animal.",
+      "audioKey": "en.u6l1.q2"
+    },
+    {
+      "skillId": "english.revision.vet",
+      "prompt": "A ___ helps sick animals.",
+      "options": ["vet", "bed", "desk"],
+      "answerIndex": 0,
+      "explain": "A vet helps sick animals!",
+      "audioKey": "en.u6l1.q3"
+    }
+  ],
+  "audioKeys": { "title": "en.u6l1.title", "goal": "en.u6l1.goal", "labHint": "en.u6l1.labhint" },
+  "ttsTexts": {
+    "en.u6l1.title": "Unit six: Revision and Exam.",
+    "en.u6l1.goal": "Review key words and sentence punctuation for the exam.",
+    "en.u6l1.labhint": "اسمع الكلمة وركّب حروفها لمراجعة الامتحان.",
+    "en.u6l1.s1": "Every English sentence starts with a big Capital letter!",
+    "en.u6l1.s2": "At the end of a sentence, we put a period dot.",
+    "en.u6l1.s3": "You are ready for the exam, Champion Anas!",
+    "en.u6l1.w_read": "read.",
+    "en.u6l1.w_star": "star.",
+    "en.u6l1.w_play": "play.",
+    "en.u6l1.w_good": "good.",
+    "en.u6l1.ex1": "I read a good book.",
+    "en.u6l1.q1": "Which sentence has correct punctuation?",
+    "en.u6l1.q2": "Choose the odd word out: book, pen, lion.",
+    "en.u6l1.q3": "A blank helps sick animals."
+  },
+  "ttsSay": {
+    "en.u6l1.labhint": "مراجعة سريعة يا بطل! اسمع الكلمة وركّب حروفها، وافتكر إن الجملة الإنجليزية بتبدأ بحرف كبير وتنتهي بنقطة!"
+  }
+}
