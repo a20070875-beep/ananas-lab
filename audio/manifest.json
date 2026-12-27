@@ -4394,6 +4394,1757 @@
       "voice": "Charon",
       "engine": "gemini:gemini-3.8-flash-lite-tts",
       "durationSec": 0.46
+    },
+    "disc.u1l1.s1": {
+      "hash": "e7efddea8c9c3d4aa158",
+      "file": "audio/disc_u1l1_s1.mp3",
+      "text": "جسمنا يحب الخضروات والفواكه وشرب الماء والنوم مبكرًا والحركة ليبقى قويًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.65,
+      "say": "جسمنا بيحب الأكل المفيد زي الخضار والفاكهة، وبيحب الميّة والنوم بدري عشان يفضل قوي ونشيط!"
+    },
+    "disc.u1l1.sc1": {
+      "hash": "29ab8beee77af6a2882c",
+      "file": "audio/disc_u1l1_sc1.mp3",
+      "text": "استيقظت في الصباح وتريد طاقة للتعلم واللعب، ماذا تختار؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.67
+    },
+    "disc.u1l1.sc2": {
+      "hash": "fa6957bf98fcba056dc7",
+      "file": "audio/disc_u1l1_sc2.mp3",
+      "text": "رجعت بعد اللعب وتريد أن تأكل تفاحة، ماذا تفعل أولًا؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.27
+    },
+    "disc.u1l1.sc3": {
+      "hash": "1728f22e3363c709ef44",
+      "file": "audio/disc_u1l1_sc3.mp3",
+      "text": "جاء موعد النوم وغدًا عندك مدرسة، ما القرار الصحيح؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.13
+    },
+    "disc.u2l1.s1": {
+      "hash": "ea0072ff0c5d37413422",
+      "file": "audio/disc_u2l1_s1.mp3",
+      "text": "المغناطيس يجذب الحديد والمسامير والمشابك، ولا يجذب الخشب أو البلاستيك أو الورق.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.08,
+      "say": "المغناطيس بيحب الحديد أوي! بيسحب المسامير والمشابك، إنما مش بيقرب للخشب ولا البلاستيك ولا الورق!"
+    },
+    "disc.u2l1.sc1": {
+      "hash": "4ceae497b6f764a64002",
+      "file": "audio/disc_u2l1_sc1.mp3",
+      "text": "سقطت مشابك حديدية داخل رمل، كيف نجمعها بسرعة؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.81
+    },
+    "disc.u2l1.sc2": {
+      "hash": "b7bfe210ba5bbcc0f684",
+      "file": "audio/disc_u2l1_sc2.mp3",
+      "text": "قربت قطبًا شماليًا من قطب شمالي مثله، ماذا ستلاحظ؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.23
+    },
+    "disc.u2l1.sc3": {
+      "hash": "ce7c23abf0fba9092631",
+      "file": "audio/disc_u2l1_sc3.mp3",
+      "text": "تريد إغلاق باب الفصل بلطف، ما القوة التي تستخدمها؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.42
+    },
+    "disc.u3l1.s1": {
+      "hash": "7da62f959dbc3012dcaf",
+      "file": "audio/disc_u3l1_s1.mp3",
+      "text": "الماء نعمة غالية وكوكب الأرض بيتنا، نحميه بإغلاق الصنبور وإعادة التدوير.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 8.52,
+      "say": "الميّة نعمة غالية جدًا! نحافظ عليها لما نقفل الحنفية، ونحمي الأرض لما نعيد استخدام الحاجات القديمة!"
+    },
+    "disc.u3l1.sc1": {
+      "hash": "eb8e31f9f61454673680",
+      "file": "audio/disc_u3l1_sc1.mp3",
+      "text": "تفرش أسنانك والصنبور مفتوح بقوة، ماذا تفعل؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.91
+    },
+    "disc.u3l1.sc2": {
+      "hash": "fe5c921dcc2ad3296d2d",
+      "file": "audio/disc_u3l1_sc2.mp3",
+      "text": "أفرغت علبة كرتون نظيفة وصلبة، ما أفضل فكرة؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.89
+    },
+    "disc.u3l1.sc3": {
+      "hash": "3e0792f7677d37ec5b62",
+      "file": "audio/disc_u3l1_sc3.mp3",
+      "text": "رأيت نبتة جميلة في الحديقة، ماذا تفعل؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.26
+    },
+    "disc.u4l1.s1": {
+      "hash": "ff3c979f897693edb164",
+      "file": "audio/disc_u4l1_s1.mp3",
+      "text": "عندما نحترم الكبير ونتعاون مع زملائنا ونحافظ على نظافة مدرستنا، نكون مواطنين صالحين.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.49,
+      "say": "البطل الحقيقي بيحترم الكبار، وبيتعاون مع صحابه، وبيحافظ على نضافة مدرسته وبلده مصر!"
+    },
+    "disc.u4l1.sc1": {
+      "hash": "54a21f39110c853a4a99",
+      "file": "audio/disc_u4l1_sc1.mp3",
+      "text": "طلب المعلم رسم لوحة واحدة كفريق، ماذا تفعل؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.16
+    },
+    "disc.u4l1.sc2": {
+      "hash": "100b4495ca64d62d8123",
+      "file": "audio/disc_u4l1_sc2.mp3",
+      "text": "انضم زميل جديد لفصلكم ويشعر بالخجل، ماذا تفعل؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.28
+    },
+    "disc.u4l1.sc3": {
+      "hash": "5f6a6eeb050ca6ae5ab9",
+      "file": "audio/disc_u4l1_sc3.mp3",
+      "text": "رأيت زميلًا يريد الكتابة على جدار المدرسة، ماذا تقول له؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.94
+    },
+    "fnd.m1.labhint": {
+      "hash": "5ca6eaf664010448421f",
+      "file": "audio/fnd_m1_labhint.mp3",
+      "text": "اضغط على الخانات لتضع ثمار الأناناس أو تزيلها، ولاحظ عدد الخانات الممتلئة والفارغة.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.23,
+      "say": "اضغط على المربعات وحط أناناس أو شيله، وهتشوف العدد بيكبر ويصغر قدام عينك!"
+    },
+    "fnd.m1.s1": {
+      "hash": "f84dcf99f92301da8e79",
+      "file": "audio/fnd_m1_s1.mp3",
+      "text": "لدينا علبة جميلة فيها صفان، في كل صف خمس خانات، ومجموعها عشرة بالضبط.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.84,
+      "say": "عندنا علبة جميلة فيها صفّين، كل صف فيه خمس خانات.. يعني كلهم عشرة بالظبط!"
+    },
+    "fnd.m1.s2": {
+      "hash": "1dbc9b63e143e8702d1b",
+      "file": "audio/fnd_m1_s2.mp3",
+      "text": "إذا امتلأ الصف الأول نعرف فورًا أنه خمسة، وإذا كانت العلبة فارغة فهي صفر.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.21,
+      "say": "لو الصف الأول اتملى نعرف على طول إنه خمسة.. ولو العلبة فاضية خالص ده يبقى صفر!"
+    },
+    "fnd.m2.labhint": {
+      "hash": "ebf00e17ec5296578f37",
+      "file": "audio/fnd_m2_labhint.mp3",
+      "text": "حرّك الثمار بين الكوبين لتكتشف أزواجًا مختلفة تصنع نفس العدد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.83,
+      "say": "انقل الثمار بين الكوبين، وشوف إزاي الكل ثابت والجزأين بيتغيروا مع بعض!"
+    },
+    "fnd.m2.s1": {
+      "hash": "b20ee9c114fd6c97d75c",
+      "file": "audio/fnd_m2_s1.mp3",
+      "text": "كل عدد كبير يشبه بيتًا يمكن أن نقسمه إلى جزأين جميلين.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.1,
+      "say": "كل عدد كبير زي علبة نقدر نقسمها نصّين.. مثلًا الخمسة اتنين وتلاتة أو أربعة وواحد!"
+    },
+    "fnd.m2.s2": {
+      "hash": "be1163daaef81a3887e9",
+      "file": "audio/fnd_m2_s2.mp3",
+      "text": "عندما نحفظ أصدقاء العشرة مثل السبعة مع الثلاثة والستة مع الأربعة يصبح الحساب سهلًا جدًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.45,
+      "say": "لما نحفظ أصحاب العشرة زي السبعة والتلاتة والستة والأربعة، هنحل أي جمع بسرعة الصاروخ!"
+    },
+    "fnd.m3.labhint": {
+      "hash": "95871729b02243fa4990",
+      "file": "audio/fnd_m3_labhint.mp3",
+      "text": "غيّر عدد الثمار في الكفتين ثم اختر العلامة المناسبة التي تفتح نحو الأكبر.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.18,
+      "say": "زوّد أو نقّص الأناناس في الكفتين، واختار العلامة الصح.. فم التمساح دايمًا بيفتح على الكبير!"
+    },
+    "fnd.m3.s1": {
+      "hash": "02f5f46b320dbc20a8f7",
+      "file": "audio/fnd_m3_s1.mp3",
+      "text": "تذكّر أن فم العلامة مثل فم التمساح الجائع، يفتح دائمًا نحو العدد الأكبر.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.15,
+      "say": "افتكر دايمًا إن العلامة زي بقّ التمساح الجعان.. بيفتح ناحية العدد الكبير على طول!"
+    },
+    "fnd.m3.s2": {
+      "hash": "3de2070b577067bbbd29",
+      "file": "audio/fnd_m3_s2.mp3",
+      "text": "العدد السابق ينقص بواحد، والعدد التالي يزيد بواحد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.95,
+      "say": "السابق اللي قبله بواحد، والتالي اللي بعده بواحد.. سهلة جدًا!"
+    },
+    "fnd.m4.labhint": {
+      "hash": "3f08be469594db4f45ae",
+      "file": "audio/fnd_m4_labhint.mp3",
+      "text": "اضغط زر نقل الثمرة لإكمال الإطار الأول إلى عشرة، ثم اقرأ الناتج بسرعة.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.91,
+      "say": "دوس على الزر وانقل ثمرة عشان نكمل العشرة الأول.. وبعدين اجمع الباقي في ثانية!"
+    },
+    "fnd.m4.s1": {
+      "hash": "e68b0e395794573ea787",
+      "file": "audio/fnd_m4_s1.mp3",
+      "text": "لنجمع ثمانية زائد خمسة بذكاء، نقسّم الخمسة إلى اثنين لتكمل الثمانية عشرة، وثلاثة.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.29,
+      "say": "الطريقة اليابانية السحرية! عشان نجمع تمانية وخمسة، ناخد اتنين من الخمسة ونقفل بيهم العشرة!"
+    },
+    "fnd.m4.s2": {
+      "hash": "62166c3fb1f2490e2362",
+      "file": "audio/fnd_m4_s2.mp3",
+      "text": "الآن عشرة زائد ثلاثة يساوي ثلاثة عشر! عقلنا يحب العشرة جدًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.19,
+      "say": "وتبقى عشرة زائد تلاتة يساوي تلاتاشر.. سهلة وبتخلص في ثانية!"
+    },
+    "fnd.m5.labhint": {
+      "hash": "d808f1123ab7b007a294",
+      "file": "audio/fnd_m5_labhint.mp3",
+      "text": "اضغط على الثمار لتشطب المطلوب، ثم عدّ الباقي داخل الإطار.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.06,
+      "say": "دوس على الأناناس عشان تشطب العدد المطلوب، وعدّ الباقي قدامك!"
+    },
+    "fnd.m5.s1": {
+      "hash": "5367b52e0d298f5dd309",
+      "file": "audio/fnd_m5_s1.mp3",
+      "text": "عندما يكون معنا تسع ثمار ونأكل أربعًا، نشطب أربع ثمار والباقي هو الناتج خمسة.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.16,
+      "say": "الطرح يعني نشيل ونشطب! لو معانا تسعة وشلنا أربعة، هيفضل خمسة بالظبط!"
+    },
+    "fnd.m5.s2": {
+      "hash": "2169e06ad4090725ffdc",
+      "file": "audio/fnd_m5_s2.mp3",
+      "text": "لأن خمسة زائد أربعة يساوي تسعة، إذن تسعة ناقص أربعة يساوي خمسة.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.68,
+      "say": "والطرح صاحب الجمع وعكسه.. لو عارف إن خمسة زائد أربعة تسعة، هتعرف تطرح في ثانية!"
+    },
+    "fnd.m6.labhint": {
+      "hash": "c73a824f24946fec7060",
+      "file": "audio/fnd_m6_labhint.mp3",
+      "text": "أضف مكعبات أو أعمدة وجرّب زر تبديل عشرة آحاد بعمود عشرة واحد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.98,
+      "say": "جرّب تزود مكعبات، ولما يوصلوا عشرة دوس زر التبديل وشوف إزاي بيتحولوا لعمود واحد!"
+    },
+    "fnd.m6.s1": {
+      "hash": "2ab9f726dfdaa42e072d",
+      "file": "audio/fnd_m6_s1.mp3",
+      "text": "المكعب الصغير يساوي واحدًا، وعندما نجمع عشرة مكعبات تصير عمود عشرة واحدًا.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.64,
+      "say": "المكعب الصغير ده بواحد.. وأول ما نجمع عشرة منهم بيلزقوا في بعض ويعملوا عمود عشرة!"
+    },
+    "fnd.m6.s2": {
+      "hash": "375f3f0b5ff172819572",
+      "file": "audio/fnd_m6_s2.mp3",
+      "text": "في العدد أربعة وثلاثين: الثلاثة في بيت العشرات وقيمتها ثلاثون، والأربعة في بيت الآحاد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.24,
+      "say": "بيت العشرات دايمًا بيعدّ بالعشرات، وبيت الآحاد بيعدّ بالواحد!"
+    },
+    "fnd.m7.labhint": {
+      "hash": "2a9f211281e570ae706f",
+      "file": "audio/fnd_m7_labhint.mp3",
+      "text": "اضغط زر التبديل لترى كيف يتحول عشرة آحاد إلى عشرة واحدة أو العكس.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.14,
+      "say": "جرّب زر التبديل فوق.. هتشوف الحمل والاستلاف بعينك في لحظة!"
+    },
+    "fnd.m7.s1": {
+      "hash": "f1d583e061b866f265db",
+      "file": "audio/fnd_m7_s1.mp3",
+      "text": "عند جمع ثمانية وعشرين مع خمسة عشر، نبدّل عشرة آحاد بعمود عشرة جديد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.37,
+      "say": "لما الآحاد تزيد عن تسعة، بنربط عشرة منهم ونوديهم بيت العشرات.. ده اسمه الحمل!"
+    },
+    "fnd.m7.s2": {
+      "hash": "38c0e081d4c87c784d00",
+      "file": "audio/fnd_m7_s2.mp3",
+      "text": "وعند طرح اثنين وثلاثين ناقص خمسة عشر، نفك عمود عشرة إلى عشرة آحاد فيبقى سبعة في الآحاد، ثم نطرح العشرات الباقية عشرين ناقص عشرة يساوي عشرة، فيكون الناتج الكامل سبعة عشر.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 13.93,
+      "say": "ولما الآحاد ماتكفيش في الطرح، بنستلف عمود عشرة ونفكّه لعشرة مكعبات فنطرح اتناشر ناقص خمسة يفضل سبعة، وبعدين نطرح العشرات عشرين ناقص عشرة يفضل عشرة.. يعني الناتج كله سبعتاشر!"
+    },
+    "noor0.lab": {
+      "hash": "d151831d108a9c9ccc11",
+      "file": "audio/noor0_lab.mp3",
+      "text": "اضغط على كل حرف لتسمع صوته، ولاحظ الحروف الرافسة التي لا تمسك ما بعدها.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.62,
+      "say": "دوس على كل حرف واسمع صوته.. وشوف إزاي الحروف الرافسة بتسيب مسافة بعديها!"
+    },
+    "noor0.s1": {
+      "hash": "14744d5c6d4c89262b1b",
+      "file": "audio/noor0_s1.mp3",
+      "text": "معظم الحروف تمسك ما بعدها، لكن الحروف الرافسة الستة تمسك ما قبلها فقط: ألف، دال، ذال، راء، زاي، واو.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.23,
+      "say": "في ست حروف رافسة مش بتمسك اللي بعدها أبدًا: ألف ودال وذال وراء وزاي وواو!"
+    },
+    "noor0.s2": {
+      "hash": "71ebda8b0d4bdb381700",
+      "file": "audio/noor0_s2.mp3",
+      "text": "انتبه للنقط في الباء والتاء والثاء، وللفرق بين الصوت الرقيق مثل السين والمفخم مثل الصاد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 10.3,
+      "say": "وخلي بالك من النقط في الباء والتاء والثاء، والفرق بين السين الرقيقة والصاد التقيلة!"
+    },
+    "noor8.lab": {
+      "hash": "ece6300de58ea46267be",
+      "file": "audio/noor8_lab.mp3",
+      "text": "اقرأ الكلمة الأساسية بالقطار ثم اقرأ الجملة الكاملة وتأكد من فهمك لمعناها.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.07,
+      "say": "اقرا الكلمة بالقطار، وبعدين اقرا الجملة كلها مرة واحدة وافهم حكايتها!"
+    },
+    "noor8.s1": {
+      "hash": "cfd7581218f76752da27",
+      "file": "audio/noor8_s1.mp3",
+      "text": "عندما نضع كلمتين أو ثلاثًا معًا نصنع جملة لها معنى جميل ومفيد.",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.78,
+      "say": "الجملة يعني شوية كلمات صحاب واقفين جنب بعض وبيدّونا معنى جميل!"
+    },
+    "noor8.s2": {
+      "hash": "11556f66512b5f751b9f",
+      "file": "audio/noor8_s2.mp3",
+      "text": "بعد أن تقرأ الجملة اسأل نفسك: من فعل الشيء؟ وماذا فعل؟",
+      "voice": "Orus",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.3,
+      "say": "كل ما تقرا جملة اسأل نفسك: مين اللي عمل كده؟ وعمل إيه؟ كده هتبقى بطل في القراءة!"
+    },
+    "disc.u1l1.goal": {
+      "hash": "17ebb85de8c913596323",
+      "file": "audio/disc_u1l1_goal.mp3",
+      "text": "هدفنا أن نختار العادات الصحية التي تقوي جسمنا وعقلنا.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.56
+    },
+    "disc.u1l1.title": {
+      "hash": "972b394ee59bfe7f4ea7",
+      "file": "audio/disc_u1l1_title.mp3",
+      "text": "جسمي الصحي والغذاء المتوازن.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.24
+    },
+    "disc.u2l1.goal": {
+      "hash": "56be8bd717926b26fd50",
+      "file": "audio/disc_u2l1_goal.mp3",
+      "text": "هدفنا أن نميز ما يجذبه المغناطيس وقاعدة القطبين.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.0
+    },
+    "disc.u2l1.title": {
+      "hash": "d204b04a0435553d5677",
+      "file": "audio/disc_u2l1_title.mp3",
+      "text": "المغناطيس والقوى في الطبيعة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.04
+    },
+    "disc.u3l1.goal": {
+      "hash": "65c2adf9c5e07e5d86d0",
+      "file": "audio/disc_u3l1_goal.mp3",
+      "text": "هدفنا أن نحافظ على الماء ونظافة البيئة ونعيد تدوير الأشياء المفيدة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.23
+    },
+    "disc.u3l1.title": {
+      "hash": "39c0e8e1e511650e409a",
+      "file": "audio/disc_u3l1_title.mp3",
+      "text": "البيئة وترشيد المياه وإعادة التدوير.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.97
+    },
+    "disc.u4l1.goal": {
+      "hash": "83719e50349d3fe8ba8e",
+      "file": "audio/disc_u4l1_goal.mp3",
+      "text": "هدفنا أن نطبق قيم الاحترام والتعاون وحب الوطن في يومنا.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.53
+    },
+    "disc.u4l1.title": {
+      "hash": "79d59d1c6c13052545f2",
+      "file": "audio/disc_u4l1_title.mp3",
+      "text": "قيم الاحترام والتعاون والمواطنة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.71
+    },
+    "fnd.m1.goal": {
+      "hash": "258a41b717099ce0ae43",
+      "file": "audio/fnd_m1_goal.mp3",
+      "text": "هدفنا اليوم أن نرى معنى كل عدد من صفر إلى عشرة داخل إطار العشرة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.98
+    },
+    "fnd.m1.title": {
+      "hash": "b7b8af964b6dc1578d30",
+      "file": "audio/fnd_m1_title.mp3",
+      "text": "ما معنى العدد؟ من صفر إلى عشرة بإطار العشرة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.44
+    },
+    "fnd.m2.goal": {
+      "hash": "fff2da3c42ca761029f3",
+      "file": "audio/fnd_m2_goal.mp3",
+      "text": "هدفنا أن نقسم العدد إلى جزأين ونحفظ أصدقاء العشرة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.16
+    },
+    "fnd.m2.title": {
+      "hash": "e15f2d4207771c37a54f",
+      "file": "audio/fnd_m2_title.mp3",
+      "text": "مكونات العدد وأصدقاء الخمسة والعشرة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.85
+    },
+    "fnd.m3.goal": {
+      "hash": "8726d5670d8fa5dc7b74",
+      "file": "audio/fnd_m3_goal.mp3",
+      "text": "هدفنا أن نقارن بين مجموعتين باستخدام أكبر وأصغر ويساوي.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.79
+    },
+    "fnd.m3.title": {
+      "hash": "aac0458b965f474dfe05",
+      "file": "audio/fnd_m3_title.mp3",
+      "text": "المقارنة والترتيب والسابق والتالي.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.62
+    },
+    "fnd.m4.goal": {
+      "hash": "ea0e0a01077aa0858a92",
+      "file": "audio/fnd_m4_goal.mp3",
+      "text": "هدفنا أن نجمع عددين بسهولة عن طريق إكمال العشرة أولًا.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.07
+    },
+    "fnd.m4.title": {
+      "hash": "884a42868e00fc203ede",
+      "file": "audio/fnd_m4_title.mp3",
+      "text": "الجمع وإكمال العشرة الياباني.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.49
+    },
+    "fnd.m5.goal": {
+      "hash": "79cef337748a5d82f7de",
+      "file": "audio/fnd_m5_goal.mp3",
+      "text": "هدفنا أن نفهم الطرح بالشطب ونربط كل طرح بالجمع.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.41
+    },
+    "fnd.m5.title": {
+      "hash": "b7140f5008269f09a059",
+      "file": "audio/fnd_m5_title.mp3",
+      "text": "الطرح من الصفر وعلاقته بالجمع.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.49
+    },
+    "fnd.m6.goal": {
+      "hash": "19d52416f45908176327",
+      "file": "audio/fnd_m6_goal.mp3",
+      "text": "هدفنا أن نكون الأعداد بأعمدة العشرات ومكعبات الآحاد.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.97
+    },
+    "fnd.m6.title": {
+      "hash": "cc255b228f71b0317663",
+      "file": "audio/fnd_m6_title.mp3",
+      "text": "الآحاد والعشرات حتى تسعة وتسعين بمكعبات دينز.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.5
+    },
+    "fnd.m7.goal": {
+      "hash": "78509f085281c95c9f1b",
+      "file": "audio/fnd_m7_goal.mp3",
+      "text": "هدفنا أن نفهم الحمل والاستلاف بتبديل عشرة آحاد بعمود عشرة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.54
+    },
+    "fnd.m7.title": {
+      "hash": "abd12c5c7883680fcc77",
+      "file": "audio/fnd_m7_title.mp3",
+      "text": "الجمع والطرح برقمين بالحمل والاستلاف البصري.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.44
+    },
+    "noor0.c.ba": {
+      "hash": "587916fb1e044d84a12e",
+      "file": "audio/noor0_c_ba.mp3",
+      "text": "بَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.4
+    },
+    "noor0.c.da": {
+      "hash": "3afce4ed43db909d2411",
+      "file": "audio/noor0_c_da.mp3",
+      "text": "دَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.38
+    },
+    "noor0.c.qa": {
+      "hash": "7b726c3895bb07ac0005",
+      "file": "audio/noor0_c_qa.mp3",
+      "text": "قَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.32
+    },
+    "noor0.c.ra": {
+      "hash": "5b669c2ee1dba94fcad8",
+      "file": "audio/noor0_c_ra.mp3",
+      "text": "رَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.36
+    },
+    "noor0.c.sa": {
+      "hash": "dfff21caf4fff7618612",
+      "file": "audio/noor0_c_sa.mp3",
+      "text": "سَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.42
+    },
+    "noor0.c.sad": {
+      "hash": "401cf610bccb7c5e463e",
+      "file": "audio/noor0_c_sad.mp3",
+      "text": "صَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.73
+    },
+    "noor0.c.wa": {
+      "hash": "e8abc00ea2586116ea02",
+      "file": "audio/noor0_c_wa.mp3",
+      "text": "وَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.75
+    },
+    "noor0.goal": {
+      "hash": "23cf791d8169dde53df5",
+      "file": "audio/noor0_goal.mp3",
+      "text": "هدفنا أن نميز أشكال الحروف والحروف الرافسة الستة والمتشابهة صوتًا ورسمًا.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 7.65
+    },
+    "noor0.title": {
+      "hash": "ffd72390c0d25a0866f7",
+      "file": "audio/noor0_title.mp3",
+      "text": "أشكال الحروف والحروف الرافسة والمتشابهة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.61
+    },
+    "noor0.w.darasa": {
+      "hash": "935a656608f1fb81fd91",
+      "file": "audio/noor0_w_darasa.mp3",
+      "text": "دَرَسَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.06
+    },
+    "noor0.w.sabara": {
+      "hash": "d4202d5bf525d1a9ee3b",
+      "file": "audio/noor0_w_sabara.mp3",
+      "text": "صَبَرَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.75
+    },
+    "noor0.w.waraqa": {
+      "hash": "145a2493038d4d6dd90f",
+      "file": "audio/noor0_w_waraqa.mp3",
+      "text": "وَرَقَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.79
+    },
+    "noor8.c.a": {
+      "hash": "aa1f4d4350b97f9ef6f4",
+      "file": "audio/noor8_c_a.mp3",
+      "text": "أَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.65
+    },
+    "noor8.c.aa": {
+      "hash": "4023c4699ede92aefcb2",
+      "file": "audio/noor8_c_aa.mp3",
+      "text": "عَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.74
+    },
+    "noor8.c.bu": {
+      "hash": "2402db4f9b1497f25c48",
+      "file": "audio/noor8_c_bu.mp3",
+      "text": "بُ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.46
+    },
+    "noor8.c.dhi": {
+      "hash": "852903408400956d2055",
+      "file": "audio/noor8_c_dhi.mp3",
+      "text": "ظِي",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.46
+    },
+    "noor8.c.fun": {
+      "hash": "4dc8049715e25e81ab6e",
+      "file": "audio/noor8_c_fun.mp3",
+      "text": "فٌ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.5
+    },
+    "noor8.c.na": {
+      "hash": "9967da56618153a45827",
+      "file": "audio/noor8_c_na.mp3",
+      "text": "نَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.43
+    },
+    "noor8.c.qa": {
+      "hash": "7b726c3895bb07ac0005",
+      "file": "audio/noor8_c_qa.mp3",
+      "text": "قَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.33
+    },
+    "noor8.c.ra": {
+      "hash": "5b669c2ee1dba94fcad8",
+      "file": "audio/noor8_c_ra.mp3",
+      "text": "رَ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.73
+    },
+    "noor8.c.yal": {
+      "hash": "a04202cd3bece42c5a50",
+      "file": "audio/noor8_c_yal.mp3",
+      "text": "يَلْ",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.1
+    },
+    "noor8.goal": {
+      "hash": "8d06b247d35477ff82ff",
+      "file": "audio/noor8_goal.mp3",
+      "text": "هدفنا أن نقرأ جملة قصيرة مشكّلة ونفهم معناها بسهولة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.22
+    },
+    "noor8.title": {
+      "hash": "294f313b127876206713",
+      "file": "audio/noor8_title.mp3",
+      "text": "قراءة وفهم الجملة القصيرة.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.83
+    },
+    "noor8.w.nazif": {
+      "hash": "80f5ef607dc70bae30a1",
+      "file": "audio/noor8_w_nazif.mp3",
+      "text": "نَظِيفٌ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.2
+    },
+    "noor8.w.qaraa": {
+      "hash": "e0edc17bc822bad6f2ec",
+      "file": "audio/noor8_w_qaraa.mp3",
+      "text": "قَرَأَ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.68
+    },
+    "noor8.w.yalab": {
+      "hash": "c6b20c7a58d9e9f71bc5",
+      "file": "audio/noor8_w_yalab.mp3",
+      "text": "يَلْعَبُ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.05
+    },
+    "ui.subj.discover": {
+      "hash": "cd510a8099c6403c67a1",
+      "file": "audio/ui_subj_discover.mp3",
+      "text": "مادة اكتشف والقيم، أربعة محاور تفاعلية.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.3
+    },
+    "ui.tab.discover": {
+      "hash": "83838feeb29f2b16183a",
+      "file": "audio/ui_tab_discover.mp3",
+      "text": "اكتشف والقيم.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.29
+    },
+    "disc.u1l1.q1": {
+      "hash": "42c08724479226e81d27",
+      "file": "audio/disc_u1l1_q1.mp3",
+      "text": "أي مما يلي يعد وجبة صحية متوازنة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.79
+    },
+    "disc.u1l1.q2": {
+      "hash": "2504805e139c8a88debd",
+      "file": "audio/disc_u1l1_q2.mp3",
+      "text": "لماذا نغسل أيدينا بالماء والصابون قبل الأكل؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.26
+    },
+    "disc.u1l1.q3": {
+      "hash": "3daa13e640f30f2878a7",
+      "file": "audio/disc_u1l1_q3.mp3",
+      "text": "ما فائدة النوم المبكر والكافي؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.21
+    },
+    "disc.u2l1.q1": {
+      "hash": "ef9fe8cddf328d859b46",
+      "file": "audio/disc_u2l1_q1.mp3",
+      "text": "أي من الأشياء التالية يجذبه المغناطيس؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.11
+    },
+    "disc.u2l1.q2": {
+      "hash": "567e66fa6993f3315ed1",
+      "file": "audio/disc_u2l1_q2.mp3",
+      "text": "ماذا يحدث عند تقريب قطب شمالي من قطب جنوبي؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.44
+    },
+    "disc.u2l1.q3": {
+      "hash": "a0f3ecb893b15fa1f43a",
+      "file": "audio/disc_u2l1_q3.mp3",
+      "text": "عندما تحرك عربة باتجاهك، فما نوع هذه القوة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.82
+    },
+    "disc.u3l1.q1": {
+      "hash": "77c4f2fd61ba8bec37c5",
+      "file": "audio/disc_u3l1_q1.mp3",
+      "text": "أي تصرف يساعد على ترشيد المياه؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.96
+    },
+    "disc.u3l1.q2": {
+      "hash": "ac5b2781942fff5c07c2",
+      "file": "audio/disc_u3l1_q2.mp3",
+      "text": "ما معنى إعادة التدوير؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.22
+    },
+    "disc.u3l1.q3": {
+      "hash": "e7d2ab93bcf9a3e9fdff",
+      "file": "audio/disc_u3l1_q3.mp3",
+      "text": "لماذا نحافظ على الأشجار والنباتات؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.73
+    },
+    "disc.u4l1.q1": {
+      "hash": "2900716de9a38aa6368e",
+      "file": "audio/disc_u4l1_q1.mp3",
+      "text": "ما فائدة التعاون بين أفراد الفريق؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.74
+    },
+    "disc.u4l1.q2": {
+      "hash": "f9ae9b704a6d3a2bf865",
+      "file": "audio/disc_u4l1_q2.mp3",
+      "text": "كيف نتعامل مع الزميل الجديد في الفصل؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.69
+    },
+    "disc.u4l1.q3": {
+      "hash": "25048c06a0baa6426b14",
+      "file": "audio/disc_u4l1_q3.mp3",
+      "text": "كيف نظهر حبنا لوطننا مصر؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.56
+    },
+    "fnd.m1.q1": {
+      "hash": "1314a03e3bf185320b51",
+      "file": "audio/fnd_m1_q1.mp3",
+      "text": "إذا امتلأ الصف الأول كاملًا في إطار العشرة، فكم ثمرة معنا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.72
+    },
+    "fnd.m1.q2": {
+      "hash": "ca3b955f09ff041d72ee",
+      "file": "audio/fnd_m1_q2.mp3",
+      "text": "ما العدد الذي يعبر عن إطار فارغ تمامًا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.53
+    },
+    "fnd.m1.q3": {
+      "hash": "4e5fe0bc73c996a14f00",
+      "file": "audio/fnd_m1_q3.mp3",
+      "text": "إذا وضعنا سبع ثمار في إطار العشرة، فكم خانة فارغة تبقت؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.32
+    },
+    "fnd.m2.q1": {
+      "hash": "1c9f59ff04c68b4eb65b",
+      "file": "audio/fnd_m2_q1.mp3",
+      "text": "من هو صديق العدد سبعة ليكمل عشرة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.51
+    },
+    "fnd.m2.q2": {
+      "hash": "4bd3995102178001909f",
+      "file": "audio/fnd_m2_q2.mp3",
+      "text": "من هو صديق العدد ستة ليكمل عشرة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.75
+    },
+    "fnd.m2.q3": {
+      "hash": "35eda0f5df9d7a8393ea",
+      "file": "audio/fnd_m2_q3.mp3",
+      "text": "أي زوج يكون العدد خمسة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.77
+    },
+    "fnd.m3.q1": {
+      "hash": "5be4068f2114f9cc7a26",
+      "file": "audio/fnd_m3_q1.mp3",
+      "text": "أي علامة نضع بين التسعة والستة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.77
+    },
+    "fnd.m3.q2": {
+      "hash": "223609f808427ebd2945",
+      "file": "audio/fnd_m3_q2.mp3",
+      "text": "ما العدد السابق مباشرة للعدد ثمانية؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.09
+    },
+    "fnd.m3.q3": {
+      "hash": "66fc700cb072ba873fd0",
+      "file": "audio/fnd_m3_q3.mp3",
+      "text": "ما العدد التالي مباشرة للعدد تسعة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.18
+    },
+    "fnd.m4.q1": {
+      "hash": "0ffbe698f0a2925a654d",
+      "file": "audio/fnd_m4_q1.mp3",
+      "text": "لإكمال ثمانية إلى عشرة في مسألة ثمانية زائد خمسة، كم نأخذ من الخمسة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.12
+    },
+    "fnd.m4.q2": {
+      "hash": "daa2e1afc5b9138d541a",
+      "file": "audio/fnd_m4_q2.mp3",
+      "text": "كم يساوي تسعة زائد خمسة بإكمال العشرة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.06
+    },
+    "fnd.m4.q3": {
+      "hash": "1e44568551bac0e4202b",
+      "file": "audio/fnd_m4_q3.mp3",
+      "text": "كم يساوي سبعة زائد خمسة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 5.55
+    },
+    "fnd.m5.q1": {
+      "hash": "67c0d780fc23d3dcd6ae",
+      "file": "audio/fnd_m5_q1.mp3",
+      "text": "كم يساوي تسعة ناقص أربعة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.9
+    },
+    "fnd.m5.q2": {
+      "hash": "115e344eae0b9a497d11",
+      "file": "audio/fnd_m5_q2.mp3",
+      "text": "إذا كان ستة زائد أربعة يساوي عشرة، فكم يساوي عشرة ناقص أربعة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.8
+    },
+    "fnd.m5.q3": {
+      "hash": "3fc018bccda14b97d7e3",
+      "file": "audio/fnd_m5_q3.mp3",
+      "text": "كم يساوي سبعة ناقص صفر؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.75
+    },
+    "fnd.m6.q1": {
+      "hash": "631706602e1bb5e0ac03",
+      "file": "audio/fnd_m6_q1.mp3",
+      "text": "ما قيمة الرقم أربعة في العدد سبعة وأربعين؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.13
+    },
+    "fnd.m6.q2": {
+      "hash": "aafce599411b976057fd",
+      "file": "audio/fnd_m6_q2.mp3",
+      "text": "كم عمود عشرة يساوي عشرة مكعبات آحاد؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.85
+    },
+    "fnd.m6.q3": {
+      "hash": "0d3f1270829ee9ff47f2",
+      "file": "audio/fnd_m6_q3.mp3",
+      "text": "أي عدد فيه ست عشرات وثلاث آحاد؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.51
+    },
+    "fnd.m7.q1": {
+      "hash": "fd0125cce72a1cfa89a6",
+      "file": "audio/fnd_m7_q1.mp3",
+      "text": "عند جمع ثمانية وعشرين زائد خمسة عشر، كيف نوزع الثلاثة عشر؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.7
+    },
+    "fnd.m7.q2": {
+      "hash": "691eeba02c45c7164be5",
+      "file": "audio/fnd_m7_q2.mp3",
+      "text": "كم يساوي ثمانية وعشرون زائد خمسة عشر؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.53
+    },
+    "fnd.m7.q3": {
+      "hash": "8859e1d82132f31b8f0e",
+      "file": "audio/fnd_m7_q3.mp3",
+      "text": "عندما نستلف عشرة واحدة ونضيفها إلى اثنين آحاد، كم تصبح الآحاد؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.95
+    },
+    "noor0.q1": {
+      "hash": "f5ff4b7706d21f1521dd",
+      "file": "audio/noor0_q1.mp3",
+      "text": "أي من الحروف التالية من الحروف الرافسة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 2.72
+    },
+    "noor0.q2": {
+      "hash": "0ce5815e6607ce676b95",
+      "file": "audio/noor0_q2.mp3",
+      "text": "ما الذي يفرق بين الحروف باء وتاء وثاء؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.94
+    },
+    "noor0.q3": {
+      "hash": "07ef7a49ccd480d7c6aa",
+      "file": "audio/noor0_q3.mp3",
+      "text": "أي حرف ينطق بصوت مفخم قوي يملأ الفم؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.36
+    },
+    "noor8.q1": {
+      "hash": "becb167b4ba966ce89fa",
+      "file": "audio/noor8_q1.mp3",
+      "text": "في جملة قرأ أنس كتابًا مفيدًا، ماذا قرأ أنس؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.85
+    },
+    "noor8.q2": {
+      "hash": "b1ffe782088daa089496",
+      "file": "audio/noor8_q2.mp3",
+      "text": "في جملة البيت نظيف وجميل، كيف وصفنا البيت؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.45
+    },
+    "noor8.q3": {
+      "hash": "d2f46a9464ad166772c1",
+      "file": "audio/noor8_q3.mp3",
+      "text": "في جملة يلعب الطفل بالكرة، بماذا يلعب الطفل؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.79
+    },
+    "rel.u2l1.goal": {
+      "hash": "5b6ff078c8dff5e80f7d",
+      "file": "audio/rel_u2l1_goal.mp3",
+      "text": "هدفنا أن نرتب خطوات الوضوء ونحافظ على آداب الصلاة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 6.57
+    },
+    "rel.u2l1.o1": {
+      "hash": "308e569f014845c50402",
+      "file": "audio/rel_u2l1_o1.mp3",
+      "text": "النية والتسمية وغسل الكفين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.03
+    },
+    "rel.u2l1.o2": {
+      "hash": "426ff0147459bfe06188",
+      "file": "audio/rel_u2l1_o2.mp3",
+      "text": "المضمضة والاستنشاق.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.38
+    },
+    "rel.u2l1.o3": {
+      "hash": "e41eef52d0c31a01e4c3",
+      "file": "audio/rel_u2l1_o3.mp3",
+      "text": "غسل الوجه كاملًا.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.47
+    },
+    "rel.u2l1.o4": {
+      "hash": "d601473a277571fbb310",
+      "file": "audio/rel_u2l1_o4.mp3",
+      "text": "غسل اليدين إلى المرفقين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.84
+    },
+    "rel.u2l1.o5": {
+      "hash": "bbc856233ebf25488cf8",
+      "file": "audio/rel_u2l1_o5.mp3",
+      "text": "مسح الرأس والأذنين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.63
+    },
+    "rel.u2l1.o6": {
+      "hash": "a092282ac680846716ee",
+      "file": "audio/rel_u2l1_o6.mp3",
+      "text": "غسل الرجلين إلى الكعبين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.86
+    },
+    "rel.u2l1.order": {
+      "hash": "bfb4b1ed3101888ac607",
+      "file": "audio/rel_u2l1_order.mp3",
+      "text": "اضغط على البطاقات لترتيب خطوات الوضوء بالترتيب الصحيح.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.06
+    },
+    "rel.u2l1.q1": {
+      "hash": "f1bb9f34dfaa4c167b52",
+      "file": "audio/rel_u2l1_q1.mp3",
+      "text": "كيف نستخدم الماء أثناء الوضوء؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.23
+    },
+    "rel.u2l1.q2": {
+      "hash": "b967c102dec0d0bbd349",
+      "file": "audio/rel_u2l1_q2.mp3",
+      "text": "ما العضو الذي نغسله مباشرة بعد الوجه في الوضوء؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.2
+    },
+    "rel.u2l1.q3": {
+      "hash": "186e83bc1f04cc0e5dd9",
+      "file": "audio/rel_u2l1_q3.mp3",
+      "text": "من آداب الصلاة أن نصلي بماذا؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.89
+    },
+    "rel.u2l1.s1": {
+      "hash": "a238605fd3ae15cb4217",
+      "file": "audio/rel_u2l1_s1.mp3",
+      "text": "قبل أن نقف بين يدي الله في الصلاة، نتوضأ بالماء الطاهر بهدوء دون إسراف.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 10.61
+    },
+    "rel.u2l1.s2": {
+      "hash": "1317ee03dcdbc1a1197d",
+      "file": "audio/rel_u2l1_s2.mp3",
+      "text": "وفي الصلاة نتوجه إلى القبلة ونصلي بخشوع وطمأنينة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.03
+    },
+    "rel.u2l1.title": {
+      "hash": "b4dbd2f2bd673aaf67c4",
+      "file": "audio/rel_u2l1_title.mp3",
+      "text": "العبادات، آداب الوضوء والصلاة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.58
+    },
+    "rel.u3l1.goal": {
+      "hash": "fd3956471dbc04d2db24",
+      "file": "audio/rel_u3l1_goal.mp3",
+      "text": "هدفنا أن نرتب محطات نشأة النبي ﷺ ونقتدي بصدقه وأمانته.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 6.28
+    },
+    "rel.u3l1.o1": {
+      "hash": "2bba8d418e0e0e286a76",
+      "file": "audio/rel_u3l1_o1.mp3",
+      "text": "وُلد في مكة المكرمة عام الفيل.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.32
+    },
+    "rel.u3l1.o2": {
+      "hash": "c2b178f654c7cca7e272",
+      "file": "audio/rel_u3l1_o2.mp3",
+      "text": "عاش في البادية عند حليمة السعدية.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.64
+    },
+    "rel.u3l1.o3": {
+      "hash": "40e7a06db3abd503ab69",
+      "file": "audio/rel_u3l1_o3.mp3",
+      "text": "رعاه جده عبد المطلب بحب وحنان.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.21
+    },
+    "rel.u3l1.o4": {
+      "hash": "c15ddbaf2d6d29e26dd4",
+      "file": "audio/rel_u3l1_o4.mp3",
+      "text": "رعاه عمه أبو طالب ودعمه.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.4
+    },
+    "rel.u3l1.o5": {
+      "hash": "e371812959a86fa22dbd",
+      "file": "audio/rel_u3l1_o5.mp3",
+      "text": "لقّبه الناس بالصادق الأمين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.33
+    },
+    "rel.u3l1.order": {
+      "hash": "edcfaf5f7fed108f1c51",
+      "file": "audio/rel_u3l1_order.mp3",
+      "text": "رتّب محطات نشأة النبي صلى الله عليه وسلم بالترتيب الصحيح.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.14
+    },
+    "rel.u3l1.q1": {
+      "hash": "2fcb6e1d796e607e2929",
+      "file": "audio/rel_u3l1_q1.mp3",
+      "text": "أين وُلد النبي محمد صلى الله عليه وسلم؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.95
+    },
+    "rel.u3l1.q2": {
+      "hash": "a7e65ea2eef503b9a906",
+      "file": "audio/rel_u3l1_q2.mp3",
+      "text": "لماذا لقّب أهل مكة النبي بالصادق الأمين؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.34
+    },
+    "rel.u3l1.q3": {
+      "hash": "9900bd8b0cb840393677",
+      "file": "audio/rel_u3l1_q3.mp3",
+      "text": "من رعى النبي بعد وفاة جده عبد المطلب؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.93
+    },
+    "rel.u3l1.s1": {
+      "hash": "d31a309488e04774b9d8",
+      "file": "audio/rel_u3l1_s1.mp3",
+      "text": "وُلد نبينا محمد صلى الله عليه وسلم في مكة المكرمة، وعاش في البادية عند حليمة السعدية، ثم عاد إلى أمه السيدة آمنة بنت وهب رضي الله عنها حتى توفيت وهو في نحو السادسة، فرعاه جده عبد المطلب ثم عمه أبو طالب.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.4
+    },
+    "rel.u3l1.s2": {
+      "hash": "4dbc84e4c1ca3f9a4ac7",
+      "file": "audio/rel_u3l1_s2.mp3",
+      "text": "أحبه الناس لأنه لا يكذب أبدًا ويحفظ الأمانات، فلقبوه بالصادق الأمين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 7.46
+    },
+    "rel.u3l1.title": {
+      "hash": "2a6965b617ed2d301548",
+      "file": "audio/rel_u3l1_title.mp3",
+      "text": "السيرة النبوية، نشأة النبي والصادق الأمين.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.15
+    },
+    "rel.u4l1.goal": {
+      "hash": "354d394ddddf9eb2c587",
+      "file": "audio/rel_u4l1_goal.mp3",
+      "text": "هدفنا أن نختار التصرف الصحيح في بر الوالدين والصدق والأمانة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 10.46
+    },
+    "rel.u4l1.q1": {
+      "hash": "b98eb2427ddbb244aef5",
+      "file": "audio/rel_u4l1_q1.mp3",
+      "text": "أي تصرف يدل على بر الوالدين؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.75
+    },
+    "rel.u4l1.q2": {
+      "hash": "53809d9073ea811089a3",
+      "file": "audio/rel_u4l1_q2.mp3",
+      "text": "إذا أخطأ المسلم بغير قصد، ماذا يفعل؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.26
+    },
+    "rel.u4l1.q3": {
+      "hash": "e5f125ff83e69028b12b",
+      "file": "audio/rel_u4l1_q3.mp3",
+      "text": "ماذا تعني الأمانة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.49
+    },
+    "rel.u4l1.s1": {
+      "hash": "a447b5be84e976a3e831",
+      "file": "audio/rel_u4l1_s1.mp3",
+      "text": "المسلم البطل يطيع والديه بلطف، ويقول الصدق دائمًا، ويرد الأمانة لصاحبها.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 7.16
+    },
+    "rel.u4l1.sc1": {
+      "hash": "51318f6a9cfc3047dce5",
+      "file": "audio/rel_u4l1_sc1.mp3",
+      "text": "كنت تلعب فناداك والدك لتساعده، ماذا تفعل؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.85
+    },
+    "rel.u4l1.sc2": {
+      "hash": "f2db4532ae6a07351d54",
+      "file": "audio/rel_u4l1_sc2.mp3",
+      "text": "انكسر كوب بالخطأ ولم يرك أحد، ماذا تقول لوالدتك؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.5
+    },
+    "rel.u4l1.sc3": {
+      "hash": "e4933519782cc6c5fb97",
+      "file": "audio/rel_u4l1_sc3.mp3",
+      "text": "وجدت قلم صديقك على أرض الفصل، ماذا تفعل؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.49
+    },
+    "rel.u4l1.title": {
+      "hash": "b24bded98ca1c86fb93b",
+      "file": "audio/rel_u4l1_title.mp3",
+      "text": "الأخلاق، بر الوالدين والصدق والأمانة.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.97
+    },
+    "eng0.goal": {
+      "hash": "af54efae1c13fdbe8eae",
+      "file": "audio/eng0_goal.mp3",
+      "text": "Learn pure starting sounds before letter names so you can read early words right away.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 4.44
+    },
+    "eng0.lab": {
+      "hash": "5fd7a8beac3c6264f34d",
+      "file": "audio/eng0_lab.mp3",
+      "text": "Tap Sound to listen to each pure phonics sound, then blend the words from left to right.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.75
+    },
+    "eng0.n.d": {
+      "hash": "dd1057238cb5f97151a5",
+      "file": "audio/eng0_n_d.mp3",
+      "text": "D",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.79
+    },
+    "eng0.n.m": {
+      "hash": "05accef3e39582991f58",
+      "file": "audio/eng0_n_m.mp3",
+      "text": "M",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.34
+    },
+    "eng0.n.n": {
+      "hash": "6cf85e9e5750b8bd2e65",
+      "file": "audio/eng0_n_n.mp3",
+      "text": "N",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.57
+    },
+    "eng0.n.p": {
+      "hash": "acbc0b9f84b2d8a8c91d",
+      "file": "audio/eng0_n_p.mp3",
+      "text": "P",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.52
+    },
+    "eng0.n.s": {
+      "hash": "e016dd387dd46931b7f9",
+      "file": "audio/eng0_n_s.mp3",
+      "text": "S",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.28
+    },
+    "eng0.n.t": {
+      "hash": "05a81275f8d0d9a9e102",
+      "file": "audio/eng0_n_t.mp3",
+      "text": "T",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.08
+    },
+    "eng0.p.d": {
+      "hash": "e3441893b46c80a0cad3",
+      "file": "audio/eng0_p_d.mp3",
+      "text": "duh, duh, soft d.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.19
+    },
+    "eng0.p.m": {
+      "hash": "446c481deb8a4eb5ad61",
+      "file": "audio/eng0_p_m.mp3",
+      "text": "mmmm, mmmm.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.94
+    },
+    "eng0.p.n": {
+      "hash": "5f0891d86d32b22d8f0b",
+      "file": "audio/eng0_p_n.mp3",
+      "text": "nnnn, nnnn.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.65
+    },
+    "eng0.p.p": {
+      "hash": "9a3b4f3d4456b61af8aa",
+      "file": "audio/eng0_p_p.mp3",
+      "text": "puh, puh, puff of air.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.23
+    },
+    "eng0.p.s": {
+      "hash": "861f8c22c5b187b50bff",
+      "file": "audio/eng0_p_s.mp3",
+      "text": "ssss, ssss.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.9
+    },
+    "eng0.p.t": {
+      "hash": "48f01fea6018f6a1b6c6",
+      "file": "audio/eng0_p_t.mp3",
+      "text": "tuh, tuh, soft t.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.19
+    },
+    "eng0.q1": {
+      "hash": "0e4eaba078fe934b1445",
+      "file": "audio/eng0_q1.mp3",
+      "text": "Which sound starts the word sun?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.58
+    },
+    "eng0.q2": {
+      "hash": "9d143d7ce79112ea10a4",
+      "file": "audio/eng0_q2.mp3",
+      "text": "Which word starts with the sound p?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 2.16
+    },
+    "eng0.q3": {
+      "hash": "ea0b7a3f23b07ba8978d",
+      "file": "audio/eng0_q3.mp3",
+      "text": "Blend these sounds together: s, a, t.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.69
+    },
+    "eng0.s1": {
+      "hash": "ad2a15802fa4d82149e2",
+      "file": "audio/eng0_s1.mp3",
+      "text": "When we start English from zero, we learn the pure sound first before the letter name.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.28
+    },
+    "eng0.s2": {
+      "hash": "abee8ea5ed4bec7b0944",
+      "file": "audio/eng0_s2.mp3",
+      "text": "With just six sounds s, a, t, p, i, n we can read many words like sat, tap, pin, and pan.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 10.46
+    },
+    "eng0.title": {
+      "hash": "3d412920fa0a7e8f58d4",
+      "file": "audio/eng0_title.mp3",
+      "text": "First letter sounds: s, a, t, p, i, n, m, and d.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.36
+    },
+    "eng0.w.dog": {
+      "hash": "910672a50c79430dd4ae",
+      "file": "audio/eng0_w_dog.mp3",
+      "text": "dog",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.61
+    },
+    "eng0.w.milk": {
+      "hash": "b44f12252c02ba0b49a4",
+      "file": "audio/eng0_w_milk.mp3",
+      "text": "milk",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.77
+    },
+    "eng0.w.net": {
+      "hash": "7a79645cf23cfc1d0f91",
+      "file": "audio/eng0_w_net.mp3",
+      "text": "net",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.59
+    },
+    "eng0.w.pan": {
+      "hash": "fef108b34ae0eacd803c",
+      "file": "audio/eng0_w_pan.mp3",
+      "text": "pan",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.9
+    },
+    "eng0.w.pin": {
+      "hash": "910bd0205515676aaf62",
+      "file": "audio/eng0_w_pin.mp3",
+      "text": "pin",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.69
+    },
+    "eng0.w.sat": {
+      "hash": "409303d7131f820f3cd3",
+      "file": "audio/eng0_w_sat.mp3",
+      "text": "sat",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.59
+    },
+    "eng0.w.sun": {
+      "hash": "ff2afd9497e63035642e",
+      "file": "audio/eng0_w_sun.mp3",
+      "text": "sun",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.61
+    },
+    "eng0.w.tap": {
+      "hash": "cb7ebc6483c4f44c6701",
+      "file": "audio/eng0_w_tap.mp3",
+      "text": "tap",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.79
+    },
+    "eng7.goal": {
+      "hash": "b53c665e95a5295f1ad3",
+      "file": "audio/eng7_goal.mp3",
+      "text": "Recognize high-frequency words the, is, are, was, said, and they quickly.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 7.02
+    },
+    "eng7.lab": {
+      "hash": "f35445319b829664ff55",
+      "file": "audio/eng7_lab.mp3",
+      "text": "Listen to each sight word, then build it from left to right using the letter tiles.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.26
+    },
+    "eng7.q1": {
+      "hash": "d0f37f0b6005aacf50ef",
+      "file": "audio/eng7_q1.mp3",
+      "text": "Choose the right word: The cat blank on the bed.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.4
+    },
+    "eng7.q2": {
+      "hash": "d39cfab97aabf1309996",
+      "file": "audio/eng7_q2.mp3",
+      "text": "Choose the right word: Blank are happy today.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.79
+    },
+    "eng7.q3": {
+      "hash": "29325037d3f5f1bc8f22",
+      "file": "audio/eng7_q3.mp3",
+      "text": "Complete the sentence: Dad blank well done!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.97
+    },
+    "eng7.s1": {
+      "hash": "af4ad95b1be288e7b822",
+      "file": "audio/eng7_s1.mp3",
+      "text": "Sight words are camera words we see all the time: the, is, are, was, said, and they.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 6.86
+    },
+    "eng7.s2": {
+      "hash": "8741b41371f3a3f0e402",
+      "file": "audio/eng7_s2.mp3",
+      "text": "Put sight words together with phonics words to build real sentences like: The cat is big.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 5.17
+    },
+    "eng7.title": {
+      "hash": "bc317a06984979b7c1af",
+      "file": "audio/eng7_title.mp3",
+      "text": "Sight words and simple sentences.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.51
+    },
+    "eng7.w.are": {
+      "hash": "6eed88bedcb79449743e",
+      "file": "audio/eng7_w_are.mp3",
+      "text": "are",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.99
+    },
+    "eng7.w.is": {
+      "hash": "78e070f1be76557114f3",
+      "file": "audio/eng7_w_is.mp3",
+      "text": "is",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.86
+    },
+    "eng7.w.said": {
+      "hash": "5fb7bddff7110937a323",
+      "file": "audio/eng7_w_said.mp3",
+      "text": "said",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.76
+    },
+    "eng7.w.the": {
+      "hash": "10f310c43550bd8e0605",
+      "file": "audio/eng7_w_the.mp3",
+      "text": "the",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.96
+    },
+    "eng7.w.they": {
+      "hash": "27d37021d0943ec22b93",
+      "file": "audio/eng7_w_they.mp3",
+      "text": "they",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.36
+    },
+    "eng7.w.was": {
+      "hash": "5e8e8001795ac83985fd",
+      "file": "audio/eng7_w_was.mp3",
+      "text": "was",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.63
+    },
+    "noor0.q4": {
+      "hash": "c0776651059252e3e41f",
+      "file": "audio/noor0_q4.mp3",
+      "text": "ما شكل حرف العين في وسط كلمة سعيد؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 3.9
+    },
+    "rel.u3l1.o6": {
+      "hash": "9636f2d3c304dfbd7fbe",
+      "file": "audio/rel_u3l1_o6.mp3",
+      "text": "عاد إلى أمه آمنة بنت وهب رضي الله عنها حتى وفاتها.",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 5.51
+    },
+    "rel.u3l1.q4": {
+      "hash": "bd076ff980e9b3623af7",
+      "file": "audio/rel_u3l1_q4.mp3",
+      "text": "إلى من عاد النبي صلى الله عليه وسلم بعد حليمة السعدية وبقي معها حتى نحو السادسة؟",
+      "voice": "Achird",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 12.17
+    },
+    "eng0.p.a": {
+      "hash": "3dc7369d60630cf0afc8",
+      "file": "audio/eng0_p_a.mp3",
+      "text": "ah, ah, ah, short a.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 3.61
+    },
+    "eng0.p.i": {
+      "hash": "08acb85571f0d9da962d",
+      "file": "audio/eng0_p_i.mp3",
+      "text": "ih, ih, ih, short i.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.38
     }
   },
   "engine": "gemini-4voice-batch"

@@ -55,12 +55,14 @@ UI_TTS_TEXTS: Dict[str, str] = {
     "ui.tab.arabic": "اللغة العربية.",
     "ui.tab.math": "الرياضيات.",
     "ui.tab.english": "English.",
+    "ui.tab.discover": "اكتشف والقيم.",
     "ui.tab.foundation": "مسار التأسيس.",
     "ui.tab.report": "التقرير والسجل.",
     "ui.subj.religion": "التربية الدينية الإسلامية، ثلاث وحدات.",
     "ui.subj.arabic": "اللغة العربية، ثلاث وحدات مع نور البيان.",
     "ui.subj.math": "الرياضيات بالمنهج الياباني والأرقام العربية.",
     "ui.subj.english": "English units one to six.",
+    "ui.subj.discover": "مادة اكتشف والقيم، أربعة محاور تفاعلية.",
     "ui.subj.foundation": "مسار التأسيس الموازي للعربي والرياضيات والإنجليزي.",
     "ui.home.welcome": "أهلًا يا بطل أناناس! اختار أي مادة أو درس ويلا نلعب ونتعلم مع بعض.",
     "ui.home.subjects": "المواد الدراسية ومسار التأسيس.",
@@ -158,10 +160,11 @@ def assign_voice(key: str, text: str) -> str:
     # 2. قراءة نصوص الأسئلة + دروس التربية الدينية (غير القرآنية) → Achird
     if re.search(r"\.q\d+", key) or key.startswith("rel.") or key.startswith("ui.rel."):
         return "Achird"
-    # 3. القصص، الإرشادات، الأمثلة، الشرح المصري، والترحيب → Orus
+    # 3. القصص، الإرشادات، الأمثلة، الشرح المصري، المواقف، والترحيب → Orus
     if (
         key == "ui.home.welcome"
         or re.search(r"\.s\d+$", key)
+        or re.search(r"\.sc\d+$", key)
         or key.endswith(".lab")
         or key.endswith(".labhint")
         or re.search(r"\.ex\d+$", key)

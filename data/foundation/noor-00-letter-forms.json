@@ -1,0 +1,175 @@
+{
+  "id": "foundation.noor-00-letter-forms",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "أَشْكَالُ الْحُرُوفِ وَالْحُرُوفُ الرَّافِسَةُ 🔤",
+  "parentTitle": "نور البيان ٠: أشكال الحروف (أول/وسط/آخر) والحروف الرافسة والمتشابهة",
+  "goal": "أَنْ يُمَيِّزَ الْبَطَلُ شَكْلَ الْحَرْفِ فِي أَوَّلِ وَوَسَطِ وَآخِرِ الْكَلِمَةِ وَالْحُرُوفَ الرَّافِسَةَ السِّتَّةَ.",
+  "paperTask": "اكتب الحروف الرافسة الستة في كراستك: ا — د — ذ — ر — ز — و.",
+  "story": [
+    {
+      "icon": "🤝",
+      "title": "المحطة ١: حروف تمسك وحروف رافسة",
+      "text": "مُعْظَمُ الْحُرُوفِ تَمُدُّ يَدَهَا لِتَمْسِكَ بِالْحَرْفِ الَّذِي بَعْدَهَا، لَكِنْ هُنَاكَ ٦ حُرُوفٍ رَافِسَةٍ تَمْسِكُ مَا قَبْلَهَا فَقَطْ: (ا ، د ، ذ ، ر ، ز ، و)!",
+      "audioKey": "noor0.s1"
+    },
+    {
+      "icon": "👀",
+      "title": "المحطة ٢: الحروف المتشابهة رسمًا وصوتًا",
+      "text": "اِنْتَبِهْ لِلنُّقَطِ وَالْأَصْوَاتِ! (ب ت ث) تَخْتَلِفُ بِالنُّقَطِ، وَ(س / ص) وَ(ت / ط) وَ(د / ض) تَخْتَلِفُ بَيْنَ الرَّقِيقِ وَالْمُفَخَّمِ!",
+      "audioKey": "noor0.s2"
+    }
+  ],
+  "labType": "noor",
+  "letterForms": [
+    { "letter": "ب", "start": "بـ", "middle": "ـبـ", "end": "ـب", "exStart": "بَيْت", "exMid": "صَبَرَ", "exEnd": "عِنَب" },
+    { "letter": "ع", "start": "عـ", "middle": "ـعـ", "end": "ـع", "exStart": "عَيْن", "exMid": "سَعِيد", "exEnd": "يَجْمَع" },
+    { "letter": "س", "start": "سـ", "middle": "ـسـ", "end": "ـس", "exStart": "سَمَك", "exMid": "يَسْأَل", "exEnd": "شَمْس" },
+    { "letter": "ك", "start": "كـ", "middle": "ـكـ", "end": "ـك", "exStart": "كِتَاب", "exMid": "يَكْتُب", "exEnd": "مَلِك" }
+  ],
+  "words": [
+    {
+      "word": "دَرَسَ",
+      "icon": "📚",
+      "meaning": "الدال والراء حروف رافسة لا تمسك ما بعدها!",
+      "tip": "لاحظ أن (دَ) و(رَ) لم تتصلا بالحرف التالي.",
+      "cutHint": "ثلاث حركات قصيرة: دَ / رَ / سَ.",
+      "syllablesText": "دَ / رَ / سَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor0.w.darasa",
+      "train": [
+        { "text": "دَ", "tag": "fatha", "audioKey": "noor0.c.da" },
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor0.c.ra" },
+        { "text": "سَ", "tag": "fatha", "audioKey": "noor0.c.sa" }
+      ],
+      "letters": [
+        { "text": "دَ", "tag": "fatha" },
+        { "text": "رَ", "tag": "fatha" },
+        { "text": "سَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "دَ", "audioKey": "noor0.c.da" },
+        { "text": "رَ", "audioKey": "noor0.c.ra" },
+        { "text": "سَ", "audioKey": "noor0.c.sa" }
+      ]
+    },
+    {
+      "word": "وَرَقَ",
+      "icon": "🍃",
+      "meaning": "الواو والراء حرفان رافسان، والقاف في الآخر!",
+      "tip": "الواو والراء لا تمدان يدًا للحرف الذي بعدهما.",
+      "cutHint": "وَ / رَ / قَ.",
+      "syllablesText": "وَ / رَ / قَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor0.w.waraqa",
+      "train": [
+        { "text": "وَ", "tag": "fatha", "audioKey": "noor0.c.wa" },
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor0.c.ra" },
+        { "text": "قَ", "tag": "fatha", "audioKey": "noor0.c.qa" }
+      ],
+      "letters": [
+        { "text": "وَ", "tag": "fatha" },
+        { "text": "رَ", "tag": "fatha" },
+        { "text": "قَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "وَ", "audioKey": "noor0.c.wa" },
+        { "text": "رَ", "audioKey": "noor0.c.ra" },
+        { "text": "قَ", "audioKey": "noor0.c.qa" }
+      ]
+    },
+    {
+      "word": "صَبَرَ",
+      "icon": "🌟",
+      "meaning": "انتبه للصوت المفخّم (صَ) مقابل الرقيق (سَ)!",
+      "tip": "الصاد يملأ الفم بصوت قوي مفخم: صَ.",
+      "cutHint": "صَ / بَ / رَ.",
+      "syllablesText": "صَ / بَ / رَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor0.w.sabara",
+      "train": [
+        { "text": "صَ", "tag": "fatha", "audioKey": "noor0.c.sad" },
+        { "text": "بَ", "tag": "fatha", "audioKey": "noor0.c.ba" },
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor0.c.ra" }
+      ],
+      "letters": [
+        { "text": "صَ", "tag": "fatha" },
+        { "text": "بَ", "tag": "fatha" },
+        { "text": "رَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "صَ", "audioKey": "noor0.c.sad" },
+        { "text": "بَ", "audioKey": "noor0.c.ba" },
+        { "text": "رَ", "audioKey": "noor0.c.ra" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: دَرَسَ (حروف رافسة)", "wordIndex": 0 },
+    { "label": "مثال ٢: وَرَقَ (و / ر رافستان)", "wordIndex": 1 },
+    { "label": "مثال ٣: صَبَرَ (صَ مفخّم)", "wordIndex": 2 }
+  ],
+  "questions": [
+    {
+      "skillId": "arabic.noor0.kick_letters",
+      "prompt": "أَيٌّ مِنَ الْحُرُوفِ التَّالِيَةِ مِنَ الْحُرُوفِ الرَّافِسَةِ؟",
+      "options": ["ب", "د", "م"],
+      "answerIndex": 1,
+      "explain": "الحروف الرافسة الستة هي: ا، د، ذ، ر، ز، و.",
+      "audioKey": "noor0.q1"
+    },
+    {
+      "skillId": "arabic.noor0.similar_dots",
+      "prompt": "مَا الَّذِي يُفَرِّقُ بَيْنَ الْحُرُوفِ (ب ، ت ، ث)؟",
+      "options": ["طول الحرف", "عدد ومكان النقط", "الحركة فقط"],
+      "answerIndex": 1,
+      "explain": "الباء نقطة تحت، التاء نقطتان فوق، والثاء ثلاث نقط فوق.",
+      "audioKey": "noor0.q2"
+    },
+    {
+      "skillId": "arabic.noor0.emphatic_sad",
+      "prompt": "أَيُّ حَرْفٍ يُنْطَقُ بِصَوْتٍ مُفَخَّمٍ قَوِيٍّ يَمْلَأُ الْفَمَ؟",
+      "options": ["سَ", "صَ", "تَ"],
+      "answerIndex": 1,
+      "explain": "الصاد (ص) حرف مفخم قوي، بينما السين (س) حرف رقيق.",
+      "audioKey": "noor0.q3"
+    },
+    {
+      "skillId": "arabic.noor0.middle_form_ain",
+      "prompt": "مَا شَكْلُ حَرْفِ الْعَيْنِ (ع) فِي وَسَطِ كَلِمَةِ «سَعِيد»؟",
+      "visual": "سَـ ( ؟ ) ـيـد",
+      "options": ["عـ", "ـعـ", "ع"],
+      "answerIndex": 1,
+      "explain": "في وسط الكلمة يتصل حرف العين بما قبله وما بعده هكذا: ـعـ.",
+      "audioKey": "noor0.q4"
+    }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor0.title", "goal": "noor0.goal", "labHint": "noor0.lab" },
+  "ttsTexts": {
+    "noor0.title": "أشكال الحروف والحروف الرافسة والمتشابهة.",
+    "noor0.goal": "هدفنا أن نميز أشكال الحروف والحروف الرافسة الستة والمتشابهة صوتًا ورسمًا.",
+    "noor0.lab": "اضغط على كل حرف لتسمع صوته، ولاحظ الحروف الرافسة التي لا تمسك ما بعدها.",
+    "noor0.s1": "معظم الحروف تمسك ما بعدها، لكن الحروف الرافسة الستة تمسك ما قبلها فقط: ألف، دال، ذال، راء، زاي، واو.",
+    "noor0.s2": "انتبه للنقط في الباء والتاء والثاء، وللفرق بين الصوت الرقيق مثل السين والمفخم مثل الصاد.",
+    "noor0.w.darasa": "دَرَسَ.",
+    "noor0.w.waraqa": "وَرَقَ.",
+    "noor0.w.sabara": "صَبَرَ.",
+    "noor0.c.da": "دَ",
+    "noor0.c.ra": "رَ",
+    "noor0.c.sa": "سَ",
+    "noor0.c.wa": "وَ",
+    "noor0.c.qa": "قَ",
+    "noor0.c.sad": "صَ",
+    "noor0.c.ba": "بَ",
+    "noor0.q1": "أي من الحروف التالية من الحروف الرافسة؟",
+    "noor0.q2": "ما الذي يفرق بين الحروف باء وتاء وثاء؟",
+    "noor0.q3": "أي حرف ينطق بصوت مفخم قوي يملأ الفم؟",
+    "noor0.q4": "ما شكل حرف العين في وسط كلمة سعيد؟"
+  },
+  "ttsSay": {
+    "noor0.lab": "دوس على كل حرف واسمع صوته.. وشوف إزاي الحروف الرافسة بتسيب مسافة بعديها!",
+    "noor0.s1": "في ست حروف رافسة مش بتمسك اللي بعدها أبدًا: ألف ودال وذال وراء وزاي وواو!",
+    "noor0.s2": "وخلي بالك من النقط في الباء والتاء والثاء، والفرق بين السين الرقيقة والصاد التقيلة!"
+  }
+}

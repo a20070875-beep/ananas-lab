@@ -1,0 +1,101 @@
+{
+  "id": "foundation.eng-00-letter-sounds",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "First Letter Sounds (s, a, t, p, i, n) 🎧",
+  "parentTitle": "تأسيس الإنجليزي ٠: مجموعات الأصوات الأولى من الصفر قبل أسماء الحروف",
+  "goal": "أن يتعلّم البطل أصوات الحروف الأولى (s, a, t, p, i, n, m, d) ليدمج أولى كلماته من الصفر.",
+  "paperTask": "Write the first sound group in your notebook: s — a — t — p — i — n.",
+  "story": [
+    {
+      "icon": "🎧",
+      "title": "Start with Sounds, Not Names!",
+      "text": "عندما نبدأ من الصفر، نتعلّم صوت الحرف النقي أولًا مثل /s/ في sun و /t/ في tap حتى نقرأ الكلمات فورًا!",
+      "audioKey": "eng0.s1"
+    },
+    {
+      "icon": "🧩",
+      "title": "Magic Group 1: s, a, t, p, i, n",
+      "text": "بستة أصوات فقط (s, a, t, p, i, n) نستطيع أن نركّب ونقرأ أكثر من ٢٠ كلمة مثل: sat, tap, pin, tin, pan!",
+      "audioKey": "eng0.s2"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    { "symbol": "s", "soundLabel": "/s/", "icon": "☀️", "exampleWord": "sun", "exampleAr": "شمس", "tipAr": "صوت الثعبان الناعم: سسس.", "nameAudioKey": "eng0.n.s", "soundAudioKey": "eng0.p.s", "exampleAudioKey": "eng0.w.sun" },
+    { "symbol": "a", "soundLabel": "/æ/", "icon": "🐜", "exampleWord": "ant", "exampleAr": "نملة", "tipAr": "افتح فمك للأسفل قليلًا بصوت قصير: أَ.", "nameAudioKey": "eng1.n.a", "soundAudioKey": "eng0.p.a", "exampleAudioKey": "eng1.w.ant" },
+    { "symbol": "t", "soundLabel": "/t/", "icon": "🚰", "exampleWord": "tap", "exampleAr": "صنبور", "tipAr": "صوت خفيف وسريع بطرف اللسان: تْ.", "nameAudioKey": "eng0.n.t", "soundAudioKey": "eng0.p.t", "exampleAudioKey": "eng0.w.tap" },
+    { "symbol": "p", "soundLabel": "/p/", "icon": "🍳", "exampleWord": "pan", "exampleAr": "مقلاة", "tipAr": "نفخة هواء قوية من الشفتين!", "nameAudioKey": "eng0.n.p", "soundAudioKey": "eng0.p.p", "exampleAudioKey": "eng0.w.pan" },
+    { "symbol": "i", "soundLabel": "/ɪ/", "icon": "📌", "exampleWord": "pin", "exampleAr": "دبوس", "tipAr": "كسرة قصيرة وسريعة جدًا: إِ.", "nameAudioKey": "eng1.n.i", "soundAudioKey": "eng0.p.i", "exampleAudioKey": "eng0.w.pin" },
+    { "symbol": "n", "soundLabel": "/n/", "icon": "🕸️", "exampleWord": "net", "exampleAr": "شبكة", "tipAr": "صوت يرن داخل الأنف: نْ.", "nameAudioKey": "eng0.n.n", "soundAudioKey": "eng0.p.n", "exampleAudioKey": "eng0.w.net" },
+    { "symbol": "m", "soundLabel": "/m/", "icon": "🥛", "exampleWord": "milk", "exampleAr": "حليب", "tipAr": "أغلق شفتيك وقل: مممم لذيذ!", "nameAudioKey": "eng0.n.m", "soundAudioKey": "eng0.p.m", "exampleAudioKey": "eng0.w.milk" },
+    { "symbol": "d", "soundLabel": "/d/", "icon": "🐕", "exampleWord": "dog", "exampleAr": "كلب", "tipAr": "صوت طبلة خفيفة: دْ.", "nameAudioKey": "eng0.n.d", "soundAudioKey": "eng0.p.d", "exampleAudioKey": "eng0.w.dog" }
+  ],
+  "blendingWords": [
+    { "word": "sat", "icon": "🪑", "meaningAr": "جلس", "audioKey": "eng0.w.sat", "phonemes": [{ "text": "s", "audioKey": "eng0.p.s" }, { "text": "a", "audioKey": "eng0.p.a" }, { "text": "t", "audioKey": "eng0.p.t" }] },
+    { "word": "pin", "icon": "📌", "meaningAr": "دبوس", "audioKey": "eng0.w.pin", "phonemes": [{ "text": "p", "audioKey": "eng0.p.p" }, { "text": "i", "audioKey": "eng0.p.i" }, { "text": "n", "audioKey": "eng0.p.n" }] },
+    { "word": "tap", "icon": "🚰", "meaningAr": "صنبور", "audioKey": "eng0.w.tap", "phonemes": [{ "text": "t", "audioKey": "eng0.p.t" }, { "text": "a", "audioKey": "eng0.p.a" }, { "text": "p", "audioKey": "eng0.p.p" }] }
+  ],
+  "minimalPairs": [
+    { "promptAr": "اسمع الصوت النقي واختر الحرف والكلمة التي تبدأ به:", "audioKey": "eng0.p.s", "options": ["s - sun", "t - tap", "n - net"], "answerIndex": 0, "explainAr": "الصوت الذي سمعته هو /s/ الناعم كما في sun!" },
+    { "promptAr": "اسمع الصوت النقي واختر الكلمة التي تبدأ به:", "audioKey": "eng0.p.m", "options": ["dog", "milk", "pan"], "answerIndex": 1, "explainAr": "الصوت الذي سمعته هو /m/ كما في milk!" }
+  ],
+  "dictationWords": [
+    { "word": "sat", "icon": "🪑", "meaningAr": "جلس", "phonemes": ["s", "a", "t"], "missingIndex": 0, "missingOptions": ["s", "p", "n"], "audioKey": "eng0.w.sat" },
+    { "word": "pin", "icon": "📌", "meaningAr": "دبوس", "phonemes": ["p", "i", "n"], "missingIndex": 2, "missingOptions": ["n", "m", "d"], "audioKey": "eng0.w.pin" }
+  ],
+  "examples": [
+    { "label": "Sound s (sun)", "wordIndex": 0 },
+    { "label": "Sound t (tap)", "wordIndex": 1 },
+    { "label": "Sound p (pan)", "wordIndex": 2 },
+    { "label": "Sound n (net)", "wordIndex": 3 }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.sounds.sat_first",
+      "prompt": "Which sound starts the word 'sun'?",
+      "options": ["/s/", "/t/", "/m/"],
+      "answerIndex": 0,
+      "explain": "sun starts with the pure sound /s/.",
+      "audioKey": "eng0.q1"
+    },
+    {
+      "skillId": "eng.fnd.sounds.tap_first",
+      "prompt": "Which word starts with the sound /p/?",
+      "options": ["pan", "dog", "net"],
+      "answerIndex": 0,
+      "explain": "pan starts with a puff of air /p/.",
+      "audioKey": "eng0.q2"
+    },
+    {
+      "skillId": "eng.fnd.sounds.blend_sat",
+      "prompt": "Blend these sounds together: /s/ + /a/ + /t/",
+      "options": ["sat", "sit", "set"],
+      "answerIndex": 0,
+      "explain": "/s/ + /a/ + /t/ blends to sat.",
+      "audioKey": "eng0.q3"
+    }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "eng0.title", "goal": "eng0.goal", "labHint": "eng0.lab" },
+  "ttsTexts": {
+    "eng0.title": "First letter sounds: s, a, t, p, i, n, m, and d.",
+    "eng0.goal": "Learn pure starting sounds before letter names so you can read early words right away.",
+    "eng0.lab": "Tap Sound to listen to each pure phonics sound, then blend the words from left to right.",
+    "eng0.s1": "When we start English from zero, we learn the pure sound first before the letter name.",
+    "eng0.s2": "With just six sounds s, a, t, p, i, n we can read many words like sat, tap, pin, and pan.",
+    "eng0.n.s": "S", "eng0.p.s": "ssss, ssss.", "eng0.w.sun": "sun",
+    "eng0.p.a": "ah, ah, ah, short a.",
+    "eng0.n.t": "T", "eng0.p.t": "tuh, tuh, soft t.", "eng0.w.tap": "tap",
+    "eng0.n.p": "P", "eng0.p.p": "puh, puh, puff of air.", "eng0.w.pan": "pan",
+    "eng0.p.i": "ih, ih, ih, short i.",
+    "eng0.n.n": "N", "eng0.p.n": "nnnn, nnnn.", "eng0.w.net": "net",
+    "eng0.n.m": "M", "eng0.p.m": "mmmm, mmmm.", "eng0.w.milk": "milk",
+    "eng0.n.d": "D", "eng0.p.d": "duh, duh, soft d.", "eng0.w.dog": "dog",
+    "eng0.w.sat": "sat", "eng0.w.pin": "pin",
+    "eng0.q1": "Which sound starts the word sun?",
+    "eng0.q2": "Which word starts with the sound p?",
+    "eng0.q3": "Blend these sounds together: s, a, t."
+  }
+}

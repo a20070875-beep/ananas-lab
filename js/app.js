@@ -16,7 +16,9 @@ import {
 } from './cloud.js';
 import { parseRoute, navigate } from './router.js';
 import { renderQuizLab } from './labs/quiz.js';
-import { renderOrderLab } from './labs/order.js';
+import { renderOrderLabEnhanced } from './labs/order-lab.js';
+import { renderNumberSenseLab } from './labs/number-sense-lab.js';
+import { renderScenarioLab } from './labs/scenario-lab.js';
 import { renderArrayLab } from './labs/array.js';
 import { renderNoorLab } from './labs/noor-lab.js';
 import { renderPhonicsLab } from './labs/phonics-lab.js';
@@ -58,6 +60,11 @@ const HELP_TIPS = {
     icon: '🔤',
     title: 'English',
     text: '٦ وحدات إنجليزية باتجاه من اليسار لليمين (LTR) مع معمل الاستماع وبناء الكلمات.'
+  },
+  'subj.discover': {
+    icon: '🧭',
+    title: 'اكتشف والقيم',
+    text: '٤ محاور تفاعلية (الصحة، المغناطيس، البيئة، المواطنة) عبر معمل «موقف وقرار».'
   },
   'subj.foundation': {
     icon: '🪜',
@@ -245,7 +252,7 @@ const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=9a2', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9b1', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -254,7 +261,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=9a2`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9b1`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -381,6 +388,7 @@ function renderQuickNav(route) {
     { href: '#/arabic', label: 'العربي', key: 'arabic', icon: ICONS.arabic, audio: 'ui.tab.arabic' },
     { href: '#/math', label: 'الرياضيات', key: 'math', icon: ICONS.math, audio: 'ui.tab.math' },
     { href: '#/english', label: 'English', key: 'english', icon: ICONS.english, audio: 'ui.tab.english' },
+    { href: '#/discover', label: 'اكتشف', key: 'discover', icon: ICONS.discover, audio: 'ui.tab.discover' },
     { href: '#/foundation', label: 'التأسيس', key: 'foundation', icon: ICONS.foundation, audio: 'ui.tab.foundation' },
     { href: '#/report', label: 'التقرير', key: 'report', icon: ICONS.report, audio: 'ui.tab.report' }
   ];
@@ -633,6 +641,40 @@ function renderQuranBlock(lesson) {
   `;
 }
 
+function renderLetterFormsBlock(lesson) {
+  const forms = Array.isArray(lesson.letterForms) ? lesson.letterForms : [];
+  if (!forms.length) return '';
+  return `
+    <section class="card letter-forms-card" aria-label="أشكال الحروف">
+      <div class="lab-header">
+        <h3>🔤 أشكال الحروف (أوّل / وسط / آخر الكلمة)</h3>
+      </div>
+      <div class="lf-grid">
+        ${forms.map((f) => `
+          <div class="lf-row">
+            <div class="lf-main">${escHtml(f.letter)}</div>
+            <div class="lf-cell">
+              <small>أول</small>
+              <strong class="lf-glyph">${escHtml(f.start)}</strong>
+              <span>${escHtml(f.exStart || '')}</span>
+            </div>
+            <div class="lf-cell">
+              <small>وسط</small>
+              <strong class="lf-glyph">${escHtml(f.middle)}</strong>
+              <span>${escHtml(f.exMid || '')}</span>
+            </div>
+            <div class="lf-cell">
+              <small>آخر</small>
+              <strong class="lf-glyph">${escHtml(f.end)}</strong>
+              <span>${escHtml(f.exEnd || '')}</span>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </section>
+  `;
+}
+
 function renderExampleBar(lesson) {
   const examples = Array.isArray(lesson.examples) ? lesson.examples : [];
   if (!examples.length && !lesson.allowManualExample) return '';
@@ -730,6 +772,7 @@ async function renderLessonView(route) {
 
     ${renderQuranBlock(lesson)}
     ${renderStoryBlock(lesson)}
+    ${renderLetterFormsBlock(lesson)}
     <div id="exampleBarMount">${renderExampleBar(lesson)}</div>
     <section class="card lab-box" id="labMount"></section>
     <section class="card lab-box" id="extraQuizMount" hidden></section>
@@ -924,12 +967,36 @@ function mountLessonLab(lesson) {
   };
 
   if (lesson.labType === 'order') {
-    renderOrderLab(labMount, ctx);
+    renderOrderLabEnhanced(labMount, ctx);
     if (Array.isArray(lesson.questions) && lesson.questions.length) {
       extraMount.hidden = false;
       renderQuizLab(extraMount, {
         ...ctx,
         heading: '🎯 تحدي الفهم السريع',
+        onComplete: (res) => handleLessonComplete(lesson, res)
+      });
+    } else {
+      extraMount.hidden = true;
+    }
+  } else if (lesson.labType === 'numbersense') {
+    renderNumberSenseLab(labMount, ctx);
+    if (Array.isArray(lesson.questions) && lesson.questions.length) {
+      extraMount.hidden = false;
+      renderQuizLab(extraMount, {
+        ...ctx,
+        heading: '🎯 تحدي الحس العددي السريع',
+        onComplete: (res) => handleLessonComplete(lesson, res)
+      });
+    } else {
+      extraMount.hidden = true;
+    }
+  } else if (lesson.labType === 'scenario') {
+    renderScenarioLab(labMount, ctx);
+    if (Array.isArray(lesson.questions) && lesson.questions.length) {
+      extraMount.hidden = false;
+      renderQuizLab(extraMount, {
+        ...ctx,
+        heading: '🎯 أسئلة سريعة للتحقق من الفهم',
         onComplete: (res) => handleLessonComplete(lesson, res)
       });
     } else {
@@ -1009,11 +1076,15 @@ function renderReportView() {
   const history = getCloudHistory();
   const cfg = getCloudConfig();
   const st = getState();
+  const discEntries = Object.entries(st.lessonProgress || {}).filter(([id]) => id.startsWith('discover.'));
+  const discoverPct = discEntries.length
+    ? Math.round(discEntries.reduce((acc, [, p]) => acc + (Number(p?.bestScore) || 0), 0) / discEntries.length)
+    : 0;
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-A.2`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-B`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
-    `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | التأسيس: ${m.writingPct}%`,
+    `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | اكتشف: ${discoverPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
   ].join('\n');
 
@@ -1031,6 +1102,8 @@ function renderReportView() {
         <div class="metric-card"><div class="metric-val">${toAr(m.mathPct)}٪</div><div class="metric-lbl">الرياضيات</div></div>
         <div class="metric-card"><div class="metric-val">${toAr(m.arabicPct)}٪</div><div class="metric-lbl">العربي</div></div>
         <div class="metric-card"><div class="metric-val">${toAr(m.englishPct)}٪</div><div class="metric-lbl">الإنجليزي</div></div>
+        <div class="metric-card"><div class="metric-val">${toAr(discoverPct)}٪</div><div class="metric-lbl">اكتشف والقيم</div></div>
+        <div class="metric-card"><div class="metric-val">${toAr(m.writingPct)}٪</div><div class="metric-lbl">التأسيس</div></div>
       </div>
 
       <div class="leitner-report-box">
@@ -1288,7 +1361,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ananas-v9a2-backup-${localDateStr()}.json`;
+    a.download = `ananas-v9b-backup-${localDateStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -1372,7 +1445,7 @@ async function init() {
     loadFromCloud(false);
   }
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-    navigator.serviceWorker.register('./sw.js?v=9a2').catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=9b1').catch(() => {});
   }
 }
 

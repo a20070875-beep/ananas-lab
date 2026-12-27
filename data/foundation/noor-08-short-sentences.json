@@ -1,0 +1,163 @@
+{
+  "id": "foundation.noor-08-short-sentences",
+  "subject": "foundation",
+  "unit": "noor",
+  "childTitle": "قِرَاءَةُ وَفَهْمُ الْجُمْلَةِ الْقَصِيرَةِ 📖",
+  "parentTitle": "نور البيان ٨: الانتقال من الكلمة إلى قراءة وفهم الجملة القصيرة",
+  "goal": "أَنْ يَقْرَأَ الْبَطَلُ جُمْلَةً قَصِيرَةً مُشَكَّلَةً بِطَلَاقَةٍ وَيَفْهَمَ مَعْنَاهَا كَامِلًا.",
+  "paperTask": "انسخ في كراستك: قَرَأَ أَنَسُ كِتَابًا مُفِيدًا.",
+  "story": [
+    {
+      "icon": "📖",
+      "title": "المحطة ١: الجملة فريق من الكلمات",
+      "text": "عِنْدَمَا نَضَعُ كَلِمَتَيْنِ أَوْ ثَلَاثًا مَعًا نَصْنَعُ جُمْلَةً لَهَا مَعْنًى جَمِيلٌ! مَثَلًا: (قَرَأَ أَنَسُ دَرْسَهُ).",
+      "audioKey": "noor8.s1"
+    },
+    {
+      "icon": "❓",
+      "title": "المحطة ٢: اقرأ ثم اسأل نفسك",
+      "text": "بَعْدَ أَنْ تَقْرَأَ الْجُمْلَةَ، اسْأَلْ نَفْسَكَ: مَنْ فَعَلَ الشَّيْءَ؟ وَمَاذَا فَعَلَ؟ هَكَذَا تَفْهَمُ كُلَّ قِصَّةٍ بِسُهُولَةٍ!",
+      "audioKey": "noor8.s2"
+    }
+  ],
+  "labType": "noor",
+  "words": [
+    {
+      "word": "قَرَأَ",
+      "icon": "📖",
+      "meaning": "الجملة: قَرَأَ أَنَسُ كِتَابًا مُفِيدًا.",
+      "tip": "اقرأ الكلمة الأولى بسرعة ثم أكمل الجملة كاملة!",
+      "cutHint": "قَ / رَ / أَ.",
+      "syllablesText": "قَ / رَ / أَ",
+      "correctCuts": [0, 1],
+      "audioKey": "noor8.w.qaraa",
+      "train": [
+        { "text": "قَ", "tag": "fatha", "audioKey": "noor8.c.qa" },
+        { "text": "رَ", "tag": "fatha", "audioKey": "noor8.c.ra" },
+        { "text": "أَ", "tag": "fatha", "audioKey": "noor8.c.a" }
+      ],
+      "letters": [
+        { "text": "قَ", "tag": "fatha" },
+        { "text": "رَ", "tag": "fatha" },
+        { "text": "أَ", "tag": "fatha" }
+      ],
+      "syllables": [
+        { "text": "قَ", "audioKey": "noor8.c.qa" },
+        { "text": "رَ", "audioKey": "noor8.c.ra" },
+        { "text": "أَ", "audioKey": "noor8.c.a" }
+      ]
+    },
+    {
+      "word": "نَظِيفٌ",
+      "icon": "🧼",
+      "meaning": "الجملة: الْبَيْتُ نَظِيفٌ وَجَمِيلٌ.",
+      "tip": "انتبه لمدّ الياء الطويل في (ظِي) والتنوين في (فٌ).",
+      "cutHint": "نَ / ظِي / فٌ.",
+      "syllablesText": "نَ / ظِي / فٌ",
+      "correctCuts": [0, 2],
+      "audioKey": "noor8.w.nazif",
+      "train": [
+        { "text": "نَ", "tag": "fatha", "audioKey": "noor8.c.na" },
+        { "text": "ظِي", "tag": "madd", "audioKey": "noor8.c.dhi" },
+        { "text": "فٌ", "tag": "tanween", "audioKey": "noor8.c.fun" }
+      ],
+      "letters": [
+        { "text": "نَ", "tag": "fatha" },
+        { "text": "ظِ", "tag": "kasra" },
+        { "text": "ي", "tag": "madd" },
+        { "text": "فٌ", "tag": "tanween" }
+      ],
+      "syllables": [
+        { "text": "نَ", "audioKey": "noor8.c.na" },
+        { "text": "ظِي", "audioKey": "noor8.c.dhi" },
+        { "text": "فٌ", "audioKey": "noor8.c.fun" }
+      ]
+    },
+    {
+      "word": "يَلْعَبُ",
+      "icon": "⚽",
+      "meaning": "الجملة: يَلْعَبُ الطِّفْلُ بِالْكُرَةِ.",
+      "tip": "المقطع الساكن (يَلْ) يُقرأ في نفس واحد!",
+      "cutHint": "يَلْ / عَ / بُ.",
+      "syllablesText": "يَلْ / عَ / بُ",
+      "correctCuts": [1, 2],
+      "audioKey": "noor8.w.yalab",
+      "train": [
+        { "text": "يَلْ", "tag": "sukoon", "audioKey": "noor8.c.yal" },
+        { "text": "عَ", "tag": "fatha", "audioKey": "noor8.c.aa" },
+        { "text": "بُ", "tag": "damma", "audioKey": "noor8.c.bu" }
+      ],
+      "letters": [
+        { "text": "يَ", "tag": "fatha" },
+        { "text": "لْ", "tag": "sukoon" },
+        { "text": "عَ", "tag": "fatha" },
+        { "text": "بُ", "tag": "damma" }
+      ],
+      "syllables": [
+        { "text": "يَلْ", "audioKey": "noor8.c.yal" },
+        { "text": "عَ", "audioKey": "noor8.c.aa" },
+        { "text": "بُ", "audioKey": "noor8.c.bu" }
+      ]
+    }
+  ],
+  "examples": [
+    { "label": "مثال ١: قَرَأَ أَنَسُ كِتَابًا", "wordIndex": 0 },
+    { "label": "مثال ٢: الْبَيْتُ نَظِيفٌ", "wordIndex": 1 },
+    { "label": "مثال ٣: يَلْعَبُ الطِّفْلُ", "wordIndex": 2 }
+  ],
+  "questions": [
+    {
+      "skillId": "arabic.noor8.comprehend_who",
+      "prompt": "فِي جُمْلَةِ «قَرَأَ أَنَسُ كِتَابًا مُفِيدًا»، مَاذَا قَرَأَ أَنَسُ؟",
+      "options": ["قلمًا", "كتابًا مفيدًا", "صورة"],
+      "answerIndex": 1,
+      "explain": "الجملة تخبرنا أن أنس قرأ كتابًا مفيدًا.",
+      "audioKey": "noor8.q1"
+    },
+    {
+      "skillId": "arabic.noor8.comprehend_where",
+      "prompt": "فِي جُمْلَةِ «الْبَيْتُ نَظِيفٌ وَجَمِيلٌ»، كَيْفَ وَصَفْنَا الْبَيْتَ؟",
+      "options": ["نظيفًا وجميلًا", "كبيرًا وقديمًا", "بعيدًا"],
+      "answerIndex": 0,
+      "explain": "قرأنا وفهمنا أن البيت نظيف وجميل.",
+      "audioKey": "noor8.q2"
+    },
+    {
+      "skillId": "arabic.noor8.comprehend_play",
+      "prompt": "فِي جُمْلَةِ «يَلْعَبُ الطِّفْلُ بِالْكُرَةِ»، بِمَاذَا يَلْعَبُ الطِّفْلُ؟",
+      "options": ["بالدراجة", "بالكرة", "بالسيارة"],
+      "answerIndex": 1,
+      "explain": "الطِّفل يلعب بالكرة.",
+      "audioKey": "noor8.q3"
+    }
+  ],
+  "foundationId": "",
+  "audioKeys": { "title": "noor8.title", "goal": "noor8.goal", "labHint": "noor8.lab" },
+  "ttsTexts": {
+    "noor8.title": "قراءة وفهم الجملة القصيرة.",
+    "noor8.goal": "هدفنا أن نقرأ جملة قصيرة مشكّلة ونفهم معناها بسهولة.",
+    "noor8.lab": "اقرأ الكلمة الأساسية بالقطار ثم اقرأ الجملة الكاملة وتأكد من فهمك لمعناها.",
+    "noor8.s1": "عندما نضع كلمتين أو ثلاثًا معًا نصنع جملة لها معنى جميل ومفيد.",
+    "noor8.s2": "بعد أن تقرأ الجملة اسأل نفسك: من فعل الشيء؟ وماذا فعل؟",
+    "noor8.w.qaraa": "قَرَأَ.",
+    "noor8.w.nazif": "نَظِيفٌ.",
+    "noor8.w.yalab": "يَلْعَبُ.",
+    "noor8.c.qa": "قَ",
+    "noor8.c.ra": "رَ",
+    "noor8.c.a": "أَ",
+    "noor8.c.na": "نَ",
+    "noor8.c.dhi": "ظِي",
+    "noor8.c.fun": "فٌ",
+    "noor8.c.yal": "يَلْ",
+    "noor8.c.aa": "عَ",
+    "noor8.c.bu": "بُ",
+    "noor8.q1": "في جملة قرأ أنس كتابًا مفيدًا، ماذا قرأ أنس؟",
+    "noor8.q2": "في جملة البيت نظيف وجميل، كيف وصفنا البيت؟",
+    "noor8.q3": "في جملة يلعب الطفل بالكرة، بماذا يلعب الطفل؟"
+  },
+  "ttsSay": {
+    "noor8.lab": "اقرا الكلمة بالقطار، وبعدين اقرا الجملة كلها مرة واحدة وافهم حكايتها!",
+    "noor8.s1": "الجملة يعني شوية كلمات صحاب واقفين جنب بعض وبيدّونا معنى جميل!",
+    "noor8.s2": "كل ما تقرا جملة اسأل نفسك: مين اللي عمل كده؟ وعمل إيه؟ كده هتبقى بطل في القراءة!"
+  }
+}

@@ -41,7 +41,8 @@ SECRET_PATTERNS = [
 ]
 ALLOWED_LABS = {
     "quiz", "order", "array", "noor", "phonics",
-    "division", "placevalue", "perimeter", "clock", "fractions", "wordbuilder"
+    "division", "placevalue", "perimeter", "clock", "fractions", "wordbuilder",
+    "numbersense", "scenario"
 }
 MAX_IMAGE_BYTES = 60 * 1024  # 60 KB
 
@@ -70,10 +71,13 @@ def probe_duration_sec(ffmpeg_bin: Optional[str], file_path: Path) -> float:
 def collect_visible_math_strings(obj: Any, path: str, out: List[tuple[str, str]]) -> None:
     skip_keys = {
         "id", "subject", "unit", "foundationId", "audioKeys", "audioPath", "audioKey",
-        "labType", "rows", "cols", "answerIndex", "defaultRows", "defaultCols",
+        "labType", "labMode", "make10SubMode", "regroupMode", "mode",
+        "rows", "cols", "answerIndex", "defaultRows", "defaultCols",
         "defaultArrayMode", "allowManualExample", "ttsTexts", "ttsSay",
         "defaultTotal", "defaultGroups", "defaultValue", "total", "groups", "value",
-        "hour", "minute", "targetHour", "targetMin", "denom", "skillId", "dir"
+        "hour", "minute", "targetHour", "targetMin", "denom", "skillId", "dir",
+        "defaultTarget", "target", "initial", "defaultWhole", "whole", "partA",
+        "left", "right", "a", "b", "tens", "ones"
     }
     if isinstance(obj, dict):
         for k, v in obj.items():
