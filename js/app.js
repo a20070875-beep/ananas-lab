@@ -32,11 +32,220 @@ let activeExampleIdx = 0;
 let activeManualExample = null;
 let currentLessonObj = null;
 
+const PROFILE_STORAGE_KEY = 'ananas:profile:v1';
+const HELP_TIPS = {
+  journey: {
+    icon: '🚀',
+    title: 'رحلة اليوم',
+    text: 'تختار لك تلقائيًا أهم الأسئلة التي حان وقت مراجعتها من الدروس التي بدأتها فقط (حتى ١٠ أسئلة يوميًا).'
+  },
+  'subj.religion': {
+    icon: '🕌',
+    title: 'التربية الدينية الإسلامية',
+    text: 'دروس الوحدة الأولى (نسبة النجاح المطلوبة ٧٠٪) مع تلاوة قرآنية يدوية بدون صوت آلي.'
+  },
+  'subj.arabic': {
+    icon: '📖',
+    title: 'اللغة العربية',
+    text: 'دروس الوحدات الثلاث (قراءة، قواعد، تحليل صوتي، وتعبير) مرتبطة بمعمل نور البيان.'
+  },
+  'subj.math': {
+    icon: '🔢',
+    title: 'الرياضيات (منهج ياباني)',
+    text: 'دروس تفاعلية بالأرقام العربية (٠-٩) مع معامل للمصفوفات والساعة ٦٠ دقيقة والكسور.'
+  },
+  'subj.english': {
+    icon: '🔤',
+    title: 'English',
+    text: '٦ وحدات إنجليزية باتجاه من اليسار لليمين (LTR) مع معمل الاستماع وبناء الكلمات.'
+  },
+  'subj.foundation': {
+    icon: '🪜',
+    title: 'مسار التأسيس الموازي',
+    text: 'خطوات مبسّطة تضم نور البيان والفونيكس والجمع المتكرر لدعم الطفل خطوة بخطوة.'
+  },
+  'parent.guide': {
+    icon: '🧭',
+    title: 'كيف أبدأ؟ (خريطة الاستخدام)',
+    text: 'يفتح خريطة الاستخدام المبسّطة للطفل وولي الأمر في ٣ خطوات واضحة.'
+  },
+  'parent.mode': {
+    icon: '🍍',
+    title: 'وضع أنس / تجربة ولي الأمر',
+    text: 'يبدّل بين اللعب الفعلي (يُحفظ التقدم) ووضع التجربة (للمعاينة دون احتساب أو إرسال للسحابة).'
+  },
+  'parent.exam': {
+    icon: '📝',
+    title: 'وضع الامتحان',
+    text: 'يُخفي الصوت التلقائي لتدريب الطفل على قراءة السؤال بنفسه وحل جزء بسيط بخط اليد.'
+  },
+  'parent.cloud': {
+    icon: '☁️',
+    title: 'السحابة (Google Sheets)',
+    text: 'يربط التطبيق بملف Google Sheets لحفظ التقدم تلقائيًا ومزامنته بين الموبايل والكمبيوتر.'
+  },
+  'parent.report': {
+    icon: '🏆',
+    title: 'التقرير',
+    text: 'يعرض نسب المواد ومؤشر ثبات الحفظ في صناديق لايتنر وسجل الجلسات السابقة.'
+  },
+  'parent.export': {
+    icon: '📥',
+    title: 'تصدير التقدم JSON',
+    text: 'يُنزّل نسخة احتياطية كاملة لتقدم الطفل في ملف JSON لحفظها أو نقلها لجهاز آخر.'
+  },
+  'parent.share': {
+    icon: '🔗',
+    title: 'مشاركة التطبيق النظيف',
+    text: 'ينسخ رابط التطبيق النظيف دون أي بيانات شخصية أو رابط سحابة لإرساله لطفل آخر.'
+  },
+  'parent.onboard': {
+    icon: '👤',
+    title: 'تغيير المسار/الاسم',
+    text: 'يفتح بطاقة الترحيب لتعديل اسم الطفل أو التبديل بين مسار التأسيس فقط ومنهج الصف الثالث.'
+  },
+  'parent.reset': {
+    icon: '🔄',
+    title: 'تصفير الجلسة',
+    text: 'يبدأ جلسة نشاط جديدة مع حفظ نسخة احتياطية محلية من التقدم السابق تلقائيًا.'
+  },
+  'parent.sfx': {
+    icon: '🔊',
+    title: 'المؤثرات الصوتية',
+    text: 'يشغّل أو يوقف المؤثرات الصوتية الخفيفة للنقر والتشجيع دون التأثير على صوت الدروس.'
+  }
+};
+
+let userProfile = { onboarded: false, childName: 'أنس', track: 'full' };
+
+function loadProfile() {
+  try {
+    const raw = localStorage.getItem(PROFILE_STORAGE_KEY);
+    if (!raw) {
+      userProfile = { onboarded: false, childName: 'أنس', track: 'full' };
+      return userProfile;
+    }
+    const parsed = JSON.parse(raw);
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+      const cleanName = String(parsed.childName || '').trim().slice(0, 24) || 'أنس';
+      userProfile = {
+        onboarded: Boolean(parsed.onboarded),
+        childName: cleanName,
+        track: parsed.track === 'foundation' ? 'foundation' : 'full'
+      };
+    }
+  } catch {
+    userProfile = { onboarded: false, childName: 'أنس', track: 'full' };
+  }
+  return userProfile;
+}
+
+function saveProfile(patch = {}) {
+  const nextName = String(patch.childName !== undefined ? patch.childName : userProfile.childName).trim().slice(0, 24) || 'أنس';
+  userProfile = {
+    onboarded: patch.onboarded !== undefined ? Boolean(patch.onboarded) : userProfile.onboarded,
+    childName: nextName,
+    track: (patch.track || userProfile.track) === 'foundation' ? 'foundation' : 'full'
+  };
+  try {
+    localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(userProfile));
+  } catch { /* ignore storage quota errors */ }
+  updateChildGreetingUI();
+  return userProfile;
+}
+
+function getChildDisplayName() {
+  return String(userProfile.childName || '').trim() || 'أنس';
+}
+
+function updateChildGreetingUI() {
+  const name = getChildDisplayName();
+  const gateTitle = document.getElementById('startGateTitle');
+  if (gateTitle) {
+    gateTitle.textContent = userProfile.onboarded && name !== 'أنس'
+      ? `أهلًا يا ${name}!`
+      : 'أهلًا يا بطل أناناس!';
+  }
+}
+
+function renderHelpBtn(helpKey, label = 'شرح') {
+  if (!helpKey || !HELP_TIPS[helpKey]) return '';
+  return `<button class="help-q-btn" type="button" data-help-key="${escHtml(helpKey)}" aria-label="${escHtml(label)}" title="${escHtml(label)}">❓</button>`;
+}
+
+function openHelpTipModal(helpKey) {
+  const tip = HELP_TIPS[helpKey];
+  if (!tip) return;
+  playPop();
+  const iconEl = document.getElementById('helpTipIcon');
+  const titleEl = document.getElementById('helpTipTitle');
+  const textEl = document.getElementById('helpTipText');
+  if (iconEl) iconEl.textContent = tip.icon || '❓';
+  if (titleEl) titleEl.textContent = tip.title || 'شرح سريع';
+  if (textEl) textEl.textContent = tip.text || '';
+  document.getElementById('helpTipModal')?.classList.add('open');
+}
+
+function closeHelpTipModal() {
+  document.getElementById('helpTipModal')?.classList.remove('open');
+}
+
+function openGuideModal() {
+  playPop();
+  document.getElementById('guideModal')?.classList.add('open');
+}
+
+function closeGuideModal() {
+  document.getElementById('guideModal')?.classList.remove('open');
+}
+
+function openOnboardingModal(allowClose = false) {
+  const input = document.getElementById('onboardNameInput');
+  const closeBtn = document.getElementById('closeOnboardModalBtn');
+  const fBtn = document.getElementById('trackFoundationBtn');
+  const fullBtn = document.getElementById('trackFullBtn');
+
+  if (input) input.value = userProfile.onboarded ? getChildDisplayName() : '';
+  if (closeBtn) closeBtn.hidden = !allowClose;
+  if (fBtn) fBtn.classList.toggle('is-selected', userProfile.onboarded && userProfile.track === 'foundation');
+  if (fullBtn) fullBtn.classList.toggle('is-selected', userProfile.onboarded && userProfile.track === 'full');
+  document.getElementById('onboardingModal')?.classList.add('open');
+}
+
+function closeOnboardingModal() {
+  document.getElementById('onboardingModal')?.classList.remove('open');
+}
+
+async function copyCleanShareLink() {
+  const cleanUrl = `${window.location.origin}${window.location.pathname}`;
+  let copied = false;
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(cleanUrl);
+      copied = true;
+    }
+  } catch { /* fallback below */ }
+  if (!copied) {
+    const ta = document.createElement('textarea');
+    ta.value = cleanUrl;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { copied = document.execCommand('copy'); } catch { /* ignore */ }
+    ta.remove();
+  }
+  playChime();
+  showToast(copied
+    ? '🔗 تم نسخ رابط التطبيق النظيف لمشاركته مع طفل آخر!'
+    : `🔗 رابط التطبيق النظيف: ${cleanUrl}`);
+}
+
 const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=9a', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9a2', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -45,7 +254,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=9a`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9a2`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -195,6 +404,13 @@ function renderHomeView() {
   document.documentElement.lang = 'ar';
   const st = getState();
   const subjects = indexData?.subjects || [];
+  const childName = getChildDisplayName();
+  const greetingText = userProfile.onboarded && childName !== 'أنس'
+    ? `أهلًا يا ${escHtml(childName)}! 🍍✨`
+    : (userProfile.onboarded ? `أهلًا يا ${escHtml(childName)} (بطل أناناس)! 🍍✨` : 'أهلًا يا بطل أناناس! 🍍✨');
+  const firstStepHint = userProfile.track === 'foundation'
+    ? `<div class="first-step-banner">🔤 مسارك المختار: <strong>التأسيس فقط</strong> — يمكنك البدء من بطاقة «مسار التأسيس الموازي» بالأسفل في أي وقت.</div>`
+    : `<div class="first-step-banner">🎯 <strong>الخطوة الأولى:</strong> اختر أي مادة بالأسفل وابدأ بأول درس عليه علامة «👈 ابدأ من هنا»، أو اضغط «🧭 كيف أبدأ؟».</div>`;
 
   const cardsHtml = subjects.map((s) => {
     let total = 0;
@@ -210,11 +426,15 @@ function renderHomeView() {
     const pct = ready ? Math.round((done / ready) * 100) : 0;
     const iconSvg = ICONS[s.id] || ICONS.home;
     const isLtr = s.id === 'english';
+    const isTrackPick = userProfile.track === 'foundation' && s.id === 'foundation';
     return `
-      <div class="subject-card subj-${escHtml(s.id)}" ${isLtr ? 'dir="ltr"' : ''}>
+      <div class="subject-card subj-${escHtml(s.id)} ${isTrackPick ? 'is-track-pick' : ''}" ${isLtr ? 'dir="ltr"' : ''}>
         <div class="subject-card-head">
           <div class="subject-icon">${iconSvg}</div>
-          <span class="exam-date-badge">${s.examDate ? `📅 ${escHtml(s.examDate)}` : '🪜 مسار داعم'}</span>
+          <div class="subject-card-meta">
+            <span class="exam-date-badge">${s.examDate ? `📅 ${escHtml(s.examDate)}` : '🪜 مسار داعم'}</span>
+            ${renderHelpBtn(`subj.${s.id}`, `شرح قسم ${s.title}`)}
+          </div>
         </div>
         <h3>${escHtml(s.title)}</h3>
         <p>${escHtml(s.subtitle || '')}</p>
@@ -234,14 +454,19 @@ function renderHomeView() {
 
   appEl.innerHTML = `
     <section class="card home-welcome">
-      <h1>أهلًا يا بطل أناناس! 🍍✨</h1>
+      <h1>${greetingText}</h1>
       <p>
         تنقّل بحرية بين كل المواد والدروس بدون أي أقفال. كل زر بجانبه 🔊 ليساعدك على الفهم بسهولة.
         جدول امتحانات محافظة الفيوم: <strong>الدين ٣ يناير</strong> • <strong>العربي ٩ يناير</strong> •
         <strong>الرياضيات ١٠ يناير</strong> • <strong>الإنجليزي ١١ يناير</strong>.
       </p>
+      ${firstStepHint}
       <div class="journey-cta-wrap">
-        <a class="btn btn-gold btn-lg journey-cta-btn" href="#/journey">رحلة اليوم 🚀</a>
+        <div class="cta-with-help">
+          <a class="btn btn-gold btn-lg journey-cta-btn" href="#/journey">رحلة اليوم 🚀</a>
+          ${renderHelpBtn('journey', 'شرح رحلة اليوم')}
+        </div>
+        <button class="btn btn-guide btn-lg" type="button" id="openGuideHomeBtn">🧭 كيف أبدأ؟ (خريطة الاستخدام)</button>
       </div>
       <div class="welcome-actions">
         <a class="btn btn-primary btn-sm" href="#/math/u5/l1">⏰ الساعة ٦٠ دقيقة</a>
@@ -289,6 +514,19 @@ function renderSubjectView(subjectId) {
   document.documentElement.lang = isLtr ? 'en' : 'ar';
 
   const st = getState();
+  // Find the very first uncompleted ready lesson in this subject for the «👈 ابدأ من هنا» badge
+  let firstUncompletedId = null;
+  for (const u of subj.units || []) {
+    for (const l of u.lessons || []) {
+      if (!l.path) continue;
+      if (!st.lessonProgress?.[l.id]?.completed) {
+        firstUncompletedId = l.id;
+        break;
+      }
+    }
+    if (firstUncompletedId) break;
+  }
+
   const unitsHtml = (subj.units || []).map((u) => {
     // Strictly hide any incomplete lesson without a real data path
     const readyLessons = (u.lessons || []).filter((l) => Boolean(l.path));
@@ -296,23 +534,26 @@ function renderSubjectView(subjectId) {
     const lessonsHtml = readyLessons.map((l) => {
       const prog = st.lessonProgress?.[l.id];
       const isDone = Boolean(prog?.completed);
+      const isStartHere = !isDone && l.id === firstUncompletedId;
       const href = l.subject === 'foundation'
         ? `#/foundation/${l.slug}`
         : `#/${subj.id}/${u.code}/${l.code}`;
       const statusBadge = isDone
-        ? `<span class="lesson-badge done">✅ منجز (${toAr(prog.bestScore || 100)}٪)</span>`
-        : l.isQuran
-          ? `<span class="lesson-badge quran">📖 تلاوة يدوية</span>`
-          : `<span class="lesson-badge ready">🎯 جاهز الآن</span>`;
+        ? `<span class="lesson-badge done">✅ مكتمل (${toAr(prog.bestScore || 100)}٪)</span>`
+        : isStartHere
+          ? `<span class="lesson-badge start-here">👈 ابدأ من هنا</span>`
+          : l.isQuran
+            ? `<span class="lesson-badge quran">📖 تلاوة يدوية</span>`
+            : `<span class="lesson-badge ready">🎯 جاهز الآن</span>`;
       return `
-        <article class="lesson-item ${isDone ? 'is-done' : 'is-ready'}">
+        <article class="lesson-item ${isDone ? 'is-done' : isStartHere ? 'is-start-here' : 'is-ready'}">
           <div class="lesson-item-top">
             ${statusBadge}
             ${l.audioKey ? renderSpeakBtn(l.audioKey, `استمع: ${l.title}`) : ''}
           </div>
           <h4>${escHtml(l.title)}</h4>
           ${l.note ? `<small>${escHtml(l.note)}</small>` : ''}
-          <a class="btn btn-primary btn-sm mt-10" href="${href}">${isDone ? '🔁 راجع الدرس' : '▶️ افتح الدرس'}</a>
+          <a class="btn ${isStartHere ? 'btn-gold' : 'btn-primary'} btn-sm mt-10" href="${href}">${isDone ? '🔁 راجع الدرس' : isStartHere ? '👈 ابدأ الدرس الآن' : '▶️ افتح الدرس'}</a>
         </article>
       `;
     }).join('');
@@ -331,6 +572,7 @@ function renderSubjectView(subjectId) {
     <div class="lesson-toolbar">
       <a class="btn btn-outline btn-sm" href="#/">${isLtr ? '← Home' : '↩️ الرئيسية'}</a>
       ${renderLabeledSpeakBtn(subj.audioKey || `ui.subj.${subj.id}`, isLtr ? 'Listen' : 'اسمع اسم المادة', 'btn btn-blue btn-sm')}
+      ${renderHelpBtn(`subj.${subj.id}`, isLtr ? 'About this subject' : `شرح ${subj.title}`)}
     </div>
     <section class="card lesson-hero">
       <div style="display:flex; align-items:center; gap:12px;">
@@ -769,7 +1011,7 @@ function renderReportView() {
   const st = getState();
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-A`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-A.2`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
     `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
@@ -874,6 +1116,17 @@ async function handleRouteChange() {
 
 function bindGlobalEvents() {
   document.addEventListener('click', (e) => {
+    const helpTarget = e.target.closest('[data-help-key]');
+    if (helpTarget) {
+      e.stopPropagation();
+      e.preventDefault();
+      openHelpTipModal(helpTarget.dataset.helpKey);
+      return;
+    }
+    if (e.target.closest('#openGuideHomeBtn')) {
+      openGuideModal();
+      return;
+    }
     const speakTarget = e.target.closest('[data-audio-key]');
     if (speakTarget) {
       e.stopPropagation();
@@ -885,6 +1138,19 @@ function bindGlobalEvents() {
     if (navTarget) {
       playPop();
       navigate(navTarget.dataset.nav);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (document.getElementById('helpTipModal')?.classList.contains('open')) {
+      closeHelpTipModal();
+    } else if (document.getElementById('guideModal')?.classList.contains('open')) {
+      closeGuideModal();
+    } else if (document.getElementById('parentModal')?.classList.contains('open')) {
+      document.getElementById('parentModal').classList.remove('open');
+    } else if (userProfile.onboarded && document.getElementById('onboardingModal')?.classList.contains('open')) {
+      closeOnboardingModal();
     }
   });
 
@@ -935,6 +1201,63 @@ function bindGlobalEvents() {
     closeParentModal();
     document.getElementById('exportProgressBtn')?.click();
   });
+  document.getElementById('parentGuideBtn')?.addEventListener('click', () => {
+    closeParentModal();
+    openGuideModal();
+  });
+  document.getElementById('parentShareCleanBtn')?.addEventListener('click', () => {
+    closeParentModal();
+    copyCleanShareLink();
+  });
+  document.getElementById('parentOnboardBtn')?.addEventListener('click', () => {
+    playPop();
+    closeParentModal();
+    openOnboardingModal(true);
+  });
+
+  document.getElementById('closeGuideModalBtn')?.addEventListener('click', () => {
+    playPop();
+    closeGuideModal();
+  });
+  document.getElementById('guideDoneBtn')?.addEventListener('click', () => {
+    playChime();
+    closeGuideModal();
+  });
+  document.getElementById('guideModal')?.addEventListener('click', (e) => {
+    if (e.target.id === 'guideModal') closeGuideModal();
+  });
+
+  document.getElementById('closeHelpTipBtn')?.addEventListener('click', () => {
+    playPop();
+    closeHelpTipModal();
+  });
+  document.getElementById('helpTipModal')?.addEventListener('click', (e) => {
+    if (e.target.id === 'helpTipModal') closeHelpTipModal();
+  });
+
+  const handleTrackChoice = (track) => {
+    unlockAudio();
+    const rawName = document.getElementById('onboardNameInput')?.value || '';
+    const saved = saveProfile({ onboarded: true, childName: rawName || 'أنس', track });
+    closeOnboardingModal();
+    playChime();
+    if (track === 'foundation') {
+      showToast(`🔤 أهلًا يا ${saved.childName}! فتحنا لك قسم التأسيس.`);
+      navigate('#/foundation');
+    } else {
+      showToast(`🎒 أهلًا يا ${saved.childName}! ابدأ بأول خطوة من الرئيسية.`);
+      navigate('#/');
+    }
+  };
+  document.getElementById('trackFoundationBtn')?.addEventListener('click', () => handleTrackChoice('foundation'));
+  document.getElementById('trackFullBtn')?.addEventListener('click', () => handleTrackChoice('full'));
+  document.getElementById('closeOnboardModalBtn')?.addEventListener('click', () => {
+    playPop();
+    closeOnboardingModal();
+  });
+  document.getElementById('onboardingModal')?.addEventListener('click', (e) => {
+    if (e.target.id === 'onboardingModal' && userProfile.onboarded) closeOnboardingModal();
+  });
 
   // Mirror cloudPill classes onto the compact corner status dot without touching cloud.js
   const cloudPillEl = document.getElementById('cloudPill');
@@ -965,7 +1288,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ananas-v9a-backup-${localDateStr()}.json`;
+    a.download = `ananas-v9a2-backup-${localDateStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -996,7 +1319,11 @@ function bindGlobalEvents() {
     const gate = document.getElementById('startGate');
     if (gate) gate.hidden = true;
     playChime();
-    showToast('🚀 الصوت جاهز! استمتع باللعب والتعلّم يا أنس.');
+    if (!userProfile.onboarded) {
+      openOnboardingModal(false);
+    } else {
+      showToast(`🚀 الصوت جاهز! استمتع باللعب والتعلّم يا ${getChildDisplayName()}.`);
+    }
   });
 
   document.getElementById('resetBtn')?.addEventListener('click', () => {
@@ -1026,8 +1353,10 @@ function bindGlobalEvents() {
 }
 
 async function init() {
+  loadProfile();
   loadLocalState();
   loadCloudConfig();
+  updateChildGreetingUI();
   setCloudChangeListener(() => {
     if (parseRoute().name === 'report') renderReportView();
   });
@@ -1043,7 +1372,7 @@ async function init() {
     loadFromCloud(false);
   }
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=9a2').catch(() => {});
   }
 }
 

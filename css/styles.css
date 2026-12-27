@@ -447,6 +447,10 @@ button, input, textarea, select {
   border-radius: 12px;
 }
 
+.btn[hidden] {
+  display: none;
+}
+
 .btn-speak-wrap {
   display: inline-flex;
   align-items: stretch;
@@ -2686,5 +2690,392 @@ button, input, textarea, select {
   }
   .parent-controls-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================================
+   V9-A.2: Onboarding, How-to-Start Roadmap, Start-Here Badge & Help (❓)
+   ========================================================================= */
+.text-start {
+  text-align: start;
+}
+
+.first-step-banner {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 14px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.55;
+  color: #fff;
+}
+
+.cta-with-help {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.journey-cta-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.btn-guide {
+  background: #ffffff;
+  color: var(--primary-dark);
+  border: 2.5px solid #99f6e4;
+  min-height: 50px;
+  font-size: 0.96rem;
+  font-weight: 900;
+}
+
+.subject-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.subject-card.is-track-pick {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.28), var(--shadow);
+}
+
+/* Compact ❓ Help Button */
+.help-q-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border-radius: 50%;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f766e;
+  font-size: 0.85rem;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.help-q-btn:active {
+  transform: scale(0.9);
+}
+
+.help-q-btn:hover {
+  background: var(--primary-soft);
+  border-color: var(--primary-light);
+}
+
+.home-welcome .help-q-btn {
+  border-color: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.96);
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+}
+
+/* Start-Here Lesson Highlight */
+.lesson-item.is-start-here {
+  border: 3px solid #f59e0b;
+  background: linear-gradient(180deg, #fffbeb 0%, #ffffff 70%);
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.2);
+}
+
+.lesson-badge.start-here {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1.5px solid #f59e0b;
+  font-weight: 900;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  animation: startHerePulse 2.2s ease-in-out infinite;
+}
+
+@keyframes startHerePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+/* Parent Modal Control Rows with ❓ */
+.parent-ctrl-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.parent-ctrl-row .parent-ctrl-btn,
+.parent-ctrl-row .pill-btn {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  min-height: 48px;
+  font-size: 0.9rem;
+  border-radius: 14px;
+  justify-content: center;
+  margin-inline-start: 0;
+}
+
+.guide-pill {
+  border-color: #0d9488;
+  background: #f0fdfa;
+  color: #0f766e;
+}
+
+.share-clean-pill {
+  border-color: #a855f7;
+  background: #faf5ff;
+  color: #6b21a8;
+}
+
+.onboard-pill {
+  border-color: #f59e0b;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+/* Onboarding Modal */
+.onboarding-overlay {
+  z-index: 110;
+  background: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(5px);
+}
+
+.onboard-box {
+  max-width: 440px;
+  border: 4px solid #fbbf24;
+  background: linear-gradient(180deg, #fffdf5 0%, #ffffff 45%);
+}
+
+.onboard-head {
+  margin-bottom: 6px;
+}
+
+.onboard-avatar {
+  width: 108px;
+  height: 108px;
+  object-fit: contain;
+  margin: 0 auto 6px;
+  display: block;
+}
+
+.onboard-sub {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.onboard-tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.track-card-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: start;
+  padding: 14px;
+  border-radius: 18px;
+  border: 3px solid var(--border);
+  background: #ffffff;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.track-card-btn:active {
+  transform: scale(0.97);
+}
+
+.track-card-btn.track-foundation {
+  border-color: #fb923c;
+  background: linear-gradient(180deg, #fff7ed 0%, #ffffff 100%);
+}
+
+.track-card-btn.track-full {
+  border-color: #2dd4bf;
+  background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%);
+}
+
+.track-card-btn.is-selected {
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35), var(--shadow-sm);
+}
+
+.track-ico {
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.track-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.track-txt strong {
+  font-size: 0.96rem;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.track-txt small {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.onboard-note {
+  margin: 12px 0 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* How-to-Start Guide Modal */
+.guide-box {
+  max-width: 560px;
+}
+
+.guide-sec-title {
+  margin: 0 0 10px;
+  font-size: 0.98rem;
+  font-weight: 900;
+  color: var(--primary-dark);
+}
+
+.guide-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.guide-step-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f0fdfa;
+  border: 2px solid #99f6e4;
+  border-radius: 16px;
+  padding: 10px 12px;
+}
+
+.guide-step-num {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 900;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guide-step-ico {
+  font-size: 1.8rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.guide-step-body strong {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.guide-step-body p {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.guide-table-wrap {
+  overflow-x: auto;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+}
+
+.guide-table {
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.guide-table th,
+.guide-table td {
+  padding: 8px 9px;
+  text-align: start;
+  vertical-align: top;
+}
+
+/* Compact Help Tip Modal */
+.help-tip-box {
+  max-width: 360px;
+  border: 3px solid #99f6e4;
+}
+
+.help-tip-icon {
+  font-size: 2.2rem;
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+
+.help-tip-box h3 {
+  margin: 0 0 8px;
+  color: var(--primary-dark);
+  font-size: 1.08rem;
+}
+
+.help-tip-text {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .guide-table {
+    font-size: 0.78rem;
+  }
+  .cta-with-help .journey-cta-btn {
+    flex: 1;
+    min-width: 0;
+  }
+  .btn-guide {
+    font-size: 0.88rem;
+    padding: 10px 12px;
+  }
+  .home-welcome .welcome-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .home-welcome .welcome-actions .btn {
+    width: 100%;
+    font-size: 0.82rem;
+    padding: 8px 8px;
+    min-height: 42px;
   }
 }

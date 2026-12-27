@@ -7,15 +7,15 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="البطل أنس" />
-  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="manifest" href="manifest.webmanifest?v=9a2" />
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/icon-512.png" />
   <link rel="apple-touch-icon" sizes="192x192" href="assets/icons/icon-192.png" />
-  <title>مختبر البطل أناناس V9-A.1 — الصف الثالث الابتدائي</title>
+  <title>مختبر البطل أناناس V9-A.2 — الصف الثالث الابتدائي</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=9a2" />
 </head>
 <body>
   <header class="sticky-header" id="siteHeader">
@@ -36,7 +36,7 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong>مختبر البطل أناناس <span class="ver-tag">V9-A.1</span></strong>
+          <strong>مختبر البطل أناناس <span class="ver-tag">V9-A.2</span></strong>
           <small id="heroStudentSub">الصف الثالث الابتدائي • الفيوم ٢٠٢٦ / ٢٠٢٧</small>
         </span>
       </a>
@@ -65,7 +65,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>مختبر البطل أناناس V9-A.1 • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
+    <p>مختبر البطل أناناس V9-A.2 • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
     <p class="footer-note">بدون موسيقى خلفية • بدون Web Speech API • تلاوة القرآن يدوية فقط</p>
   </footer>
 
@@ -77,32 +77,181 @@
         <button class="btn btn-outline btn-icon-sm" id="closeParentModalBtn" type="button" aria-label="إغلاق">✕</button>
       </div>
       <div class="parent-controls-grid">
-        <button class="pill-btn mode-btn parent-ctrl-btn" id="modeBtn" type="button">
-          <span class="pill-ico" aria-hidden="true">🍍</span>
-          <span>وضع أنس</span>
-        </button>
-        <button class="pill-btn exam-btn parent-ctrl-btn" id="examBtn" type="button">
-          <span class="pill-ico" aria-hidden="true">📝</span>
-          <span>وضع الامتحان</span>
-        </button>
-        <button class="pill-btn cloud-pill parent-ctrl-btn" id="cloudPill" type="button">
-          <span class="pill-ico" aria-hidden="true">☁️</span>
-          <span>غير مربوط</span>
-        </button>
-        <a class="pill-btn report-pill parent-ctrl-btn" id="parentReportLink" href="#/report">
-          <span class="pill-ico" aria-hidden="true">🏆</span>
-          <span>التقرير</span>
-        </a>
-        <button class="pill-btn parent-ctrl-btn" id="parentExportBtn" type="button">
-          <span class="pill-ico" aria-hidden="true">📥</span>
-          <span>تصدير التقدم JSON</span>
-        </button>
-        <button class="pill-btn reset-btn parent-ctrl-btn" id="resetBtn" type="button" title="تصفير الجلسة">
-          <span class="pill-ico" aria-hidden="true">🔄</span>
-          <span>تصفير الجلسة</span>
-        </button>
-        <button class="pill-btn sfx-btn parent-ctrl-btn parent-ctrl-wide" id="sfxBtn" type="button" aria-label="تبديل المؤثرات الصوتية">🔊 المؤثرات الصوتية</button>
+        <div class="parent-ctrl-row parent-ctrl-wide">
+          <button class="pill-btn guide-pill parent-ctrl-btn" id="parentGuideBtn" type="button">
+            <span class="pill-ico" aria-hidden="true">🧭</span>
+            <span>كيف أبدأ؟ (خريطة الاستخدام)</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.guide" aria-label="شرح زر كيف أبدأ">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn mode-btn parent-ctrl-btn" id="modeBtn" type="button">
+            <span class="pill-ico" aria-hidden="true">🍍</span>
+            <span>وضع أنس</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.mode" aria-label="شرح وضع أنس والتجربة">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn exam-btn parent-ctrl-btn" id="examBtn" type="button">
+            <span class="pill-ico" aria-hidden="true">📝</span>
+            <span>وضع الامتحان</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.exam" aria-label="شرح وضع الامتحان">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn cloud-pill parent-ctrl-btn" id="cloudPill" type="button">
+            <span class="pill-ico" aria-hidden="true">☁️</span>
+            <span>غير مربوط</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.cloud" aria-label="شرح زر السحابة">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <a class="pill-btn report-pill parent-ctrl-btn" id="parentReportLink" href="#/report">
+            <span class="pill-ico" aria-hidden="true">🏆</span>
+            <span>التقرير</span>
+          </a>
+          <button class="help-q-btn" type="button" data-help-key="parent.report" aria-label="شرح زر التقرير">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn parent-ctrl-btn" id="parentExportBtn" type="button">
+            <span class="pill-ico" aria-hidden="true">📥</span>
+            <span>تصدير التقدم JSON</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.export" aria-label="شرح تصدير التقدم">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn share-clean-pill parent-ctrl-btn" id="parentShareCleanBtn" type="button">
+            <span class="pill-ico" aria-hidden="true">🔗</span>
+            <span>مشاركة التطبيق النظيف</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.share" aria-label="شرح مشاركة التطبيق النظيف">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn onboard-pill parent-ctrl-btn" id="parentOnboardBtn" type="button">
+            <span class="pill-ico" aria-hidden="true">👤</span>
+            <span>تغيير المسار/الاسم</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.onboard" aria-label="شرح تغيير المسار والاسم">❓</button>
+        </div>
+        <div class="parent-ctrl-row">
+          <button class="pill-btn reset-btn parent-ctrl-btn" id="resetBtn" type="button" title="تصفير الجلسة">
+            <span class="pill-ico" aria-hidden="true">🔄</span>
+            <span>تصفير الجلسة</span>
+          </button>
+          <button class="help-q-btn" type="button" data-help-key="parent.reset" aria-label="شرح تصفير الجلسة">❓</button>
+        </div>
+        <div class="parent-ctrl-row parent-ctrl-wide">
+          <button class="pill-btn sfx-btn parent-ctrl-btn" id="sfxBtn" type="button" aria-label="تبديل المؤثرات الصوتية">🔊 المؤثرات الصوتية</button>
+          <button class="help-q-btn" type="button" data-help-key="parent.sfx" aria-label="شرح المؤثرات الصوتية">❓</button>
+        </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Onboarding Modal (First Visit / Change Track & Name) -->
+  <div class="modal-overlay onboarding-overlay" id="onboardingModal" role="dialog" aria-modal="true" aria-labelledby="onboardModalTitle">
+    <div class="modal-box onboard-box text-center">
+      <div class="modal-head onboard-head">
+        <span aria-hidden="true" style="width:38px;"></span>
+        <h3 id="onboardModalTitle">🌟 أهلًا بك يا بطل!</h3>
+        <button class="btn btn-outline btn-icon-sm" id="closeOnboardModalBtn" type="button" aria-label="إغلاق" hidden>✕</button>
+      </div>
+      <img class="onboard-avatar" src="assets/images/anas_ready.webp" alt="البطل أنس جاهز للتعلم" width="110" height="110" decoding="async" />
+      <p class="onboard-sub">اكتب اسمك (اختياري) واختر مسارك بضغطة واحدة:</p>
+      <div class="form-group text-start">
+        <label for="onboardNameInput">👤 اسم الطفل (الافتراضي: أنس):</label>
+        <input class="field-input" id="onboardNameInput" type="text" maxlength="24" placeholder="أنس" autocomplete="off" />
+      </div>
+      <div class="onboard-tracks">
+        <button class="track-card-btn track-foundation" id="trackFoundationBtn" type="button">
+          <span class="track-ico" aria-hidden="true">🔤</span>
+          <span class="track-txt">
+            <strong>التأسيس فقط (نور البيان والفونيكس)</strong>
+            <small>يأخذك مباشرة إلى قسم التأسيس والبدء خطوة بخطوة</small>
+          </span>
+        </button>
+        <button class="track-card-btn track-full" id="trackFullBtn" type="button">
+          <span class="track-ico" aria-hidden="true">🎒</span>
+          <span class="track-txt">
+            <strong>منهج الصف الثالث كاملًا</strong>
+            <small>يفتح الرئيسية مع خريطة الخطوة الأولى لجميع المواد</small>
+          </span>
+        </button>
+      </div>
+      <p class="onboard-note">🔒 يُحفظ اختيارك على هذا الجهاز فقط ولا يؤثر على السحابة.</p>
+    </div>
+  </div>
+
+  <!-- How to Start / Roadmap Guide Modal -->
+  <div class="modal-overlay" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+    <div class="modal-box guide-box">
+      <div class="modal-head">
+        <h3 id="guideModalTitle">🧭 كيف أبدأ؟ (خريطة الاستخدام)</h3>
+        <button class="btn btn-outline btn-icon-sm" id="closeGuideModalBtn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+
+      <div class="guide-section">
+        <h4 class="guide-sec-title">🧒 أولًا: للطفل (٣ خطوات سهلة)</h4>
+        <div class="guide-steps">
+          <div class="guide-step-card">
+            <div class="guide-step-num">١</div>
+            <div class="guide-step-ico" aria-hidden="true">👈</div>
+            <div class="guide-step-body">
+              <strong>ابدأ من أول درس مُعلَّم</strong>
+              <p>ادخل أي مادة واضغط أول درس عليه علامة «ابدأ من هنا 👈».</p>
+            </div>
+          </div>
+          <div class="guide-step-card">
+            <div class="guide-step-num">٢</div>
+            <div class="guide-step-ico" aria-hidden="true">🚀</div>
+            <div class="guide-step-body">
+              <strong>من اليوم الثاني: رحلة اليوم 🚀</strong>
+              <p>اضغط زر «رحلة اليوم 🚀» أولًا لمراجعة ما تعلمته قبل درس جديد.</p>
+            </div>
+          </div>
+          <div class="guide-step-card">
+            <div class="guide-step-num">٣</div>
+            <div class="guide-step-ico" aria-hidden="true">🗣️</div>
+            <div class="guide-step-body">
+              <strong>«علّمني أنت» و«ورقة وقلم»</strong>
+              <p>في نهاية الدرس اشرح لبابا في «علّمني أنت» وحل مهمة «ورقة وقلم».</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="guide-section mt-16">
+        <h4 class="guide-sec-title">👨‍👦 ثانيًا: لولي الأمر (دليل أزرار قائمة «⚙️ ولي الأمر»)</h4>
+        <div class="guide-table-wrap">
+          <table class="history-table guide-table">
+            <thead>
+              <tr><th>الزر</th><th>وظيفته ببساطة</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>🍍 وضع أنس / التجربة</strong></td><td>يبدّل بين اللعب الفعلي (يُحفظ) والتجربة (لا تُحتسب ولا تُرسل للسحابة).</td></tr>
+              <tr><td><strong>📝 وضع الامتحان</strong></td><td>يُخفي الصوت التلقائي لتدريب الطفل على القراءة والكتابة بخط اليد.</td></tr>
+              <tr><td><strong>🏆 التقرير</strong></td><td>يعرض درجات المواد ومؤشر ثبات الحفظ (لايتنر) وسجل الجلسات.</td></tr>
+              <tr><td><strong>☁️ السحابة</strong></td><td>ربط Google Sheets للحفظ التلقائي ومزامنة التقدم بين الأجهزة.</td></tr>
+              <tr><td><strong>📥 تصدير JSON</strong></td><td>تنزيل نسخة احتياطية كاملة لتقدم الطفل على جهازك.</td></tr>
+              <tr><td><strong>🔗 مشاركة التطبيق النظيف</strong></td><td>نسخ رابط نظيف (دون بيانات أو رابط سحابة) لمشاركته مع طفل آخر.</td></tr>
+              <tr><td><strong>👤 تغيير المسار/الاسم</strong></td><td>تعديل اسم الطفل أو التبديل بين التأسيس فقط ومنهج الصف الثالث.</td></tr>
+              <tr><td><strong>🔄 تصفير الجلسة</strong></td><td>بدء جلسة جديدة مع حفظ نسخة احتياطية محلية تلقائيًا.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-full mt-16" id="guideDoneBtn" type="button">فهمت، يلا نبدأ! 🚀</button>
+    </div>
+  </div>
+
+  <!-- Compact One-Sentence Help Tip Modal -->
+  <div class="modal-overlay" id="helpTipModal" role="dialog" aria-modal="true" aria-labelledby="helpTipTitle">
+    <div class="modal-box help-tip-box text-center">
+      <div class="help-tip-icon" id="helpTipIcon" aria-hidden="true">❓</div>
+      <h3 id="helpTipTitle">شرح سريع</h3>
+      <p class="help-tip-text" id="helpTipText"></p>
+      <button class="btn btn-primary btn-sm btn-full mt-10" id="closeHelpTipBtn" type="button">فهمت 👍</button>
     </div>
   </div>
 
@@ -177,7 +326,7 @@
   <div class="start-gate" id="startGate" role="dialog" aria-modal="true" aria-label="ابدأ الجلسة">
     <div class="start-gate-card">
       <img class="hero-img hero-ready" src="assets/images/anas_ready.webp" alt="البطل أنس جاهز للتحدي" width="180" height="180" decoding="async" />
-      <h2>أهلًا يا بطل أناناس!</h2>
+      <h2 id="startGateTitle">أهلًا يا بطل أناناس!</h2>
       <p>اضغط الزر لتشغيل الصوت والبدء في رحلة اللعب والتعلّم.</p>
       <button class="btn btn-gold btn-lg btn-full" id="startGateBtn" type="button">يلا نبدأ 🚀</button>
     </div>
@@ -186,6 +335,6 @@
   <div class="toast-bar" id="toastBar" role="status" aria-live="polite"></div>
   <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
 
-  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/app.js?v=9a2"></script>
 </body>
 </html>
