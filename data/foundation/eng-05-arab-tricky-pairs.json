@@ -1,0 +1,411 @@
+{
+  "id": "foundation.eng-05-arab-tricky-pairs",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Tricky Pairs for Arab Kids: b/d, p/q, p/b, f/v, i/e 👂",
+  "parentTitle": "تأسيس الإنجليزي ٥: تمييز b/d و p/q بصريًا + تدريب سمعي مكثف على p/b و f/v و i/e",
+  "goal": "أن لا يخلط البطل بين b و d و p و q بصريًا، ويميز سمعيًا بدقة بين p/b و f/v و i/e داخل الكلمات والجمل.",
+  "paperTask": "Write the pairs cleanly: bed — dad | pan — ban | fan — van | pin — pen.",
+  "teachMePrompt": "علّم بابا أو ماما خدعة السرير (b e d) للفرق بين b و d، واختبار الورقة أمام الفم للفرق بين p و b!",
+  "dadQuestion": "سؤال مقترح للأب: «ضع يدك أمام فمك وقل pen و ben — في أيهما شعرت بهواء أقوى؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🛏️",
+      "title": "Visual Trick: b-e-d & p/q!",
+      "text": "في كلمة bed: حرف b له بطن يمين، و d له ظهر يمين! أما p فذيله لليسار، و q ذيله لليمين. وللأذن: p هواء قوي، v اهتزاز مثل النحلة!",
+      "audioKey": "eng05t.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "b vs d",
+      "soundLabel": "bed (بطن يمين / ظهر يمين)",
+      "icon": "🛏️",
+      "exampleWord": "bed / dad",
+      "exampleAr": "سرير / أب",
+      "tipAr": "شكّل كلمة bed: حرف b أولًا ببطن ناحية اليمين، وحرف d في الآخر!",
+      "nameAudioKey": "eng05t.w.bed",
+      "soundAudioKey": "eng05t.w.dad",
+      "exampleAudioKey": "eng05t.w.bed"
+    },
+    {
+      "symbol": "p vs q",
+      "soundLabel": "pan vs quiz",
+      "icon": "🍳",
+      "exampleWord": "pan / quiz",
+      "exampleAr": "مقلاة / اختبار",
+      "tipAr": "في حرف p الدائرة ناحية اليمين، وفي q الدائرة ناحية اليسار!",
+      "nameAudioKey": "eng05t.w.pan",
+      "soundAudioKey": "eng05t.w.quiz",
+      "exampleAudioKey": "eng05t.w.pan"
+    },
+    {
+      "symbol": "p vs b",
+      "soundLabel": "هواء قوي vs صوت ثقيل",
+      "icon": "💨",
+      "exampleWord": "pat / bat",
+      "exampleAr": "يربّت / مضرب",
+      "tipAr": "ضع ورقة أمام فمك: p تحرك الورقة بهواء قوي!",
+      "nameAudioKey": "eng05t.w.pat",
+      "soundAudioKey": "eng05t.w.bat",
+      "exampleAudioKey": "eng05t.w.pat"
+    },
+    {
+      "symbol": "f vs v",
+      "soundLabel": "هواء ناعم vs اهتزاز",
+      "icon": "🚐",
+      "exampleWord": "fan / van",
+      "exampleAr": "مروحة / شاحنة",
+      "tipAr": "المس حلقك: مع v ستشعر باهتزاز خفيف!",
+      "nameAudioKey": "eng05t.w.fan",
+      "soundAudioKey": "eng05t.w.van",
+      "exampleAudioKey": "eng05t.w.van"
+    },
+    {
+      "symbol": "i vs e",
+      "soundLabel": "pin vs pen",
+      "icon": "🖊️",
+      "exampleWord": "pin / pen",
+      "exampleAr": "دبوس / قلم جاف",
+      "tipAr": "i كسرة قصيرة سريعة (pin)، و e ابتسامة متوسطة (pen)!",
+      "nameAudioKey": "eng05t.w.pin",
+      "soundAudioKey": "eng05t.w.pen",
+      "exampleAudioKey": "eng05t.w.pen"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "bed",
+      "icon": "🛏️",
+      "meaningAr": "سرير",
+      "audioKey": "eng05t.w.bed",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        }
+      ]
+    },
+    {
+      "word": "pat",
+      "icon": "👋",
+      "meaningAr": "يربّت",
+      "audioKey": "eng05t.w.pat",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "bat",
+      "icon": "🏏",
+      "meaningAr": "مضرب",
+      "audioKey": "eng05t.w.bat",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "van",
+      "icon": "🚐",
+      "meaningAr": "شاحنة",
+      "audioKey": "eng05t.w.van",
+      "phonemes": [
+        {
+          "text": "v",
+          "audioKey": "engp.v"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "pen",
+      "icon": "🖊️",
+      "meaningAr": "قلم جاف",
+      "audioKey": "eng05t.w.pen",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "pin",
+      "icon": "📌",
+      "meaningAr": "دبوس",
+      "audioKey": "eng05t.w.pin",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع بدقة: هل هي pat (نفخة هواء) أم bat (ثقيلة)؟",
+      "audioKey": "eng05t.w.pat",
+      "options": [
+        "bat",
+        "pat"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت نفخة الهواء القوية p في pat."
+    },
+    {
+      "promptAr": "اسمع بدقة: هل هي fan أم van (اهتزاز)؟",
+      "audioKey": "eng05t.w.van",
+      "options": [
+        "van",
+        "fan"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت صوت v المهتز في van."
+    },
+    {
+      "promptAr": "اسمع بدقة: هل هي pen أم pin؟",
+      "audioKey": "eng05t.w.pin",
+      "options": [
+        "pen",
+        "pin"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت short i السريع في pin."
+    },
+    {
+      "promptAr": "اسمع بدقة: هل هي bed أم bad؟",
+      "audioKey": "eng05t.w.bed",
+      "options": [
+        "bed",
+        "bad"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت صوت short e في bed."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "bed",
+      "icon": "🛏️",
+      "meaningAr": "سرير",
+      "phonemes": [
+        "b",
+        "e",
+        "d"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "d",
+        "b",
+        "p"
+      ],
+      "audioKey": "eng05t.w.bed"
+    },
+    {
+      "word": "pat",
+      "icon": "👋",
+      "meaningAr": "يربّت",
+      "phonemes": [
+        "p",
+        "a",
+        "t"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "b",
+        "q",
+        "p"
+      ],
+      "audioKey": "eng05t.w.pat"
+    },
+    {
+      "word": "van",
+      "icon": "🚐",
+      "meaningAr": "شاحنة",
+      "phonemes": [
+        "v",
+        "a",
+        "n"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "v",
+        "f",
+        "b"
+      ],
+      "audioKey": "eng05t.w.van"
+    },
+    {
+      "word": "pen",
+      "icon": "🖊️",
+      "meaningAr": "قلم جاف",
+      "phonemes": [
+        "p",
+        "e",
+        "n"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "i",
+        "a",
+        "e"
+      ],
+      "audioKey": "eng05t.w.pen"
+    }
+  ],
+  "examples": [
+    {
+      "label": "bed — A pen is on the bed.",
+      "wordIndex": 0,
+      "audioKey": "eng05t.sent1"
+    },
+    {
+      "label": "pat vs bat (p / b)",
+      "wordIndex": 1
+    },
+    {
+      "label": "van vs fan (v / f)",
+      "wordIndex": 3
+    },
+    {
+      "label": "pen vs pin (e / i)",
+      "wordIndex": 4
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.pairs.bd_visual",
+      "prompt": "في كلمة bed، أي حرف يأتي أولًا؟",
+      "options": [
+        "b",
+        "d",
+        "p",
+        "q"
+      ],
+      "answerIndex": 0,
+      "explain": "b comes first with its belly to the right, and d comes last."
+    },
+    {
+      "skillId": "eng.fnd.pairs.pb_ear",
+      "prompt": "استمع للكلمة (مضرب) واختر الحرف الأول:",
+      "options": [
+        "p",
+        "b",
+        "v",
+        "f"
+      ],
+      "answerIndex": 1,
+      "explain": "bat starts with the voiced b sound.",
+      "audioKey": "eng05t.w.bat"
+    },
+    {
+      "skillId": "eng.fnd.pairs.fv_ear",
+      "prompt": "استمع للكلمة (مروحة) واختر الحرف الأول:",
+      "options": [
+        "v",
+        "p",
+        "f",
+        "b"
+      ],
+      "answerIndex": 2,
+      "explain": "fan starts with soft air f (no buzzing).",
+      "audioKey": "eng05t.w.fan"
+    },
+    {
+      "skillId": "eng.fnd.pairs.ie_ear",
+      "prompt": "استمع للكلمة (قلم جاف) واختر حرف العلة في الوسط:",
+      "options": [
+        "i",
+        "a",
+        "o",
+        "e"
+      ],
+      "answerIndex": 3,
+      "explain": "pen has the short e vowel.",
+      "audioKey": "eng05t.w.pen"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng05t.title",
+    "goal": "eng05t.goal",
+    "labHint": "eng05t.lab"
+  },
+  "ttsTexts": {
+    "eng05t.title": "Tricky pairs for Arabic speakers: b, d, p, q, f, v, i, and e.",
+    "eng05t.goal": "Tell apart b and d, p and q visually, and p, b, f, v, i, and e by ear.",
+    "eng05t.lab": "درّب عينيك وأذنك على الحروف والأصوات التي تتشابه أحيانًا عند الأطفال العرب.",
+    "eng05t.s1": "خدعة كلمة bed تساعدك على التفريق بين b و d، واختبار الهواء والاهتزاز يميز p عن b و f عن v.",
+    "eng05t.sent1": "A pen is on the bed.",
+    "eng05t.w.bed": "bed",
+    "eng05t.w.dad": "dad",
+    "eng05t.w.pan": "pan",
+    "eng05t.w.quiz": "quiz",
+    "eng05t.w.pat": "pat",
+    "eng05t.w.bat": "bat",
+    "eng05t.w.fan": "fan",
+    "eng05t.w.van": "van",
+    "eng05t.w.pin": "pin",
+    "eng05t.w.pen": "pen"
+  },
+  "ttsSay": {
+    "eng05t.s1": "خد بالك من التريك الحلو ده: في كلمة bed، حرف b في الأول وحرف d في الآخر! و p فيها نفخة هوا قوية، و v فيها زنّة زي النحلة!",
+    "eng05t.lab": "جرّب مختبر الأذن الذكية واسمع الفرق بين p و b و f و v و i و e!"
+  }
+}

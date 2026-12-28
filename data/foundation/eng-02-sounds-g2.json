@@ -1,0 +1,439 @@
+{
+  "id": "foundation.eng-02-sounds-g2",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Group 2 Sounds: c/k, e, h, r, m, d 🎧",
+  "parentTitle": "تأسيس الإنجليزي ٢: المجموعة الثانية (c/k, e, h, r, m, d) + أول جمل قصيرة",
+  "goal": "أن يتقن البطل أصوات (c/k, e, h, r, m, d) ويدمج: cat, hen, red, dad, hat, map ويقرأ أول جمل قصيرة.",
+  "paperTask": "Write words & a sentence: cat — hen — red — dad — hat — map | A cat sat.",
+  "teachMePrompt": "علّم بابا أو ماما إن c و k لهما نفس الصوت، واقرأ لهم الجملتين: A cat sat. و Dad had a hat.!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الحرف الوسط في كلمة hen (دجاجة)؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🐱",
+      "title": "Twins c & k + Read Your First Sentences!",
+      "text": "الحرفان c و k يصنعان نفس الصوت في cat و kit! وبعد دمج المجموعة الثانية اقرأ فورًا: A cat sat. / Dad had a hat.",
+      "audioKey": "eng02.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "c / k",
+      "soundLabel": "c/k (cat, kit)",
+      "icon": "🐱",
+      "exampleWord": "cat",
+      "exampleAr": "قطة",
+      "tipAr": "نفس الصوت النقي الخاطف للحرفين c و k.",
+      "nameAudioKey": "engn.c",
+      "soundAudioKey": "engp.k",
+      "exampleAudioKey": "eng02.w.cat"
+    },
+    {
+      "symbol": "e",
+      "soundLabel": "short e (hen)",
+      "icon": "🐔",
+      "exampleWord": "hen",
+      "exampleAr": "دجاجة",
+      "tipAr": "صوت بشري نقي لحرف e القصير.",
+      "nameAudioKey": "engn.e",
+      "soundAudioKey": "en.human.v.e",
+      "exampleAudioKey": "eng02.w.hen"
+    },
+    {
+      "symbol": "h",
+      "soundLabel": "h (hat)",
+      "icon": "🎩",
+      "exampleWord": "hat",
+      "exampleAr": "قبعة",
+      "tipAr": "نَفَس هواء دافئ وهادئ من الصدر.",
+      "nameAudioKey": "engn.h",
+      "soundAudioKey": "engp.h",
+      "exampleAudioKey": "eng02.w.hat"
+    },
+    {
+      "symbol": "r",
+      "soundLabel": "r (red)",
+      "icon": "🔴",
+      "exampleWord": "red",
+      "exampleAr": "أحمر",
+      "tipAr": "ارفع طرف لسانك قليلًا للداخل دون أن يلمس الأسنان.",
+      "nameAudioKey": "engn.r",
+      "soundAudioKey": "engp.r",
+      "exampleAudioKey": "eng02.w.red"
+    },
+    {
+      "symbol": "m",
+      "soundLabel": "m (map)",
+      "icon": "🗺️",
+      "exampleWord": "map",
+      "exampleAr": "خريطة",
+      "tipAr": "أغلق شفتيك بصوت مستمر: مممم.",
+      "nameAudioKey": "engn.m",
+      "soundAudioKey": "engp.m",
+      "exampleAudioKey": "eng02.w.map"
+    },
+    {
+      "symbol": "d",
+      "soundLabel": "d (dad)",
+      "icon": "👨",
+      "exampleWord": "dad",
+      "exampleAr": "أب",
+      "tipAr": "نقر لطيف بطرف اللسان مع صوت من الحنجرة.",
+      "nameAudioKey": "engn.d",
+      "soundAudioKey": "engp.d",
+      "exampleAudioKey": "eng02.w.dad"
+    },
+    {
+      "symbol": "a / the / is",
+      "soundLabel": "كلمات بصرية مبكرة",
+      "icon": "👀",
+      "exampleWord": "A cat sat.",
+      "exampleAr": "تمهيد للجمل: a (واحد) • the (الـ) • is (يكون)",
+      "tipAr": "نلتقط لهذه الكلمات القصيرة صورة بالعين قبل قراءة الجمل!",
+      "nameAudioKey": "eng02.sw.a",
+      "soundAudioKey": "eng02.sw.the",
+      "exampleAudioKey": "eng02.sw.is"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "cat",
+      "icon": "🐱",
+      "meaningAr": "قطة",
+      "audioKey": "eng02.w.cat",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "hen",
+      "icon": "🐔",
+      "meaningAr": "دجاجة",
+      "audioKey": "eng02.w.hen",
+      "phonemes": [
+        {
+          "text": "h",
+          "audioKey": "engp.h"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "red",
+      "icon": "🔴",
+      "meaningAr": "أحمر",
+      "audioKey": "eng02.w.red",
+      "phonemes": [
+        {
+          "text": "r",
+          "audioKey": "engp.r"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        }
+      ]
+    },
+    {
+      "word": "dad",
+      "icon": "👨",
+      "meaningAr": "أب",
+      "audioKey": "eng02.w.dad",
+      "phonemes": [
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        }
+      ]
+    },
+    {
+      "word": "hat",
+      "icon": "🎩",
+      "meaningAr": "قبعة",
+      "audioKey": "eng02.w.hat",
+      "phonemes": [
+        {
+          "text": "h",
+          "audioKey": "engp.h"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "map",
+      "icon": "🗺️",
+      "meaningAr": "خريطة",
+      "audioKey": "eng02.w.map",
+      "phonemes": [
+        {
+          "text": "m",
+          "audioKey": "engp.m"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng02.w.hat",
+      "options": [
+        "cat",
+        "hat",
+        "mat"
+      ],
+      "answerIndex": 1,
+      "explainAr": "الكلمة تبدأ بصوت الهواء الهادئ h فهي hat."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng02.w.map",
+      "options": [
+        "nap",
+        "tap",
+        "map"
+      ],
+      "answerIndex": 2,
+      "explainAr": "الكلمة تبدأ بصوت m فهي map."
+    },
+    {
+      "promptAr": "اسمع الصوت النقي واختر الحرف:",
+      "audioKey": "engp.m",
+      "options": [
+        "m",
+        "n",
+        "r"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت الصوت الشفوي المستمر m."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "cat",
+      "icon": "🐱",
+      "meaningAr": "قطة",
+      "phonemes": [
+        "c",
+        "a",
+        "t"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "c",
+        "h",
+        "m"
+      ],
+      "audioKey": "eng02.w.cat"
+    },
+    {
+      "word": "hen",
+      "icon": "🐔",
+      "meaningAr": "دجاجة",
+      "phonemes": [
+        "h",
+        "e",
+        "n"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "a",
+        "e",
+        "i"
+      ],
+      "audioKey": "eng02.w.hen"
+    },
+    {
+      "word": "red",
+      "icon": "🔴",
+      "meaningAr": "أحمر",
+      "phonemes": [
+        "r",
+        "e",
+        "d"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "t",
+        "p",
+        "d"
+      ],
+      "audioKey": "eng02.w.red"
+    },
+    {
+      "word": "map",
+      "icon": "🗺️",
+      "meaningAr": "خريطة",
+      "phonemes": [
+        "m",
+        "a",
+        "p"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "n",
+        "m",
+        "d"
+      ],
+      "audioKey": "eng02.w.map"
+    }
+  ],
+  "examples": [
+    {
+      "label": "cat — A cat sat.",
+      "wordIndex": 0,
+      "audioKey": "eng02.sent1"
+    },
+    {
+      "label": "hen — A red hen.",
+      "wordIndex": 1
+    },
+    {
+      "label": "dad — Dad had a hat.",
+      "wordIndex": 3,
+      "audioKey": "eng02.sent2"
+    },
+    {
+      "label": "map (m - a - p)",
+      "wordIndex": 5
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.g2.blend_hen",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "hat",
+        "hen",
+        "red",
+        "map"
+      ],
+      "answerIndex": 1,
+      "explain": "h + e + n blends to hen.",
+      "audioSequence": [
+        "engp.h",
+        "en.human.v.e",
+        "engp.n"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.g2.ck_same",
+      "prompt": "أي حرفين لهما نفس صوت البداية في كلمة cat؟",
+      "options": [
+        "m and n",
+        "h and d",
+        "c and k",
+        "r and t"
+      ],
+      "answerIndex": 2,
+      "explain": "Both c and k make the same sound in cat and kit.",
+      "audioKey": "eng02.w.cat"
+    },
+    {
+      "skillId": "eng.fnd.g2.listen_start_map",
+      "prompt": "استمع للكلمة (خريطة) واختر الحرف الأول:",
+      "options": [
+        "d",
+        "r",
+        "h",
+        "m"
+      ],
+      "answerIndex": 3,
+      "explain": "map starts with m.",
+      "audioKey": "eng02.w.map"
+    },
+    {
+      "skillId": "eng.fnd.g2.listen_sent",
+      "prompt": "استمع للجملة واختر ماذا كان مع الأب:",
+      "options": [
+        "a hat",
+        "a map",
+        "a hen",
+        "a cat"
+      ],
+      "answerIndex": 0,
+      "explain": "The sentence says: Dad had a hat.",
+      "audioKey": "eng02.sent2"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng02.title",
+    "goal": "eng02.goal",
+    "labHint": "eng02.lab"
+  },
+  "ttsTexts": {
+    "eng02.title": "Group two sounds: c, k, e, h, r, m, d.",
+    "eng02.goal": "Learn group two sounds, blend six words, and read your first short sentences.",
+    "eng02.lab": "اسمع أصوات المجموعة الثانية وادمج الكلمات الجديدة في سحّاب الدمج.",
+    "eng02.s1": "الحرفان c و k لهما نفس الصوت، ومع باقي أصوات المجموعة الثانية سنقرأ ست كلمات وأول جمل قصيرة.",
+    "engn.c": "C",
+    "engn.k": "K",
+    "engn.e": "E",
+    "engn.h": "H",
+    "engn.r": "R",
+    "engn.m": "M",
+    "engn.d": "D",
+    "eng02.w.cat": "cat",
+    "eng02.w.hen": "hen",
+    "eng02.w.red": "red",
+    "eng02.w.dad": "dad",
+    "eng02.w.hat": "hat",
+    "eng02.w.map": "map",
+    "eng02.sent1": "A cat sat.",
+    "eng02.sent2": "Dad had a hat.",
+    "eng02.sw.a": "a",
+    "eng02.sw.the": "the",
+    "eng02.sw.is": "is"
+  },
+  "ttsSay": {
+    "eng02.s1": "حرف c وحرف k توأم صوتهم واحد! ومعاهم e و h و r و m و d هنقرأ ست كلمات وأول جمل قصيرة كمان!",
+    "eng02.lab": "اسمع صوت كل حرف كويس، وبعدها اسحب السحّاب عشان تدمج الكلمة!"
+  }
+}

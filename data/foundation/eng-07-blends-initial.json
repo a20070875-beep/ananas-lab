@@ -1,0 +1,395 @@
+{
+  "id": "foundation.eng-07-blends-initial",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Initial Consonant Blends (bl, cr, st, str) 🚀",
+  "parentTitle": "تأسيس الإنجليزي ٧: دمج السواكن في بداية الكلمة (L-blends, R-blends, S-blends, str)",
+  "goal": "أن ينزلق البطل بسرعة عبر دمج السواكن في بداية الكلمة (bl, cl, fl, pl, gl, sl, br, cr, dr, fr, gr, pr, tr, sm, sn, sp, st, sk, sw, str).",
+  "paperTask": "Write: flag — clap — crab — drum — frog — star — swim — strap.",
+  "teachMePrompt": "اقرأ لبابا أو ماما ٣ مجموعات دمج (bl/cl/fl، br/cr/dr/tr، st/sp/sw/str) دون وضع حركة بين الحرفين!",
+  "dadQuestion": "سؤال مقترح للأب: «كام صوت في بداية كلمة star؟ وإيه التلات حروف في بداية strap؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🛝",
+      "title": "Slide Smoothly Through Blends!",
+      "text": "في بداية الكلمة تنزلق السواكن بسرعة دون وقفة: L-blends (bl, cl, fl, pl, gl, sl)، R-blends (br, cr, dr, fr, gr, pr, tr)، S-blends (sm, sn, sp, st, sk, sw, str)!",
+      "audioKey": "eng07b.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "L-Blends",
+      "soundLabel": "bl, cl, fl, pl, gl, sl",
+      "icon": "🚩",
+      "exampleWord": "flag / clap / plan",
+      "exampleAr": "علم / يصفق / خطة",
+      "tipAr": "انزلق بسرعة نحو حرف l بدون فتحة أو كسرة!",
+      "nameAudioKey": "eng07b.w.clap",
+      "soundAudioKey": "engp.fl",
+      "exampleAudioKey": "eng07b.w.flag"
+    },
+    {
+      "symbol": "R-Blends",
+      "soundLabel": "br, cr, dr, fr, gr, pr, tr",
+      "icon": "🐸",
+      "exampleWord": "crab / drum / frog",
+      "exampleAr": "سلطعون / طبلة / ضفدع",
+      "tipAr": "الصق الحرف الأول بحرف r مباشرة!",
+      "nameAudioKey": "eng07b.w.crab",
+      "soundAudioKey": "engp.fr",
+      "exampleAudioKey": "eng07b.w.frog"
+    },
+    {
+      "symbol": "S-Blends",
+      "soundLabel": "sm, sn, sp, st, sk, sw",
+      "icon": "⭐",
+      "exampleWord": "star / stop / swim",
+      "exampleAr": "نجمة / قف / يسبح",
+      "tipAr": "ابدأ بـ s الناعمة ثم انتقل فورًا للحرف التالي!",
+      "nameAudioKey": "eng07b.w.star",
+      "soundAudioKey": "engp.st",
+      "exampleAudioKey": "eng07b.w.swim"
+    },
+    {
+      "symbol": "str",
+      "soundLabel": "s + t + r (strap)",
+      "icon": "🎒",
+      "exampleWord": "strap",
+      "exampleAr": "حزام الحقيبة",
+      "tipAr": "ثلاثة سواكن متتالية سريعة في البداية: str!",
+      "nameAudioKey": "eng07b.w.strap",
+      "soundAudioKey": "engp.str",
+      "exampleAudioKey": "eng07b.w.strap"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "flag",
+      "icon": "🚩",
+      "meaningAr": "علم",
+      "audioKey": "eng07b.w.flag",
+      "phonemes": [
+        {
+          "text": "fl",
+          "audioKey": "engp.fl"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "g",
+          "audioKey": "engp.g"
+        }
+      ]
+    },
+    {
+      "word": "drum",
+      "icon": "🥁",
+      "meaningAr": "طبلة",
+      "audioKey": "eng07b.w.drum",
+      "phonemes": [
+        {
+          "text": "dr",
+          "audioKey": "engp.dr"
+        },
+        {
+          "text": "u",
+          "audioKey": "en.human.v.u"
+        },
+        {
+          "text": "m",
+          "audioKey": "engp.m"
+        }
+      ]
+    },
+    {
+      "word": "stop",
+      "icon": "🛑",
+      "meaningAr": "قف",
+      "audioKey": "eng07b.w.stop",
+      "phonemes": [
+        {
+          "text": "st",
+          "audioKey": "engp.st"
+        },
+        {
+          "text": "o",
+          "audioKey": "en.human.v.o"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "strap",
+      "icon": "🎒",
+      "meaningAr": "حزام",
+      "audioKey": "eng07b.w.strap",
+      "phonemes": [
+        {
+          "text": "str",
+          "audioKey": "engp.str"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "clap",
+      "icon": "👏",
+      "meaningAr": "يصفّق",
+      "audioKey": "eng07b.w.clap",
+      "phonemes": [
+        {
+          "text": "cl",
+          "audioKey": "engp.cl"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "frog",
+      "icon": "🐸",
+      "meaningAr": "ضفدع",
+      "audioKey": "eng07b.w.frog",
+      "phonemes": [
+        {
+          "text": "fr",
+          "audioKey": "engp.fr"
+        },
+        {
+          "text": "o",
+          "audioKey": "en.human.v.o"
+        },
+        {
+          "text": "g",
+          "audioKey": "engp.g"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng07b.w.clap",
+      "options": [
+        "flap",
+        "clap",
+        "slap"
+      ],
+      "answerIndex": 1,
+      "explainAr": "الكلمة تبدأ بـ cl فهي clap."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng07b.w.stop",
+      "options": [
+        "top",
+        "step",
+        "stop"
+      ],
+      "answerIndex": 2,
+      "explainAr": "سمعت دمج st في بداية stop."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng07b.w.drum",
+      "options": [
+        "drum",
+        "plum",
+        "swim"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت دمج dr في بداية drum."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "flag",
+      "icon": "🚩",
+      "meaningAr": "علم",
+      "phonemes": [
+        "fl",
+        "a",
+        "g"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "cl",
+        "fl",
+        "bl"
+      ],
+      "audioKey": "eng07b.w.flag"
+    },
+    {
+      "word": "drum",
+      "icon": "🥁",
+      "meaningAr": "طبلة",
+      "phonemes": [
+        "dr",
+        "u",
+        "m"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "dr",
+        "cr",
+        "tr"
+      ],
+      "audioKey": "eng07b.w.drum"
+    },
+    {
+      "word": "stop",
+      "icon": "🛑",
+      "meaningAr": "قف",
+      "phonemes": [
+        "st",
+        "o",
+        "p"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "sp",
+        "st",
+        "sm"
+      ],
+      "audioKey": "eng07b.w.stop"
+    },
+    {
+      "word": "strap",
+      "icon": "🎒",
+      "meaningAr": "حزام",
+      "phonemes": [
+        "str",
+        "a",
+        "p"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "st",
+        "sp",
+        "str"
+      ],
+      "audioKey": "eng07b.w.strap"
+    }
+  ],
+  "examples": [
+    {
+      "label": "L-Blends — flag (fl - a - g)",
+      "wordIndex": 0
+    },
+    {
+      "label": "R-Blends — drum (dr - u - m)",
+      "wordIndex": 1
+    },
+    {
+      "label": "S-Blends — stop (st - o - p)",
+      "wordIndex": 2
+    },
+    {
+      "label": "str — strap (str - a - p)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.ib.blend_flag",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "flag",
+        "clap",
+        "drum",
+        "stop"
+      ],
+      "answerIndex": 0,
+      "explain": "fl + a + g blends to flag.",
+      "audioSequence": [
+        "engp.fl",
+        "en.human.v.a",
+        "engp.g"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.ib.listen_star",
+      "prompt": "استمع للكلمة (نجمة) واختر الدمج في بدايتها:",
+      "options": [
+        "sp",
+        "st",
+        "sw",
+        "sk"
+      ],
+      "answerIndex": 1,
+      "explain": "star starts with st.",
+      "audioKey": "eng07b.w.star"
+    },
+    {
+      "skillId": "eng.fnd.ib.listen_frog",
+      "prompt": "استمع للكلمة (ضفدع) واختر الدمج في بدايتها:",
+      "options": [
+        "br",
+        "cr",
+        "fr",
+        "gr"
+      ],
+      "answerIndex": 2,
+      "explain": "frog starts with fr.",
+      "audioKey": "eng07b.w.frog"
+    },
+    {
+      "skillId": "eng.fnd.ib.listen_strap",
+      "prompt": "استمع للكلمة (حزام) واختر الحروف الثلاثة في بدايتها:",
+      "options": [
+        "st",
+        "sp",
+        "sn",
+        "str"
+      ],
+      "answerIndex": 3,
+      "explain": "strap starts with str.",
+      "audioKey": "eng07b.w.strap"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng07b.title",
+    "goal": "eng07b.goal",
+    "labHint": "eng07b.lab"
+  },
+  "ttsTexts": {
+    "eng07b.title": "Initial consonant blends: L, R, S, and s t r blends.",
+    "eng07b.goal": "Slide smoothly through consonant blends at the beginning of words.",
+    "eng07b.lab": "درّب لسانك على دمج السواكن في بداية الكلمة بدون توقف.",
+    "eng07b.s1": "عندما يجتمع ساكنان أو ثلاثة في بداية الكلمة ننزلق من الأول إلى الأخير بسرعة دون إضافة حركة زائدة.",
+    "eng07b.w.flag": "flag",
+    "eng07b.w.clap": "clap",
+    "eng07b.w.crab": "crab",
+    "eng07b.w.drum": "drum",
+    "eng07b.w.frog": "frog",
+    "eng07b.w.star": "star",
+    "eng07b.w.stop": "stop",
+    "eng07b.w.swim": "swim",
+    "eng07b.w.strap": "strap"
+  },
+  "ttsSay": {
+    "eng07b.s1": "لما ساكنين أو تلاتة يجوا في أول الكلمة زي fl و dr و st و str بنتزحلق بسرعة من غير ما نحط فتحة ولا كسرة بينهم!",
+    "eng07b.lab": "اسمع الكلمة واسحب السحّاب بسرعة عشان تنطق الدمج صح!"
+  }
+}

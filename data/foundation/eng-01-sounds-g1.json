@@ -1,0 +1,432 @@
+{
+  "id": "foundation.eng-01-sounds-g1",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Group 1 Sounds: s, a, t, p, i, n 🎧",
+  "parentTitle": "تأسيس الإنجليزي ١: المجموعة الأولى (s, a, t, p, i, n) وأول كلمات دمج",
+  "goal": "أن يتقن البطل أصوات المجموعة الأولى (s, a, t, p, i, n) ويدمج فورًا ٦ كلمات: sat, pin, tap, ant, sit, pan.",
+  "paperTask": "Write Group 1 and blend in your notebook: s, a, t, p, i, n — sat, pin, tap, ant, sit, pan.",
+  "teachMePrompt": "اقرأ لبابا أو ماما أصوات (s, a, t, p, i, n) بصوتها النقي لا باسمها، ثم ادمج كلمات sat و pin و tap!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الصوت اللي بتبدأ بيه كلمة pan، وهل فيه نفخة هواء قوية؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🎧",
+      "title": "Start with Pure Sounds!",
+      "text": "في تأسيس الإنجليزي الأمريكي نتعلّم صوت الحرف النقي أولًا قبل اسمه، مثل صوت s الناعم في sun وصوت p بنفخة هواء في pan!",
+      "audioKey": "eng01.s1"
+    },
+    {
+      "icon": "🧩",
+      "title": "Read 6 Words Right Away!",
+      "text": "بستة أصوات فقط (s, a, t, p, i, n) تقدر تقرأ فورًا ٦ كلمات كاملة: sat, pin, tap, ant, sit, pan!",
+      "audioKey": "eng01.s2"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "s",
+      "soundLabel": "s (sun)",
+      "icon": "☀️",
+      "exampleWord": "sat",
+      "exampleAr": "جلس",
+      "tipAr": "صوت الثعبان الناعم المستمر: سسس.",
+      "nameAudioKey": "engn.s",
+      "soundAudioKey": "engp.s",
+      "exampleAudioKey": "eng01.w.sat"
+    },
+    {
+      "symbol": "a",
+      "soundLabel": "short a (ant)",
+      "icon": "🐜",
+      "exampleWord": "ant",
+      "exampleAr": "نملة",
+      "tipAr": "صوت بشري نقي لحرف a القصير المفتوح قليلًا.",
+      "nameAudioKey": "engn.a",
+      "soundAudioKey": "en.human.v.a",
+      "exampleAudioKey": "eng01.w.ant"
+    },
+    {
+      "symbol": "t",
+      "soundLabel": "t (tap)",
+      "icon": "🚰",
+      "exampleWord": "tap",
+      "exampleAr": "صنبور",
+      "tipAr": "نقر خفيف وسريع بطرف اللسان خلف الأسنان.",
+      "nameAudioKey": "engn.t",
+      "soundAudioKey": "engp.t",
+      "exampleAudioKey": "eng01.w.tap"
+    },
+    {
+      "symbol": "p",
+      "soundLabel": "p (pan)",
+      "icon": "🍳",
+      "exampleWord": "pan",
+      "exampleAr": "مقلاة",
+      "tipAr": "نفخة هواء قوية من الشفتين بدون صوت ثقيل.",
+      "nameAudioKey": "engn.p",
+      "soundAudioKey": "engp.p",
+      "exampleAudioKey": "eng01.w.pan"
+    },
+    {
+      "symbol": "i",
+      "soundLabel": "short i (pin)",
+      "icon": "📌",
+      "exampleWord": "pin",
+      "exampleAr": "دبوس",
+      "tipAr": "صوت بشري نقي لكسرة قصيرة سريعة.",
+      "nameAudioKey": "engn.i",
+      "soundAudioKey": "en.human.v.i",
+      "exampleAudioKey": "eng01.w.pin"
+    },
+    {
+      "symbol": "n",
+      "soundLabel": "n (pan / ant)",
+      "icon": "🕸️",
+      "exampleWord": "pan / ant",
+      "exampleAr": "مقلاة / نملة",
+      "tipAr": "صوت أنفي مستمر: نننن.",
+      "nameAudioKey": "engn.n",
+      "soundAudioKey": "engp.n",
+      "exampleAudioKey": "eng01.w.pan"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "sat",
+      "icon": "🪑",
+      "meaningAr": "جلس",
+      "audioKey": "eng01.w.sat",
+      "phonemes": [
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "pin",
+      "icon": "📌",
+      "meaningAr": "دبوس",
+      "audioKey": "eng01.w.pin",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "tap",
+      "icon": "🚰",
+      "meaningAr": "صنبور",
+      "audioKey": "eng01.w.tap",
+      "phonemes": [
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "ant",
+      "icon": "🐜",
+      "meaningAr": "نملة",
+      "audioKey": "eng01.w.ant",
+      "phonemes": [
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "sit",
+      "icon": "🧎",
+      "meaningAr": "يجلس",
+      "audioKey": "eng01.w.sit",
+      "phonemes": [
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "pan",
+      "icon": "🍳",
+      "meaningAr": "مقلاة",
+      "audioKey": "eng01.w.pan",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الصوت النقي واختر الحرف المطابق:",
+      "audioKey": "engp.s",
+      "options": [
+        "s",
+        "t",
+        "n"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت الصوت المستمر الناعم s."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته بدقة:",
+      "audioKey": "eng01.w.sat",
+      "options": [
+        "sit",
+        "sat",
+        "tap"
+      ],
+      "answerIndex": 1,
+      "explainAr": "الكلمة هي sat بصوت short a في الوسط."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته بدقة:",
+      "audioKey": "eng01.w.pin",
+      "options": [
+        "pan",
+        "pat",
+        "pin"
+      ],
+      "answerIndex": 2,
+      "explainAr": "الكلمة هي pin بصوت short i في الوسط."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "sat",
+      "icon": "🪑",
+      "meaningAr": "جلس",
+      "phonemes": [
+        "s",
+        "a",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "a",
+        "i",
+        "u"
+      ],
+      "audioKey": "eng01.w.sat"
+    },
+    {
+      "word": "pin",
+      "icon": "📌",
+      "meaningAr": "دبوس",
+      "phonemes": [
+        "p",
+        "i",
+        "n"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "t",
+        "p",
+        "n"
+      ],
+      "audioKey": "eng01.w.pin"
+    },
+    {
+      "word": "tap",
+      "icon": "🚰",
+      "meaningAr": "صنبور",
+      "phonemes": [
+        "t",
+        "a",
+        "p"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "n",
+        "s",
+        "p"
+      ],
+      "audioKey": "eng01.w.tap"
+    },
+    {
+      "word": "ant",
+      "icon": "🐜",
+      "meaningAr": "نملة",
+      "phonemes": [
+        "a",
+        "n",
+        "t"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "a",
+        "i",
+        "e"
+      ],
+      "audioKey": "eng01.w.ant"
+    }
+  ],
+  "examples": [
+    {
+      "label": "sat (s - a - t)",
+      "wordIndex": 0
+    },
+    {
+      "label": "pin (p - i - n)",
+      "wordIndex": 1
+    },
+    {
+      "label": "tap (t - a - p)",
+      "wordIndex": 2
+    },
+    {
+      "label": "ant (a - n - t)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.g1.blend_sat",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "sat",
+        "sit",
+        "pin",
+        "tap"
+      ],
+      "answerIndex": 0,
+      "explain": "s + a + t blends to sat.",
+      "audioSequence": [
+        "engp.s",
+        "en.human.v.a",
+        "engp.t"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.g1.blend_pin",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "pan",
+        "pin",
+        "ant",
+        "sit"
+      ],
+      "answerIndex": 1,
+      "explain": "p + i + n blends to pin.",
+      "audioSequence": [
+        "engp.p",
+        "en.human.v.i",
+        "engp.n"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.g1.listen_start_ant",
+      "prompt": "استمع للكلمة (نملة) واختر الحرف الأول:",
+      "options": [
+        "s",
+        "p",
+        "a",
+        "t"
+      ],
+      "answerIndex": 2,
+      "explain": "ant starts with the short a sound.",
+      "audioKey": "eng01.w.ant"
+    },
+    {
+      "skillId": "eng.fnd.g1.listen_start_pan",
+      "prompt": "استمع للكلمة (مقلاة) واختر الحرف الأول:",
+      "options": [
+        "s",
+        "n",
+        "t",
+        "p"
+      ],
+      "answerIndex": 3,
+      "explain": "pan starts with the p sound.",
+      "audioKey": "eng01.w.pan"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng01.title",
+    "goal": "eng01.goal",
+    "labHint": "eng01.lab"
+  },
+  "ttsTexts": {
+    "eng01.title": "Group one sounds: s, a, t, p, i, n.",
+    "eng01.goal": "Learn pure phonics sounds and blend sat, pin, tap, ant, sit, and pan.",
+    "eng01.lab": "اضغط على زر الصوت لتسمع الصوت النقي، ثم اسحب السحّاب لدمج الكلمات من اليسار لليمين.",
+    "eng01.s1": "في تأسيس الإنجليزي الأمريكي نتعلّم صوت الحرف النقي أولًا لا اسمه، حتى نقرأ الكلمات فورًا.",
+    "eng01.s2": "بستة أصوات فقط نستطيع أن نقرأ ست كلمات كاملة من اليسار لليمين.",
+    "engn.s": "S",
+    "engn.a": "A",
+    "engn.t": "T",
+    "engn.p": "P",
+    "engn.i": "I",
+    "engn.n": "N",
+    "eng01.w.sat": "sat",
+    "eng01.w.pin": "pin",
+    "eng01.w.tap": "tap",
+    "eng01.w.ant": "ant",
+    "eng01.w.sit": "sit",
+    "eng01.w.pan": "pan"
+  },
+  "ttsSay": {
+    "eng01.s1": "في الإنجليزي بنبدأ بصوت الحرف النقي الأول قبل اسمه.. عشان كده هنقرأ الكلمات بسرعة أوي!",
+    "eng01.s2": "بست أصوات بس: s و a و t و p و i و n، هنقرأ ست كلمات كاملة دلوقتي!",
+    "eng01.lab": "اضغط على كل بطاقة عشان تسمع صوتها النقي، وبعدها اسحب السحّاب من الشمال لليمين!"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "id": "foundation.eng-12-magic-e",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Magic E: a_e, e_e, i_e, o_e, u_e 🪄",
+  "parentTitle": "تأسيس الإنجليزي ١٢: حرف e السحري الصامت والمقارنة بين القصير والطويل (كل الأنماط الخمسة)",
+  "goal": "أن يفهم البطل دور حرف e الصامت في نهاية الكلمة لكل من (a_e, e_e, i_e, o_e, u_e) ويقارن القصير بالطويل.",
+  "paperTask": "Write the magic pairs: cap → cape | Pete | kit → kite | hop → hope | cub → cube.",
+  "teachMePrompt": "علّم بابا أو ماما خدعة Magic E لكل الحروف الخمسة: (cape, Pete, kite, hope, tube)!",
+  "dadQuestion": "سؤال مقترح للأب: «لو حطّينا حرف e السحري آخر كلمة hop تبقى إيه؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🪄",
+      "title": "Silent Magic E Powers All 5 Vowels!",
+      "text": "حرف e يجلس صامتًا في آخر الكلمة فيبعث شرارة لحرف العلة قبله ليقول اسمه الطويل: cap ← cape، Pete، kit ← kite، hop ← hope، tub ← tube!",
+      "audioKey": "eng12m.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "a_e",
+      "soundLabel": "cap → cape",
+      "icon": "🦸",
+      "exampleWord": "cape",
+      "exampleAr": "قبعة ← رداء بطل",
+      "tipAr": "حرف a تحوّل من قصير إلى طويل.",
+      "nameAudioKey": "eng12m.w.cap",
+      "soundAudioKey": "engp.a_e",
+      "exampleAudioKey": "eng12m.w.cape"
+    },
+    {
+      "symbol": "e_e",
+      "soundLabel": "Pete / here",
+      "icon": "👦",
+      "exampleWord": "Pete",
+      "exampleAr": "اسم علم (بيت)",
+      "tipAr": "حرف e السحري جعل e الأولى طويلة!",
+      "nameAudioKey": "eng12m.w.pete",
+      "soundAudioKey": "engp.e_e",
+      "exampleAudioKey": "eng12m.w.pete"
+    },
+    {
+      "symbol": "i_e",
+      "soundLabel": "kit → kite",
+      "icon": "🪁",
+      "exampleWord": "kite",
+      "exampleAr": "عدّة ← طائرة ورقية",
+      "tipAr": "حرف i تحوّل من قصير إلى طويل.",
+      "nameAudioKey": "eng12m.w.kit",
+      "soundAudioKey": "engp.i_e",
+      "exampleAudioKey": "eng12m.w.kite"
+    },
+    {
+      "symbol": "o_e",
+      "soundLabel": "hop → hope",
+      "icon": "🌟",
+      "exampleWord": "hope",
+      "exampleAr": "يقفز ← أمل",
+      "tipAr": "حرف o تحوّل من قصير إلى طويل.",
+      "nameAudioKey": "eng12m.w.hop",
+      "soundAudioKey": "engp.o_e",
+      "exampleAudioKey": "eng12m.w.hope"
+    },
+    {
+      "symbol": "u_e",
+      "soundLabel": "cub → cube",
+      "icon": "🧊",
+      "exampleWord": "cube",
+      "exampleAr": "شبل ← مكعب",
+      "tipAr": "حرف u تحوّل من قصير إلى طويل.",
+      "nameAudioKey": "eng12m.w.cub",
+      "soundAudioKey": "engp.u_e",
+      "exampleAudioKey": "eng12m.w.cube"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "cape",
+      "icon": "🦸",
+      "meaningAr": "رداء البطل",
+      "audioKey": "eng12m.w.cape",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "a_e",
+          "audioKey": "engp.a_e"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "Pete",
+      "icon": "👦",
+      "meaningAr": "بيت (اسم ولد)",
+      "audioKey": "eng12m.w.pete",
+      "phonemes": [
+        {
+          "text": "P",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "e_e",
+          "audioKey": "engp.e_e"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "kite",
+      "icon": "🪁",
+      "meaningAr": "طائرة ورقية",
+      "audioKey": "eng12m.w.kite",
+      "phonemes": [
+        {
+          "text": "k",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "i_e",
+          "audioKey": "engp.i_e"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "hope",
+      "icon": "🌟",
+      "meaningAr": "أمل",
+      "audioKey": "eng12m.w.hope",
+      "phonemes": [
+        {
+          "text": "h",
+          "audioKey": "engp.h"
+        },
+        {
+          "text": "o_e",
+          "audioKey": "engp.o_e"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "cube",
+      "icon": "🧊",
+      "meaningAr": "مكعب",
+      "audioKey": "eng12m.w.cube",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "u_e",
+          "audioKey": "engp.u_e"
+        },
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع: هل هي cap (قصير) أم cape (طويل)؟",
+      "audioKey": "eng12m.w.cape",
+      "options": [
+        "cap",
+        "cape"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت long a بسبب Magic E."
+    },
+    {
+      "promptAr": "اسمع: هل هي kit أم kite؟",
+      "audioKey": "eng12m.w.kite",
+      "options": [
+        "kite",
+        "kit"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت long i بسبب Magic E."
+    },
+    {
+      "promptAr": "اسمع: هل هي hop أم hope؟",
+      "audioKey": "eng12m.w.hop",
+      "options": [
+        "hop",
+        "hope"
+      ],
+      "answerIndex": 0,
+      "explainAr": "الكلمة قصيرة بدون e فهي hop."
+    },
+    {
+      "promptAr": "اسمع: هل هي tub أم tube؟",
+      "audioKey": "eng12m.w.cube",
+      "options": [
+        "cub",
+        "cube"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت long u في cube."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "cape",
+      "icon": "🦸",
+      "meaningAr": "رداء البطل",
+      "phonemes": [
+        "c",
+        "a",
+        "p",
+        "e"
+      ],
+      "missingIndex": 3,
+      "missingOptions": [
+        "a",
+        "e",
+        "i"
+      ],
+      "audioKey": "eng12m.w.cape"
+    },
+    {
+      "word": "kite",
+      "icon": "🪁",
+      "meaningAr": "طائرة ورقية",
+      "phonemes": [
+        "k",
+        "i",
+        "t",
+        "e"
+      ],
+      "missingIndex": 3,
+      "missingOptions": [
+        "o",
+        "u",
+        "e"
+      ],
+      "audioKey": "eng12m.w.kite"
+    },
+    {
+      "word": "hope",
+      "icon": "🌟",
+      "meaningAr": "أمل",
+      "phonemes": [
+        "h",
+        "o",
+        "p",
+        "e"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "o",
+        "a",
+        "i"
+      ],
+      "audioKey": "eng12m.w.hope"
+    },
+    {
+      "word": "cube",
+      "icon": "🧊",
+      "meaningAr": "مكعب",
+      "phonemes": [
+        "c",
+        "u",
+        "b",
+        "e"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "a",
+        "u",
+        "o"
+      ],
+      "audioKey": "eng12m.w.cube"
+    }
+  ],
+  "examples": [
+    {
+      "label": "cape (a_e)",
+      "wordIndex": 0
+    },
+    {
+      "label": "Pete (e_e)",
+      "wordIndex": 1
+    },
+    {
+      "label": "kite (i_e)",
+      "wordIndex": 2
+    },
+    {
+      "label": "hope (o_e)",
+      "wordIndex": 3
+    },
+    {
+      "label": "cube (u_e)",
+      "wordIndex": 4
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.magice.kit_kite",
+      "prompt": "أضف e السحرية لكلمة kit — ماذا تصبح؟",
+      "options": [
+        "kit",
+        "kat",
+        "kite",
+        "kut"
+      ],
+      "answerIndex": 2,
+      "explain": "kit + magic e becomes kite.",
+      "audioKey": "eng12m.w.kite"
+    },
+    {
+      "skillId": "eng.fnd.magice.cub_cube",
+      "prompt": "أضف e السحرية لكلمة cub — ماذا تصبح؟",
+      "options": [
+        "cab",
+        "cub",
+        "cob",
+        "cube"
+      ],
+      "answerIndex": 3,
+      "explain": "cub + magic e becomes cube.",
+      "audioKey": "eng12m.w.cube"
+    },
+    {
+      "skillId": "eng.fnd.magice.hop_hope",
+      "prompt": "أي كلمة فيها صوت o الطويل؟",
+      "options": [
+        "hope",
+        "hop",
+        "hot",
+        "pot"
+      ],
+      "answerIndex": 0,
+      "explain": "Silent e makes o say its long name in hope.",
+      "audioKey": "eng12m.w.hope"
+    },
+    {
+      "skillId": "eng.fnd.magice.silent_rule",
+      "prompt": "ما الصوت الذي يصدره حرف e السحري في آخر الكلمة؟",
+      "options": [
+        "Long e",
+        "It is silent",
+        "Short e",
+        "Like z"
+      ],
+      "answerIndex": 1,
+      "explain": "Magic e stays silent and changes the vowel before it."
+    }
+  ],
+  "audioKeys": {
+    "title": "eng12m.title",
+    "goal": "eng12m.goal",
+    "labHint": "eng12m.lab"
+  },
+  "ttsTexts": {
+    "eng12m.title": "Magic E and silent E: a e, e e, i e, o e, and u e.",
+    "eng12m.goal": "Compare short words with long Magic E words for all five vowels.",
+    "eng12m.lab": "قارن بين الكلمة القصيرة بدون حرف e والكلمة الطويلة مع الساحر الصامت.",
+    "eng12m.s1": "حرف e الساكت في آخر الكلمة يجعل حرف العلة قبله يقول اسمه الطويل.",
+    "eng12m.w.cap": "cap",
+    "eng12m.w.cape": "cape",
+    "eng12m.w.pete": "Pete",
+    "eng12m.w.kit": "kit",
+    "eng12m.w.kite": "kite",
+    "eng12m.w.hop": "hop",
+    "eng12m.w.hope": "hope",
+    "eng12m.w.cub": "cub",
+    "eng12m.w.cube": "cube"
+  },
+  "ttsSay": {
+    "eng12m.s1": "الساحر الصامت e بيقعد ساكت في آخر الكلمة، ويبعت شرارة لحرف العلة اللي قبله عشان يقول اسمه الطويل!",
+    "eng12m.lab": "قارن بنفسك بين cap و cape، و kit و kite، و hop و hope، و cub و cube!"
+  }
+}

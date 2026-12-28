@@ -1,0 +1,349 @@
+{
+  "id": "foundation.eng-18-starter-grammar-reading",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Starter Grammar & Short Reading 👑",
+  "parentTitle": "تأسيس الإنجليزي ١٨: قواعد البداية (Pronouns, am/is/are, a/an, -s/-es, This/That, . ?) وقراءة فقرات قصيرة",
+  "goal": "أن يبني البطل جملًا صحيحة ويقرأ فقرة إنجليزية قصيرة كاملة الفهم من الصفر.",
+  "paperTask": "Write this mini story neatly: I am Anas. This is my red bag. Where are my books?",
+  "teachMePrompt": "اقرأ لبابا أو ماما الفقرة القصيرة كاملة، واشرح لهم متى نضع (a) ومتى (an)، ومتى (.) ومتى (?)!",
+  "dadQuestion": "سؤال مقترح للأب: «لماذا نقول an egg وليس a egg؟ ومتى نضيف es للجمع؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "👑",
+      "title": "Grammar Tools!",
+      "text": "I → am | He, She, It → is | We, They, You → are • an قبل صوت العلة (an egg, an apple) • الجمع بـ -s (cats) أو -es (boxes, buses) • This للقريب، That للبعيد • (. / ?).",
+      "audioKey": "eng18g.s1"
+    },
+    {
+      "icon": "📖",
+      "title": "Read Your First Mini Story!",
+      "text": "I am Anas. I have a red bag and an apple. My books are in the bag. That is my school bus! Where is my friend?",
+      "audioKey": "eng18g.s2"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "am / is / are",
+      "soundLabel": "Verb to Be",
+      "icon": "🤝",
+      "exampleWord": "I am / He is / They are",
+      "exampleAr": "أنا أكون / هو يكون / هم يكونون",
+      "tipAr": "I مع am، المفرد مع is، والجمع مع are!",
+      "nameAudioKey": "eng18g.ex1",
+      "soundAudioKey": "eng18g.ex2",
+      "exampleAudioKey": "eng18g.ex3"
+    },
+    {
+      "symbol": "a / an",
+      "soundLabel": "a cat / an egg",
+      "icon": "🍎",
+      "exampleWord": "an apple / an egg",
+      "exampleAr": "an قبل أصوات a, e, i, o, u",
+      "tipAr": "استخدم an قبل الكلمة التي تبدأ بصوت علة!",
+      "nameAudioKey": "eng18g.ex4",
+      "soundAudioKey": "eng18g.ex5",
+      "exampleAudioKey": "eng18g.ex5"
+    },
+    {
+      "symbol": "-s / -es",
+      "soundLabel": "cats / boxes",
+      "icon": "📦",
+      "exampleWord": "cats / buses / boxes",
+      "exampleAr": "نضيف -es بعد s, sh, ch, x, o",
+      "tipAr": "الجمع العادي يأخذ s، وبعد s/sh/ch/x/o نضيف es!",
+      "nameAudioKey": "eng18g.w.cats",
+      "soundAudioKey": "eng18g.w.boxes",
+      "exampleAudioKey": "eng18g.w.buses"
+    },
+    {
+      "symbol": "This / That",
+      "soundLabel": "Near vs Far",
+      "icon": "👉",
+      "exampleWord": "This is my pen.",
+      "exampleAr": "This للقريب • That للبعيد",
+      "tipAr": "للقريب This وللبعيد That!",
+      "nameAudioKey": "eng18g.ex6",
+      "soundAudioKey": "eng18g.ex7",
+      "exampleAudioKey": "eng18g.ex6"
+    },
+    {
+      "symbol": ". / ?",
+      "soundLabel": "Crown & Guard",
+      "icon": "🛡️",
+      "exampleWord": "Where is my book?",
+      "exampleAr": "حرف كبير في البداية، ثم (.) أو (?)",
+      "tipAr": "السؤال ينتهي بـ (?) والجملة العادية تنتهي بـ (.).",
+      "nameAudioKey": "eng18g.ex8",
+      "soundAudioKey": "eng18g.ex9",
+      "exampleAudioKey": "eng18g.ex9"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "cats",
+      "icon": "🐱",
+      "meaningAr": "قطط (جمع بـ s)",
+      "audioKey": "eng18g.w.cats",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        },
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        }
+      ]
+    },
+    {
+      "word": "this",
+      "icon": "👈",
+      "meaningAr": "هذا (للقريب)",
+      "audioKey": "eng18g.w.this",
+      "phonemes": [
+        {
+          "text": "th",
+          "audioKey": "engp.th_v"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        }
+      ]
+    },
+    {
+      "word": "that",
+      "icon": "👉",
+      "meaningAr": "ذلك (للبعيد)",
+      "audioKey": "eng18g.w.that",
+      "phonemes": [
+        {
+          "text": "th",
+          "audioKey": "engp.th_v"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "boxes",
+      "icon": "📦",
+      "meaningAr": "صناديق (جمع بـ es)",
+      "audioKey": "eng18g.w.boxes",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "o",
+          "audioKey": "en.human.v.o"
+        },
+        {
+          "text": "x",
+          "audioKey": "engp.x"
+        },
+        {
+          "text": "es",
+          "audioKey": "eng18g.p.es"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الجملة: هل هي خبرية (.) أم سؤال (؟)؟",
+      "audioKey": "eng18g.ex9",
+      "options": [
+        ". (Statement)",
+        "? (Question)"
+      ],
+      "answerIndex": 1,
+      "explainAr": "بدأت بـ Where فهي سؤال ينتهي بـ (?)."
+    },
+    {
+      "promptAr": "اسمع الجملة: هل تشير لقريب (This) أم بعيد (That)؟",
+      "audioKey": "eng18g.ex7",
+      "options": [
+        "That (بعيد)",
+        "This (قريب)"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت That وهي للمفرد البعيد."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "this",
+      "icon": "👈",
+      "meaningAr": "هذا (للقريب)",
+      "phonemes": [
+        "th",
+        "i",
+        "s"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "sh",
+        "th",
+        "ch"
+      ],
+      "audioKey": "eng18g.w.this"
+    },
+    {
+      "word": "that",
+      "icon": "👉",
+      "meaningAr": "ذلك (للبعيد)",
+      "phonemes": [
+        "th",
+        "a",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "i",
+        "o",
+        "a"
+      ],
+      "audioKey": "eng18g.w.that"
+    },
+    {
+      "word": "boxes",
+      "icon": "📦",
+      "meaningAr": "صناديق",
+      "phonemes": [
+        "b",
+        "o",
+        "x",
+        "es"
+      ],
+      "missingIndex": 3,
+      "missingOptions": [
+        "s",
+        "es",
+        "ed"
+      ],
+      "audioKey": "eng18g.w.boxes"
+    }
+  ],
+  "examples": [
+    {
+      "label": "cats (-s plural)",
+      "wordIndex": 0
+    },
+    {
+      "label": "this (near)",
+      "wordIndex": 1,
+      "audioKey": "eng18g.ex6"
+    },
+    {
+      "label": "that (far)",
+      "wordIndex": 2,
+      "audioKey": "eng18g.ex7"
+    },
+    {
+      "label": "boxes (-es plural)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.gram.am_is_are",
+      "prompt": "أكمل الجملة: We ___ good friends.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "was"
+      ],
+      "answerIndex": 2,
+      "explain": "Plural pronoun We takes are."
+    },
+    {
+      "skillId": "eng.fnd.gram.a_an",
+      "prompt": "اختر a أو an: I eat ___ egg every morning.",
+      "options": [
+        "a",
+        "an"
+      ],
+      "answerIndex": 1,
+      "explain": "egg starts with a vowel sound, so we use an."
+    },
+    {
+      "skillId": "eng.fnd.gram.plural_es",
+      "prompt": "ما جمع كلمة box؟",
+      "options": [
+        "boxs",
+        "boxes"
+      ],
+      "answerIndex": 1,
+      "explain": "Words ending in x, s, sh, ch, or o add -es."
+    },
+    {
+      "skillId": "eng.fnd.gram.reading_story",
+      "prompt": "في القصة القصيرة، ما الفاكهة التي في حقيبة أنس؟",
+      "options": [
+        "an apple",
+        "a banana",
+        "an orange",
+        "a pear"
+      ],
+      "answerIndex": 0,
+      "explain": "The story says: I have a red bag and an apple.",
+      "audioKey": "eng18g.s2"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng18g.title",
+    "goal": "eng18g.goal",
+    "labHint": "eng18g.lab"
+  },
+  "ttsTexts": {
+    "eng18g.title": "Starter grammar and short connected reading.",
+    "eng18g.goal": "Build sentences with pronouns, am, is, are, a, an, plurals, this, that, and read a short story.",
+    "eng18g.lab": "اضغط على كل بطاقة لتسمع جملًا كاملة وتقرأ فقرة قصيرة.",
+    "eng18g.s1": "نتعلّم الضمائر مع am و is و are، والفرق بين a و an، والجمع بـ s أو es، و This و That.",
+    "eng18g.s2": "I am Anas. I have a red bag and an apple. My books are in the bag. That is my school bus! Where is my friend?",
+    "eng18g.p.es": "iz",
+    "eng18g.ex1": "I am happy.",
+    "eng18g.ex2": "He is smart.",
+    "eng18g.ex3": "They are friends.",
+    "eng18g.ex4": "a cat.",
+    "eng18g.ex5": "an apple and an egg.",
+    "eng18g.ex6": "This is my pen.",
+    "eng18g.ex7": "That is a big tree.",
+    "eng18g.ex8": "Anas reads a book.",
+    "eng18g.ex9": "Where is my book?",
+    "eng18g.w.cats": "cats",
+    "eng18g.w.buses": "buses",
+    "eng18g.w.boxes": "boxes",
+    "eng18g.w.this": "this",
+    "eng18g.w.that": "that"
+  },
+  "ttsSay": {
+    "eng18g.s1": "يلا نقرأ جمل كاملة! I معاها am، المفرد معاه is، والجمع معاه are! و an قبل أصوات العلة، و This للقريب و That للبعيد!",
+    "eng18g.lab": "اسمع الجمل الكاملة والفقرة القصيرة وجرّب الإملاء!"
+  }
+}

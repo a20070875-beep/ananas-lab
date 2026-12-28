@@ -1,0 +1,387 @@
+{
+  "id": "foundation.eng-14-vowel-teams-2",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Vowel Teams 2 & Diphthongs (oo, ou, oi, aw) 🌙",
+  "parentTitle": "تأسيس الإنجليزي ١٤: فرق العلة الثانية والمدود المركبة (ue/ew, oo book/moon, ou/ow, oi/oy, aw/au)",
+  "goal": "أن يفرّق البطل بين oo القصيرة (book) والطويلة (moon) ويتقن ue/ew و ou/ow و oi/oy و aw/au.",
+  "paperTask": "Write: blue — new — book — moon — cloud — cow — coin — boy — saw.",
+  "teachMePrompt": "علّم بابا أو ماما الفرق بين oo في book (قصيرة) و moon (طويلة)، واقرأ لهم كلمات coin و boy و cloud و saw!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الفرق بين oo في book و oo في moon؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🌙",
+      "title": "Short oo vs Long oo & Diphthongs!",
+      "text": "فريق oo له صوتان: قصير في book وطويل في moon! ونضيف ue/ew (blue, new)، ou/ow (cloud, cow)، oi/oy (coin, boy)، و aw/au (saw, August)!",
+      "audioKey": "eng14v.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "ue / ew",
+      "soundLabel": "blue / new",
+      "icon": "💙",
+      "exampleWord": "blue / new",
+      "exampleAr": "أزرق / جديد",
+      "tipAr": "صوت oo طويل في آخر الكلمة غالبًا.",
+      "nameAudioKey": "eng14v.w.blue",
+      "soundAudioKey": "engp.ue",
+      "exampleAudioKey": "eng14v.w.new"
+    },
+    {
+      "symbol": "oo (short)",
+      "soundLabel": "oo (book)",
+      "icon": "📘",
+      "exampleWord": "book / look",
+      "exampleAr": "كتاب / ينظر",
+      "tipAr": "oo قصيرة وخفيفة كما في book!",
+      "nameAudioKey": "eng14v.w.book",
+      "soundAudioKey": "engp.oo_short",
+      "exampleAudioKey": "eng14v.w.book"
+    },
+    {
+      "symbol": "oo (long)",
+      "soundLabel": "oo (moon)",
+      "icon": "🌙",
+      "exampleWord": "moon / food",
+      "exampleAr": "قمر / طعام",
+      "tipAr": "oo طويلة وعميقة كما في moon!",
+      "nameAudioKey": "eng14v.w.moon",
+      "soundAudioKey": "engp.oo_long",
+      "exampleAudioKey": "eng14v.w.moon"
+    },
+    {
+      "symbol": "ou / ow",
+      "soundLabel": "cloud / cow",
+      "icon": "☁️",
+      "exampleWord": "cloud / cow",
+      "exampleAr": "سحابة / بقرة",
+      "tipAr": "صوت آو في cloud و cow!",
+      "nameAudioKey": "eng14v.w.cloud",
+      "soundAudioKey": "engp.ou",
+      "exampleAudioKey": "eng14v.w.cow"
+    },
+    {
+      "symbol": "oi / oy",
+      "soundLabel": "coin / boy",
+      "icon": "🪙",
+      "exampleWord": "coin / boy",
+      "exampleAr": "عملة / ولد",
+      "tipAr": "oi في الوسط (coin)، و oy في الآخر (boy)!",
+      "nameAudioKey": "eng14v.w.coin",
+      "soundAudioKey": "engp.oi",
+      "exampleAudioKey": "eng14v.w.boy"
+    },
+    {
+      "symbol": "aw / au",
+      "soundLabel": "saw / draw",
+      "icon": "✏️",
+      "exampleWord": "saw / draw",
+      "exampleAr": "رأى / يرسم",
+      "tipAr": "صوت مفتوح طويل في saw و draw!",
+      "nameAudioKey": "eng14v.w.saw",
+      "soundAudioKey": "engp.aw",
+      "exampleAudioKey": "eng14v.w.draw"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "blue",
+      "icon": "💙",
+      "meaningAr": "أزرق",
+      "audioKey": "eng14v.w.blue",
+      "phonemes": [
+        {
+          "text": "bl",
+          "audioKey": "engp.bl"
+        },
+        {
+          "text": "ue",
+          "audioKey": "engp.ue"
+        }
+      ]
+    },
+    {
+      "word": "book",
+      "icon": "📘",
+      "meaningAr": "كتاب (oo قصيرة)",
+      "audioKey": "eng14v.w.book",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "oo",
+          "audioKey": "engp.oo_short"
+        },
+        {
+          "text": "k",
+          "audioKey": "engp.k"
+        }
+      ]
+    },
+    {
+      "word": "moon",
+      "icon": "🌙",
+      "meaningAr": "قمر (oo طويلة)",
+      "audioKey": "eng14v.w.moon",
+      "phonemes": [
+        {
+          "text": "m",
+          "audioKey": "engp.m"
+        },
+        {
+          "text": "oo",
+          "audioKey": "engp.oo_long"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "coin",
+      "icon": "🪙",
+      "meaningAr": "عملة",
+      "audioKey": "eng14v.w.coin",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "oi",
+          "audioKey": "engp.oi"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "saw",
+      "icon": "👀",
+      "meaningAr": "رأى",
+      "audioKey": "eng14v.w.saw",
+      "phonemes": [
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        },
+        {
+          "text": "aw",
+          "audioKey": "engp.aw"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع: هل هي oo قصيرة (book) أم طويلة (moon)؟",
+      "audioKey": "eng14v.w.moon",
+      "options": [
+        "book",
+        "moon"
+      ],
+      "answerIndex": 1,
+      "explainAr": "moon فيها صوت oo الطويل."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng14v.w.coin",
+      "options": [
+        "coin",
+        "cow",
+        "cloud"
+      ],
+      "answerIndex": 0,
+      "explainAr": "coin فيها صوت oi."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng14v.w.blue",
+      "options": [
+        "book",
+        "boy",
+        "blue"
+      ],
+      "answerIndex": 2,
+      "explainAr": "blue فيها فريق ue."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "book",
+      "icon": "📘",
+      "meaningAr": "كتاب",
+      "phonemes": [
+        "b",
+        "oo",
+        "k"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "oo",
+        "oi",
+        "aw"
+      ],
+      "audioKey": "eng14v.w.book"
+    },
+    {
+      "word": "moon",
+      "icon": "🌙",
+      "meaningAr": "قمر",
+      "phonemes": [
+        "m",
+        "oo",
+        "n"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ou",
+        "oo",
+        "ue"
+      ],
+      "audioKey": "eng14v.w.moon"
+    },
+    {
+      "word": "coin",
+      "icon": "🪙",
+      "meaningAr": "عملة",
+      "phonemes": [
+        "c",
+        "oi",
+        "n"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "aw",
+        "oo",
+        "oi"
+      ],
+      "audioKey": "eng14v.w.coin"
+    },
+    {
+      "word": "blue",
+      "icon": "💙",
+      "meaningAr": "أزرق",
+      "phonemes": [
+        "bl",
+        "ue"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ue",
+        "aw",
+        "oi"
+      ],
+      "audioKey": "eng14v.w.blue"
+    }
+  ],
+  "examples": [
+    {
+      "label": "blue (bl - ue)",
+      "wordIndex": 0
+    },
+    {
+      "label": "book (short oo)",
+      "wordIndex": 1
+    },
+    {
+      "label": "moon (long oo)",
+      "wordIndex": 2
+    },
+    {
+      "label": "coin (c - oi - n)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.vt2.oo_short",
+      "prompt": "أي كلمة فيها صوت oo القصير؟",
+      "options": [
+        "moon",
+        "book",
+        "food",
+        "blue"
+      ],
+      "answerIndex": 1,
+      "explain": "book has short oo, while moon and food have long oo."
+    },
+    {
+      "skillId": "eng.fnd.vt2.oy_boy",
+      "prompt": "أي حرفين يكتبان الصوت المركب في آخر boy؟",
+      "options": [
+        "ou",
+        "aw",
+        "oy",
+        "ew"
+      ],
+      "answerIndex": 2,
+      "explain": "oy comes at the end of boy, while oi comes inside coin.",
+      "audioKey": "eng14v.w.boy"
+    },
+    {
+      "skillId": "eng.fnd.vt2.aw_saw",
+      "prompt": "استمع للكلمة (رأى) واختر فريق العلة في آخرها:",
+      "options": [
+        "oi",
+        "oo",
+        "ue",
+        "aw"
+      ],
+      "answerIndex": 3,
+      "explain": "saw uses aw at the end.",
+      "audioKey": "eng14v.w.saw"
+    },
+    {
+      "skillId": "eng.fnd.vt2.blend_moon",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "moon",
+        "book",
+        "coin",
+        "blue"
+      ],
+      "answerIndex": 0,
+      "explain": "m + long oo + n blends to moon.",
+      "audioSequence": [
+        "engp.m",
+        "engp.oo_long",
+        "engp.n"
+      ]
+    }
+  ],
+  "audioKeys": {
+    "title": "eng14v.title",
+    "goal": "eng14v.goal",
+    "labHint": "eng14v.lab"
+  },
+  "ttsTexts": {
+    "eng14v.title": "Vowel teams part two and diphthongs.",
+    "eng14v.goal": "Learn ue, ew, short and long oo, ou, ow, oi, oy, aw, and au.",
+    "eng14v.lab": "قارن بين oo القصيرة في book والطويلة في moon واستمع لباقي الفرق.",
+    "eng14v.s1": "لفريق oo صوتان، قصير في book وطويل في moon، ونضيف اليوم ue و ou و oi و aw.",
+    "eng14v.w.blue": "blue",
+    "eng14v.w.new": "new",
+    "eng14v.w.book": "book",
+    "eng14v.w.moon": "moon",
+    "eng14v.w.cloud": "cloud",
+    "eng14v.w.cow": "cow",
+    "eng14v.w.coin": "coin",
+    "eng14v.w.boy": "boy",
+    "eng14v.w.saw": "saw",
+    "eng14v.w.draw": "draw"
+  },
+  "ttsSay": {
+    "eng14v.s1": "ركّز في الفرق الجميل بين book القصيرة و moon الطويلة، ومعاهم blue و coin و cloud و saw!",
+    "eng14v.lab": "اضغط على الأذن الذكية وفرّق بين oo القصيرة والطويلة!"
+  }
+}

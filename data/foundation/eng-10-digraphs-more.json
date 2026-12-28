@@ -1,0 +1,381 @@
+{
+  "id": "foundation.eng-10-digraphs-more",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Digraphs 2: ph, wh, ng, tch, dge 🤝",
+  "parentTitle": "تأسيس الإنجليزي ١٠: الأصوات المركبة الثانية (ph, wh, ng, tch, dge) ومراجعة كاملة",
+  "goal": "أن يقرأ البطل كلمات ph و wh و ng و tch و dge ويعرف أنها تُنطق صوتًا واحدًا فقط في صندوق واحد.",
+  "paperTask": "Write: phone — whale — ring — catch — bridge.",
+  "teachMePrompt": "علّم بابا أو ماما أن tch صوتها مثل ch في catch، و dge صوتها مثل j في bridge، و ph مثل f في phone!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الحرفين اللي بيعملوا صوت f في phone؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🌉",
+      "title": "More Twin & Triple Teams!",
+      "text": "الآن نضيف ph (phone)، و wh (whale)، و ng (ring)، و tch (catch — صوت تش)، و dge (bridge — صوت جـ)!",
+      "audioKey": "eng10d.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "ph",
+      "soundLabel": "ph (phone — مثل f)",
+      "icon": "📱",
+      "exampleWord": "phone",
+      "exampleAr": "هاتف",
+      "tipAr": "الحرفان ph معًا صوتهما مثل f!",
+      "nameAudioKey": "eng10d.w.phone",
+      "soundAudioKey": "engp.f",
+      "exampleAudioKey": "eng10d.w.phone"
+    },
+    {
+      "symbol": "wh",
+      "soundLabel": "wh (whale — مثل w)",
+      "icon": "🐋",
+      "exampleWord": "whale / when",
+      "exampleAr": "حوت / متى",
+      "tipAr": "في معظم الكلمات يُنطق wh مثل w!",
+      "nameAudioKey": "eng10d.w.whale",
+      "soundAudioKey": "engp.w",
+      "exampleAudioKey": "eng10d.w.when"
+    },
+    {
+      "symbol": "ng",
+      "soundLabel": "ng (ring — أنفي)",
+      "icon": "💍",
+      "exampleWord": "ring / king",
+      "exampleAr": "خاتم / ملك",
+      "tipAr": "صوت أنفي خفيف في آخر الكلمة!",
+      "nameAudioKey": "eng10d.w.ring",
+      "soundAudioKey": "engp.ng",
+      "exampleAudioKey": "eng10d.w.king"
+    },
+    {
+      "symbol": "tch",
+      "soundLabel": "tch (catch — تش)",
+      "icon": "⚾",
+      "exampleWord": "catch / watch",
+      "exampleAr": "يمسك / ساعة يد",
+      "tipAr": "بعد حركة قصيرة نكتب tch بصوت ch واحد!",
+      "nameAudioKey": "eng10d.w.catch",
+      "soundAudioKey": "engp.tch",
+      "exampleAudioKey": "eng10d.w.catch"
+    },
+    {
+      "symbol": "dge",
+      "soundLabel": "dge (bridge — جـ)",
+      "icon": "🌉",
+      "exampleWord": "bridge / badge",
+      "exampleAr": "جسر / شارة",
+      "tipAr": "بعد حركة قصيرة في الآخر نكتب dge بصوت j واحد!",
+      "nameAudioKey": "eng10d.w.bridge",
+      "soundAudioKey": "engp.dge",
+      "exampleAudioKey": "eng10d.w.badge"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "king",
+      "icon": "👑",
+      "meaningAr": "ملك",
+      "audioKey": "eng10d.w.king",
+      "phonemes": [
+        {
+          "text": "k",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "ng",
+          "audioKey": "engp.ng"
+        }
+      ]
+    },
+    {
+      "word": "when",
+      "icon": "⏰",
+      "meaningAr": "متى",
+      "audioKey": "eng10d.w.when",
+      "phonemes": [
+        {
+          "text": "wh",
+          "audioKey": "engp.w"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "ring",
+      "icon": "💍",
+      "meaningAr": "خاتم",
+      "audioKey": "eng10d.w.ring",
+      "phonemes": [
+        {
+          "text": "r",
+          "audioKey": "engp.r"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "ng",
+          "audioKey": "engp.ng"
+        }
+      ]
+    },
+    {
+      "word": "catch",
+      "icon": "⚾",
+      "meaningAr": "يمسك",
+      "audioKey": "eng10d.w.catch",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "tch",
+          "audioKey": "engp.tch"
+        }
+      ]
+    },
+    {
+      "word": "badge",
+      "icon": "🏅",
+      "meaningAr": "شارة",
+      "audioKey": "eng10d.w.badge",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "dge",
+          "audioKey": "engp.dge"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng10d.w.ring",
+      "options": [
+        "ring",
+        "king",
+        "wing"
+      ],
+      "answerIndex": 0,
+      "explainAr": "الكلمة تبدأ بـ r وتنتهي بـ ng فهي ring."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر النهاية الصحيحة:",
+      "audioKey": "eng10d.w.catch",
+      "options": [
+        "cap",
+        "catch",
+        "can"
+      ],
+      "answerIndex": 1,
+      "explainAr": "تنتهي بصوت tch (تش)."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر النهاية الصحيحة:",
+      "audioKey": "eng10d.w.badge",
+      "options": [
+        "bag",
+        "bat",
+        "badge"
+      ],
+      "answerIndex": 2,
+      "explainAr": "تنتهي بصوت dge (جـ)."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "when",
+      "icon": "⏰",
+      "meaningAr": "متى",
+      "phonemes": [
+        "wh",
+        "e",
+        "n"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "wh",
+        "ph",
+        "ng"
+      ],
+      "audioKey": "eng10d.w.when"
+    },
+    {
+      "word": "ring",
+      "icon": "💍",
+      "meaningAr": "خاتم",
+      "phonemes": [
+        "r",
+        "i",
+        "ng"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "tch",
+        "ng",
+        "dge"
+      ],
+      "audioKey": "eng10d.w.ring"
+    },
+    {
+      "word": "catch",
+      "icon": "⚾",
+      "meaningAr": "يمسك",
+      "phonemes": [
+        "c",
+        "a",
+        "tch"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "ng",
+        "dge",
+        "tch"
+      ],
+      "audioKey": "eng10d.w.catch"
+    },
+    {
+      "word": "badge",
+      "icon": "🏅",
+      "meaningAr": "شارة",
+      "phonemes": [
+        "b",
+        "a",
+        "dge"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "dge",
+        "tch",
+        "ng"
+      ],
+      "audioKey": "eng10d.w.badge"
+    }
+  ],
+  "examples": [
+    {
+      "label": "wh — when",
+      "wordIndex": 1
+    },
+    {
+      "label": "ng — ring",
+      "wordIndex": 2
+    },
+    {
+      "label": "tch — catch",
+      "wordIndex": 3
+    },
+    {
+      "label": "dge — badge",
+      "wordIndex": 4
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.dg2.ph_sound",
+      "prompt": "استمع للكلمة (هاتف) واختر الحرفين اللذين يصنعان صوت البداية:",
+      "options": [
+        "wh",
+        "ph",
+        "ng",
+        "tch"
+      ],
+      "answerIndex": 1,
+      "explain": "ph together sounds like f in phone.",
+      "audioKey": "eng10d.w.phone"
+    },
+    {
+      "skillId": "eng.fnd.dg2.ng_end",
+      "prompt": "أي صوت مركّب ينهي كلمتَي ring و king؟",
+      "options": [
+        "ph",
+        "wh",
+        "ng",
+        "dge"
+      ],
+      "answerIndex": 2,
+      "explain": "Both ring and king end with ng.",
+      "audioKey": "eng10d.w.ring"
+    },
+    {
+      "skillId": "eng.fnd.dg2.tch_end",
+      "prompt": "استمع للكلمة (يمسك) واختر النهاية الصوتية الصحيحة:",
+      "options": [
+        "ng",
+        "wh",
+        "ph",
+        "tch"
+      ],
+      "answerIndex": 3,
+      "explain": "catch ends with tch.",
+      "audioKey": "eng10d.w.catch"
+    },
+    {
+      "skillId": "eng.fnd.dg2.dge_end",
+      "prompt": "أي مقطع يكتب الصوت الأخير في badge و bridge؟",
+      "options": [
+        "dge",
+        "tch",
+        "ng",
+        "wh"
+      ],
+      "answerIndex": 0,
+      "explain": "dge makes one j sound after a short vowel.",
+      "audioKey": "eng10d.w.badge"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng10d.title",
+    "goal": "eng10d.goal",
+    "labHint": "eng10d.lab"
+  },
+  "ttsTexts": {
+    "eng10d.title": "Digraphs part two: p h, w h, n g, t c h, and d g e.",
+    "eng10d.goal": "Read ph, wh, ng, tch, and dge as single sound units inside words.",
+    "eng10d.lab": "درّب أذنك على الأصوات المركبة ph و wh و ng و tch و dge.",
+    "eng10d.s1": "حروف ph و wh و ng و tch و dge تجلس معًا في صندوق واحد وتصنع صوتًا واحدًا.",
+    "eng10d.w.phone": "phone",
+    "eng10d.w.whale": "whale",
+    "eng10d.w.when": "when",
+    "eng10d.w.ring": "ring",
+    "eng10d.w.king": "king",
+    "eng10d.w.catch": "catch",
+    "eng10d.w.bridge": "bridge",
+    "eng10d.w.badge": "badge"
+  },
+  "ttsSay": {
+    "eng10d.s1": "ph صوتها f زي phone، و wh صوتها w زي whale، و tch صوتها تش زي catch، و dge صوتها جـ زي bridge!",
+    "eng10d.lab": "اختار الوحدة الصوتية الكاملة من غير ما تفكها!"
+  }
+}

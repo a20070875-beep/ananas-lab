@@ -4,7 +4,7 @@
  * - خلط ترتيب الخيارات عشوائيًا عند عرض كل سؤال.
  */
 import { toAr, escHtml, renderSpeakBtn, renderLabeledSpeakBtn } from '../utils.js';
-import { playPop, playChime, playBoop } from '../audio.js';
+import { playPop, playChime, playBoop, playAudioSequence, stopAudio } from '../audio.js';
 import { recordSkillAttempt } from '../leitner.js';
 
 function shuffleOptions(options, answerIndex) {
@@ -50,7 +50,9 @@ export function renderQuizLab(container, { lesson, heading = '🎯 هيا نخت
       <div class="quiz-question-card">
         <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:8px;">
           <p class="quiz-prompt">${escHtml(q.prompt || '')}</p>
-          ${!lesson.audioPath && q.audioKey ? renderSpeakBtn(q.audioKey, 'اسمع السؤال') : ''}
+          ${!lesson.audioPath && Array.isArray(q.audioSequence) && q.audioSequence.length
+            ? `<button class="speak-btn" type="button" data-audio-seq="1" aria-label="اسمع الأصوات بالتتابع" title="اسمع الأصوات بالتتابع">🔊</button>`
+            : (!lesson.audioPath && q.audioKey ? renderSpeakBtn(q.audioKey, 'اسمع السؤال') : '')}
         </div>
         ${examMode ? `<div style="font-size:0.82rem; font-weight:800; color:#4338ca; margin-bottom:8px;">📝 حاول قراءة السؤال بنفسك أولًا ثم اضغط 🔊 إن احتجت.</div>` : ''}
         ${q.visual ? `<div class="quiz-visual">${escHtml(q.visual)}</div>` : ''}
@@ -71,12 +73,22 @@ export function renderQuizLab(container, { lesson, heading = '🎯 هيا نخت
       <div id="quizFeedbackMount"></div>
       <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-top:14px;">
         <button class="btn btn-outline btn-sm" type="button" id="quizPrevBtn" ${currentIdx === 0 ? 'disabled' : ''}>➡️ السابق</button>
-        ${!lesson.audioPath && q.audioKey ? renderLabeledSpeakBtn(q.audioKey, 'أعد سماع السؤال', 'btn btn-blue btn-sm') : ''}
+        ${!lesson.audioPath && Array.isArray(q.audioSequence) && q.audioSequence.length
+          ? `<button class="btn btn-blue btn-sm" type="button" data-audio-seq="1">🔊 اسمع الأصوات بالتتابع</button>`
+          : (!lesson.audioPath && q.audioKey ? renderLabeledSpeakBtn(q.audioKey, 'أعد سماع السؤال', 'btn btn-blue btn-sm') : '')}
         <button class="btn btn-primary btn-sm" type="button" id="quizNextBtn">${currentIdx === questions.length - 1 ? '🏁 إنهاء التحدي' : 'السؤال التالي ⬅️'}</button>
       </div>
     `;
 
     const fbMount = container.querySelector('#quizFeedbackMount');
+
+    container.querySelectorAll('[data-audio-seq]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        e.preventDefault();
+        playAudioSequence(q.audioSequence, { gapMs: 350, examMode });
+      });
+    });
 
     container.querySelector('#quizHintBtn')?.addEventListener('click', () => {
       usedHintOnCurrent = true;
@@ -129,6 +141,7 @@ export function renderQuizLab(container, { lesson, heading = '🎯 هيا نخت
     });
 
     container.querySelector('#quizPrevBtn')?.addEventListener('click', () => {
+      stopAudio();
       playPop();
       if (currentIdx > 0) {
         currentIdx -= 1;
@@ -138,6 +151,7 @@ export function renderQuizLab(container, { lesson, heading = '🎯 هيا نخت
     });
 
     container.querySelector('#quizNextBtn')?.addEventListener('click', () => {
+      stopAudio();
       playPop();
       if (currentIdx < questions.length - 1) {
         currentIdx += 1;

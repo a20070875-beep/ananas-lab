@@ -1,0 +1,364 @@
+{
+  "id": "foundation.eng-13-vowel-teams-1",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Vowel Teams 1: ai/ay, ee/ea, igh/ie, oa/ow 🚂",
+  "parentTitle": "تأسيس الإنجليزي ١٣: فرق العلة الطويلة الأولى (ai/ay, ee/ea, igh/ie, oa/ow) مع صوت كل نمط",
+  "goal": "أن يقرأ البطل فرق العلة الطويلة الأولى ويعرف موقع كل فريق (ai في الوسط / ay في الآخر، oa/ow).",
+  "paperTask": "Write: rain — play — tree — read — light — pie — boat — snow.",
+  "teachMePrompt": "اشرح لبابا أو ماما الفرق بين ai و ay (rain / play)، واقرأ لهم كلمات tree و light و boat و snow!",
+  "dadQuestion": "سؤال مقترح للأب: «في كلمة play بنكتب ai ولا ay؟ ولماذا؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🚂",
+      "title": "Vowel Teams Work Together!",
+      "text": "حرفا علة معًا يصنعان صوتًا طويلًا واحدًا: ai/ay (rain, play)، ee/ea (tree, read)، igh/ie (light, pie)، oa/ow (boat, snow)!",
+      "audioKey": "eng13v.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "ai / ay",
+      "soundLabel": "long a (rain / play)",
+      "icon": "🌧️",
+      "exampleWord": "rain / play",
+      "exampleAr": "مطر / يلعب (ay في الآخر)",
+      "tipAr": "ai في الوسط، و ay في آخر الكلمة!",
+      "nameAudioKey": "eng13v.w.rain",
+      "soundAudioKey": "engp.ai",
+      "exampleAudioKey": "eng13v.w.play"
+    },
+    {
+      "symbol": "ee / ea",
+      "soundLabel": "long e (tree / read)",
+      "icon": "🌳",
+      "exampleWord": "tree / read",
+      "exampleAr": "شجرة / يقرأ",
+      "tipAr": "صوت e طويل وواضح!",
+      "nameAudioKey": "eng13v.w.tree",
+      "soundAudioKey": "engp.ee",
+      "exampleAudioKey": "eng13v.w.read"
+    },
+    {
+      "symbol": "igh / ie",
+      "soundLabel": "long i (light / pie)",
+      "icon": "💡",
+      "exampleWord": "light / pie",
+      "exampleAr": "ضوء / فطيرة",
+      "tipAr": "في igh الحرفان g و h صامتان فننطق long i فقط!",
+      "nameAudioKey": "eng13v.w.light",
+      "soundAudioKey": "engp.igh",
+      "exampleAudioKey": "eng13v.w.pie"
+    },
+    {
+      "symbol": "oa / ow",
+      "soundLabel": "long o (boat / snow)",
+      "icon": "⛵",
+      "exampleWord": "boat / snow",
+      "exampleAr": "قارب / ثلج",
+      "tipAr": "oa في الوسط و ow في آخر الكلمة!",
+      "nameAudioKey": "eng13v.w.boat",
+      "soundAudioKey": "engp.oa",
+      "exampleAudioKey": "eng13v.w.snow"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "rain",
+      "icon": "🌧️",
+      "meaningAr": "مطر",
+      "audioKey": "eng13v.w.rain",
+      "phonemes": [
+        {
+          "text": "r",
+          "audioKey": "engp.r"
+        },
+        {
+          "text": "ai",
+          "audioKey": "engp.ai"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "tree",
+      "icon": "🌳",
+      "meaningAr": "شجرة",
+      "audioKey": "eng13v.w.tree",
+      "phonemes": [
+        {
+          "text": "tr",
+          "audioKey": "engp.tr"
+        },
+        {
+          "text": "ee",
+          "audioKey": "engp.ee"
+        }
+      ]
+    },
+    {
+      "word": "light",
+      "icon": "💡",
+      "meaningAr": "ضوء",
+      "audioKey": "eng13v.w.light",
+      "phonemes": [
+        {
+          "text": "l",
+          "audioKey": "engp.l"
+        },
+        {
+          "text": "igh",
+          "audioKey": "engp.igh"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "boat",
+      "icon": "⛵",
+      "meaningAr": "قارب",
+      "audioKey": "eng13v.w.boat",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "oa",
+          "audioKey": "engp.oa"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "snow",
+      "icon": "❄️",
+      "meaningAr": "ثلج",
+      "audioKey": "eng13v.w.snow",
+      "phonemes": [
+        {
+          "text": "sn",
+          "audioKey": "engp.sn"
+        },
+        {
+          "text": "ow",
+          "audioKey": "engp.ow_long"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر الفريق الصحيح:",
+      "audioKey": "eng13v.w.rain",
+      "options": [
+        "rain",
+        "read",
+        "boat"
+      ],
+      "answerIndex": 0,
+      "explainAr": "rain فيها فريق ai."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng13v.w.light",
+      "options": [
+        "boat",
+        "light",
+        "tree"
+      ],
+      "answerIndex": 1,
+      "explainAr": "light فيها فريق igh (long i)."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng13v.w.boat",
+      "options": [
+        "rain",
+        "snow",
+        "boat"
+      ],
+      "answerIndex": 2,
+      "explainAr": "boat فيها فريق oa (long o)."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "rain",
+      "icon": "🌧️",
+      "meaningAr": "مطر",
+      "phonemes": [
+        "r",
+        "ai",
+        "n"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ee",
+        "ai",
+        "oa"
+      ],
+      "audioKey": "eng13v.w.rain"
+    },
+    {
+      "word": "tree",
+      "icon": "🌳",
+      "meaningAr": "شجرة",
+      "phonemes": [
+        "tr",
+        "ee"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ee",
+        "ai",
+        "igh"
+      ],
+      "audioKey": "eng13v.w.tree"
+    },
+    {
+      "word": "light",
+      "icon": "💡",
+      "meaningAr": "ضوء",
+      "phonemes": [
+        "l",
+        "igh",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "oa",
+        "ee",
+        "igh"
+      ],
+      "audioKey": "eng13v.w.light"
+    },
+    {
+      "word": "boat",
+      "icon": "⛵",
+      "meaningAr": "قارب",
+      "phonemes": [
+        "b",
+        "oa",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ai",
+        "oa",
+        "ee"
+      ],
+      "audioKey": "eng13v.w.boat"
+    }
+  ],
+  "examples": [
+    {
+      "label": "rain (r - ai - n)",
+      "wordIndex": 0
+    },
+    {
+      "label": "tree (tr - ee)",
+      "wordIndex": 1
+    },
+    {
+      "label": "light (l - igh - t)",
+      "wordIndex": 2
+    },
+    {
+      "label": "boat (b - oa - t)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.vt1.ay_end",
+      "prompt": "أي فريق علة يأتي غالبًا في آخر كلمة مثل play؟",
+      "options": [
+        "ai",
+        "ee",
+        "oa",
+        "ay"
+      ],
+      "answerIndex": 3,
+      "explain": "ai sits inside rain, and ay sits at the end of play.",
+      "audioKey": "eng13v.w.play"
+    },
+    {
+      "skillId": "eng.fnd.vt1.blend_tree",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "tree",
+        "rain",
+        "boat",
+        "snow"
+      ],
+      "answerIndex": 0,
+      "explain": "tr + ee blends to tree.",
+      "audioSequence": [
+        "engp.tr",
+        "engp.ee"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.vt1.igh_sound",
+      "prompt": "أي كلمة تضم مقطع igh لصوت long i؟",
+      "options": [
+        "boat",
+        "light",
+        "read",
+        "play"
+      ],
+      "answerIndex": 1,
+      "explain": "light uses igh for long i.",
+      "audioKey": "eng13v.w.light"
+    },
+    {
+      "skillId": "eng.fnd.vt1.oa_boat",
+      "prompt": "أي فريق علة يكتب صوت long o في boat؟",
+      "options": [
+        "ai",
+        "ee",
+        "oa",
+        "igh"
+      ],
+      "answerIndex": 2,
+      "explain": "b-oa-t uses oa for long o.",
+      "audioKey": "eng13v.w.boat"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng13v.title",
+    "goal": "eng13v.goal",
+    "labHint": "eng13v.lab"
+  },
+  "ttsTexts": {
+    "eng13v.title": "Long vowel teams part one: a i, a y, e e, e a, i g h, i e, o a, and o w.",
+    "eng13v.goal": "Read long vowel teams inside words like rain, play, tree, read, light, pie, boat, and snow.",
+    "eng13v.lab": "اسمع فرق العلة الطويلة الأولى وادمج كل مقطع بصوته الكامل.",
+    "eng13v.s1": "عندما يجتمع حرفا علة يصنعان صوتًا طويلًا واحدًا مثل rain و tree و light و boat.",
+    "eng13v.w.rain": "rain",
+    "eng13v.w.play": "play",
+    "eng13v.w.tree": "tree",
+    "eng13v.w.read": "read",
+    "eng13v.w.light": "light",
+    "eng13v.w.pie": "pie",
+    "eng13v.w.boat": "boat",
+    "eng13v.w.snow": "snow"
+  },
+  "ttsSay": {
+    "eng13v.s1": "فريقين من حروف العلة بيشتغلوا سوا! ai في rain، ay في play، ee في tree، igh في light، و oa في boat!",
+    "eng13v.lab": "اسمع صوت كل فريق كامل وجرّب الإملاء بالوحدات!"
+  }
+}

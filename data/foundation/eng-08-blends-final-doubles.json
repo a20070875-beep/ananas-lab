@@ -1,0 +1,395 @@
+{
+  "id": "foundation.eng-08-blends-final-doubles",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Final Blends & Double Letters (nd, mp, ll, ck) 🔔",
+  "parentTitle": "تأسيس الإنجليزي ٨: النهايات المدموجة (nd, nt, mp, nk) والحروف المضاعفة (ff, ll, ss, zz, ck) + جمل",
+  "goal": "أن يقرأ البطل النهايات المدموجة (nd, nt, mp, nk) ويعرف أن ff/ll/ss/zz/ck تُنطق صوتًا واحدًا فقط.",
+  "paperTask": "Write: hand — tent — lamp — pink — bell — duck — puff — kiss — buzz.",
+  "teachMePrompt": "اشرح لبابا أو ماما الفرق بين nd/mp (نسمع الصوتين) وبين ll/ss/ck (صوت واحد فقط)!",
+  "dadQuestion": "سؤال مقترح للأب: «في كلمة bell (جرس)، بننطق الـ ll صوت واحد ولا صوتين؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🔔",
+      "title": "Two Together at the End!",
+      "text": "في النهايات (nd, nt, mp, nk) نسمع الصوتين معًا: hand, tent, lamp, pink! أما الحروف التوأم (ff, ll, ss, zz, ck) فننطقها صوتًا واحدًا فقط: bell, duck, buzz!",
+      "audioKey": "eng08b.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "nd / nt",
+      "soundLabel": "hand / tent",
+      "icon": "✋",
+      "exampleWord": "hand / tent",
+      "exampleAr": "يد / خيمة",
+      "tipAr": "نسمع الصوتين بوضوح في آخر الكلمة!",
+      "nameAudioKey": "eng08b.w.hand",
+      "soundAudioKey": "engp.nd",
+      "exampleAudioKey": "eng08b.w.tent"
+    },
+    {
+      "symbol": "mp / nk",
+      "soundLabel": "lamp / pink",
+      "icon": "💡",
+      "exampleWord": "lamp / pink",
+      "exampleAr": "مصباح / وردي",
+      "tipAr": "mp مثل lamp، و nk مثل pink!",
+      "nameAudioKey": "eng08b.w.lamp",
+      "soundAudioKey": "engp.mp",
+      "exampleAudioKey": "eng08b.w.pink"
+    },
+    {
+      "symbol": "ff / ll / ss / zz",
+      "soundLabel": "Double = 1 Sound",
+      "icon": "🔔",
+      "exampleWord": "bell / kiss / buzz",
+      "exampleAr": "جرس / قُبلة / طنين",
+      "tipAr": "حرفان متشابهان في الآخر = صوت واحد فقط!",
+      "nameAudioKey": "eng08b.w.bell",
+      "soundAudioKey": "engp.l",
+      "exampleAudioKey": "eng08b.w.buzz"
+    },
+    {
+      "symbol": "ck",
+      "soundLabel": "ck = 1 sound (duck)",
+      "icon": "🦆",
+      "exampleWord": "duck",
+      "exampleAr": "بطة",
+      "tipAr": "بعد حركة قصيرة في آخر الكلمة نكتب ck وتُنطق صوت k واحدًا!",
+      "nameAudioKey": "eng08b.w.duck",
+      "soundAudioKey": "engp.k",
+      "exampleAudioKey": "eng08b.w.duck"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "hand",
+      "icon": "✋",
+      "meaningAr": "يد",
+      "audioKey": "eng08b.w.hand",
+      "phonemes": [
+        {
+          "text": "h",
+          "audioKey": "engp.h"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "nd",
+          "audioKey": "engp.nd"
+        }
+      ]
+    },
+    {
+      "word": "lamp",
+      "icon": "💡",
+      "meaningAr": "مصباح",
+      "audioKey": "eng08b.w.lamp",
+      "phonemes": [
+        {
+          "text": "l",
+          "audioKey": "engp.l"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "mp",
+          "audioKey": "engp.mp"
+        }
+      ]
+    },
+    {
+      "word": "bell",
+      "icon": "🔔",
+      "meaningAr": "جرس",
+      "audioKey": "eng08b.w.bell",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "ll",
+          "audioKey": "engp.l"
+        }
+      ]
+    },
+    {
+      "word": "duck",
+      "icon": "🦆",
+      "meaningAr": "بطة",
+      "audioKey": "eng08b.w.duck",
+      "phonemes": [
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        },
+        {
+          "text": "u",
+          "audioKey": "en.human.v.u"
+        },
+        {
+          "text": "ck",
+          "audioKey": "engp.k"
+        }
+      ]
+    },
+    {
+      "word": "tent",
+      "icon": "⛺",
+      "meaningAr": "خيمة",
+      "audioKey": "eng08b.w.tent",
+      "phonemes": [
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "nt",
+          "audioKey": "engp.nt"
+        }
+      ]
+    },
+    {
+      "word": "pink",
+      "icon": "💗",
+      "meaningAr": "وردي",
+      "audioKey": "eng08b.w.pink",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "nk",
+          "audioKey": "engp.nk"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر النهاية الصحيحة:",
+      "audioKey": "eng08b.w.lamp",
+      "options": [
+        "land",
+        "lamp",
+        "lab"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت نهاية mp في lamp."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر النهاية الصحيحة:",
+      "audioKey": "eng08b.w.hand",
+      "options": [
+        "hat",
+        "ham",
+        "hand"
+      ],
+      "answerIndex": 2,
+      "explainAr": "سمعت نهاية nd في hand."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng08b.w.duck",
+      "options": [
+        "duck",
+        "dug",
+        "dump"
+      ],
+      "answerIndex": 0,
+      "explainAr": "الكلمة تنتهي بصوت ck فهي duck."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "hand",
+      "icon": "✋",
+      "meaningAr": "يد",
+      "phonemes": [
+        "h",
+        "a",
+        "nd"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "mp",
+        "nd",
+        "nt"
+      ],
+      "audioKey": "eng08b.w.hand"
+    },
+    {
+      "word": "lamp",
+      "icon": "💡",
+      "meaningAr": "مصباح",
+      "phonemes": [
+        "l",
+        "a",
+        "mp"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "nd",
+        "nk",
+        "mp"
+      ],
+      "audioKey": "eng08b.w.lamp"
+    },
+    {
+      "word": "bell",
+      "icon": "🔔",
+      "meaningAr": "جرس",
+      "phonemes": [
+        "b",
+        "e",
+        "ll"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "ll",
+        "ss",
+        "ff"
+      ],
+      "audioKey": "eng08b.w.bell"
+    },
+    {
+      "word": "duck",
+      "icon": "🦆",
+      "meaningAr": "بطة",
+      "phonemes": [
+        "d",
+        "u",
+        "ck"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "ff",
+        "zz",
+        "ck"
+      ],
+      "audioKey": "eng08b.w.duck"
+    }
+  ],
+  "examples": [
+    {
+      "label": "nd / nt — hand",
+      "wordIndex": 0
+    },
+    {
+      "label": "mp / nk — lamp",
+      "wordIndex": 1,
+      "audioKey": "eng08b.sent1"
+    },
+    {
+      "label": "ff / ll / ss / zz — bell",
+      "wordIndex": 2
+    },
+    {
+      "label": "ck — duck",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.fb.end_lamp",
+      "prompt": "استمع للكلمة (مصباح) واختر النهاية المدموجة:",
+      "options": [
+        "nd",
+        "mp",
+        "nt",
+        "nk"
+      ],
+      "answerIndex": 1,
+      "explain": "lamp ends with m + p (mp).",
+      "audioKey": "eng08b.w.lamp"
+    },
+    {
+      "skillId": "eng.fnd.fb.double_bell",
+      "prompt": "كم صوتًا ينطق الحرفان ll في آخر كلمة bell؟",
+      "options": [
+        "Two sounds",
+        "Three sounds",
+        "One sound",
+        "Silent"
+      ],
+      "answerIndex": 2,
+      "explain": "Double letters ff, ll, ss, zz, and ck make one single sound."
+    },
+    {
+      "skillId": "eng.fnd.fb.ck_duck",
+      "prompt": "أي حرفين يكتبان الصوت الأخير في كلمة duck؟",
+      "options": [
+        "ff",
+        "ss",
+        "zz",
+        "ck"
+      ],
+      "answerIndex": 3,
+      "explain": "After a short vowel at the end of a short word, we write ck.",
+      "audioKey": "eng08b.w.duck"
+    },
+    {
+      "skillId": "eng.fnd.fb.blend_tent",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "tent",
+        "hand",
+        "lamp",
+        "pink"
+      ],
+      "answerIndex": 0,
+      "explain": "t + e + nt blends to tent.",
+      "audioSequence": [
+        "engp.t",
+        "en.human.v.e",
+        "engp.nt"
+      ]
+    }
+  ],
+  "audioKeys": {
+    "title": "eng08b.title",
+    "goal": "eng08b.goal",
+    "labHint": "eng08b.lab"
+  },
+  "ttsTexts": {
+    "eng08b.title": "Final consonant blends and double letters.",
+    "eng08b.goal": "Read ending blends nd, nt, mp, nk, and double letters ff, ll, ss, zz, and ck.",
+    "eng08b.lab": "شاهد كيف تجلس النهايات المدموجة والحروف المضاعفة في صندوق الأصوات.",
+    "eng08b.s1": "في النهايات المدموجة نسمع الصوتين معًا، أما الحروف المضاعفة مثل ff و ll و ss و zz و ck فننطقها صوتًا واحدًا.",
+    "eng08b.sent1": "A pink lamp is on the desk.",
+    "eng08b.w.hand": "hand",
+    "eng08b.w.tent": "tent",
+    "eng08b.w.lamp": "lamp",
+    "eng08b.w.pink": "pink",
+    "eng08b.w.bell": "bell",
+    "eng08b.w.duck": "duck",
+    "eng08b.w.kiss": "kiss",
+    "eng08b.w.buzz": "buzz"
+  },
+  "ttsSay": {
+    "eng08b.s1": "في آخر الكلمة زي nd و mp بنسمع الصوتين، إنما التوأم زي ll و ss و ff و zz و ck بننطقهم صوت واحد بس!",
+    "eng08b.lab": "اسمع النهاية كويس واختار الوحدة الصوتية الصح!"
+  }
+}

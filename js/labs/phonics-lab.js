@@ -15,6 +15,7 @@ const ALPHABET_KEYS = 'abcdefghijklmnopqrstuvwxyz'.split('');
 function shuffleCopy(list) {
   const arr = list.map((it, i) => ({ item: it, origIdx: i }));
   if (arr.length <= 1) return arr;
+  if (arr.length === 2) return [arr[1], arr[0]];
   const out = [];
   for (let i = 1; i < arr.length; i += 2) out.push(arr[i]);
   for (let i = 0; i < arr.length; i += 2) out.push(arr[i]);
@@ -182,13 +183,13 @@ export function renderPhonicsLab(container, { lesson, activeExample, examMode = 
       `;
     } else if (dictItems.length) {
       const dw = dictItems[dictIdx];
-      const blocks = Array.isArray(dw.phonemes) ? dw.phonemes : dw.word.split('');
+      const blocks = Array.isArray(dw.phonemes) && dw.phonemes.length ? dw.phonemes : dw.word.split('');
       const shuffled = shuffleCopy(blocks);
-      const missingIdx = dw.missingIndex !== undefined ? dw.missingIndex : Math.min(1, dw.word.length - 1);
-      const missingLetter = dw.word[missingIdx];
-      const missingChoices = Array.isArray(dw.missingOptions)
+      const missingIdx = dw.missingIndex !== undefined ? Math.min(Math.max(0, Number(dw.missingIndex)), blocks.length - 1) : Math.min(1, blocks.length - 1);
+      const missingUnit = String(blocks[missingIdx] ?? '');
+      const missingChoices = Array.isArray(dw.missingOptions) && dw.missingOptions.length
         ? dw.missingOptions
-        : shuffleCopy([missingLetter, missingLetter === 'a' ? 'e' : 'a', missingLetter === 'i' ? 'o' : 'i']).map((x) => x.item);
+        : shuffleCopy([missingUnit, missingUnit === 'a' ? 'e' : 'a', missingUnit === 'i' ? 'o' : 'i']).map((x) => x.item);
 
       let levelHtml = '';
       if (dictLevel === 1) {
@@ -216,15 +217,15 @@ export function renderPhonicsLab(container, { lesson, activeExample, examMode = 
         `;
       } else if (dictLevel === 2) {
         levelHtml = `
-          <div class="phonics-ar-tip" dir="rtl">المستوى ٢ (مطابق لسؤال Listening): اختر الحرف الناقص لإكمال الكلمة!</div>
+          <div class="phonics-ar-tip" dir="rtl">المستوى ٢ (مطابق لسؤال Listening): اختر الوحدة الصوتية الناقصة لإكمال الكلمة!</div>
           <div class="missing-word-display" dir="ltr">
-            ${dw.word.split('').map((ch, i) => `
-              <span class="mw-ch ${i === missingIdx ? 'mw-blank' : ''}">${i === missingIdx ? (missingChoice || '_') : escHtml(ch)}</span>
+            ${blocks.map((unit, i) => `
+              <span class="mw-ch ${i === missingIdx ? 'mw-blank' : ''}">${i === missingIdx ? escHtml(missingChoice || '___') : escHtml(unit)}</span>
             `).join('')}
           </div>
           <div class="quiz-options" dir="ltr">
             ${missingChoices.map((opt) => `
-              <button class="quiz-opt-btn ${missingChoice === opt ? (opt.toLowerCase() === missingLetter.toLowerCase() ? 'correct' : 'wrong') : ''}" type="button" data-ph-miss="${escHtml(opt)}">
+              <button class="quiz-opt-btn ${missingChoice === opt ? (String(opt).toLowerCase() === missingUnit.toLowerCase() ? 'correct' : 'wrong') : ''}" type="button" data-ph-miss="${escHtml(opt)}">
                 ${escHtml(opt)}
               </button>
             `).join('')}
@@ -457,8 +458,9 @@ export function renderPhonicsLab(container, { lesson, activeExample, examMode = 
         btn.addEventListener('click', () => {
           const val = btn.dataset.phMiss;
           missingChoice = val;
-          const mIdx = dw.missingIndex !== undefined ? dw.missingIndex : Math.min(1, dw.word.length - 1);
-          if (val.toLowerCase() === dw.word[mIdx].toLowerCase()) {
+          const mIdx = dw.missingIndex !== undefined ? Math.min(Math.max(0, Number(dw.missingIndex)), blocks.length - 1) : Math.min(1, blocks.length - 1);
+          const targetUnit = String(blocks[mIdx] ?? '');
+          if (String(val).toLowerCase() === targetUnit.toLowerCase()) {
             dictStatus = 'ok';
             playChime();
             markDone('dictation');

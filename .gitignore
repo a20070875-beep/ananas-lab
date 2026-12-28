@@ -3,3 +3,4 @@ source/
 __pycache__/
 *.tmp
 *.bak
+tools/en_audio_audit.html

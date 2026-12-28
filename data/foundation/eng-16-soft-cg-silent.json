@@ -1,0 +1,353 @@
+{
+  "id": "foundation.eng-16-soft-cg-silent",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Soft C/G & Silent Letters (city, ice, cage, knee) 👑",
+  "parentTitle": "تأسيس الإنجليزي ١٦: Soft C & Soft G (city, ice, giraffe, cage) والحروف الصامتة (kn, wr, mb)",
+  "goal": "أن يعرف البطل متى ينطق c كـ s و g كـ j أمام (e, i, y)، ويتعرّف على الحروف الصامتة في kn و wr و mb.",
+  "paperTask": "Write: city — ice — giraffe — cage — knee — write — lamb.",
+  "teachMePrompt": "علّم بابا أو ماما القاعدة السرية لـ Soft C و Soft G، وأخبرهم أي حرف صامت في knee و write و lamb!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الحرف اللي مش بيتنطق في كلمة lamb (خروف صغير)؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🦒",
+      "title": "Soft C/G & Quiet Friends!",
+      "text": "أمام الحروف الثلاثة (e, i, y) يصير c ناعمًا مثل s (city, ice)، و g ناعمًا مثل j (giraffe, cage)! وفي kn و wr و mb يوجد حرف صامت لا يُنطق!",
+      "audioKey": "eng16s.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "Soft C",
+      "soundLabel": "c + e/i/y → s",
+      "icon": "🏙️",
+      "exampleWord": "city / ice",
+      "exampleAr": "مدينة / ثلج",
+      "tipAr": "إذا جاء بعد c حرف e أو i أو y تُنطق ناعمة مثل s!",
+      "nameAudioKey": "eng16s.w.city",
+      "soundAudioKey": "engp.ce",
+      "exampleAudioKey": "eng16s.w.ice"
+    },
+    {
+      "symbol": "Soft G",
+      "soundLabel": "g + e/i/y → j",
+      "icon": "🦒",
+      "exampleWord": "giraffe / cage",
+      "exampleAr": "زرافة / قفص",
+      "tipAr": "أمام e أو i أو y تُنطق g ناعمة مثل j!",
+      "nameAudioKey": "eng16s.w.giraffe",
+      "soundAudioKey": "engp.ge",
+      "exampleAudioKey": "eng16s.w.cage"
+    },
+    {
+      "symbol": "kn",
+      "soundLabel": "silent k (knee)",
+      "icon": "🦵",
+      "exampleWord": "knee",
+      "exampleAr": "ركبة (k صامتة)",
+      "tipAr": "في kn حرف k لا يُنطق أبدًا!",
+      "nameAudioKey": "eng16s.w.knee",
+      "soundAudioKey": "engp.kn",
+      "exampleAudioKey": "eng16s.w.knee"
+    },
+    {
+      "symbol": "mb",
+      "soundLabel": "silent b (lamb)",
+      "icon": "🐑",
+      "exampleWord": "lamb",
+      "exampleAr": "خروف صغير (b صامتة)",
+      "tipAr": "في mb حرف b الأخير صامت!",
+      "nameAudioKey": "eng16s.w.lamb",
+      "soundAudioKey": "engp.mb",
+      "exampleAudioKey": "eng16s.w.lamb"
+    },
+    {
+      "symbol": "wr",
+      "soundLabel": "silent w (write)",
+      "icon": "✍️",
+      "exampleWord": "write",
+      "exampleAr": "يكتب (w صامتة)",
+      "tipAr": "في wr حرف w صامت!",
+      "nameAudioKey": "eng16s.w.write",
+      "soundAudioKey": "engp.wr",
+      "exampleAudioKey": "eng16s.w.write"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "ice",
+      "icon": "🧊",
+      "meaningAr": "ثلج (Soft C)",
+      "audioKey": "eng16s.w.ice",
+      "phonemes": [
+        {
+          "text": "i",
+          "audioKey": "engp.i_e"
+        },
+        {
+          "text": "ce",
+          "audioKey": "engp.ce"
+        }
+      ]
+    },
+    {
+      "word": "cage",
+      "icon": "🪺",
+      "meaningAr": "قفص (Soft G)",
+      "audioKey": "eng16s.w.cage",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "a",
+          "audioKey": "engp.a_e"
+        },
+        {
+          "text": "ge",
+          "audioKey": "engp.ge"
+        }
+      ]
+    },
+    {
+      "word": "knee",
+      "icon": "🦵",
+      "meaningAr": "ركبة (k صامتة)",
+      "audioKey": "eng16s.w.knee",
+      "phonemes": [
+        {
+          "text": "kn",
+          "audioKey": "engp.kn"
+        },
+        {
+          "text": "ee",
+          "audioKey": "engp.ee"
+        }
+      ]
+    },
+    {
+      "word": "lamb",
+      "icon": "🐑",
+      "meaningAr": "خروف صغير (b صامتة)",
+      "audioKey": "eng16s.w.lamb",
+      "phonemes": [
+        {
+          "text": "l",
+          "audioKey": "engp.l"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "mb",
+          "audioKey": "engp.mb"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng16s.w.city",
+      "options": [
+        "cat",
+        "city",
+        "ice"
+      ],
+      "answerIndex": 1,
+      "explainAr": "city تبدأ بصوت Soft C الناعم."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng16s.w.lamb",
+      "options": [
+        "lamp",
+        "land",
+        "lamb"
+      ],
+      "answerIndex": 2,
+      "explainAr": "في lamb حرف b الأخير صامت."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng16s.w.cage",
+      "options": [
+        "cage",
+        "cake",
+        "cat"
+      ],
+      "answerIndex": 0,
+      "explainAr": "في cage صوت ge ناعم مثل j."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "ice",
+      "icon": "🧊",
+      "meaningAr": "ثلج",
+      "phonemes": [
+        "i",
+        "ce"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ce",
+        "ge",
+        "kn"
+      ],
+      "audioKey": "eng16s.w.ice"
+    },
+    {
+      "word": "cage",
+      "icon": "🪺",
+      "meaningAr": "قفص",
+      "phonemes": [
+        "c",
+        "a",
+        "ge"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "ce",
+        "ge",
+        "mb"
+      ],
+      "audioKey": "eng16s.w.cage"
+    },
+    {
+      "word": "knee",
+      "icon": "🦵",
+      "meaningAr": "ركبة",
+      "phonemes": [
+        "kn",
+        "ee"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "wr",
+        "mb",
+        "kn"
+      ],
+      "audioKey": "eng16s.w.knee"
+    },
+    {
+      "word": "lamb",
+      "icon": "🐑",
+      "meaningAr": "خروف صغير",
+      "phonemes": [
+        "l",
+        "a",
+        "mb"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "kn",
+        "wr",
+        "mb"
+      ],
+      "audioKey": "eng16s.w.lamb"
+    }
+  ],
+  "examples": [
+    {
+      "label": "Soft C — ice (i - ce)",
+      "wordIndex": 0
+    },
+    {
+      "label": "Soft G — cage (c - a - ge)",
+      "wordIndex": 1
+    },
+    {
+      "label": "kn — knee (k صامتة)",
+      "wordIndex": 2
+    },
+    {
+      "label": "mb — lamb (b صامتة)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.sc.soft_c",
+      "prompt": "ما صوت حرف c في كلمتَي city و ice؟",
+      "options": [
+        "Hard c (cat)",
+        "Soft s (sun)",
+        "Silent",
+        "Like z"
+      ],
+      "answerIndex": 1,
+      "explain": "Before e, i, or y, c sounds soft like s.",
+      "audioKey": "eng16s.w.city"
+    },
+    {
+      "skillId": "eng.fnd.sc.silent_k",
+      "prompt": "أي حرف صامت لا يُنطق في كلمة knee؟",
+      "options": [
+        "n",
+        "e",
+        "k",
+        "r"
+      ],
+      "answerIndex": 2,
+      "explain": "In kn words like knee, the k is silent.",
+      "audioKey": "eng16s.w.knee"
+    },
+    {
+      "skillId": "eng.fnd.sc.silent_w",
+      "prompt": "أي حرف صامت لا يُنطق في كلمة write؟",
+      "options": [
+        "r",
+        "t",
+        "i",
+        "w"
+      ],
+      "answerIndex": 3,
+      "explain": "In wr words like write, the w is silent.",
+      "audioKey": "eng16s.w.write"
+    },
+    {
+      "skillId": "eng.fnd.sc.blend_knee",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "knee",
+        "ice",
+        "cage",
+        "lamb"
+      ],
+      "answerIndex": 0,
+      "explain": "kn + ee blends to knee.",
+      "audioSequence": [
+        "engp.kn",
+        "engp.ee"
+      ]
+    }
+  ],
+  "audioKeys": {
+    "title": "eng16s.title",
+    "goal": "eng16s.goal",
+    "labHint": "eng16s.lab"
+  },
+  "ttsTexts": {
+    "eng16s.title": "Soft C, soft G, and silent letters.",
+    "eng16s.goal": "Read soft c and g words and recognize silent letters in kn, wr, and mb.",
+    "eng16s.lab": "درّب أذنك على Soft C و Soft G والحروف الصامتة في kn و wr و mb.",
+    "eng16s.s1": "أمام e و i و y تصير c و g ناعمتين، وفي kn و wr و mb هناك حرف صامت لا يُنطق.",
+    "eng16s.w.city": "city",
+    "eng16s.w.ice": "ice",
+    "eng16s.w.giraffe": "giraffe",
+    "eng16s.w.cage": "cage",
+    "eng16s.w.knee": "knee",
+    "eng16s.w.write": "write",
+    "eng16s.w.lamb": "lamb"
+  },
+  "ttsSay": {
+    "eng16s.s1": "لو جه بعد c أو g حرف e أو i أو y بتبقى ناعمة زي city و giraffe و cage! وفي knee و write و lamb في حرف ساكت مش بننطقه!",
+    "eng16s.lab": "اسمع الكلمات واختار الوحدة الصوتية الصح!"
+  }
+}

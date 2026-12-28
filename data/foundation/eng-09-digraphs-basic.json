@@ -1,0 +1,375 @@
+{
+  "id": "foundation.eng-09-digraphs-basic",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Digraphs 1: sh, ch, th (thumb & this) 🤝",
+  "parentTitle": "تأسيس الإنجليزي ٩: الأصوات المركبة الأولى (sh, ch, th المهموس thumb و th المجهور this) + مقارنة سمعية",
+  "goal": "أن يتقن البطل أصوات sh و ch و th بنوعيه (ث في thumb / ذ في this) ويفرّق بينها وبين s و c و t.",
+  "paperTask": "Write: ship — sip | chat — cat | thin — tin | this — that.",
+  "teachMePrompt": "علّم بابا أو ماما الفرق بين th المهموسة (ث في thumb) و th المجهورة (ذ في this)، وقارن sip/ship و cat/chat!",
+  "dadQuestion": "سؤال مقترح للأب: «لما تقول this بتحس باهتزاز في الحلق ولا هواء بس؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🚢",
+      "title": "Two Letters, One Brand-New Sound!",
+      "text": "حرفا s+h يصنعان صوت ش (ship)، و c+h يصنعان تش (chat)، و t+h لهما صوتان: ث مهموسة (thumb) و ذ مجهورة (this)!",
+      "audioKey": "eng09d.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "sh",
+      "soundLabel": "sh (ship — ش)",
+      "icon": "🚢",
+      "exampleWord": "ship",
+      "exampleAr": "سفينة (مقابل sip)",
+      "tipAr": "صوت الهدوء الناعم: ششش!",
+      "nameAudioKey": "eng09d.w.ship",
+      "soundAudioKey": "engp.sh",
+      "exampleAudioKey": "eng09d.w.ship"
+    },
+    {
+      "symbol": "ch",
+      "soundLabel": "ch (chat — تش)",
+      "icon": "💬",
+      "exampleWord": "chat / chip",
+      "exampleAr": "دردشة / شريحة (مقابل cat)",
+      "tipAr": "صوت القطار الخاطف: تش!",
+      "nameAudioKey": "eng09d.w.chat",
+      "soundAudioKey": "engp.ch",
+      "exampleAudioKey": "eng09d.w.chip"
+    },
+    {
+      "symbol": "th (ث)",
+      "soundLabel": "th (thumb — مهموس)",
+      "icon": "👍",
+      "exampleWord": "thumb / thin",
+      "exampleAr": "إبهام / رفيع (هواء بدون اهتزاز)",
+      "tipAr": "أخرج طرف لسانك قليلًا مع هواء ناعم فقط.",
+      "nameAudioKey": "eng09d.w.thumb",
+      "soundAudioKey": "engp.th_unv",
+      "exampleAudioKey": "eng09d.w.thin"
+    },
+    {
+      "symbol": "th (ذ)",
+      "soundLabel": "th (this — مجهور)",
+      "icon": "👉",
+      "exampleWord": "this / that",
+      "exampleAr": "هذا / ذلك (مع اهتزاز الحلق)",
+      "tipAr": "أخرج طرف لسانك قليلًا مع صوت مهتز.",
+      "nameAudioKey": "eng09d.w.this",
+      "soundAudioKey": "engp.th_v",
+      "exampleAudioKey": "eng09d.w.this"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "ship",
+      "icon": "🚢",
+      "meaningAr": "سفينة",
+      "audioKey": "eng09d.w.ship",
+      "phonemes": [
+        {
+          "text": "sh",
+          "audioKey": "engp.sh"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "chip",
+      "icon": "🍟",
+      "meaningAr": "شريحة بطاطس",
+      "audioKey": "eng09d.w.chip",
+      "phonemes": [
+        {
+          "text": "ch",
+          "audioKey": "engp.ch"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "thin",
+      "icon": "📏",
+      "meaningAr": "رفيع (ث)",
+      "audioKey": "eng09d.w.thin",
+      "phonemes": [
+        {
+          "text": "th",
+          "audioKey": "engp.th_unv"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "this",
+      "icon": "👉",
+      "meaningAr": "هذا (ذ)",
+      "audioKey": "eng09d.w.this",
+      "phonemes": [
+        {
+          "text": "th",
+          "audioKey": "engp.th_v"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        }
+      ]
+    },
+    {
+      "word": "chat",
+      "icon": "💬",
+      "meaningAr": "دردشة",
+      "audioKey": "eng09d.w.chat",
+      "phonemes": [
+        {
+          "text": "ch",
+          "audioKey": "engp.ch"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "مقارنة s مقابل sh — اسمع واختر:",
+      "audioKey": "eng09d.w.ship",
+      "options": [
+        "sip",
+        "ship"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت sh الناعم (ش) في ship."
+    },
+    {
+      "promptAr": "مقارنة c مقابل ch — اسمع واختر:",
+      "audioKey": "eng09d.w.chat",
+      "options": [
+        "chat",
+        "cat"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت صوت ch (تش) في chat."
+    },
+    {
+      "promptAr": "مقارنة t مقابل th — اسمع واختر:",
+      "audioKey": "eng09d.w.thin",
+      "options": [
+        "tin",
+        "thin"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت th (ث) في thin."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "ship",
+      "icon": "🚢",
+      "meaningAr": "سفينة",
+      "phonemes": [
+        "sh",
+        "i",
+        "p"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "ch",
+        "sh",
+        "th"
+      ],
+      "audioKey": "eng09d.w.ship"
+    },
+    {
+      "word": "chat",
+      "icon": "💬",
+      "meaningAr": "دردشة",
+      "phonemes": [
+        "ch",
+        "a",
+        "t"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "sh",
+        "th",
+        "ch"
+      ],
+      "audioKey": "eng09d.w.chat"
+    },
+    {
+      "word": "thin",
+      "icon": "📏",
+      "meaningAr": "رفيع",
+      "phonemes": [
+        "th",
+        "i",
+        "n"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "th",
+        "sh",
+        "ch"
+      ],
+      "audioKey": "eng09d.w.thin"
+    },
+    {
+      "word": "this",
+      "icon": "👉",
+      "meaningAr": "هذا",
+      "phonemes": [
+        "th",
+        "i",
+        "s"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "sh",
+        "th",
+        "ch"
+      ],
+      "audioKey": "eng09d.w.this"
+    }
+  ],
+  "examples": [
+    {
+      "label": "sh — ship",
+      "wordIndex": 0,
+      "audioKey": "eng09d.sent1"
+    },
+    {
+      "label": "ch — chip",
+      "wordIndex": 1
+    },
+    {
+      "label": "th (ث) — thin",
+      "wordIndex": 2
+    },
+    {
+      "label": "th (ذ) — this",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.dg1.blend_ship",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "sip",
+        "chip",
+        "ship",
+        "thin"
+      ],
+      "answerIndex": 2,
+      "explain": "sh + i + p blends to ship.",
+      "audioSequence": [
+        "engp.sh",
+        "en.human.v.i",
+        "engp.p"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.dg1.th_voiced",
+      "prompt": "أي كلمة فيها صوت th المجهور (مثل ذ)؟",
+      "options": [
+        "thumb",
+        "thin",
+        "bath",
+        "this"
+      ],
+      "answerIndex": 3,
+      "explain": "this uses the buzzing th sound.",
+      "audioKey": "eng09d.w.this"
+    },
+    {
+      "skillId": "eng.fnd.dg1.listen_chip",
+      "prompt": "استمع للكلمة (شريحة) واختر الصوت المركّب في بدايتها:",
+      "options": [
+        "ch",
+        "sh",
+        "th",
+        "st"
+      ],
+      "answerIndex": 0,
+      "explain": "chip starts with ch.",
+      "audioKey": "eng09d.w.chip"
+    },
+    {
+      "skillId": "eng.fnd.dg1.blend_thin",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "tin",
+        "thin",
+        "this",
+        "chat"
+      ],
+      "answerIndex": 1,
+      "explain": "th + i + n blends to thin.",
+      "audioSequence": [
+        "engp.th_unv",
+        "en.human.v.i",
+        "engp.n"
+      ]
+    }
+  ],
+  "audioKeys": {
+    "title": "eng09d.title",
+    "goal": "eng09d.goal",
+    "labHint": "eng09d.lab"
+  },
+  "ttsTexts": {
+    "eng09d.title": "Digraphs part one: s h, c h, and t h.",
+    "eng09d.goal": "Learn sh, ch, and both sounds of th, and compare them with s, c, and t.",
+    "eng09d.lab": "اسمع الفرق بين الصوت المفرد والصوت المركب في مختبر الأذن الذكية.",
+    "eng09d.s1": "حرفا sh يصنعان صوت ش، و ch يصنعان تش، و th لها صوت ث مهموس في thumb وصوت ذ مجهور في this.",
+    "eng09d.sent1": "This ship is big.",
+    "eng09d.w.ship": "ship",
+    "eng09d.w.chip": "chip",
+    "eng09d.w.chat": "chat",
+    "eng09d.w.thumb": "thumb",
+    "eng09d.w.thin": "thin",
+    "eng09d.w.this": "this"
+  },
+  "ttsSay": {
+    "eng09d.s1": "اتنين حروف يمسكوا إيد بعض يعملوا صوت واحد! sh صوت ش، و ch صوت تش، و th صوت ث في thumb و ذ في this!",
+    "eng09d.lab": "قارن بودانك بين s و sh، و c و ch، و t و th!"
+  }
+}

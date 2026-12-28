@@ -1,0 +1,341 @@
+{
+  "id": "foundation.eng-17-sight-words-suffixes",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "24 Sight Words & Suffixes (-ing, -ed) ⭐",
+  "parentTitle": "تأسيس الإنجليزي ١٧: أهم ٢٤ كلمة بصرية شائعة + اللواحق الأساسية (-ing و -ed)",
+  "goal": "أن يحفظ البطل ٢٤ كلمة بصرية أساسية ويستخدم اللواحق (-ing للمستمر و -ed للماضي) داخل كلمات وجمل.",
+  "paperTask": "Write 6 sight words and two suffix pairs: play → playing / played | jump → jumping / jumped.",
+  "teachMePrompt": "اقرأ لبابا أو ماما مجموعات الكلمات البصرية، وقل لهم الفرق بين playing (الآن) و played (في الماضي)!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الفرق بين كلمة was وكلمة were؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "📸",
+      "title": "24 Camera Words + Suffixes!",
+      "text": "المجموعة ١: the, a, I, is, are, was • ٢: were, he, she, we, they, you • ٣: my, said, have, do, to, of • ٤: one, two, come, some, what, where! ونضيف (-ing) لما يحدث الآن و(-ed) للماضي!",
+      "audioKey": "eng17s.s1"
+    },
+    {
+      "icon": "🔊",
+      "title": "The 3 Sounds of -ed!",
+      "text": "اللاحقة -ed في آخر الفعل الماضي لها ٣ أصوات: (1) صوت t مثل jumped، (2) صوت d مثل played، (3) مقطع id مثل wanted بعد t أو d!",
+      "audioKey": "eng17s.s2"
+    }
+  ],
+  "labType": "wordbuilder",
+  "builderWords": [
+    {
+      "word": "the",
+      "icon": "📘",
+      "meaningAr": "مجموعة ١ — الـ",
+      "hintAr": "The sun is bright.",
+      "audioKey": "eng17s.w.the"
+    },
+    {
+      "word": "a",
+      "icon": "🍎",
+      "meaningAr": "مجموعة ١ — أداة نكرة",
+      "hintAr": "I see a cat.",
+      "audioKey": "eng17s.w.a"
+    },
+    {
+      "word": "I",
+      "icon": "🙋",
+      "meaningAr": "مجموعة ١ — أنا (كبير دائمًا)",
+      "hintAr": "I am happy.",
+      "audioKey": "eng17s.w.i_word"
+    },
+    {
+      "word": "is",
+      "icon": "✨",
+      "meaningAr": "مجموعة ١ — يكون (مفرد)",
+      "hintAr": "He is smart.",
+      "audioKey": "eng17s.w.is"
+    },
+    {
+      "word": "are",
+      "icon": "🤝",
+      "meaningAr": "مجموعة ١ — يكونون (جمع)",
+      "hintAr": "We are friends.",
+      "audioKey": "eng17s.w.are"
+    },
+    {
+      "word": "was",
+      "icon": "⏳",
+      "meaningAr": "مجموعة ١ — كان (مفرد ماضٍ)",
+      "hintAr": "It was sunny.",
+      "audioKey": "eng17s.w.was"
+    },
+    {
+      "word": "were",
+      "icon": "⏪",
+      "meaningAr": "مجموعة ٢ — كانوا (جمع ماضٍ)",
+      "hintAr": "They were ready.",
+      "audioKey": "eng17s.w.were"
+    },
+    {
+      "word": "he",
+      "icon": "👦",
+      "meaningAr": "مجموعة ٢ — هو",
+      "hintAr": "He can read.",
+      "audioKey": "eng17s.w.he"
+    },
+    {
+      "word": "she",
+      "icon": "👧",
+      "meaningAr": "مجموعة ٢ — هي",
+      "hintAr": "She likes art.",
+      "audioKey": "eng17s.w.she"
+    },
+    {
+      "word": "we",
+      "icon": "👨‍👦",
+      "meaningAr": "مجموعة ٢ — نحن",
+      "hintAr": "We love school.",
+      "audioKey": "eng17s.w.we"
+    },
+    {
+      "word": "they",
+      "icon": "👥",
+      "meaningAr": "مجموعة ٢ — هم",
+      "hintAr": "They play together.",
+      "audioKey": "eng17s.w.they"
+    },
+    {
+      "word": "you",
+      "icon": "👉",
+      "meaningAr": "مجموعة ٢ — أنت / أنتم",
+      "hintAr": "You are great!",
+      "audioKey": "eng17s.w.you"
+    },
+    {
+      "word": "my",
+      "icon": "🎒",
+      "meaningAr": "مجموعة ٣ — ملكي",
+      "hintAr": "This is my bag.",
+      "audioKey": "eng17s.w.my"
+    },
+    {
+      "word": "said",
+      "icon": "💬",
+      "meaningAr": "مجموعة ٣ — قال",
+      "hintAr": "Dad said hello.",
+      "audioKey": "eng17s.w.said"
+    },
+    {
+      "word": "have",
+      "icon": "🎁",
+      "meaningAr": "مجموعة ٣ — أملك / لدي",
+      "hintAr": "I have a pen.",
+      "audioKey": "eng17s.w.have"
+    },
+    {
+      "word": "do",
+      "icon": "⚡",
+      "meaningAr": "مجموعة ٣ — يفعل",
+      "hintAr": "Do your best.",
+      "audioKey": "eng17s.w.do"
+    },
+    {
+      "word": "to",
+      "icon": "➡️",
+      "meaningAr": "مجموعة ٣ — إلى",
+      "hintAr": "I go to school.",
+      "audioKey": "eng17s.w.to"
+    },
+    {
+      "word": "of",
+      "icon": "🧩",
+      "meaningAr": "مجموعة ٣ — مِن",
+      "hintAr": "A cup of milk.",
+      "audioKey": "eng17s.w.of"
+    },
+    {
+      "word": "one",
+      "icon": "1️⃣",
+      "meaningAr": "مجموعة ٤ — واحد",
+      "hintAr": "One red apple.",
+      "audioKey": "eng17s.w.one"
+    },
+    {
+      "word": "two",
+      "icon": "2️⃣",
+      "meaningAr": "مجموعة ٤ — اثنان",
+      "hintAr": "Two blue pens.",
+      "audioKey": "eng17s.w.two"
+    },
+    {
+      "word": "come",
+      "icon": "🏃",
+      "meaningAr": "مجموعة ٤ — تعال / يأتي",
+      "hintAr": "Come here please.",
+      "audioKey": "eng17s.w.come"
+    },
+    {
+      "word": "some",
+      "icon": "🧺",
+      "meaningAr": "مجموعة ٤ — بعض",
+      "hintAr": "Some fresh fruit.",
+      "audioKey": "eng17s.w.some"
+    },
+    {
+      "word": "what",
+      "icon": "❓",
+      "meaningAr": "مجموعة ٤ — ما / ماذا",
+      "hintAr": "What is this?",
+      "audioKey": "eng17s.w.what"
+    },
+    {
+      "word": "where",
+      "icon": "📍",
+      "meaningAr": "مجموعة ٤ — أين",
+      "hintAr": "Where is my book?",
+      "audioKey": "eng17s.w.where"
+    },
+    {
+      "word": "playing",
+      "icon": "⚽",
+      "meaningAr": "لاحقة -ing (يلعب الآن)",
+      "hintAr": "He is playing now.",
+      "audioKey": "eng17s.w.playing"
+    },
+    {
+      "word": "played",
+      "icon": "⏪",
+      "meaningAr": "لاحقة -ed (لعب في الماضي)",
+      "hintAr": "We played yesterday.",
+      "audioKey": "eng17s.w.played"
+    },
+    {
+      "word": "jumped",
+      "icon": "🦘",
+      "meaningAr": "لاحقة -ed بصوت t (قفز)",
+      "hintAr": "ننطق -ed هنا مثل t: jumpt!",
+      "audioKey": "eng17s.w.jumped"
+    },
+    {
+      "word": "wanted",
+      "icon": "🙏",
+      "meaningAr": "لاحقة -ed بصوت id (أراد)",
+      "hintAr": "بعد t أو d ننطق -ed مقطعًا كاملًا: want-id!",
+      "audioKey": "eng17s.w.wanted"
+    }
+  ],
+  "examples": [
+    {
+      "label": "the, a, I, is, are, was",
+      "wordIndex": 0
+    },
+    {
+      "label": "were, he, she, we, they, you",
+      "wordIndex": 6
+    },
+    {
+      "label": "playing (-ing = now)",
+      "wordIndex": 24
+    },
+    {
+      "label": "played (-ed = past)",
+      "wordIndex": 25
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.sight.was_were",
+      "prompt": "أكمل الجملة: They ___ happy yesterday.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explain": "Plural past uses were with they and we."
+    },
+    {
+      "skillId": "eng.fnd.sight.said_past",
+      "prompt": "أكمل الجملة: Dad ___ hello to us.",
+      "options": [
+        "some",
+        "where",
+        "said",
+        "two"
+      ],
+      "answerIndex": 2,
+      "explain": "said means spoke in the past."
+    },
+    {
+      "skillId": "eng.fnd.suf.ing_now",
+      "prompt": "أكمل الجملة: She is ___ right now.",
+      "options": [
+        "played",
+        "play",
+        "two",
+        "playing"
+      ],
+      "answerIndex": 3,
+      "explain": "Add -ing for an action happening right now.",
+      "audioKey": "eng17s.w.playing"
+    },
+    {
+      "skillId": "eng.fnd.suf.ed_past",
+      "prompt": "أكمل الجملة: We ___ football yesterday.",
+      "options": [
+        "played",
+        "playing",
+        "where",
+        "one"
+      ],
+      "answerIndex": 0,
+      "explain": "Add -ed for an action in the past.",
+      "audioKey": "eng17s.w.played"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng17s.title",
+    "goal": "eng17s.goal",
+    "labHint": "eng17s.lab"
+  },
+  "ttsTexts": {
+    "eng17s.title": "Twenty-four sight words and suffixes i n g and e d.",
+    "eng17s.goal": "Build twenty-four sight words and read verbs with -ing and -ed endings.",
+    "eng17s.lab": "اسمع الكلمة ثم ركّب حروفها من اليسار لليمين.",
+    "eng17s.s1": "الكلمات البصرية نحفظها بالعين والأذن، ومع اللواحق ing للآن و ed للماضي نقرأ جملًا أكثر.",
+    "eng17s.w.the": "the",
+    "eng17s.w.a": "a",
+    "eng17s.w.i_word": "I",
+    "eng17s.w.is": "is",
+    "eng17s.w.are": "are",
+    "eng17s.w.was": "was",
+    "eng17s.w.were": "were",
+    "eng17s.w.he": "he",
+    "eng17s.w.she": "she",
+    "eng17s.w.we": "we",
+    "eng17s.w.they": "they",
+    "eng17s.w.you": "you",
+    "eng17s.w.my": "my",
+    "eng17s.w.said": "said",
+    "eng17s.w.have": "have",
+    "eng17s.w.do": "do",
+    "eng17s.w.to": "to",
+    "eng17s.w.of": "of",
+    "eng17s.w.one": "one",
+    "eng17s.w.two": "two",
+    "eng17s.w.come": "come",
+    "eng17s.w.some": "some",
+    "eng17s.w.what": "what",
+    "eng17s.w.where": "where",
+    "eng17s.w.playing": "playing",
+    "eng17s.w.played": "played",
+    "eng17s.s2": "لللاحقة e d ثلاثة أصوات: صوت t في jumped، وصوت d في played، ومقطع id في wanted.",
+    "eng17s.w.jumped": "jumped",
+    "eng17s.w.wanted": "wanted"
+  },
+  "ttsSay": {
+    "eng17s.s1": "دول ٢٤ كلمة كاميرا بنشوفهم في كل قصة، وكمان playing يعني بيلعب دلوقتي و played يعني لعب إمبارح!",
+    "eng17s.lab": "اضغط Listen عشان تسمع الكلمة وبعدها ركّب حروفها من الشمال لليمين!",
+    "eng17s.s2": "خد بالك! اللاحقة e d في الماضي ليها ٣ أصوات: بتتنطق t في jumped، و d في played، و id في wanted بعد t أو d!"
+  }
+}

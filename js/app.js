@@ -252,7 +252,7 @@ const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=9b1', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9c2', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -261,7 +261,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=9b1`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9c2`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -296,13 +296,25 @@ function findLessonMeta(route) {
   return null;
 }
 
+const LEGACY_FOUNDATION_MAP = {
+  'foundation.eng-00-letter-sounds': 'foundation.eng-01-sounds-g1',
+  'foundation.eng-01-sounds-vowels': 'foundation.eng-05-short-vowels-cvc',
+  'foundation.eng-02-cvc-blending': 'foundation.eng-05-short-vowels-cvc',
+  'foundation.eng-03-tricky-sounds': 'foundation.eng-05-short-vowels-cvc',
+  'foundation.eng-04-digraphs': 'foundation.eng-07-digraphs',
+  'foundation.eng-05-magic-e': 'foundation.eng-08-magic-e',
+  'foundation.eng-06-exam-dictation-punct': 'foundation.eng-12-starter-grammar-sentences',
+  'foundation.eng-07-sight-words': 'foundation.eng-11-sight-words'
+};
+
 function findFoundationById(foundationId) {
   if (!indexData || !foundationId) return null;
+  const targetId = LEGACY_FOUNDATION_MAP[foundationId] || foundationId;
   const fSubj = indexData.subjects.find((s) => s.id === 'foundation');
   if (!fSubj) return null;
   for (const u of fSubj.units || []) {
     for (const l of u.lessons || []) {
-      if (l.id === foundationId || l.slug === foundationId) return l;
+      if (l.id === targetId || l.slug === targetId) return l;
     }
   }
   return null;
@@ -1082,7 +1094,7 @@ function renderReportView() {
     : 0;
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-B`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-C2`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
     `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | اكتشف: ${discoverPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
@@ -1361,7 +1373,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ananas-v9b-backup-${localDateStr()}.json`;
+    a.download = `ananas-v9c2-backup-${localDateStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -1445,7 +1457,7 @@ async function init() {
     loadFromCloud(false);
   }
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-    navigator.serviceWorker.register('./sw.js?v=9b1').catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=9c2').catch(() => {});
   }
 }
 

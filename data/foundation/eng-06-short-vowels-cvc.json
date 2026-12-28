@@ -1,0 +1,406 @@
+{
+  "id": "foundation.eng-06-short-vowels-cvc",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Short Vowels Mastery: a, e, i, o, u (CVC) 🎯",
+  "parentTitle": "تأسيس الإنجليزي ٦: إتقان الحروف المتحركة القصيرة (cap/cup, pen/pin, pat/pet/pit) + جمل CVC",
+  "goal": "أن يتقن البطل التمييز السمعي بين الحركات القصيرة الخمس داخل كلمات CVC وجمل قصيرة.",
+  "paperTask": "Write: cap / cup | pen / pin | pat / pet / pit — and read: A pet is in a pit.",
+  "teachMePrompt": "اقرأ لبابا أو ماما مجموعات التحدي: (cap/cup)، (pen/pin)، (pat/pet/pit) وفرّق بين كل صوت!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الحرف اللي يغيّر كلمة pet (حيوان أليف) إلى pit (حفرة)؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "😊",
+      "title": "One Vowel Changes Everything!",
+      "text": "حركة قصيرة واحدة تغيّر معنى الكلمة كلها: cap (قبعة) / cup (كوب)، pen (قلم) / pin (دبوس)، pat (يربّت) / pet (حيوان أليف) / pit (حفرة)!",
+      "audioKey": "eng06v.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "a",
+      "soundLabel": "short a (pat, cap)",
+      "icon": "🧢",
+      "exampleWord": "pat / cap",
+      "exampleAr": "يربّت / قبعة",
+      "tipAr": "فم مفتوح أكثر قليلًا نحو الأسفل.",
+      "nameAudioKey": "engn.a",
+      "soundAudioKey": "en.human.v.a",
+      "exampleAudioKey": "eng06v.w.pat"
+    },
+    {
+      "symbol": "e",
+      "soundLabel": "short e (pet, pen)",
+      "icon": "🐶",
+      "exampleWord": "pet / pen",
+      "exampleAr": "حيوان أليف / قلم",
+      "tipAr": "ابتسامة متوسطة مفتوحة قليلًا.",
+      "nameAudioKey": "engn.e",
+      "soundAudioKey": "en.human.v.e",
+      "exampleAudioKey": "eng06v.w.pet"
+    },
+    {
+      "symbol": "i",
+      "soundLabel": "short i (pit, pin)",
+      "icon": "📌",
+      "exampleWord": "pit / pin",
+      "exampleAr": "حفرة / دبوس",
+      "tipAr": "كسرة قصيرة سريعة جدًا.",
+      "nameAudioKey": "engn.i",
+      "soundAudioKey": "en.human.v.i",
+      "exampleAudioKey": "eng06v.w.pit"
+    },
+    {
+      "symbol": "o",
+      "soundLabel": "short o (pot, hot)",
+      "icon": "🍲",
+      "exampleWord": "pot / hot",
+      "exampleAr": "قِدر / ساخن",
+      "tipAr": "فم دائري مفتوح مثل حرف o.",
+      "nameAudioKey": "engn.o",
+      "soundAudioKey": "en.human.v.o",
+      "exampleAudioKey": "eng06v.w.pot"
+    },
+    {
+      "symbol": "u",
+      "soundLabel": "short u (cup, hut)",
+      "icon": "☕",
+      "exampleWord": "cup / hut",
+      "exampleAr": "كوب / كوخ",
+      "tipAr": "صوت قصير مريح وخفيف.",
+      "nameAudioKey": "engn.u",
+      "soundAudioKey": "en.human.v.u",
+      "exampleAudioKey": "eng06v.w.cup"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "cap",
+      "icon": "🧢",
+      "meaningAr": "قبعة",
+      "audioKey": "eng06v.w.cap",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "cup",
+      "icon": "☕",
+      "meaningAr": "كوب",
+      "audioKey": "eng06v.w.cup",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "u",
+          "audioKey": "en.human.v.u"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "pat",
+      "icon": "👋",
+      "meaningAr": "يربّت",
+      "audioKey": "eng06v.w.pat",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "pet",
+      "icon": "🐶",
+      "meaningAr": "حيوان أليف",
+      "audioKey": "eng06v.w.pet",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "pit",
+      "icon": "🕳️",
+      "meaningAr": "حفرة",
+      "audioKey": "eng06v.w.pit",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    },
+    {
+      "word": "pot",
+      "icon": "🍲",
+      "meaningAr": "قِدر",
+      "audioKey": "eng06v.w.pot",
+      "phonemes": [
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        },
+        {
+          "text": "o",
+          "audioKey": "en.human.v.o"
+        },
+        {
+          "text": "t",
+          "audioKey": "engp.t"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng06v.w.cup",
+      "options": [
+        "cap",
+        "cup"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت short u في cup."
+    },
+    {
+      "promptAr": "اسمع الكلمة: pat أم pet أم pit؟",
+      "audioKey": "eng06v.w.pet",
+      "options": [
+        "pat",
+        "pet",
+        "pit"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت short e في pet."
+    },
+    {
+      "promptAr": "اسمع الكلمة: pat أم pet أم pit؟",
+      "audioKey": "eng06v.w.pit",
+      "options": [
+        "pat",
+        "pet",
+        "pit"
+      ],
+      "answerIndex": 2,
+      "explainAr": "سمعت short i في pit."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "cup",
+      "icon": "☕",
+      "meaningAr": "كوب",
+      "phonemes": [
+        "c",
+        "u",
+        "p"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "a",
+        "u",
+        "o"
+      ],
+      "audioKey": "eng06v.w.cup"
+    },
+    {
+      "word": "pat",
+      "icon": "👋",
+      "meaningAr": "يربّت",
+      "phonemes": [
+        "p",
+        "a",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "e",
+        "i",
+        "a"
+      ],
+      "audioKey": "eng06v.w.pat"
+    },
+    {
+      "word": "pet",
+      "icon": "🐶",
+      "meaningAr": "حيوان أليف",
+      "phonemes": [
+        "p",
+        "e",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "e",
+        "a",
+        "i"
+      ],
+      "audioKey": "eng06v.w.pet"
+    },
+    {
+      "word": "pit",
+      "icon": "🕳️",
+      "meaningAr": "حفرة",
+      "phonemes": [
+        "p",
+        "i",
+        "t"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "a",
+        "e",
+        "i"
+      ],
+      "audioKey": "eng06v.w.pit"
+    }
+  ],
+  "examples": [
+    {
+      "label": "cap vs cup — A cup and a cap.",
+      "wordIndex": 0,
+      "audioKey": "eng06v.sent1"
+    },
+    {
+      "label": "pat (a)",
+      "wordIndex": 2
+    },
+    {
+      "label": "pet (e) — Pat the pet.",
+      "wordIndex": 3,
+      "audioKey": "eng06v.sent2"
+    },
+    {
+      "label": "pit (i)",
+      "wordIndex": 4
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.vowels.list5",
+      "prompt": "أي مجموعة تضم حروف العلة الخمسة فقط؟",
+      "options": [
+        "b, c, d, f, g",
+        "a, e, i, o, u",
+        "a, e, o, p, s",
+        "i, o, u, r, t"
+      ],
+      "answerIndex": 1,
+      "explain": "The 5 vowels are always a, e, i, o, u."
+    },
+    {
+      "skillId": "eng.fnd.vowels.cap_cup",
+      "prompt": "استمع للكلمة (كوب) واختر حرف العلة في الوسط:",
+      "options": [
+        "a",
+        "e",
+        "u",
+        "i"
+      ],
+      "answerIndex": 2,
+      "explain": "cup has the short u vowel.",
+      "audioKey": "eng06v.w.cup"
+    },
+    {
+      "skillId": "eng.fnd.vowels.pat_pet_pit",
+      "prompt": "استمع للكلمة (حيوان أليف) واختر حرف العلة في الوسط:",
+      "options": [
+        "a",
+        "i",
+        "o",
+        "e"
+      ],
+      "answerIndex": 3,
+      "explain": "pet has the short e vowel.",
+      "audioKey": "eng06v.w.pet"
+    },
+    {
+      "skillId": "eng.fnd.vowels.blend_pot",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "pot",
+        "pet",
+        "pat",
+        "pit"
+      ],
+      "answerIndex": 0,
+      "explain": "p + o + t blends to pot.",
+      "audioSequence": [
+        "engp.p",
+        "en.human.v.o",
+        "engp.t"
+      ]
+    }
+  ],
+  "audioKeys": {
+    "title": "eng06v.title",
+    "goal": "eng06v.goal",
+    "labHint": "eng06v.lab"
+  },
+  "ttsTexts": {
+    "eng06v.title": "Short vowels mastery: a, e, i, o, u.",
+    "eng06v.goal": "Master short vowels inside cap, cup, pen, pin, pat, pet, pit, and pot.",
+    "eng06v.lab": "درّب أذنك في مختبر الأذن الذكية للتمييز الدقيق بين الحركات القصيرة الخمس.",
+    "eng06v.s1": "حرف علة واحد صغير يغيّر معنى الكلمة كلها بين pat و pet و pit، و cap و cup.",
+    "eng06v.sent1": "A cup and a cap.",
+    "eng06v.sent2": "Pat the pet.",
+    "eng06v.w.cap": "cap",
+    "eng06v.w.cup": "cup",
+    "eng06v.w.pat": "pat",
+    "eng06v.w.pet": "pet",
+    "eng06v.w.pit": "pit",
+    "eng06v.w.pot": "pot",
+    "eng06v.w.hot": "hot"
+  },
+  "ttsSay": {
+    "eng06v.s1": "خد بالك يا بطل! حركة قصيرة واحدة بتغيّر الكلمة خالص: cap غير cup، و pat غير pet غير pit!",
+    "eng06v.lab": "اضغط على الأذن الذكية واسمع بتركيز، وبعدها اختار الكلمة الصح!"
+  }
+}

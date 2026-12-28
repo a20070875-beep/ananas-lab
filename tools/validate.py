@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-أداة التحقق الشامل — مختبر البطل أناناس V9-A (tools/validate.py)
+أداة التحقق الشامل — مختبر البطل أناناس V9-C2 (tools/validate.py)
 تفحص:
 1. صحة صياغة كل ملفات JSON داخل data/.
 2. عدم تكرار معرّفات الدروس (id) واكتمال الحقول الإلزامية.
@@ -155,6 +155,67 @@ def validate_images_and_secrets(errors: List[str]) -> None:
                 errors.append(f"[أمان — سر مكشوف] {desc} في {rel}")
 
 
+def collect_strict_lesson_checks(rel: str, data: dict, all_declared_keys: set[str], errors: List[str]) -> None:
+    """فحوص صارمة إضافية: wordIndex, dictationWords, audioSequence/phonemes/minimalPairs audioKeys."""
+    blending = data.get("blendingWords") or []
+    examples = data.get("examples") or []
+    builder = data.get("builderWords") or []
+
+    # 1. examples[].wordIndex bounds & matching word (blendingWords / builderWords / words)
+    words_list = data.get("words") or []
+    target_list = blending if blending else (builder if builder else words_list)
+    for i, ex in enumerate(examples):
+        if "wordIndex" not in ex:
+            continue
+        wi = ex["wordIndex"]
+        if isinstance(wi, bool) or not isinstance(wi, int) or wi < 0 or wi >= len(target_list):
+            errors.append(f"[wordIndex خارج النطاق] {rel} examples[{i}]: wordIndex={wi} (المتاح 0..{max(0, len(target_list)-1)})")
+            continue
+        if blending and isinstance(ex.get("label"), str):
+            lbl = ex["label"].strip()
+            expected_word = str(blending[wi].get("word", "")).strip()
+            first_tok = re.split(r"[\s(:—–-]+", lbl)[0].strip()
+            if expected_word and not re.search(rf"\b{re.escape(expected_word)}\b", lbl, re.IGNORECASE):
+                errors.append(f"[wordIndex غير مطابق] {rel} examples[{i}]: label='{lbl}' لا يحتوي الكلمة blendingWords[{wi}]='{expected_word}'")
+
+    # 2. dictationWords[].missingIndex bounds & answer in missingOptions
+    for i, dw in enumerate(data.get("dictationWords") or []):
+        phs = dw.get("phonemes") or []
+        mi = dw.get("missingIndex")
+        opts = dw.get("missingOptions") or []
+        if not isinstance(phs, list) or not phs:
+            errors.append(f"[dictation فارغ] {rel} dictationWords[{i}] بدون phonemes.")
+            continue
+        if isinstance(mi, bool) or not isinstance(mi, int) or mi < 0 or mi >= len(phs):
+            errors.append(f"[missingIndex خارج النطاق] {rel} dictationWords[{i}]: missingIndex={mi} (phonemes len={len(phs)})")
+            continue
+        correct_unit = str(phs[mi]).strip().lower()
+        opt_lows = [str(o).strip().lower() for o in opts]
+        if correct_unit not in opt_lows:
+            errors.append(f"[إجابة إملاء مفقودة] {rel} dictationWords[{i}]: الوحدة الصحيحة '{phs[mi]}' غير موجودة داخل missingOptions={opts}")
+        joined = "".join(str(x) for x in phs).lower()
+        if joined != str(dw.get("word", "")).strip().lower():
+            errors.append(f"[تفكك phonemes] {rel} dictationWords[{i}]: مجموع phonemes '{joined}' لا يطابق الكلمة '{dw.get('word')}'")
+
+    # 3. audioSequence, blendingWords[].phonemes[].audioKey, minimalPairs[].audioKey exist in ttsTexts or audio/human/
+    for qi, q in enumerate(data.get("questions") or []):
+        for k in q.get("audioSequence") or []:
+            if k not in all_declared_keys:
+                errors.append(f"[مفتاح audioSequence مفقود] {rel} questions[{qi}]: '{k}' غير موجود في ttsTexts أو audio/human/")
+    for bi, bw in enumerate(blending):
+        for pi, ph in enumerate(bw.get("phonemes") or []):
+            if isinstance(ph, dict):
+                ak = ph.get("audioKey", "")
+                if not ak:
+                    errors.append(f"[صوت مقطع ناقص] {rel} blendingWords[{bi}] ({bw.get('word')}).phonemes[{pi}] بدون audioKey")
+                elif ak not in all_declared_keys:
+                    errors.append(f"[مفتاح مقطع مفقود] {rel} blendingWords[{bi}].phonemes[{pi}]: '{ak}' غير موجود في ttsTexts أو audio/human/")
+    for mi, mp in enumerate(data.get("minimalPairs") or []):
+        ak = mp.get("audioKey", "")
+        if ak and ak not in all_declared_keys:
+            errors.append(f"[مفتاح minimalPair مفقود] {rel} minimalPairs[{mi}]: '{ak}' غير موجود في ttsTexts أو audio/human/")
+
+
 def validate_all() -> tuple[List[str], List[str], dict]:
     errors: List[str] = []
     warnings: List[str] = []
@@ -183,6 +244,8 @@ def validate_all() -> tuple[List[str], List[str], dict]:
             errors.append(f"[JSON خطأ] {rel}: {exc}")
             continue
 
+        if path.name == "phonemes-map.json":
+            continue
         if path.name == "index.json":
             index_ids: set[str] = set()
             for subj in data.get("subjects", []):
@@ -246,6 +309,49 @@ def validate_all() -> tuple[List[str], List[str], dict]:
             if not qpath.exists():
                 warnings.append(f"[تلاوة يدوية معلّقة] {rel}: ضع ملف القارئ في {data['audioPath']}")
 
+    # Global declared keys check (UI_TTS_TEXTS + all ttsTexts/ttsSay + audio/human/en/*)
+    all_declared_keys: set[str] = set(referenced_audio_keys)
+    try:
+        import sys as _sys
+        if str(ROOT / "tools") not in _sys.path:
+            _sys.path.insert(0, str(ROOT / "tools"))
+        import tts as _tts_mod
+        all_declared_keys.update(_tts_mod.UI_TTS_TEXTS.keys())
+    except Exception:
+        pass
+    pmap_path = DATA_DIR / "phonemes-map.json"
+    pmap = {"humanBase": {}, "aliases": {}, "sequences": {}}
+    if pmap_path.exists():
+        try:
+            pmap = json.loads(pmap_path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            errors.append(f"[phonemes-map خطأ] {exc}")
+    human_base = pmap.get("humanBase") or {}
+    # Allow all base human keys, aliases, and sequences without treating them as missing-TTS errors
+    all_declared_keys.update(human_base.keys())
+    all_declared_keys.update((pmap.get("aliases") or {}).keys())
+    all_declared_keys.update((pmap.get("sequences") or {}).keys())
+    # Exclude engp.* from Gemini TTS pending list
+    referenced_audio_keys = {k for k in referenced_audio_keys if not k.startswith("engp.")}
+    if MANIFEST_PATH.exists():
+        try:
+            _m = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+            for _k, _v in (_m.get("entries") or {}).items():
+                if str(_v.get("engine", "")).startswith("human:") or str(_v.get("file", "")).startswith("audio/human/"):
+                    all_declared_keys.add(_k)
+        except Exception:
+            pass
+    for path in json_files:
+        if path.name == "phonemes-map.json":
+            continue
+        if path.name == "index.json":
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        collect_strict_lesson_checks(path.relative_to(ROOT).as_posix(), data, all_declared_keys, errors)
+
     ffmpeg_bin = find_ffmpeg()
     if MANIFEST_PATH.exists():
         try:
@@ -278,7 +384,17 @@ def validate_all() -> tuple[List[str], List[str], dict]:
 
             missing_audio = sorted(k for k in referenced_audio_keys if k not in entries)
             if missing_audio:
-                warnings.append(f"[صوت قيد التوليد] {len(missing_audio)} مقطعًا صوتيًا لم يُولَّد بعد.")
+                warnings.append(f"[مقاطع TTS معلّقة — بدون engp.*] {len(missing_audio)} مقطعًا صوتيًا لم يُولَّد بعد.")
+            missing_human = sorted(
+                k for k, meta in human_base.items()
+                if not (ROOT / str(meta.get("file", ""))).exists()
+            )
+            if missing_human:
+                warnings.append(f"[ملفات بشرية مطلوبة في audio/human/en/] {len(missing_human)} صوتًا أساسيًا متبقيًا (راجع tools/HUMAN_PHONEMES_CHECKLIST.md).")
+            used_files = {str(v.get("file", "")).replace("\\", "/") for v in entries.values()}
+            orphan_mp3s = [p.relative_to(ROOT).as_posix() for p in sorted((ROOT / "audio").glob("*.mp3")) if p.relative_to(ROOT).as_posix() not in used_files]
+            if orphan_mp3s:
+                errors.append(f"[ملفات صوت يتيمة] {len(orphan_mp3s)} ملفًا غير مستخدم في manifest: {orphan_mp3s[:5]}")
         except Exception as exc:
             errors.append(f"[manifest خطأ] تعذر قراءة audio/manifest.json: {exc}")
     elif referenced_audio_keys:
@@ -300,7 +416,7 @@ def validate_all() -> tuple[List[str], List[str], dict]:
 
 def main() -> int:
     errors, warnings, stats = validate_all()
-    print("=== تقرير التحقق — مختبر البطل أناناس V9-A ===")
+    print("=== تقرير التحقق — مختبر البطل أناناس V9-C2 ===")
     print(f"الدروس: {stats['lessons_count']} | الأسئلة المفحوصة: {stats['questions_count']}")
     print(f"ملفات الصوت في manifest: {stats['manifest_count']} | تم فحص مدتها: {stats['duration_checked']} | تنبيهات مدة: {stats['duration_flagged']}")
     for w in warnings:

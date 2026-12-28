@@ -1,0 +1,435 @@
+{
+  "id": "foundation.eng-03-sounds-g3",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Group 3 Sounds: g, o, u, l, f, b 🎧",
+  "parentTitle": "تأسيس الإنجليزي ٣: المجموعة الثالثة (g, o, u, l, f, b) + جمل قصيرة",
+  "goal": "أن يتقن البطل أصوات (g, o, u, l, f, b) ويدمج: dog, sun, bus, leg, fan, bag ويقرأ جملًا قصيرة.",
+  "paperTask": "Write words & a sentence: dog — sun — bus — leg — fan — bag | A dog got on a bus.",
+  "teachMePrompt": "اقرأ لبابا أو ماما أصوات (g, o, u, l, f, b)، واقرأ لهم الجملة: A big bag is on the bus.!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه حرف العلة الدائري اللي في كلمة dog (كلب)؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🚌",
+      "title": "6 New Power Sounds + Sentences!",
+      "text": "الآن نضيف g, o, u, l, f, b لنقرأ كلمات يومية: dog, sun, bus, leg, fan, bag — وجملًا مثل: A bug is on a bag!",
+      "audioKey": "eng03.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "g",
+      "soundLabel": "g (dog, leg)",
+      "icon": "🐕",
+      "exampleWord": "dog / leg",
+      "exampleAr": "كلب / رِجْل",
+      "tipAr": "صوت g مثل الجيم المصرية في جمل.",
+      "nameAudioKey": "engn.g",
+      "soundAudioKey": "engp.g",
+      "exampleAudioKey": "eng03.w.dog"
+    },
+    {
+      "symbol": "o",
+      "soundLabel": "short o (dog)",
+      "icon": "🐶",
+      "exampleWord": "dog",
+      "exampleAr": "كلب",
+      "tipAr": "صوت بشري نقي لحرف o الدائري القصير.",
+      "nameAudioKey": "engn.o",
+      "soundAudioKey": "en.human.v.o",
+      "exampleAudioKey": "eng03.w.dog"
+    },
+    {
+      "symbol": "u",
+      "soundLabel": "short u (sun)",
+      "icon": "🚌",
+      "exampleWord": "bus / sun",
+      "exampleAr": "حافلة / شمس",
+      "tipAr": "صوت بشري نقي لحرف u القصير المريح.",
+      "nameAudioKey": "engn.u",
+      "soundAudioKey": "en.human.v.u",
+      "exampleAudioKey": "eng03.w.bus"
+    },
+    {
+      "symbol": "l",
+      "soundLabel": "l (leg)",
+      "icon": "🦵",
+      "exampleWord": "leg",
+      "exampleAr": "رِجْل",
+      "tipAr": "ارفع طرف لسانك لسقف الفم بصوت مستمر: لللل.",
+      "nameAudioKey": "engn.l",
+      "soundAudioKey": "engp.l",
+      "exampleAudioKey": "eng03.w.leg"
+    },
+    {
+      "symbol": "f",
+      "soundLabel": "f (fan)",
+      "icon": "🌀",
+      "exampleWord": "fan",
+      "exampleAr": "مروحة",
+      "tipAr": "هواء ناعم يمر بين الأسنان العليا والشفة السفلى.",
+      "nameAudioKey": "engn.f",
+      "soundAudioKey": "engp.f",
+      "exampleAudioKey": "eng03.w.fan"
+    },
+    {
+      "symbol": "b",
+      "soundLabel": "b (bag)",
+      "icon": "🎒",
+      "exampleWord": "bag / bus",
+      "exampleAr": "حقيبة / حافلة",
+      "tipAr": "صوت ثقيل من الحنجرة (عكس نفخة p الهوائية).",
+      "nameAudioKey": "engn.b",
+      "soundAudioKey": "engp.b",
+      "exampleAudioKey": "eng03.w.bag"
+    },
+    {
+      "symbol": "a / the / is",
+      "soundLabel": "كلمات بصرية مبكرة",
+      "icon": "👀",
+      "exampleWord": "A dog is hot.",
+      "exampleAr": "تذكّر: a (واحد) • the (الـ) • is (يكون)",
+      "tipAr": "هذه الكلمات الصغيرة تتكرر كثيرًا في الجمل — احفظ شكلها!",
+      "nameAudioKey": "eng02.sw.a",
+      "soundAudioKey": "eng02.sw.the",
+      "exampleAudioKey": "eng02.sw.is"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "dog",
+      "icon": "🐶",
+      "meaningAr": "كلب",
+      "audioKey": "eng03.w.dog",
+      "phonemes": [
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        },
+        {
+          "text": "o",
+          "audioKey": "en.human.v.o"
+        },
+        {
+          "text": "g",
+          "audioKey": "engp.g"
+        }
+      ]
+    },
+    {
+      "word": "sun",
+      "icon": "☀️",
+      "meaningAr": "شمس",
+      "audioKey": "eng03.w.sun",
+      "phonemes": [
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        },
+        {
+          "text": "u",
+          "audioKey": "en.human.v.u"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "bus",
+      "icon": "🚌",
+      "meaningAr": "حافلة",
+      "audioKey": "eng03.w.bus",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "u",
+          "audioKey": "en.human.v.u"
+        },
+        {
+          "text": "s",
+          "audioKey": "engp.s"
+        }
+      ]
+    },
+    {
+      "word": "leg",
+      "icon": "🦵",
+      "meaningAr": "رِجْل",
+      "audioKey": "eng03.w.leg",
+      "phonemes": [
+        {
+          "text": "l",
+          "audioKey": "engp.l"
+        },
+        {
+          "text": "e",
+          "audioKey": "en.human.v.e"
+        },
+        {
+          "text": "g",
+          "audioKey": "engp.g"
+        }
+      ]
+    },
+    {
+      "word": "fan",
+      "icon": "🌀",
+      "meaningAr": "مروحة",
+      "audioKey": "eng03.w.fan",
+      "phonemes": [
+        {
+          "text": "f",
+          "audioKey": "engp.f"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "bag",
+      "icon": "🎒",
+      "meaningAr": "حقيبة",
+      "audioKey": "eng03.w.bag",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "g",
+          "audioKey": "engp.g"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng03.w.bag",
+      "options": [
+        "rag",
+        "bag",
+        "pag"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت b الثقيل في بداية bag."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng03.w.fan",
+      "options": [
+        "pan",
+        "van",
+        "fan"
+      ],
+      "answerIndex": 2,
+      "explainAr": "الكلمة تبدأ بهواء ناعم f فهي fan."
+    },
+    {
+      "promptAr": "اسمع الصوت النقي واختر الحرف:",
+      "audioKey": "engp.l",
+      "options": [
+        "l",
+        "f",
+        "r"
+      ],
+      "answerIndex": 0,
+      "explainAr": "سمعت صوت l المستمر."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "dog",
+      "icon": "🐶",
+      "meaningAr": "كلب",
+      "phonemes": [
+        "d",
+        "o",
+        "g"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "u",
+        "o",
+        "a"
+      ],
+      "audioKey": "eng03.w.dog"
+    },
+    {
+      "word": "bus",
+      "icon": "🚌",
+      "meaningAr": "حافلة",
+      "phonemes": [
+        "b",
+        "u",
+        "s"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "p",
+        "f",
+        "b"
+      ],
+      "audioKey": "eng03.w.bus"
+    },
+    {
+      "word": "leg",
+      "icon": "🦵",
+      "meaningAr": "رِجْل",
+      "phonemes": [
+        "l",
+        "e",
+        "g"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "l",
+        "r",
+        "f"
+      ],
+      "audioKey": "eng03.w.leg"
+    },
+    {
+      "word": "fan",
+      "icon": "🌀",
+      "meaningAr": "مروحة",
+      "phonemes": [
+        "f",
+        "a",
+        "n"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "b",
+        "f",
+        "g"
+      ],
+      "audioKey": "eng03.w.fan"
+    }
+  ],
+  "examples": [
+    {
+      "label": "dog — A dog is hot.",
+      "wordIndex": 0,
+      "audioKey": "eng03.sent1"
+    },
+    {
+      "label": "sun (s - u - n)",
+      "wordIndex": 1
+    },
+    {
+      "label": "bus — A red bus.",
+      "wordIndex": 2,
+      "audioKey": "eng03.sent2"
+    },
+    {
+      "label": "leg — رِجْل",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.g3.blend_bus",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "bag",
+        "sun",
+        "bus",
+        "dog"
+      ],
+      "answerIndex": 2,
+      "explain": "b + u + s blends to bus.",
+      "audioSequence": [
+        "engp.b",
+        "en.human.v.u",
+        "engp.s"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.g3.listen_start_fan",
+      "prompt": "استمع للكلمة (مروحة) واختر الحرف الأول:",
+      "options": [
+        "b",
+        "d",
+        "l",
+        "f"
+      ],
+      "answerIndex": 3,
+      "explain": "fan starts with the soft f sound.",
+      "audioKey": "eng03.w.fan"
+    },
+    {
+      "skillId": "eng.fnd.g3.listen_mid_dog",
+      "prompt": "استمع للكلمة (كلب) واختر حرف العلة في الوسط:",
+      "options": [
+        "o",
+        "e",
+        "i",
+        "u"
+      ],
+      "answerIndex": 0,
+      "explain": "dog has the short round vowel o.",
+      "audioKey": "eng03.w.dog"
+    },
+    {
+      "skillId": "eng.fnd.g3.listen_end_leg",
+      "prompt": "استمع للكلمة (رِجْل) واختر الحرف الأخير:",
+      "options": [
+        "s",
+        "g",
+        "n",
+        "f"
+      ],
+      "answerIndex": 1,
+      "explain": "leg ends with g.",
+      "audioKey": "eng03.w.leg"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng03.title",
+    "goal": "eng03.goal",
+    "labHint": "eng03.lab"
+  },
+  "ttsTexts": {
+    "eng03.title": "Group three sounds: g, o, u, l, f, b.",
+    "eng03.goal": "Learn group three sounds and blend dog, sun, bus, leg, fan, and bag.",
+    "eng03.lab": "اسمع الأصوات الجديدة وادمج كلمات dog و sun و bus و leg و fan و bag.",
+    "eng03.s1": "الآن نضيف ستة أصوات قوية لنقرأ كلمات يومية وجملًا قصيرة بسهولة.",
+    "engn.g": "G",
+    "engn.o": "O",
+    "engn.u": "U",
+    "engn.l": "L",
+    "engn.f": "F",
+    "engn.b": "B",
+    "eng03.w.dog": "dog",
+    "eng03.w.sun": "sun",
+    "eng03.w.bus": "bus",
+    "eng03.w.leg": "leg",
+    "eng03.w.fan": "fan",
+    "eng03.w.bag": "bag",
+    "eng03.sent1": "A dog is hot.",
+    "eng03.sent2": "A red bus."
+  },
+  "ttsSay": {
+    "eng03.s1": "مع أصوات g و o و u و l و f و b هنقرأ كلمات يومية زي dog و sun و bus و leg وجمل قصيرة حلوة!",
+    "eng03.lab": "ركّز في صوت b التقيل وصوت f الناعم، وادمج الكلمات من الشمال لليمين!"
+  }
+}

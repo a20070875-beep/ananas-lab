@@ -179,7 +179,7 @@ def collect_tts_items() -> Tuple[List[Tuple[str, str]], Dict[str, str]]:
     spoken_items: Dict[str, str] = dict(UI_TTS_TEXTS)
     eye_texts: Dict[str, str] = dict(UI_TTS_TEXTS)
     for path in sorted(DATA_DIR.rglob("*.json")):
-        if path.name == "index.json":
+        if path.name in ("index.json", "phonemes-map.json"):
             continue
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -193,7 +193,7 @@ def collect_tts_items() -> Tuple[List[Tuple[str, str]], Dict[str, str]]:
             for key, text in tts_map.items():
                 if not isinstance(text, str) or not text.strip():
                     continue
-                if is_forbidden_quran_tts(key, text, lesson_is_quran):
+                if is_forbidden_quran_tts(key, text, lesson_is_quran) or key.startswith("engp."):
                     continue
                 eye_texts[key] = text.strip()
                 spoken_items[key] = text.strip()
@@ -272,7 +272,14 @@ def polish_segment_to_mp3(ffmpeg_bin: str, wav_path: Path, start: Optional[float
                 capture_output=True, text=True, encoding="utf-8", errors="replace"
             )
             if res.returncode == 0 and tmp_mp3.exists() and tmp_mp3.stat().st_size > 0:
-                tmp_mp3.replace(out_mp3)
+                for _att in range(6):
+                    try:
+                        tmp_mp3.replace(out_mp3)
+                        break
+                    except PermissionError:
+                        if _att == 5:
+                            raise
+                        time.sleep(0.45)
                 return get_duration_sec(ffmpeg_bin, out_mp3)
         raise RuntimeError(f"ffmpeg polish failed: {res.stderr[-300:]}")
     finally:
@@ -371,8 +378,13 @@ def segments_are_sane(segs: List[Tuple[float, float]], batch: List[Tuple[str, st
         return False
     for (s, e), (_, txt) in zip(segs, batch):
         dur = e - s
-        max_allowed = max(18.0, len(txt) * 0.34 + 3.5)
-        if dur < 0.14 or dur > max_allowed:
+        clean = re.sub(r"[\s\u064B-\u065F.,!?؛:،ـ]+", "", txt or "")
+        n = max(1, len(clean))
+        min_allowed = max(0.16, n * 0.042)
+        max_allowed = max(4.2, n * 0.24 + 2.6)
+        if n >= 20:
+            max_allowed = max(6.5, n * 0.28 + 3.2)
+        if dur < min_allowed or dur > max_allowed:
             return False
     return True
 
@@ -457,6 +469,54 @@ def generate_batch_safe(clients: List[Tuple[int, object, object]], models: List[
     generate_batch_safe(clients, models, exhausted, ffmpeg_bin, voice, batch[mid:], speed, manifest, entries, stats, eye_texts)
 
 
+def load_phonemes_map() -> dict:
+    pmap_path = DATA_DIR / "phonemes-map.json"
+    if pmap_path.exists():
+        try:
+            return json.loads(pmap_path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {"humanBase": {}, "aliases": {}, "sequences": {}}
+
+
+def sync_human_en_overrides(manifest: dict, entries: dict, active_keys: Set[str], ffmpeg_bin: str) -> int:
+    """Any file placed in audio/human/en/ automatically takes priority in manifest.json and is protected."""
+    human_dir = AUDIO_DIR / "human" / "en"
+    if not human_dir.exists():
+        return 0
+    pmap = load_phonemes_map()
+    by_filename = {Path(meta.get("file", "")).name: key for key, meta in (pmap.get("humanBase") or {}).items()}
+    key_by_safe = {re.sub(r"[^a-zA-Z0-9_-]+", "_", k): k for k in active_keys}
+    synced = 0
+    for fp in sorted(human_dir.glob("*.mp3")):
+        if fp.name in by_filename:
+            key = by_filename[fp.name]
+        elif fp.stem in key_by_safe:
+            key = key_by_safe[fp.stem]
+        else:
+            continue
+        rel = fp.relative_to(ROOT).as_posix()
+        cur = entries.get(key) or {}
+        if str(cur.get("file", "")) == rel and str(cur.get("engine", "")).startswith("human:") and cur.get("protected"):
+            continue
+        dur = round(get_duration_sec(ffmpeg_bin, fp), 2)
+        h = hashlib.sha256(fp.read_bytes()).hexdigest()[:20]
+        hb_label = ((pmap.get("humanBase") or {}).get(key) or {}).get("label") or cur.get("text") or key
+        entries[key] = {
+            "hash": h,
+            "file": rel,
+            "text": hb_label,
+            "voice": "Human-IPA" if fp.stem.startswith("ipa_vowel_") else "Human-Local",
+            "engine": cur.get("engine") if str(cur.get("engine", "")).startswith("human:") else "human:local-override",
+            "durationSec": dur,
+            "protected": True,
+        }
+        synced += 1
+    if synced:
+        save_manifest(manifest)
+    return synced
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="مولّد الصوت الرباعي الدفعي الآمن (Gemini TTS فقط)")
     parser.add_argument("--speed", type=float, default=DEFAULT_SPEED, help="السرعة (الافتراضي 1.04)")
@@ -476,17 +536,33 @@ def main() -> int:
 
     by_voice: Dict[str, List[Tuple[str, str]]] = defaultdict(list)
     skipped = 0
+    human_skipped = 0
     for key, txt in items:
+        # Exclude ALL engp.* keys from Gemini TTS (mapped to audio/human/en/ via data/phonemes-map.json)
+        if key.startswith("engp."):
+            human_skipped += 1
+            continue
+        existing = entries.get(key)
+        if existing:
+            eng = str(existing.get("engine", ""))
+            rel_file = str(existing.get("file", ""))
+            fp = ROOT / rel_file if rel_file else None
+            # حماية الملفات البشرية الأصلية داخل audio/human/ من الكتابة فوقها أبدًا
+            if (eng.startswith("human:") or rel_file.startswith("audio/human/")) and fp and fp.exists():
+                skipped += 1
+                continue
         voice = assign_voice(key, txt)
         if args.voice_only and voice != args.voice_only:
             continue
-        existing = entries.get(key)
         if existing and str(existing.get("engine", "")).startswith("gemini:"):
             fp = ROOT / existing.get("file", "")
             spoken_existing = existing.get("say") or existing.get("text") or ""
             if fp.exists() and spoken_existing == txt:
                 skipped += 1
                 continue
+            elif spoken_existing != txt and fp.exists() and not args.dry_run:
+                fp.unlink(missing_ok=True)
+                entries.pop(key, None)
         by_voice[voice].append((key, txt))
 
     total_pending = sum(len(v) for v in by_voice.values())

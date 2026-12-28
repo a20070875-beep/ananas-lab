@@ -10,7 +10,7 @@
  * - خلط ترتيب خيارات الاختيار من متعدد عشوائيًا عند العرض.
  */
 import { toAr, escHtml, localDateStr, diffLocalDays, renderSpeakBtn, renderLabeledSpeakBtn, burstConfetti } from './utils.js';
-import { playPop, playChime, playBoop, playFanfare } from './audio.js';
+import { playPop, playChime, playBoop, playFanfare, playAudioSequence, stopAudio } from './audio.js';
 import {
   loadLeitner, getOrInitSkill, recordSkillAttempt,
   getAbsenceDays, getTodaySession, saveTodaySession, saveLeitner
@@ -300,7 +300,9 @@ export async function renderJourneyView(container, { indexData, loadLessonByPath
         <div class="quiz-question-card">
           <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:8px;">
             <p class="quiz-prompt">${escHtml(q.prompt || '')}</p>
-            ${q.audioKey ? renderSpeakBtn(q.audioKey, 'اسمع السؤال') : ''}
+            ${Array.isArray(q.audioSequence) && q.audioSequence.length
+              ? `<button class="speak-btn" type="button" data-j-audio-seq="1" aria-label="اسمع الأصوات بالتتابع">🔊</button>`
+              : (q.audioKey ? renderSpeakBtn(q.audioKey, 'اسمع السؤال') : '')}
           </div>
           ${q.visual ? `<div class="quiz-visual">${escHtml(q.visual)}</div>` : ''}
           <div id="jHintBox" hidden style="margin-top:8px; padding:8px 12px; background:#fef9c3; border-radius:12px; font-weight:800; color:#854d0e; font-size:0.9rem;">
@@ -322,7 +324,9 @@ export async function renderJourneyView(container, { indexData, loadLessonByPath
         <div id="jFeedbackMount"></div>
 
         <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-top:14px;">
-          ${q.audioKey ? renderLabeledSpeakBtn(q.audioKey, isLtr ? 'Listen' : 'اسمع السؤال', 'btn btn-blue btn-sm') : '<span></span>'}
+          ${Array.isArray(q.audioSequence) && q.audioSequence.length
+            ? `<button class="btn btn-blue btn-sm" type="button" data-j-audio-seq="1">🔊 ${isLtr ? 'Listen to Sounds' : 'اسمع الأصوات'}</button>`
+            : (q.audioKey ? renderLabeledSpeakBtn(q.audioKey, isLtr ? 'Listen' : 'اسمع السؤال', 'btn btn-blue btn-sm') : '<span></span>')}
           <button class="btn btn-primary btn-sm" type="button" id="jNextBtn" disabled>
             ${pos === queue.length - 1 ? '🏁 إنهاء الرحلة' : 'السؤال التالي ⬅️'}
           </button>
@@ -332,6 +336,14 @@ export async function renderJourneyView(container, { indexData, loadLessonByPath
 
     const fbMount = container.querySelector('#jFeedbackMount');
     const nextBtn = container.querySelector('#jNextBtn');
+
+    container.querySelectorAll('[data-j-audio-seq]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        e.preventDefault();
+        playAudioSequence(q.audioSequence, { gapMs: 350 });
+      });
+    });
 
     container.querySelector('#jHintBtn')?.addEventListener('click', () => {
       usedHintFlag = true;
@@ -381,6 +393,7 @@ export async function renderJourneyView(container, { indexData, loadLessonByPath
     });
 
     nextBtn?.addEventListener('click', () => {
+      stopAudio();
       playPop();
       pos += 1;
       firstTryFlag = true;

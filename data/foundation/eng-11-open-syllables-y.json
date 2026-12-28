@@ -1,0 +1,336 @@
+{
+  "id": "foundation.eng-11-open-syllables-y",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Open Syllables & Y as a Vowel (go, me, my, happy) ✨",
+  "parentTitle": "تأسيس الإنجليزي ١١: المقاطع المفتوحة وحرف Y كحرف علة (me, he, we, go, no, hi, my, fly, happy, sunny)",
+  "goal": "أن يعرف البطل أن حرف العلة في آخر المقطع المفتوح يقول اسمه الطويل، وأن حرف y يُنطق long i في آخر كلمة قصيرة و long e في آخر كلمة أطول.",
+  "paperTask": "Write: me — go — hi — my — fly — happy — sunny.",
+  "teachMePrompt": "اشرح لبابا أو ماما لماذا ننطق y مثل I في كلمة my و fly، ومثل E في كلمة happy و sunny!",
+  "dadQuestion": "سؤال مقترح للأب: «في كلمة go حرف o قصير ولا طويل؟ ولماذا؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🌞",
+      "title": "Open Door = Long Vowel!",
+      "text": "عندما يبقى حرف العلة في آخر كلمة مفتوحة (me, he, we, go, no, hi) يقول اسمه الطويل! وحرف y السحري: في الكلمة القصيرة يُنطق I (my, fly)، وفي الكلمة الأطول يُنطق E (happy, sunny)!",
+      "audioKey": "eng11y.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "me / he / we",
+      "soundLabel": "open e (long e)",
+      "icon": "👋",
+      "exampleWord": "me / we",
+      "exampleAr": "أنا / نحن",
+      "tipAr": "باب المقطع مفتوح، فينطق e اسمه الطويل!",
+      "nameAudioKey": "eng11y.w.me",
+      "soundAudioKey": "engp.e_e",
+      "exampleAudioKey": "eng11y.w.we"
+    },
+    {
+      "symbol": "go / no / hi",
+      "soundLabel": "open o & i",
+      "icon": "🚦",
+      "exampleWord": "go / hi",
+      "exampleAr": "اذهب / أهلًا",
+      "tipAr": "في go و no يقول o اسمه، وفي hi يقول i اسمه!",
+      "nameAudioKey": "eng11y.w.go",
+      "soundAudioKey": "engp.o_e",
+      "exampleAudioKey": "eng11y.w.hi"
+    },
+    {
+      "symbol": "y → long i",
+      "soundLabel": "my / fly",
+      "icon": "🦋",
+      "exampleWord": "my / fly",
+      "exampleAr": "ملكي / يطير",
+      "tipAr": "في كلمة قصيرة من مقطع واحد يُنطق y مثل I!",
+      "nameAudioKey": "eng11y.w.my",
+      "soundAudioKey": "engp.y_long_i",
+      "exampleAudioKey": "eng11y.w.fly"
+    },
+    {
+      "symbol": "y → long e",
+      "soundLabel": "happy / sunny",
+      "icon": "😊",
+      "exampleWord": "happy / sunny",
+      "exampleAr": "سعيد / مشمس",
+      "tipAr": "في كلمة من مقطعين أو أكثر يُنطق y مثل E!",
+      "nameAudioKey": "eng11y.w.happy",
+      "soundAudioKey": "engp.y_long_e",
+      "exampleAudioKey": "eng11y.w.sunny"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "me",
+      "icon": "🙋",
+      "meaningAr": "أنا (مفعول)",
+      "audioKey": "eng11y.w.me",
+      "phonemes": [
+        {
+          "text": "m",
+          "audioKey": "engp.m"
+        },
+        {
+          "text": "e",
+          "audioKey": "engp.e_e"
+        }
+      ]
+    },
+    {
+      "word": "go",
+      "icon": "🏃",
+      "meaningAr": "يذهب",
+      "audioKey": "eng11y.w.go",
+      "phonemes": [
+        {
+          "text": "g",
+          "audioKey": "engp.g"
+        },
+        {
+          "text": "o",
+          "audioKey": "engp.o_e"
+        }
+      ]
+    },
+    {
+      "word": "hi",
+      "icon": "👋",
+      "meaningAr": "أهلًا",
+      "audioKey": "eng11y.w.hi",
+      "phonemes": [
+        {
+          "text": "h",
+          "audioKey": "engp.h"
+        },
+        {
+          "text": "i",
+          "audioKey": "engp.i_e"
+        }
+      ]
+    },
+    {
+      "word": "my",
+      "icon": "🎒",
+      "meaningAr": "ملكي",
+      "audioKey": "eng11y.w.my",
+      "phonemes": [
+        {
+          "text": "m",
+          "audioKey": "engp.m"
+        },
+        {
+          "text": "y",
+          "audioKey": "engp.y_long_i"
+        }
+      ]
+    },
+    {
+      "word": "fly",
+      "icon": "🦋",
+      "meaningAr": "يطير",
+      "audioKey": "eng11y.w.fly",
+      "phonemes": [
+        {
+          "text": "fl",
+          "audioKey": "engp.fl"
+        },
+        {
+          "text": "y",
+          "audioKey": "engp.y_long_i"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng11y.w.go",
+      "options": [
+        "got",
+        "go"
+      ],
+      "answerIndex": 1,
+      "explainAr": "في go الباب مفتوح فنسمع long o."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng11y.w.fly",
+      "options": [
+        "fly",
+        "fun"
+      ],
+      "answerIndex": 0,
+      "explainAr": "في fly ينطق حرف y مثل long i."
+    },
+    {
+      "promptAr": "اسمع الكلمة: أي صوت لـ y في آخر happy؟",
+      "audioKey": "eng11y.w.happy",
+      "options": [
+        "long i",
+        "long e"
+      ],
+      "answerIndex": 1,
+      "explainAr": "في الكلمة من مقطعين يُنطق حرف y مثل long e."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "go",
+      "icon": "🏃",
+      "meaningAr": "يذهب",
+      "phonemes": [
+        "g",
+        "o"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "a",
+        "o",
+        "u"
+      ],
+      "audioKey": "eng11y.w.go"
+    },
+    {
+      "word": "my",
+      "icon": "🎒",
+      "meaningAr": "ملكي",
+      "phonemes": [
+        "m",
+        "y"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "y",
+        "e",
+        "o"
+      ],
+      "audioKey": "eng11y.w.my"
+    },
+    {
+      "word": "fly",
+      "icon": "🦋",
+      "meaningAr": "يطير",
+      "phonemes": [
+        "fl",
+        "y"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "cl",
+        "bl",
+        "fl"
+      ],
+      "audioKey": "eng11y.w.fly"
+    }
+  ],
+  "examples": [
+    {
+      "label": "me — Come with me.",
+      "wordIndex": 0,
+      "audioKey": "eng11y.sent1"
+    },
+    {
+      "label": "go — We go.",
+      "wordIndex": 1
+    },
+    {
+      "label": "my — It is my dog.",
+      "wordIndex": 3,
+      "audioKey": "eng11y.sent2"
+    },
+    {
+      "label": "fly (fl - y)",
+      "wordIndex": 4
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.open.go_long",
+      "prompt": "في كلمة go، لماذا ينطق حرف o اسمه الطويل؟",
+      "options": [
+        "It is an open syllable",
+        "It has Magic E",
+        "It is silent",
+        "It has a double letter"
+      ],
+      "answerIndex": 0,
+      "explain": "When a vowel stands open at the end of a short word, it says its name.",
+      "audioKey": "eng11y.w.go"
+    },
+    {
+      "skillId": "eng.fnd.open.y_my",
+      "prompt": "ما صوت حرف y في آخر كلمتَي my و fly؟",
+      "options": [
+        "Like short u",
+        "Like long i",
+        "Like z",
+        "Like k"
+      ],
+      "answerIndex": 1,
+      "explain": "In short one-syllable words, final y sounds like long i.",
+      "audioKey": "eng11y.w.fly"
+    },
+    {
+      "skillId": "eng.fnd.open.y_happy",
+      "prompt": "ما صوت حرف y في آخر كلمتَي happy و sunny؟",
+      "options": [
+        "Like short a",
+        "Like long o",
+        "Like long e",
+        "Silent"
+      ],
+      "answerIndex": 2,
+      "explain": "In two-syllable words like happy and sunny, final y sounds like long e.",
+      "audioKey": "eng11y.w.happy"
+    },
+    {
+      "skillId": "eng.fnd.open.blend_fly",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "go",
+        "me",
+        "my",
+        "fly"
+      ],
+      "answerIndex": 3,
+      "explain": "fl + long y blends to fly.",
+      "audioSequence": [
+        "engp.fl",
+        "engp.y_long_i"
+      ]
+    }
+  ],
+  "audioKeys": {
+    "title": "eng11y.title",
+    "goal": "eng11y.goal",
+    "labHint": "eng11y.lab"
+  },
+  "ttsTexts": {
+    "eng11y.title": "Open syllables and y as a vowel.",
+    "eng11y.goal": "Read open words like me, go, and hi, and words ending in y like my, fly, happy, and sunny.",
+    "eng11y.lab": "اسمع المقاطع المفتوحة ولاحظ صوت حرف y في آخر الكلمة القصيرة والطويلة.",
+    "eng11y.s1": "في المقطع المفتوح يقول حرف العلة اسمه الطويل، وحرف y يقول I في my و fly ويقول E في happy و sunny.",
+    "eng11y.sent1": "It is sunny and I am happy.",
+    "eng11y.sent2": "My bird can fly.",
+    "eng11y.w.me": "me",
+    "eng11y.w.he": "he",
+    "eng11y.w.we": "we",
+    "eng11y.w.go": "go",
+    "eng11y.w.no": "no",
+    "eng11y.w.hi": "hi",
+    "eng11y.w.my": "my",
+    "eng11y.w.fly": "fly",
+    "eng11y.w.happy": "happy",
+    "eng11y.w.sunny": "sunny"
+  },
+  "ttsSay": {
+    "eng11y.s1": "لما الباب يكون مفتوح في آخر كلمة قصيرة زي go و me، حرف العلة بيقول اسمه! وحرف y في my و fly بيقول I، وفي happy و sunny بيقول E!",
+    "eng11y.lab": "ركّز في صوت y في آخر الكلمة القصيرة والطويلة!"
+  }
+}

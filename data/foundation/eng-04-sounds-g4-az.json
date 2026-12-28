@@ -1,0 +1,412 @@
+{
+  "id": "foundation.eng-04-sounds-g4-az",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Group 4 (j, v, w, x, y, z, qu) & Full Aa–Zz 🔤",
+  "parentTitle": "تأسيس الإنجليزي ٤: المجموعة الرابعة ومراجعة الحروف الـ ٢٦ كاملة + جمل قصيرة",
+  "goal": "أن يتقن البطل أصوات (j, v, w, x, y, z, qu) ويفرّق بين اسم الحرف وصوته لكل الحروف Aa–Zz ويقرأ جملًا قصيرة.",
+  "paperTask": "Write j, v, w, x, y, z, qu — and read: A box is in a van.",
+  "teachMePrompt": "اقرأ لبابا أو ماما أنشودة A–Z كاملة، واشرح أن حرف q يصطحب دائمًا صديقه u في كلمة quiz!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه الصوت اللي بييجي آخر كلمة box؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "👑",
+      "title": "Finish All 26 Letters!",
+      "text": "مع المجموعة الرابعة (j, v, w, x, y, z, qu) أكملنا الـ ٢٦ حرفًا كاملة! تذكّر: q لا يمشي وحده أبدًا بل يمسك يد u!",
+      "audioKey": "eng04.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "j",
+      "soundLabel": "j (jam)",
+      "icon": "🧃",
+      "exampleWord": "jam",
+      "exampleAr": "مربى",
+      "tipAr": "صوت j قوي مثل جـ في جام.",
+      "nameAudioKey": "engn.j",
+      "soundAudioKey": "engp.j",
+      "exampleAudioKey": "eng04.w.jam"
+    },
+    {
+      "symbol": "v",
+      "soundLabel": "v (van)",
+      "icon": "🚐",
+      "exampleWord": "van",
+      "exampleAr": "شاحنة",
+      "tipAr": "اهتزاز مثل النحلة بين الأسنان والشفة.",
+      "nameAudioKey": "engn.v",
+      "soundAudioKey": "engp.v",
+      "exampleAudioKey": "eng04.w.van"
+    },
+    {
+      "symbol": "w",
+      "soundLabel": "w (web)",
+      "icon": "🕸️",
+      "exampleWord": "web",
+      "exampleAr": "شبكة عنكبوت",
+      "tipAr": "ضمّ شفتيك كدائرة ثم افتحها بسرعة.",
+      "nameAudioKey": "engn.w",
+      "soundAudioKey": "engp.w",
+      "exampleAudioKey": "eng04.w.web"
+    },
+    {
+      "symbol": "x",
+      "soundLabel": "x (box)",
+      "icon": "📦",
+      "exampleWord": "box",
+      "exampleAr": "صندوق",
+      "tipAr": "في آخر الكلمة يُنطق مثل k + s معًا.",
+      "nameAudioKey": "engn.x",
+      "soundAudioKey": "engp.x",
+      "exampleAudioKey": "eng04.w.box"
+    },
+    {
+      "symbol": "y",
+      "soundLabel": "y (yes)",
+      "icon": "👍",
+      "exampleWord": "yes",
+      "exampleAr": "نعم",
+      "tipAr": "في أول الكلمة يُنطق مثل يـَ.",
+      "nameAudioKey": "engn.y",
+      "soundAudioKey": "engp.y",
+      "exampleAudioKey": "eng04.w.yes"
+    },
+    {
+      "symbol": "z",
+      "soundLabel": "z (zip)",
+      "icon": "🤐",
+      "exampleWord": "zip",
+      "exampleAr": "سحّاب",
+      "tipAr": "صوت النحلة الحقيقي: زززز.",
+      "nameAudioKey": "engn.z",
+      "soundAudioKey": "engp.z",
+      "exampleAudioKey": "eng04.w.zip"
+    },
+    {
+      "symbol": "qu",
+      "soundLabel": "qu (quiz)",
+      "icon": "❓",
+      "exampleWord": "quiz",
+      "exampleAr": "اختبار قصير",
+      "tipAr": "حرف q و u صديقان دائمًا!",
+      "nameAudioKey": "engn.q",
+      "soundAudioKey": "engp.qu",
+      "exampleAudioKey": "eng04.w.quiz"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "jam",
+      "icon": "🧃",
+      "meaningAr": "مربى",
+      "audioKey": "eng04.w.jam",
+      "phonemes": [
+        {
+          "text": "j",
+          "audioKey": "engp.j"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "m",
+          "audioKey": "engp.m"
+        }
+      ]
+    },
+    {
+      "word": "van",
+      "icon": "🚐",
+      "meaningAr": "شاحنة",
+      "audioKey": "eng04.w.van",
+      "phonemes": [
+        {
+          "text": "v",
+          "audioKey": "engp.v"
+        },
+        {
+          "text": "a",
+          "audioKey": "en.human.v.a"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "box",
+      "icon": "📦",
+      "meaningAr": "صندوق",
+      "audioKey": "eng04.w.box",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "o",
+          "audioKey": "en.human.v.o"
+        },
+        {
+          "text": "x",
+          "audioKey": "engp.x"
+        }
+      ]
+    },
+    {
+      "word": "zip",
+      "icon": "🤐",
+      "meaningAr": "سحّاب",
+      "audioKey": "eng04.w.zip",
+      "phonemes": [
+        {
+          "text": "z",
+          "audioKey": "engp.z"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "p",
+          "audioKey": "engp.p"
+        }
+      ]
+    },
+    {
+      "word": "quiz",
+      "icon": "❓",
+      "meaningAr": "اختبار قصير",
+      "audioKey": "eng04.w.quiz",
+      "phonemes": [
+        {
+          "text": "qu",
+          "audioKey": "engp.qu"
+        },
+        {
+          "text": "i",
+          "audioKey": "en.human.v.i"
+        },
+        {
+          "text": "z",
+          "audioKey": "engp.z"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng04.w.van",
+      "options": [
+        "fan",
+        "van"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت v المهتز مثل النحلة."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng04.w.zip",
+      "options": [
+        "sip",
+        "tip",
+        "zip"
+      ],
+      "answerIndex": 2,
+      "explainAr": "سمعت الصوت المهتز z."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng04.w.box",
+      "options": [
+        "box",
+        "fox",
+        "bog"
+      ],
+      "answerIndex": 0,
+      "explainAr": "الكلمة تبدأ بـ b وتنتهي بـ x."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "jam",
+      "icon": "🧃",
+      "meaningAr": "مربى",
+      "phonemes": [
+        "j",
+        "a",
+        "m"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "g",
+        "j",
+        "y"
+      ],
+      "audioKey": "eng04.w.jam"
+    },
+    {
+      "word": "van",
+      "icon": "🚐",
+      "meaningAr": "شاحنة",
+      "phonemes": [
+        "v",
+        "a",
+        "n"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "f",
+        "w",
+        "v"
+      ],
+      "audioKey": "eng04.w.van"
+    },
+    {
+      "word": "box",
+      "icon": "📦",
+      "meaningAr": "صندوق",
+      "phonemes": [
+        "b",
+        "o",
+        "x"
+      ],
+      "missingIndex": 2,
+      "missingOptions": [
+        "x",
+        "s",
+        "z"
+      ],
+      "audioKey": "eng04.w.box"
+    },
+    {
+      "word": "quiz",
+      "icon": "❓",
+      "meaningAr": "اختبار قصير",
+      "phonemes": [
+        "qu",
+        "i",
+        "z"
+      ],
+      "missingIndex": 0,
+      "missingOptions": [
+        "kw",
+        "qu",
+        "wh"
+      ],
+      "audioKey": "eng04.w.quiz"
+    }
+  ],
+  "examples": [
+    {
+      "label": "jam — A jar of jam.",
+      "wordIndex": 0,
+      "audioKey": "eng04.az"
+    },
+    {
+      "label": "van — A box is in a van.",
+      "wordIndex": 1,
+      "audioKey": "eng04.sent1"
+    },
+    {
+      "label": "box (b - o - x)",
+      "wordIndex": 2
+    },
+    {
+      "label": "quiz (qu - i - z)",
+      "wordIndex": 4
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.g4.qu_pair",
+      "prompt": "أي حرف يمشي دائمًا بعد حرف q في الإنجليزي؟",
+      "options": [
+        "o",
+        "a",
+        "u",
+        "e"
+      ],
+      "answerIndex": 2,
+      "explain": "q and u work together in quiz and queen.",
+      "audioKey": "eng04.w.quiz"
+    },
+    {
+      "skillId": "eng.fnd.g4.x_sound",
+      "prompt": "ما الصوتان اللذان نسمعهما في آخر كلمة box؟",
+      "options": [
+        "z + s",
+        "m + n",
+        "t + p",
+        "k + s"
+      ],
+      "answerIndex": 3,
+      "explain": "At the end of box, x sounds like k + s.",
+      "audioKey": "eng04.w.box"
+    },
+    {
+      "skillId": "eng.fnd.g4.listen_v",
+      "prompt": "استمع للكلمة (شاحنة) واختر الحرف الأول:",
+      "options": [
+        "v",
+        "f",
+        "w",
+        "b"
+      ],
+      "answerIndex": 0,
+      "explain": "van starts with the buzzing v sound.",
+      "audioKey": "eng04.w.van"
+    },
+    {
+      "skillId": "eng.fnd.g4.az_count",
+      "prompt": "كم عدد حروف اللغة الإنجليزية الكاملة (Aa–Zz)؟",
+      "options": [
+        "24",
+        "26",
+        "28",
+        "30"
+      ],
+      "answerIndex": 1,
+      "explain": "The English alphabet has 26 letters from A to Z.",
+      "audioKey": "eng04.az"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng04.title",
+    "goal": "eng04.goal",
+    "labHint": "eng04.lab"
+  },
+  "ttsTexts": {
+    "eng04.title": "Group four sounds and the full alphabet A to Z.",
+    "eng04.goal": "Master j, v, w, x, y, z, and qu, and review all 26 letters.",
+    "eng04.lab": "اسمع أصوات المجموعة الرابعة وقارن بين اسم الحرف وصوته النقي.",
+    "eng04.s1": "مع هذه المجموعة الأخيرة نكمل كل حروف اللغة الإنجليزية الستة والعشرين.",
+    "eng04.az": "A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.",
+    "eng04.sent1": "A box is in a van.",
+    "engn.j": "J",
+    "engn.v": "V",
+    "engn.w": "W",
+    "engn.x": "X",
+    "engn.y": "Y",
+    "engn.z": "Z",
+    "engn.q": "Q",
+    "eng04.w.jam": "jam",
+    "eng04.w.van": "van",
+    "eng04.w.web": "web",
+    "eng04.w.box": "box",
+    "eng04.w.yes": "yes",
+    "eng04.w.zip": "zip",
+    "eng04.w.quiz": "quiz"
+  },
+  "ttsSay": {
+    "eng04.s1": "بالمجموعة الرابعة دي نبقى خلّصنا أصوات الـ ٢٦ حرف كلهم! وخلي بالك إن حرف q دايمًا ماشي ماسك إيد حرف u!",
+    "eng04.lab": "اسمع اسم الحرف وصوته النقي، وركّز في صوت v و z و x و qu!"
+  }
+}

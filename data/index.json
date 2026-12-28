@@ -1,5 +1,5 @@
 {
-  "version": "9-b",
+  "version": "9-c2",
   "term": "الترم الأول ٢٠٢٦ / ٢٠٢٧",
   "grade": "الصف الثالث الابتدائي المصري",
   "governorate": "محافظة الفيوم",
@@ -16,12 +16,49 @@
           "title": "الوحدة ١: الثقة بالله",
           "note": "٦ دروس جاهزة للتشغيل",
           "lessons": [
-            { "id": "religion.u1.l1", "code": "l1", "title": "أركان الإيمان", "path": "data/religion/u1-l1.json", "audioKey": "ui.rel.u1l1" },
-            { "id": "religion.u1.l2", "code": "l2", "title": "سورة الغاشية", "path": "data/religion/u1-l2.json", "isQuran": true, "note": "تلاوة يدوية (audio/quran/ghashiya.mp3)" },
-            { "id": "religion.u1.l3", "code": "l3", "title": "صلاة الجمعة", "path": "data/religion/u1-l3.json", "audioKey": "ui.rel.u1l3" },
-            { "id": "religion.u1.l4", "code": "l4", "title": "عام الحزن", "path": "data/religion/u1-l4.json", "audioKey": "ui.rel.u1l4" },
-            { "id": "religion.u1.l5", "code": "l5", "title": "نبي الله زكريا عليه السلام", "path": "data/religion/u1-l5.json", "audioKey": "ui.rel.u1l5" },
-            { "id": "religion.u1.l6", "code": "l6", "title": "الثقة بالله", "path": "data/religion/u1-l6.json", "audioKey": "ui.rel.u1l6" }
+            {
+              "id": "religion.u1.l1",
+              "code": "l1",
+              "title": "أركان الإيمان",
+              "path": "data/religion/u1-l1.json",
+              "audioKey": "ui.rel.u1l1"
+            },
+            {
+              "id": "religion.u1.l2",
+              "code": "l2",
+              "title": "سورة الغاشية",
+              "path": "data/religion/u1-l2.json",
+              "isQuran": true,
+              "note": "تلاوة يدوية (audio/quran/ghashiya.mp3)"
+            },
+            {
+              "id": "religion.u1.l3",
+              "code": "l3",
+              "title": "صلاة الجمعة",
+              "path": "data/religion/u1-l3.json",
+              "audioKey": "ui.rel.u1l3"
+            },
+            {
+              "id": "religion.u1.l4",
+              "code": "l4",
+              "title": "عام الحزن",
+              "path": "data/religion/u1-l4.json",
+              "audioKey": "ui.rel.u1l4"
+            },
+            {
+              "id": "religion.u1.l5",
+              "code": "l5",
+              "title": "نبي الله زكريا عليه السلام",
+              "path": "data/religion/u1-l5.json",
+              "audioKey": "ui.rel.u1l5"
+            },
+            {
+              "id": "religion.u1.l6",
+              "code": "l6",
+              "title": "الثقة بالله",
+              "path": "data/religion/u1-l6.json",
+              "audioKey": "ui.rel.u1l6"
+            }
           ]
         },
         {
@@ -29,7 +66,14 @@
           "title": "الوحدة ٢: العبادات",
           "note": "معمل رتّب الخطوات التفاعلي",
           "lessons": [
-            { "id": "religion.u2.l1", "code": "l1", "title": "آداب الوضوء والصلاة", "path": "data/religion/u2-l1.json", "note": "رتّب خطوات الوضوء والصلاة", "audioKey": "rel.u2l1.title" }
+            {
+              "id": "religion.u2.l1",
+              "code": "l1",
+              "title": "آداب الوضوء والصلاة",
+              "path": "data/religion/u2-l1.json",
+              "note": "رتّب خطوات الوضوء والصلاة",
+              "audioKey": "rel.u2l1.title"
+            }
           ]
         },
         {
@@ -37,7 +81,14 @@
           "title": "الوحدة ٣: السيرة النبوية",
           "note": "نشأة النبي ﷺ وأخلاقه",
           "lessons": [
-            { "id": "religion.u3.l1", "code": "l1", "title": "نشأة النبي ﷺ والصادق الأمين", "path": "data/religion/u3-l1.json", "note": "رتّب محطات السيرة النبوية", "audioKey": "rel.u3l1.title" }
+            {
+              "id": "religion.u3.l1",
+              "code": "l1",
+              "title": "نشأة النبي ﷺ والصادق الأمين",
+              "path": "data/religion/u3-l1.json",
+              "note": "رتّب محطات السيرة النبوية",
+              "audioKey": "rel.u3l1.title"
+            }
           ]
         },
         {
@@ -45,7 +96,14 @@
           "title": "الوحدة ٤: الأخلاق الإسلامية",
           "note": "معمل موقف وقرار التفاعلي",
           "lessons": [
-            { "id": "religion.u4.l1", "code": "l1", "title": "بر الوالدين والصدق والأمانة", "path": "data/religion/u4-l1.json", "note": "مواقف يومية واتخاذ قرار", "audioKey": "rel.u4l1.title" }
+            {
+              "id": "religion.u4.l1",
+              "code": "l1",
+              "title": "بر الوالدين والصدق والأمانة",
+              "path": "data/religion/u4-l1.json",
+              "note": "مواقف يومية واتخاذ قرار",
+              "audioKey": "rel.u4l1.title"
+            }
           ]
         }
       ]
@@ -53,38 +111,125 @@
     {
       "id": "arabic",
       "title": "اللغة العربية",
-      "subtitle": "٣ وحدات حيّة كاملة (٩ دروس) + تأسيس نور البيان الموازي",
+      "subtitle": "منهج الأضواء ٢٠٢٧ المعتمد — ٣ وحدات (١٢ درسًا) + تأسيس نور البيان الموازي",
       "examDate": "٩ يناير",
       "audioKey": "ui.subj.arabic",
       "units": [
         {
           "code": "u1",
           "title": "الوحدة ١: العمل والأمل",
-          "note": "٣ دروس حيّة ومفعّلة بالكامل",
+          "note": "٤ دروس مطابقة لكتاب الأضواء ٢٠٢٧",
           "lessons": [
-            { "id": "arabic.u1.l1", "code": "l1", "title": "١. القراءة المتحررة (العمل والأمل)", "path": "data/arabic/u1-l1.json", "note": "الفكرة، المعاني، المضاد، المفردات", "audioKey": "ar.u1l1.title" },
-            { "id": "arabic.u1.l2", "code": "l2", "title": "٢. أدوات الاستفهام وأسماء الإشارة", "path": "data/arabic/u1-l2.json", "note": "متى، أين، لماذا، كيف، هل، كم، ما + هذا/هذه/هذان/هاتان/هؤلاء", "audioKey": "ar.u1l2.title" },
-            { "id": "arabic.u1.l3", "code": "l3", "title": "٣. التحليل الصوتي واللام الشمسية والقمرية", "path": "data/arabic/u1-l3.json", "note": "مرتبط بمعمل نور البيان", "audioKey": "ar.u1l3.title" }
+            {
+              "id": "arabic.u1.l1",
+              "code": "l1",
+              "title": "١. نص الاستماع: ازرع نبتة",
+              "path": "data/arabic/u1-l1.json",
+              "note": "اسم/فعل/حرف • اللام الشمسية والقمرية • جملة فعلية",
+              "audioKey": "ar.u1l1.title"
+            },
+            {
+              "id": "arabic.u1.l2",
+              "code": "l2",
+              "title": "٢. قراءة: من فضلك.. كرر المحاولة",
+              "path": "data/arabic/u1-l2.json",
+              "note": "أدوات الاستفهام (مَن/ما/هل/لماذا) • المقاطع الصوتية",
+              "audioKey": "ar.u1l2.title"
+            },
+            {
+              "id": "arabic.u1.l3",
+              "code": "l3",
+              "title": "٣. قراءة: البطل الخفي",
+              "path": "data/arabic/u1-l3.json",
+              "note": "أسماء الإشارة (هؤلاء/أولئك/ذلك/تلك) • المقاطع الصوتية",
+              "audioKey": "ar.u1l3.title"
+            },
+            {
+              "id": "arabic.u1.l4",
+              "code": "l4",
+              "title": "٤. نشيد: أسرار النجاح",
+              "path": "data/arabic/u1-l4.json",
+              "note": "الأبيات الخمسة كاملة • المعاني والتعبير المجازي",
+              "audioKey": "ar.u1l4.title"
+            }
           ]
         },
         {
           "code": "u2",
           "title": "الوحدة ٢: صفاتي الجميلة",
-          "note": "٣ دروس حيّة ومفعّلة بالكامل",
+          "note": "٤ دروس مطابقة لكتاب الأضواء ٢٠٢٧",
           "lessons": [
-            { "id": "arabic.u2.l1", "code": "l1", "title": "١. قراءة متحررة ونشيد (صفاتي الجميلة)", "path": "data/arabic/u2-l1.json", "note": "فهم النص والأناشيد وخط النسخ", "audioKey": "ar.u2l1.title" },
-            { "id": "arabic.u2.l2", "code": "l2", "title": "٢. المفرد والمثنى والجمع + الاسم والفعل", "path": "data/arabic/u2-l2.json", "note": "علامات الاسم + ماضٍ، مضارع، أمر", "audioKey": "ar.u2l2.title" },
-            { "id": "arabic.u2.l3", "code": "l3", "title": "٣. التنوين و (ة / ت / هـ)", "path": "data/arabic/u2-l3.json", "note": "مرتبط بمعمل نور البيان", "audioKey": "ar.u2l3.title" }
+            {
+              "id": "arabic.u2.l1",
+              "code": "l1",
+              "title": "١. نص الاستماع: الزهرة والصبار",
+              "path": "data/arabic/u2-l1.json",
+              "note": "الأهمية بالدور لا بالشكل • معمل موقف وقرار",
+              "audioKey": "ar.u2l1.title"
+            },
+            {
+              "id": "arabic.u2.l2",
+              "code": "l2",
+              "title": "٢. قراءة: السعادة في المساعدة",
+              "path": "data/arabic/u2-l2.json",
+              "note": "المفرد والمثنى والجمع • التنوين الثلاثة",
+              "audioKey": "ar.u2l2.title"
+            },
+            {
+              "id": "arabic.u2.l3",
+              "code": "l3",
+              "title": "٣. قراءة: أول من رفع يده",
+              "path": "data/arabic/u2-l3.json",
+              "note": "أسلوب النفي (لم للماضي / لن للمستقبل) • التنوين",
+              "audioKey": "ar.u2l3.title"
+            },
+            {
+              "id": "arabic.u2.l4",
+              "code": "l4",
+              "title": "٤. نشيد: أخلاقنا",
+              "path": "data/arabic/u2-l4.json",
+              "note": "الأبيات الأربعة كاملة • التشبيه والنهايات المتماثلة",
+              "audioKey": "ar.u2l4.title"
+            }
           ]
         },
         {
           "code": "u3",
           "title": "الوحدة ٣: أحب بلدي",
-          "note": "٣ دروس حيّة ومفعّلة بالكامل",
+          "note": "٤ دروس مطابقة لكتاب الأضواء ٢٠٢٧",
           "lessons": [
-            { "id": "arabic.u3.l1", "code": "l1", "title": "١. قراءة متحررة (خريطة الكلمة وشبكة المفردات)", "path": "data/arabic/u3-l1.json", "note": "أحب بلدي مصر", "audioKey": "ar.u3l1.title" },
-            { "id": "arabic.u3.l2", "code": "l2", "title": "٢. أسلوب النفي وحروف الجر والعطف", "path": "data/arabic/u3-l2.json", "note": "لم، لن، لا + حروف الجر + و، ف، ثم", "audioKey": "ar.u3l2.title" },
-            { "id": "arabic.u3.l3", "code": "l3", "title": "٣. التعبير الكتابي والإملاء وقاموس الامتحان", "path": "data/arabic/u3-l3.json", "note": "فقرة، لافتة، ٣ جمل إملاء، قاموس الأوامر", "audioKey": "ar.u3l3.title" }
+            {
+              "id": "arabic.u3.l1",
+              "code": "l1",
+              "title": "١. نص الاستماع: العصفور الجريء",
+              "path": "data/arabic/u3-l1.json",
+              "note": "حب الوطن والدفاع عنه • معمل موقف وقرار",
+              "audioKey": "ar.u3l1.title"
+            },
+            {
+              "id": "arabic.u3.l2",
+              "code": "l2",
+              "title": "٢. قراءة: صندوق الابتكار",
+              "path": "data/arabic/u3-l2.json",
+              "note": "حروف الجر (عن/على) • التاء المفتوحة والمربوطة والهاء",
+              "audioKey": "ar.u3l2.title"
+            },
+            {
+              "id": "arabic.u3.l3",
+              "code": "l3",
+              "title": "٣. قراءة: ورقة من التاريخ",
+              "path": "data/arabic/u3-l3.json",
+              "note": "ورق البردي • حروف العطف (فـ/ثم) • التاء والهاء",
+              "audioKey": "ar.u3l3.title"
+            },
+            {
+              "id": "arabic.u3.l4",
+              "code": "l4",
+              "title": "٤. نشيد: وطني",
+              "path": "data/arabic/u3-l4.json",
+              "note": "الأبيات الأربعة كاملة • واجبنا نحو الوطن",
+              "audioKey": "ar.u3l4.title"
+            }
           ]
         }
       ]
@@ -100,43 +245,92 @@
           "code": "u1",
           "title": "الوحدة ١: الضرب والمصفوفات",
           "lessons": [
-            { "id": "math.u1.l1", "code": "l1", "title": "قواعد الضرب (المصفوفات والخطوط المتقاطعة)", "path": "data/math/u1-l1.json", "note": "مع لعبة الخطوط المتقاطعة + تأسيس موازٍ", "audioKey": "math.u1l1.title" },
-            { "id": "math.u1.l2", "code": "l2", "title": "الضرب والمصفوفات — تحدي البطل", "path": "data/math/u1-l2.json", "note": "الخاصية الإبدالية والمصفوفة بالنقر", "audioKey": "math.u1l2.title" }
+            {
+              "id": "math.u1.l1",
+              "code": "l1",
+              "title": "قواعد الضرب (المصفوفات والخطوط المتقاطعة)",
+              "path": "data/math/u1-l1.json",
+              "note": "مع لعبة الخطوط المتقاطعة + تأسيس موازٍ",
+              "audioKey": "math.u1l1.title"
+            },
+            {
+              "id": "math.u1.l2",
+              "code": "l2",
+              "title": "الضرب والمصفوفات — تحدي البطل",
+              "path": "data/math/u1-l2.json",
+              "note": "الخاصية الإبدالية والمصفوفة بالنقر",
+              "audioKey": "math.u1l2.title"
+            }
           ]
         },
         {
           "code": "u2",
           "title": "الوحدة ٢: القسمة",
           "lessons": [
-            { "id": "math.u2.l1", "code": "l1", "title": "القسمة — التوزيع العادل", "path": "data/math/u2-l1.json", "note": "توزيع العناصر بالتساوي وعكس الضرب", "audioKey": "math.u2l1.title" }
+            {
+              "id": "math.u2.l1",
+              "code": "l1",
+              "title": "القسمة — التوزيع العادل",
+              "path": "data/math/u2-l1.json",
+              "note": "توزيع العناصر بالتساوي وعكس الضرب",
+              "audioKey": "math.u2l1.title"
+            }
           ]
         },
         {
           "code": "u3",
           "title": "الوحدة ٣: الأعداد حتى الألوف",
           "lessons": [
-            { "id": "math.u3.l1", "code": "l1", "title": "الأعداد حتى الألوف (بيوت القيمة المكانية)", "path": "data/math/u3-l1.json", "note": "آحاد، عشرات، مئات، ألوف والصيغة الممتدة", "audioKey": "math.u3l1.title" }
+            {
+              "id": "math.u3.l1",
+              "code": "l1",
+              "title": "الأعداد حتى الألوف (بيوت القيمة المكانية)",
+              "path": "data/math/u3-l1.json",
+              "note": "آحاد، عشرات، مئات، ألوف والصيغة الممتدة",
+              "audioKey": "math.u3l1.title"
+            }
           ]
         },
         {
           "code": "u4",
           "title": "الوحدة ٤: المحيط والمساحة",
           "lessons": [
-            { "id": "math.u4.l1", "code": "l1", "title": "المحيط والمساحة (السور والبلاط)", "path": "data/math/u4-l1.json", "note": "شبكة تفاعلية بالنقر على المربعات", "audioKey": "math.u4l1.title" }
+            {
+              "id": "math.u4.l1",
+              "code": "l1",
+              "title": "المحيط والمساحة (السور والبلاط)",
+              "path": "data/math/u4-l1.json",
+              "note": "شبكة تفاعلية بالنقر على المربعات",
+              "audioKey": "math.u4l1.title"
+            }
           ]
         },
         {
           "code": "u5",
           "title": "الوحدة ٥: الوقت والساعة",
           "lessons": [
-            { "id": "math.u5.l1", "code": "l1", "title": "الساعة ٦٠ دقيقة والعدّ بالخمسات", "path": "data/math/u5-l1.json", "note": "ساعة تفاعلية بـ ٦٠ شرطة وأرقام الخمسات", "audioKey": "math.u5l1.title" }
+            {
+              "id": "math.u5.l1",
+              "code": "l1",
+              "title": "الساعة ٦٠ دقيقة والعدّ بالخمسات",
+              "path": "data/math/u5-l1.json",
+              "note": "ساعة تفاعلية بـ ٦٠ شرطة وأرقام الخمسات",
+              "audioKey": "math.u5l1.title"
+            }
           ]
         },
         {
           "code": "u6",
           "title": "الوحدة ٦: الكسور",
           "lessons": [
-            { "id": "math.u6.l1", "code": "l1", "title": "الكسور (أجزاء متساوية)", "path": "data/math/u6-l1.json", "note": "معمل البسط والمقام بالتلوين", "audioKey": "math.u6l1.title" }
+            {
+              "id": "math.u6.l1",
+              "code": "l1",
+              "title": "الكسور (أجزاء متساوية)",
+              "path": "data/math/u6-l1.json",
+              "note": "معمل البسط والمقام بالتلوين",
+              "audioKey": "math.u6l1.title"
+            }
           ]
         }
       ]
@@ -152,42 +346,84 @@
           "code": "u1",
           "title": "Unit 1: At School",
           "lessons": [
-            { "id": "english.u1.l1", "code": "l1", "title": "At School (book, pen, bag, desk)", "path": "data/english/u1-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u1l1.title" }
+            {
+              "id": "english.u1.l1",
+              "code": "l1",
+              "title": "At School (book, pen, bag, desk)",
+              "path": "data/english/u1-l1.json",
+              "note": "Listen & Build Letter Cards",
+              "audioKey": "en.u1l1.title"
+            }
           ]
         },
         {
           "code": "u2",
           "title": "Unit 2: My Body & Health",
           "lessons": [
-            { "id": "english.u2.l1", "code": "l1", "title": "My Body & Health (hand, head, milk, walk)", "path": "data/english/u2-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u2l1.title" }
+            {
+              "id": "english.u2.l1",
+              "code": "l1",
+              "title": "My Body & Health (hand, head, milk, walk)",
+              "path": "data/english/u2-l1.json",
+              "note": "Listen & Build Letter Cards",
+              "audioKey": "en.u2l1.title"
+            }
           ]
         },
         {
           "code": "u3",
           "title": "Unit 3: My Family & Home",
           "lessons": [
-            { "id": "english.u3.l1", "code": "l1", "title": "My Family & Home (home, dad, room, bed)", "path": "data/english/u3-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u3l1.title" }
+            {
+              "id": "english.u3.l1",
+              "code": "l1",
+              "title": "My Family & Home (home, dad, room, bed)",
+              "path": "data/english/u3-l1.json",
+              "note": "Listen & Build Letter Cards",
+              "audioKey": "en.u3l1.title"
+            }
           ]
         },
         {
           "code": "u4",
           "title": "Unit 4: Food & Animals",
           "lessons": [
-            { "id": "english.u4.l1", "code": "l1", "title": "Food & Animals (fish, lion, rice, cake)", "path": "data/english/u4-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u4l1.title" }
+            {
+              "id": "english.u4.l1",
+              "code": "l1",
+              "title": "Food & Animals (fish, lion, rice, cake)",
+              "path": "data/english/u4-l1.json",
+              "note": "Listen & Build Letter Cards",
+              "audioKey": "en.u4l1.title"
+            }
           ]
         },
         {
           "code": "u5",
           "title": "Unit 5: Jobs & People",
           "lessons": [
-            { "id": "english.u5.l1", "code": "l1", "title": "Jobs & People (vet, chef, team, help)", "path": "data/english/u5-l1.json", "note": "Listen & Build Letter Cards", "audioKey": "en.u5l1.title" }
+            {
+              "id": "english.u5.l1",
+              "code": "l1",
+              "title": "Jobs & People (vet, chef, team, help)",
+              "path": "data/english/u5-l1.json",
+              "note": "Listen & Build Letter Cards",
+              "audioKey": "en.u5l1.title"
+            }
           ]
         },
         {
           "code": "u6",
           "title": "Unit 6: Revision & Exam",
           "lessons": [
-            { "id": "english.u6.l1", "code": "l1", "title": "Revision & Exam (read, star, play, good)", "path": "data/english/u6-l1.json", "note": "Punctuation & Spelling Review", "audioKey": "en.u6l1.title" }
+            {
+              "id": "english.u6.l1",
+              "code": "l1",
+              "title": "Revision & Exam (read, star, play, good)",
+              "path": "data/english/u6-l1.json",
+              "note": "Punctuation & Spelling Review",
+              "audioKey": "en.u6l1.title"
+            }
           ]
         }
       ]
@@ -203,7 +439,14 @@
           "title": "المحور ١: صحتي وجسمي",
           "note": "الغذاء المتوازن والنظافة والنوم",
           "lessons": [
-            { "id": "discover.u1.l1", "code": "l1", "title": "جسمي الصحي والغذاء المتوازن", "path": "data/discover/u1-l1.json", "note": "معمل موقف وقرار", "audioKey": "disc.u1l1.title" }
+            {
+              "id": "discover.u1.l1",
+              "code": "l1",
+              "title": "جسمي الصحي والغذاء المتوازن",
+              "path": "data/discover/u1-l1.json",
+              "note": "معمل موقف وقرار",
+              "audioKey": "disc.u1l1.title"
+            }
           ]
         },
         {
@@ -211,7 +454,14 @@
           "title": "المحور ٢: العلوم والقوى",
           "note": "المغناطيس والتجاذب والتنافر",
           "lessons": [
-            { "id": "discover.u2.l1", "code": "l1", "title": "المغناطيس والقوى في الطبيعة", "path": "data/discover/u2-l1.json", "note": "معمل موقف وقرار", "audioKey": "disc.u2l1.title" }
+            {
+              "id": "discover.u2.l1",
+              "code": "l1",
+              "title": "المغناطيس والقوى في الطبيعة",
+              "path": "data/discover/u2-l1.json",
+              "note": "معمل موقف وقرار",
+              "audioKey": "disc.u2l1.title"
+            }
           ]
         },
         {
@@ -219,7 +469,14 @@
           "title": "المحور ٣: البيئة والموارد",
           "note": "ترشيد المياه وإعادة التدوير",
           "lessons": [
-            { "id": "discover.u3.l1", "code": "l1", "title": "البيئة وترشيد المياه وإعادة التدوير", "path": "data/discover/u3-l1.json", "note": "معمل موقف وقرار", "audioKey": "disc.u3l1.title" }
+            {
+              "id": "discover.u3.l1",
+              "code": "l1",
+              "title": "البيئة وترشيد المياه وإعادة التدوير",
+              "path": "data/discover/u3-l1.json",
+              "note": "معمل موقف وقرار",
+              "audioKey": "disc.u3l1.title"
+            }
           ]
         },
         {
@@ -227,7 +484,14 @@
           "title": "المحور ٤: القيم والمواطنة",
           "note": "الاحترام والتعاون وحب الوطن",
           "lessons": [
-            { "id": "discover.u4.l1", "code": "l1", "title": "قيم الاحترام والتعاون والمواطنة", "path": "data/discover/u4-l1.json", "note": "معمل موقف وقرار", "audioKey": "disc.u4l1.title" }
+            {
+              "id": "discover.u4.l1",
+              "code": "l1",
+              "title": "قيم الاحترام والتعاون والمواطنة",
+              "path": "data/discover/u4-l1.json",
+              "note": "معمل موقف وقرار",
+              "audioKey": "disc.u4l1.title"
+            }
           ]
         }
       ]
@@ -243,15 +507,87 @@
           "title": "🔤 تأسيس العربي من الصفر (نور البيان)",
           "note": "٩ دروس متدرجة من أشكال الحروف حتى فهم الجملة القصيرة",
           "lessons": [
-            { "id": "foundation.noor-00-letter-forms", "slug": "noor-00-letter-forms", "subject": "foundation", "title": "٠. أشكال الحروف والحروف الرافسة والمتشابهة", "path": "data/foundation/noor-00-letter-forms.json", "note": "أول/وسط/آخر + ا د ذ ر ز و + مفخّم/رقيق", "audioKey": "noor0.title" },
-            { "id": "foundation.noor-01-fatha", "slug": "noor-01-fatha", "subject": "foundation", "title": "١. أصوات الحروف والفتحة", "path": "data/foundation/noor-01-fatha.json", "note": "قطار التجميع + مقص + إملاء + سبورة تتبع", "audioKey": "noor1.title" },
-            { "id": "foundation.noor-02-kasra-damma", "slug": "noor-02-kasra-damma", "subject": "foundation", "title": "٢. الكسرة والضمة", "path": "data/foundation/noor-02-kasra-damma.json", "note": "مقارنة الحركات الثلاث", "audioKey": "noor2.title" },
-            { "id": "foundation.noor-03-madd", "slug": "noor-03-madd", "subject": "foundation", "title": "٣. المدود الثلاثة (ا / ي / و)", "path": "data/foundation/noor-03-madd.json", "note": "مقارنة القصير بالطويل", "audioKey": "noor3.title" },
-            { "id": "foundation.noor-04-sukoon-qamar", "slug": "noor-04-sukoon-qamar", "subject": "foundation", "title": "٤. السكون واللام القمرية", "path": "data/foundation/noor-04-sukoon-qamar.json", "note": "إشارة قف الحمراء", "audioKey": "noor4.title" },
-            { "id": "foundation.noor-05-tanween", "slug": "noor-05-tanween", "subject": "foundation", "title": "٥. التنوين والجرس الخفي", "path": "data/foundation/noor-05-tanween.json", "note": "الفتح والكسر والضم", "audioKey": "noor5.title" },
-            { "id": "foundation.noor-06-shadda-shams", "slug": "noor-06-shadda-shams", "subject": "foundation", "title": "٦. الشدة التوأم واللام الشمسية", "path": "data/foundation/noor-06-shadda-shams.json", "note": "فك الشدة لحرفين", "audioKey": "noor6.title" },
-            { "id": "foundation.noor-07-taa-haa", "slug": "noor-07-taa-haa", "subject": "foundation", "title": "٧. التاء المربوطة والمفتوحة والهاء", "path": "data/foundation/noor-07-taa-haa.json", "note": "اختبار السكون والضمة (جسر الإملاء)", "audioKey": "noor7.title" },
-            { "id": "foundation.noor-08-short-sentences", "slug": "noor-08-short-sentences", "subject": "foundation", "title": "٨. قراءة وفهم الجملة القصيرة", "path": "data/foundation/noor-08-short-sentences.json", "note": "من الكلمة إلى فهم الجملة الكاملة", "audioKey": "noor8.title" }
+            {
+              "id": "foundation.noor-00-letter-forms",
+              "slug": "noor-00-letter-forms",
+              "subject": "foundation",
+              "title": "٠. أشكال الحروف والحروف الرافسة والمتشابهة",
+              "path": "data/foundation/noor-00-letter-forms.json",
+              "note": "أول/وسط/آخر + ا د ذ ر ز و + مفخّم/رقيق",
+              "audioKey": "noor0.title"
+            },
+            {
+              "id": "foundation.noor-01-fatha",
+              "slug": "noor-01-fatha",
+              "subject": "foundation",
+              "title": "١. أصوات الحروف والفتحة",
+              "path": "data/foundation/noor-01-fatha.json",
+              "note": "قطار التجميع + مقص + إملاء + سبورة تتبع",
+              "audioKey": "noor1.title"
+            },
+            {
+              "id": "foundation.noor-02-kasra-damma",
+              "slug": "noor-02-kasra-damma",
+              "subject": "foundation",
+              "title": "٢. الكسرة والضمة",
+              "path": "data/foundation/noor-02-kasra-damma.json",
+              "note": "مقارنة الحركات الثلاث",
+              "audioKey": "noor2.title"
+            },
+            {
+              "id": "foundation.noor-03-madd",
+              "slug": "noor-03-madd",
+              "subject": "foundation",
+              "title": "٣. المدود الثلاثة (ا / ي / و)",
+              "path": "data/foundation/noor-03-madd.json",
+              "note": "مقارنة القصير بالطويل",
+              "audioKey": "noor3.title"
+            },
+            {
+              "id": "foundation.noor-04-sukoon-qamar",
+              "slug": "noor-04-sukoon-qamar",
+              "subject": "foundation",
+              "title": "٤. السكون واللام القمرية",
+              "path": "data/foundation/noor-04-sukoon-qamar.json",
+              "note": "إشارة قف الحمراء",
+              "audioKey": "noor4.title"
+            },
+            {
+              "id": "foundation.noor-05-tanween",
+              "slug": "noor-05-tanween",
+              "subject": "foundation",
+              "title": "٥. التنوين والجرس الخفي",
+              "path": "data/foundation/noor-05-tanween.json",
+              "note": "الفتح والكسر والضم",
+              "audioKey": "noor5.title"
+            },
+            {
+              "id": "foundation.noor-06-shadda-shams",
+              "slug": "noor-06-shadda-shams",
+              "subject": "foundation",
+              "title": "٦. الشدة التوأم واللام الشمسية",
+              "path": "data/foundation/noor-06-shadda-shams.json",
+              "note": "فك الشدة لحرفين",
+              "audioKey": "noor6.title"
+            },
+            {
+              "id": "foundation.noor-07-taa-haa",
+              "slug": "noor-07-taa-haa",
+              "subject": "foundation",
+              "title": "٧. التاء المربوطة والمفتوحة والهاء",
+              "path": "data/foundation/noor-07-taa-haa.json",
+              "note": "اختبار السكون والضمة (جسر الإملاء)",
+              "audioKey": "noor7.title"
+            },
+            {
+              "id": "foundation.noor-08-short-sentences",
+              "slug": "noor-08-short-sentences",
+              "subject": "foundation",
+              "title": "٨. قراءة وفهم الجملة القصيرة",
+              "path": "data/foundation/noor-08-short-sentences.json",
+              "note": "من الكلمة إلى فهم الجملة الكاملة",
+              "audioKey": "noor8.title"
+            }
           ]
         },
         {
@@ -259,29 +595,247 @@
           "title": "🔢 تأسيس الحساب من الصفر (سنغافورة واليابان)",
           "note": "٨ مستويات متدرجة بالأرقام العربية الهندية (٠-٩)",
           "lessons": [
-            { "id": "foundation.math-01-number-meaning", "slug": "math-01-number-meaning", "subject": "foundation", "title": "١. ما معنى العدد؟ (٠ إلى ١٠)", "path": "data/foundation/math-01-number-meaning.json", "note": "إطار العشرة السنغافوري", "audioKey": "fnd.m1.title" },
-            { "id": "foundation.math-02-number-bonds", "slug": "math-02-number-bonds", "subject": "foundation", "title": "٢. مكونات العدد وأصدقاء الـ ٥ والـ ١٠", "path": "data/foundation/math-02-number-bonds.json", "note": "معمل Number Bonds التفاعلي", "audioKey": "fnd.m2.title" },
-            { "id": "foundation.math-03-compare-order", "slug": "math-03-compare-order", "subject": "foundation", "title": "٣. المقارنة والترتيب (> < =) والسابق والتالي", "path": "data/foundation/math-03-compare-order.json", "note": "ميزان المقارنة التفاعلي", "audioKey": "fnd.m3.title" },
-            { "id": "foundation.math-04-addition-make10", "slug": "math-04-addition-make10", "subject": "foundation", "title": "٤. الجمع وإكمال العشرة الياباني", "path": "data/foundation/math-04-addition-make10.json", "note": "طريقة الكرزة اليابانية (Sakurambo)", "audioKey": "fnd.m4.title" },
-            { "id": "foundation.math-05-subtraction-zero", "slug": "math-05-subtraction-zero", "subject": "foundation", "title": "٥. الطرح من الصفر وعلاقته بالجمع", "path": "data/foundation/math-05-subtraction-zero.json", "note": "الطرح بالشطب من إطار العشرة", "audioKey": "fnd.m5.title" },
-            { "id": "foundation.math-06-tens-ones", "slug": "math-06-tens-ones", "subject": "foundation", "title": "٦. الآحاد والعشرات حتى ٩٩", "path": "data/foundation/math-06-tens-ones.json", "note": "مكعبات دينز (أعمدة وآحاد)", "audioKey": "fnd.m6.title" },
-            { "id": "foundation.math-07-two-digit-ops", "slug": "math-07-two-digit-ops", "subject": "foundation", "title": "٧. الجمع والطرح برقمين بالحمل والاستلاف", "path": "data/foundation/math-07-two-digit-ops.json", "note": "تبديل ١٠ آحاد ↔ ١ عشرة بصريًا", "audioKey": "fnd.m7.title" },
-            { "id": "foundation.repeated-addition", "slug": "repeated-addition", "subject": "foundation", "title": "٨. الجمع المتكرر (مفتاح الضرب)", "path": "data/foundation/repeated-addition.json", "note": "تأسيس موازٍ لدرس المصفوفات", "audioKey": "fnd.rep.title" }
+            {
+              "id": "foundation.math-01-number-meaning",
+              "slug": "math-01-number-meaning",
+              "subject": "foundation",
+              "title": "١. ما معنى العدد؟ (٠ إلى ١٠)",
+              "path": "data/foundation/math-01-number-meaning.json",
+              "note": "إطار العشرة السنغافوري",
+              "audioKey": "fnd.m1.title"
+            },
+            {
+              "id": "foundation.math-02-number-bonds",
+              "slug": "math-02-number-bonds",
+              "subject": "foundation",
+              "title": "٢. مكونات العدد وأصدقاء الـ ٥ والـ ١٠",
+              "path": "data/foundation/math-02-number-bonds.json",
+              "note": "معمل Number Bonds التفاعلي",
+              "audioKey": "fnd.m2.title"
+            },
+            {
+              "id": "foundation.math-03-compare-order",
+              "slug": "math-03-compare-order",
+              "subject": "foundation",
+              "title": "٣. المقارنة والترتيب (> < =) والسابق والتالي",
+              "path": "data/foundation/math-03-compare-order.json",
+              "note": "ميزان المقارنة التفاعلي",
+              "audioKey": "fnd.m3.title"
+            },
+            {
+              "id": "foundation.math-04-addition-make10",
+              "slug": "math-04-addition-make10",
+              "subject": "foundation",
+              "title": "٤. الجمع وإكمال العشرة الياباني",
+              "path": "data/foundation/math-04-addition-make10.json",
+              "note": "طريقة الكرزة اليابانية (Sakurambo)",
+              "audioKey": "fnd.m4.title"
+            },
+            {
+              "id": "foundation.math-05-subtraction-zero",
+              "slug": "math-05-subtraction-zero",
+              "subject": "foundation",
+              "title": "٥. الطرح من الصفر وعلاقته بالجمع",
+              "path": "data/foundation/math-05-subtraction-zero.json",
+              "note": "الطرح بالشطب من إطار العشرة",
+              "audioKey": "fnd.m5.title"
+            },
+            {
+              "id": "foundation.math-06-tens-ones",
+              "slug": "math-06-tens-ones",
+              "subject": "foundation",
+              "title": "٦. الآحاد والعشرات حتى ٩٩",
+              "path": "data/foundation/math-06-tens-ones.json",
+              "note": "مكعبات دينز (أعمدة وآحاد)",
+              "audioKey": "fnd.m6.title"
+            },
+            {
+              "id": "foundation.math-07-two-digit-ops",
+              "slug": "math-07-two-digit-ops",
+              "subject": "foundation",
+              "title": "٧. الجمع والطرح برقمين بالحمل والاستلاف",
+              "path": "data/foundation/math-07-two-digit-ops.json",
+              "note": "تبديل ١٠ آحاد ↔ ١ عشرة بصريًا",
+              "audioKey": "fnd.m7.title"
+            },
+            {
+              "id": "foundation.repeated-addition",
+              "slug": "repeated-addition",
+              "subject": "foundation",
+              "title": "٨. الجمع المتكرر (مفتاح الضرب)",
+              "path": "data/foundation/repeated-addition.json",
+              "note": "تأسيس موازٍ لدرس المصفوفات",
+              "audioKey": "fnd.rep.title"
+            }
           ]
         },
         {
           "code": "english_foundation",
-          "title": "🌍 تأسيس الإنجليزي من الصفر (Phonics)",
-          "note": "٨ دروس متدرجة من الأصوات الأولى حتى الكلمات البصرية والجملة",
+          "title": "🌍 تأسيس الإنجليزي من الصفر (American Synthetic Phonics)",
+          "note": "١٨ درسًا متدرجًا مخصصًا للطفل العربي باللهجة الأمريكية من الأصوات الأولى حتى قراءة الفقرات",
           "lessons": [
-            { "id": "foundation.eng-00-letter-sounds", "slug": "eng-00-letter-sounds", "subject": "foundation", "title": "0. First Letter Sounds (s, a, t, p, i, n)", "path": "data/foundation/eng-00-letter-sounds.json", "note": "الأصوات النقية الأولى قبل أسماء الحروف", "audioKey": "eng0.title" },
-            { "id": "foundation.eng-01-sounds-vowels", "slug": "eng-01-sounds-vowels", "subject": "foundation", "title": "1. Pure Sounds & Vowels Face", "path": "data/foundation/eng-01-sounds-vowels.json", "note": "a, e, i, o, u", "audioKey": "eng1.title" },
-            { "id": "foundation.eng-02-cvc-blending", "slug": "eng-02-cvc-blending", "subject": "foundation", "title": "2. CVC Blending Zipper", "path": "data/foundation/eng-02-cvc-blending.json", "note": "cat, bed, pig, dog, sun", "audioKey": "eng2.title" },
-            { "id": "foundation.eng-03-tricky-sounds", "slug": "eng-03-tricky-sounds", "subject": "foundation", "title": "3. Tricky Sounds (p/b, f/v, a/e/i)", "path": "data/foundation/eng-03-tricky-sounds.json", "note": "Minimal Pairs Ear Lab", "audioKey": "eng3.title" },
-            { "id": "foundation.eng-04-digraphs", "slug": "eng-04-digraphs", "subject": "foundation", "title": "4. Digraphs (sh, ch, th, ph, wh, ck)", "path": "data/foundation/eng-04-digraphs.json", "note": "مرتبط بـ Connect 3", "audioKey": "eng4.title" },
-            { "id": "foundation.eng-05-magic-e", "slug": "eng-05-magic-e", "subject": "foundation", "title": "5. Magic e Wizard", "path": "data/foundation/eng-05-magic-e.json", "note": "cap/cape, kit/kite, hop/hope", "audioKey": "eng5.title" },
-            { "id": "foundation.eng-06-exam-dictation-punct", "slug": "eng-06-exam-dictation-punct", "subject": "foundation", "title": "6. Exam Dictation & Punctuation Crown", "path": "data/foundation/eng-06-exam-dictation-punct.json", "note": "التاج والحارس + إملاء", "audioKey": "eng6.title" },
-            { "id": "foundation.eng-07-sight-words", "slug": "eng-07-sight-words", "subject": "foundation", "title": "7. Sight Words & Simple Sentences", "path": "data/foundation/eng-07-sight-words.json", "note": "the, is, are, was, said, they", "audioKey": "eng7.title" }
+            {
+              "id": "foundation.eng-01-sounds-g1",
+              "slug": "eng-01-sounds-g1",
+              "subject": "foundation",
+              "title": "1. Group 1 Sounds (s, a, t, p, i, n)",
+              "path": "data/foundation/eng-01-sounds-g1.json",
+              "note": "sat, pin, tap, ant, sit, pan",
+              "audioKey": "eng01.title"
+            },
+            {
+              "id": "foundation.eng-02-sounds-g2",
+              "slug": "eng-02-sounds-g2",
+              "subject": "foundation",
+              "title": "2. Group 2 Sounds (c/k, e, h, r, m, d)",
+              "path": "data/foundation/eng-02-sounds-g2.json",
+              "note": "cat, hen, red, dad, hat, map + أول جمل",
+              "audioKey": "eng02.title"
+            },
+            {
+              "id": "foundation.eng-03-sounds-g3",
+              "slug": "eng-03-sounds-g3",
+              "subject": "foundation",
+              "title": "3. Group 3 Sounds (g, o, u, l, f, b)",
+              "path": "data/foundation/eng-03-sounds-g3.json",
+              "note": "dog, sun, bus, leg, fan, bag + جمل",
+              "audioKey": "eng03.title"
+            },
+            {
+              "id": "foundation.eng-04-sounds-g4-az",
+              "slug": "eng-04-sounds-g4-az",
+              "subject": "foundation",
+              "title": "4. Group 4 (j, v, w, x, y, z, qu) & Aa–Zz",
+              "path": "data/foundation/eng-04-sounds-g4-az.json",
+              "note": "اسم الحرف مقابل صوته + جمل",
+              "audioKey": "eng04.title"
+            },
+            {
+              "id": "foundation.eng-05-arab-tricky-pairs",
+              "slug": "eng-05-arab-tricky-pairs",
+              "subject": "foundation",
+              "title": "5. Tricky Pairs for Arab Kids (b/d, p/q, f/v, i/e)",
+              "path": "data/foundation/eng-05-arab-tricky-pairs.json",
+              "note": "تمييز بصري وسمعي مخصص للطفل العربي",
+              "audioKey": "eng05t.title"
+            },
+            {
+              "id": "foundation.eng-06-short-vowels-cvc",
+              "slug": "eng-06-short-vowels-cvc",
+              "subject": "foundation",
+              "title": "6. Short Vowels Mastery (a, e, i, o, u)",
+              "path": "data/foundation/eng-06-short-vowels-cvc.json",
+              "note": "cap/cup • pen/pin • pat/pet/pit",
+              "audioKey": "eng06v.title"
+            },
+            {
+              "id": "foundation.eng-07-blends-initial",
+              "slug": "eng-07-blends-initial",
+              "subject": "foundation",
+              "title": "7. Initial Consonant Blends (bl, cr, st, str)",
+              "path": "data/foundation/eng-07-blends-initial.json",
+              "note": "دمج السواكن في بداية الكلمة",
+              "audioKey": "eng07b.title"
+            },
+            {
+              "id": "foundation.eng-08-blends-final-doubles",
+              "slug": "eng-08-blends-final-doubles",
+              "subject": "foundation",
+              "title": "8. Final Blends & Double Letters",
+              "path": "data/foundation/eng-08-blends-final-doubles.json",
+              "note": "nd, nt, mp, nk • ff, ll, ss, zz, ck",
+              "audioKey": "eng08b.title"
+            },
+            {
+              "id": "foundation.eng-09-digraphs-basic",
+              "slug": "eng-09-digraphs-basic",
+              "subject": "foundation",
+              "title": "9. Digraphs 1 (sh, ch, th)",
+              "path": "data/foundation/eng-09-digraphs-basic.json",
+              "note": "thumb (ث) / this (ذ) • s/sh • c/ch • t/th",
+              "audioKey": "eng09d.title"
+            },
+            {
+              "id": "foundation.eng-10-digraphs-more",
+              "slug": "eng-10-digraphs-more",
+              "subject": "foundation",
+              "title": "10. Digraphs 2 (ph, wh, ng, tch, dge)",
+              "path": "data/foundation/eng-10-digraphs-more.json",
+              "note": "phone, whale, ring, catch, bridge",
+              "audioKey": "eng10d.title"
+            },
+            {
+              "id": "foundation.eng-11-open-syllables-y",
+              "slug": "eng-11-open-syllables-y",
+              "subject": "foundation",
+              "title": "11. Open Syllables & Y as a Vowel",
+              "path": "data/foundation/eng-11-open-syllables-y.json",
+              "note": "me, go, hi, my, fly, happy, sunny",
+              "audioKey": "eng11y.title"
+            },
+            {
+              "id": "foundation.eng-12-magic-e",
+              "slug": "eng-12-magic-e",
+              "subject": "foundation",
+              "title": "12. Magic E (a_e, e_e, i_e, o_e, u_e)",
+              "path": "data/foundation/eng-12-magic-e.json",
+              "note": "cap/cape • Pete • kit/kite • hop/hope • tub/tube",
+              "audioKey": "eng12m.title"
+            },
+            {
+              "id": "foundation.eng-13-vowel-teams-1",
+              "slug": "eng-13-vowel-teams-1",
+              "subject": "foundation",
+              "title": "13. Vowel Teams 1 (ai/ay, ee/ea, igh/ie, oa/ow)",
+              "path": "data/foundation/eng-13-vowel-teams-1.json",
+              "note": "rain, play, tree, light, boat, snow",
+              "audioKey": "eng13v.title"
+            },
+            {
+              "id": "foundation.eng-14-vowel-teams-2",
+              "slug": "eng-14-vowel-teams-2",
+              "subject": "foundation",
+              "title": "14. Vowel Teams 2 & Diphthongs",
+              "path": "data/foundation/eng-14-vowel-teams-2.json",
+              "note": "ue/ew • oo (book/moon) • ou/ow • oi/oy • aw/au",
+              "audioKey": "eng14v.title"
+            },
+            {
+              "id": "foundation.eng-15-bossy-r",
+              "slug": "eng-15-bossy-r",
+              "subject": "foundation",
+              "title": "15. Bossy R (ar, er, ir, or, ur)",
+              "path": "data/foundation/eng-15-bossy-r.json",
+              "note": "car, her, bird, corn, fur, turn",
+              "audioKey": "eng15r.title"
+            },
+            {
+              "id": "foundation.eng-16-soft-cg-silent",
+              "slug": "eng-16-soft-cg-silent",
+              "subject": "foundation",
+              "title": "16. Soft C/G & Silent Letters",
+              "path": "data/foundation/eng-16-soft-cg-silent.json",
+              "note": "city, ice, giraffe, cage • kn, wr, mb",
+              "audioKey": "eng16s.title"
+            },
+            {
+              "id": "foundation.eng-17-sight-words-suffixes",
+              "slug": "eng-17-sight-words-suffixes",
+              "subject": "foundation",
+              "title": "17. 24 Sight Words & Suffixes (-ing, -ed)",
+              "path": "data/foundation/eng-17-sight-words-suffixes.json",
+              "note": "the..where + playing / played",
+              "audioKey": "eng17s.title"
+            },
+            {
+              "id": "foundation.eng-18-starter-grammar-reading",
+              "slug": "eng-18-starter-grammar-reading",
+              "subject": "foundation",
+              "title": "18. Starter Grammar & Short Reading",
+              "path": "data/foundation/eng-18-starter-grammar-reading.json",
+              "note": "am/is/are • a/an • -s/-es • This/That • . ?",
+              "audioKey": "eng18g.title"
+            }
           ]
         }
       ]

@@ -1,0 +1,366 @@
+{
+  "id": "foundation.eng-15-bossy-r",
+  "subject": "foundation",
+  "unit": "english_foundation",
+  "dir": "ltr",
+  "childTitle": "Bossy R: ar, er, ir, or, ur 🦁",
+  "parentTitle": "تأسيس الإنجليزي ١٥: حرف R المسيطر (ar, er, ir, or, ur) مع صوت مفرد لكل نمط",
+  "goal": "أن يتقن البطل نطق وقراءة مقاطع Bossy R الخمسة: ar (car), er (her), ir (bird), or (corn), ur (fur / turn).",
+  "paperTask": "Write: car — her — bird — corn — fur — turn.",
+  "teachMePrompt": "اشرح لبابا أو ماما لماذا نسمّي R «المسيطر»، وقل لهم أن er و ir و ur تشترك في نفس الصوت تقريبًا!",
+  "dadQuestion": "سؤال مقترح للأب: «إيه المقطع اللي في وسط كلمة bird وكلمة turn؟»",
+  "foundationId": "",
+  "story": [
+    {
+      "icon": "🦁",
+      "title": "Meet Bossy R!",
+      "text": "حرف R يسيطر على حرف العلة قبله ويغيّر صوته: ar (car)، or (corn)، والمقاطع الثلاثة er (her) و ir (bird) و ur (fur / turn) لها نفس الصوت!",
+      "audioKey": "eng15r.s1"
+    }
+  ],
+  "labType": "phonics",
+  "soundCards": [
+    {
+      "symbol": "ar",
+      "soundLabel": "ar (car)",
+      "icon": "🚗",
+      "exampleWord": "car",
+      "exampleAr": "سيارة",
+      "tipAr": "افتح فمك لصوت ar الواضح!",
+      "nameAudioKey": "eng15r.w.car",
+      "soundAudioKey": "engp.ar",
+      "exampleAudioKey": "eng15r.w.car"
+    },
+    {
+      "symbol": "er",
+      "soundLabel": "er (her)",
+      "icon": "👧",
+      "exampleWord": "her",
+      "exampleAr": "لها",
+      "tipAr": "نفس صوت er و ir و ur!",
+      "nameAudioKey": "eng15r.w.her",
+      "soundAudioKey": "engp.er",
+      "exampleAudioKey": "eng15r.w.her"
+    },
+    {
+      "symbol": "ir",
+      "soundLabel": "ir (bird)",
+      "icon": "🐦",
+      "exampleWord": "bird",
+      "exampleAr": "طائر",
+      "tipAr": "صوت er/ir/ur في وسط bird!",
+      "nameAudioKey": "eng15r.w.bird",
+      "soundAudioKey": "engp.ir",
+      "exampleAudioKey": "eng15r.w.bird"
+    },
+    {
+      "symbol": "or",
+      "soundLabel": "or (corn)",
+      "icon": "🌽",
+      "exampleWord": "corn",
+      "exampleAr": "ذرة",
+      "tipAr": "ضمّ شفتيك دائريًا لصوت or!",
+      "nameAudioKey": "eng15r.w.corn",
+      "soundAudioKey": "engp.or",
+      "exampleAudioKey": "eng15r.w.corn"
+    },
+    {
+      "symbol": "ur",
+      "soundLabel": "ur (fur / turn)",
+      "icon": "🐱",
+      "exampleWord": "fur / turn",
+      "exampleAr": "فرو / يدور",
+      "tipAr": "ur مثل fur و turn لها نفس صوت er و ir!",
+      "nameAudioKey": "eng15r.w.fur",
+      "soundAudioKey": "engp.ur",
+      "exampleAudioKey": "eng15r.w.turn"
+    }
+  ],
+  "blendingWords": [
+    {
+      "word": "car",
+      "icon": "🚗",
+      "meaningAr": "سيارة",
+      "audioKey": "eng15r.w.car",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "ar",
+          "audioKey": "engp.ar"
+        }
+      ]
+    },
+    {
+      "word": "her",
+      "icon": "👧",
+      "meaningAr": "لها / هي",
+      "audioKey": "eng15r.w.her",
+      "phonemes": [
+        {
+          "text": "h",
+          "audioKey": "engp.h"
+        },
+        {
+          "text": "er",
+          "audioKey": "engp.er"
+        }
+      ]
+    },
+    {
+      "word": "bird",
+      "icon": "🐦",
+      "meaningAr": "طائر",
+      "audioKey": "eng15r.w.bird",
+      "phonemes": [
+        {
+          "text": "b",
+          "audioKey": "engp.b"
+        },
+        {
+          "text": "ir",
+          "audioKey": "engp.ir"
+        },
+        {
+          "text": "d",
+          "audioKey": "engp.d"
+        }
+      ]
+    },
+    {
+      "word": "corn",
+      "icon": "🌽",
+      "meaningAr": "ذرة",
+      "audioKey": "eng15r.w.corn",
+      "phonemes": [
+        {
+          "text": "c",
+          "audioKey": "engp.k"
+        },
+        {
+          "text": "or",
+          "audioKey": "engp.or"
+        },
+        {
+          "text": "n",
+          "audioKey": "engp.n"
+        }
+      ]
+    },
+    {
+      "word": "fur",
+      "icon": "🐱",
+      "meaningAr": "فرو",
+      "audioKey": "eng15r.w.fur",
+      "phonemes": [
+        {
+          "text": "f",
+          "audioKey": "engp.f"
+        },
+        {
+          "text": "ur",
+          "audioKey": "engp.ur"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "promptAr": "اسمع: هل هي car (ar) أم corn (or)؟",
+      "audioKey": "eng15r.w.corn",
+      "options": [
+        "car",
+        "corn"
+      ],
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت or في corn."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng15r.w.bird",
+      "options": [
+        "bird",
+        "car",
+        "fur"
+      ],
+      "answerIndex": 0,
+      "explainAr": "bird فيها مقطع ir."
+    },
+    {
+      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "audioKey": "eng15r.w.fur",
+      "options": [
+        "car",
+        "corn",
+        "fur"
+      ],
+      "answerIndex": 2,
+      "explainAr": "fur فيها مقطع ur."
+    }
+  ],
+  "dictationWords": [
+    {
+      "word": "car",
+      "icon": "🚗",
+      "meaningAr": "سيارة",
+      "phonemes": [
+        "c",
+        "ar"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ar",
+        "or",
+        "ir"
+      ],
+      "audioKey": "eng15r.w.car"
+    },
+    {
+      "word": "bird",
+      "icon": "🐦",
+      "meaningAr": "طائر",
+      "phonemes": [
+        "b",
+        "ir",
+        "d"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ar",
+        "ir",
+        "or"
+      ],
+      "audioKey": "eng15r.w.bird"
+    },
+    {
+      "word": "corn",
+      "icon": "🌽",
+      "meaningAr": "ذرة",
+      "phonemes": [
+        "c",
+        "or",
+        "n"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ir",
+        "ur",
+        "or"
+      ],
+      "audioKey": "eng15r.w.corn"
+    },
+    {
+      "word": "fur",
+      "icon": "🐱",
+      "meaningAr": "فرو",
+      "phonemes": [
+        "f",
+        "ur"
+      ],
+      "missingIndex": 1,
+      "missingOptions": [
+        "ur",
+        "ar",
+        "or"
+      ],
+      "audioKey": "eng15r.w.fur"
+    }
+  ],
+  "examples": [
+    {
+      "label": "car (c - ar)",
+      "wordIndex": 0
+    },
+    {
+      "label": "her (h - er)",
+      "wordIndex": 1
+    },
+    {
+      "label": "bird (b - ir - d)",
+      "wordIndex": 2
+    },
+    {
+      "label": "corn (c - or - n)",
+      "wordIndex": 3
+    }
+  ],
+  "questions": [
+    {
+      "skillId": "eng.fnd.br.blend_car",
+      "prompt": "استمع للأصوات واختر الكلمة الصحيحة:",
+      "options": [
+        "corn",
+        "car",
+        "fur",
+        "her"
+      ],
+      "answerIndex": 1,
+      "explain": "c + ar blends to car.",
+      "audioSequence": [
+        "engp.k",
+        "engp.ar"
+      ]
+    },
+    {
+      "skillId": "eng.fnd.br.ir_bird",
+      "prompt": "أي مقطع Bossy R يوجد داخل كلمة bird؟",
+      "options": [
+        "ar",
+        "or",
+        "ir",
+        "er"
+      ],
+      "answerIndex": 2,
+      "explain": "b-ir-d uses ir.",
+      "audioKey": "eng15r.w.bird"
+    },
+    {
+      "skillId": "eng.fnd.br.three_same",
+      "prompt": "أي ثلاثة مقاطع Bossy R تشترك في نفس الصوت تقريبًا؟",
+      "options": [
+        "ar, or, er",
+        "ar, ir, or",
+        "ur, ar, or",
+        "er, ir, ur"
+      ],
+      "answerIndex": 3,
+      "explain": "er (her), ir (bird), and ur (fur/turn) share the same sound."
+    },
+    {
+      "skillId": "eng.fnd.br.or_corn",
+      "prompt": "استمع للكلمة (ذرة) واختر المقطع الصحيح بداخلها:",
+      "options": [
+        "or",
+        "ar",
+        "ur",
+        "er"
+      ],
+      "answerIndex": 0,
+      "explain": "c-or-n uses or.",
+      "audioKey": "eng15r.w.corn"
+    }
+  ],
+  "audioKeys": {
+    "title": "eng15r.title",
+    "goal": "eng15r.goal",
+    "labHint": "eng15r.lab"
+  },
+  "ttsTexts": {
+    "eng15r.title": "Bossy R: a r, e r, i r, o r, and u r.",
+    "eng15r.goal": "Read Bossy R words like car, her, bird, corn, fur, and turn.",
+    "eng15r.lab": "اسمع مقاطع Bossy R الخمسة وادمج الكلمات بالصوت الكامل.",
+    "eng15r.s1": "حرف R المسيطر يغيّر صوت العلة قبله في car و her و bird و corn و fur و turn.",
+    "eng15r.w.car": "car",
+    "eng15r.w.her": "her",
+    "eng15r.w.bird": "bird",
+    "eng15r.w.corn": "corn",
+    "eng15r.w.fur": "fur",
+    "eng15r.w.turn": "turn"
+  },
+  "ttsSay": {
+    "eng15r.s1": "حرف R المسيطر بيغيّر صوت حرف العلة اللي قبله! ar في car، or في corn، و er و ir و ur ليهم نفس الصوت زي her و bird و fur!",
+    "eng15r.lab": "اسمع كل مقطع كامل وجرّب الإملاء!"
+  }
+}
