@@ -29,7 +29,14 @@
       "tipAr": "نفس الصوت النقي الخاطف للحرفين c و k.",
       "nameAudioKey": "engn.c",
       "soundAudioKey": "engp.k",
-      "exampleAudioKey": "eng02.w.cat"
+      "exampleAudioKey": "eng02.w.cat",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "cat",
+          "audioKey": "eng02.w.cat"
+        }
+      ]
     },
     {
       "symbol": "e",
@@ -40,7 +47,14 @@
       "tipAr": "صوت بشري نقي لحرف e القصير.",
       "nameAudioKey": "engn.e",
       "soundAudioKey": "en.human.v.e",
-      "exampleAudioKey": "eng02.w.hen"
+      "exampleAudioKey": "eng02.w.hen",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "hen",
+          "audioKey": "eng02.w.hen"
+        }
+      ]
     },
     {
       "symbol": "h",
@@ -51,7 +65,14 @@
       "tipAr": "نَفَس هواء دافئ وهادئ من الصدر.",
       "nameAudioKey": "engn.h",
       "soundAudioKey": "engp.h",
-      "exampleAudioKey": "eng02.w.hat"
+      "exampleAudioKey": "eng02.w.hat",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "hat",
+          "audioKey": "eng02.w.hat"
+        }
+      ]
     },
     {
       "symbol": "r",
@@ -62,7 +83,14 @@
       "tipAr": "ارفع طرف لسانك قليلًا للداخل دون أن يلمس الأسنان.",
       "nameAudioKey": "engn.r",
       "soundAudioKey": "engp.r",
-      "exampleAudioKey": "eng02.w.red"
+      "exampleAudioKey": "eng02.w.red",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "red",
+          "audioKey": "eng02.w.red"
+        }
+      ]
     },
     {
       "symbol": "m",
@@ -73,7 +101,14 @@
       "tipAr": "أغلق شفتيك بصوت مستمر: مممم.",
       "nameAudioKey": "engn.m",
       "soundAudioKey": "engp.m",
-      "exampleAudioKey": "eng02.w.map"
+      "exampleAudioKey": "eng02.w.map",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "map",
+          "audioKey": "eng02.w.map"
+        }
+      ]
     },
     {
       "symbol": "d",
@@ -84,7 +119,14 @@
       "tipAr": "نقر لطيف بطرف اللسان مع صوت من الحنجرة.",
       "nameAudioKey": "engn.d",
       "soundAudioKey": "engp.d",
-      "exampleAudioKey": "eng02.w.dad"
+      "exampleAudioKey": "eng02.w.dad",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "dad",
+          "audioKey": "eng02.w.dad"
+        }
+      ]
     },
     {
       "symbol": "a / the / is",
@@ -95,7 +137,42 @@
       "tipAr": "نلتقط لهذه الكلمات القصيرة صورة بالعين قبل قراءة الجمل!",
       "nameAudioKey": "eng02.sw.a",
       "soundAudioKey": "eng02.sw.the",
-      "exampleAudioKey": "eng02.sw.is"
+      "exampleAudioKey": "eng02.sw.is",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "a",
+          "meaningAr": "أداة نكرة",
+          "icon": "📘",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "word": "the",
+          "meaningAr": "الـ",
+          "icon": "📙",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "word": "is",
+          "meaningAr": "يكون",
+          "icon": "✨",
+          "audioKey": "eng02.sw.is"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "word": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "word": "is",
+          "audioKey": "eng02.sw.is"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -107,15 +184,18 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -127,15 +207,18 @@
       "phonemes": [
         {
           "text": "h",
-          "audioKey": "engp.h"
+          "audioKey": "engp.h",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -147,15 +230,18 @@
       "phonemes": [
         {
           "text": "r",
-          "audioKey": "engp.r"
+          "audioKey": "engp.r",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         }
       ]
     },
@@ -167,15 +253,18 @@
       "phonemes": [
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         }
       ]
     },
@@ -187,15 +276,18 @@
       "phonemes": [
         {
           "text": "h",
-          "audioKey": "engp.h"
+          "audioKey": "engp.h",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -207,15 +299,18 @@
       "phonemes": [
         {
           "text": "m",
-          "audioKey": "engp.m"
+          "audioKey": "engp.m",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     }
@@ -329,20 +424,24 @@
     {
       "label": "cat — A cat sat.",
       "wordIndex": 0,
-      "audioKey": "eng02.sent1"
+      "audioKey": "eng02.sent1",
+      "blendIdx": 0
     },
     {
       "label": "hen — A red hen.",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "dad — Dad had a hat.",
       "wordIndex": 3,
-      "audioKey": "eng02.sent2"
+      "audioKey": "eng02.sent2",
+      "blendIdx": 3
     },
     {
       "label": "map (m - a - p)",
-      "wordIndex": 5
+      "wordIndex": 5,
+      "blendIdx": 5
     }
   ],
   "questions": [
@@ -356,7 +455,7 @@
         "map"
       ],
       "answerIndex": 1,
-      "explain": "h + e + n blends to hen.",
+      "explain": "عندما ندمج h ثم e ثم n نحصل على كلمة hen (دجاجة).",
       "audioSequence": [
         "engp.h",
         "en.human.v.e",
@@ -365,15 +464,15 @@
     },
     {
       "skillId": "eng.fnd.g2.ck_same",
-      "prompt": "أي حرفين لهما نفس صوت البداية في كلمة cat؟",
+      "prompt": "أي حرف آخر له نفس صوت c في بداية cat؟",
       "options": [
-        "m and n",
-        "h and d",
-        "c and k",
-        "r and t"
+        "m",
+        "h",
+        "k",
+        "r"
       ],
       "answerIndex": 2,
-      "explain": "Both c and k make the same sound in cat and kit.",
+      "explain": "الحرفان c و k يصنعان نفس الصوت في بداية cat و kit.",
       "audioKey": "eng02.w.cat"
     },
     {
@@ -386,7 +485,7 @@
         "m"
       ],
       "answerIndex": 3,
-      "explain": "map starts with m.",
+      "explain": "كلمة map تبدأ بصوت m الشفوي المستمر.",
       "audioKey": "eng02.w.map"
     },
     {
@@ -399,7 +498,7 @@
         "a cat"
       ],
       "answerIndex": 0,
-      "explain": "The sentence says: Dad had a hat.",
+      "explain": "الجملة تقول: Dad had a hat (كان مع الأب قبعة).",
       "audioKey": "eng02.sent2"
     }
   ],
@@ -430,10 +529,59 @@
     "eng02.sent2": "Dad had a hat.",
     "eng02.sw.a": "a",
     "eng02.sw.the": "the",
-    "eng02.sw.is": "is"
+    "eng02.sw.is": "is",
+    "eng02.sw.had": "had",
+    "eng02.sent2r": "Dad had a red hat.",
+    "engsw.had": "had"
   },
   "ttsSay": {
     "eng02.s1": "حرف c وحرف k توأم صوتهم واحد! ومعاهم e و h و r و m و d هنقرأ ست كلمات وأول جمل قصيرة كمان!",
     "eng02.lab": "اسمع صوت كل حرف كويس، وبعدها اسحب السحّاب عشان تدمج الكلمة!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "Dad had a red hat.",
+      "meaningAr": "كان مع أبي قبعة حمراء.",
+      "words": [
+        {
+          "text": "Dad",
+          "audioKey": "eng02.w.dad"
+        },
+        {
+          "text": "had",
+          "audioKey": "engsw.had"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "red",
+          "audioKey": "eng02.w.red"
+        },
+        {
+          "text": "hat.",
+          "audioKey": "eng02.w.hat"
+        }
+      ]
+    },
+    {
+      "text": "A cat sat.",
+      "meaningAr": "قطة جلست.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "cat",
+          "audioKey": "eng02.w.cat"
+        },
+        {
+          "text": "sat.",
+          "audioKey": "eng01.w.sat"
+        }
+      ]
+    }
+  ]
 }

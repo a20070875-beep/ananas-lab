@@ -29,7 +29,32 @@
       "tipAr": "إذا جاء بعد c حرف e أو i أو y تُنطق ناعمة مثل s!",
       "nameAudioKey": "eng16s.w.city",
       "soundAudioKey": "engp.ce",
-      "exampleAudioKey": "eng16s.w.ice"
+      "exampleAudioKey": "eng16s.w.ice",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "city",
+          "meaningAr": "مدينة",
+          "icon": "🏙️",
+          "audioKey": "eng16s.w.city"
+        },
+        {
+          "word": "ice",
+          "meaningAr": "ثلج",
+          "icon": "🏙️",
+          "audioKey": "eng16s.w.ice"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "city",
+          "audioKey": "eng16s.w.city"
+        },
+        {
+          "word": "ice",
+          "audioKey": "eng16s.w.ice"
+        }
+      ]
     },
     {
       "symbol": "Soft G",
@@ -40,7 +65,32 @@
       "tipAr": "أمام e أو i أو y تُنطق g ناعمة مثل j!",
       "nameAudioKey": "eng16s.w.giraffe",
       "soundAudioKey": "engp.ge",
-      "exampleAudioKey": "eng16s.w.cage"
+      "exampleAudioKey": "eng16s.w.cage",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "giraffe",
+          "meaningAr": "زرافة",
+          "icon": "🦒",
+          "audioKey": "eng16s.w.giraffe"
+        },
+        {
+          "word": "cage",
+          "meaningAr": "قفص",
+          "icon": "🦒",
+          "audioKey": "eng16s.w.cage"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "giraffe",
+          "audioKey": "eng16s.w.giraffe"
+        },
+        {
+          "word": "cage",
+          "audioKey": "eng16s.w.cage"
+        }
+      ]
     },
     {
       "symbol": "kn",
@@ -51,7 +101,14 @@
       "tipAr": "في kn حرف k لا يُنطق أبدًا!",
       "nameAudioKey": "eng16s.w.knee",
       "soundAudioKey": "engp.kn",
-      "exampleAudioKey": "eng16s.w.knee"
+      "exampleAudioKey": "eng16s.w.knee",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "knee",
+          "audioKey": "eng16s.w.knee"
+        }
+      ]
     },
     {
       "symbol": "mb",
@@ -62,7 +119,14 @@
       "tipAr": "في mb حرف b الأخير صامت!",
       "nameAudioKey": "eng16s.w.lamb",
       "soundAudioKey": "engp.mb",
-      "exampleAudioKey": "eng16s.w.lamb"
+      "exampleAudioKey": "eng16s.w.lamb",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "lamb",
+          "audioKey": "eng16s.w.lamb"
+        }
+      ]
     },
     {
       "symbol": "wr",
@@ -73,7 +137,14 @@
       "tipAr": "في wr حرف w صامت!",
       "nameAudioKey": "eng16s.w.write",
       "soundAudioKey": "engp.wr",
-      "exampleAudioKey": "eng16s.w.write"
+      "exampleAudioKey": "eng16s.w.write",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "write",
+          "audioKey": "eng16s.w.write"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -85,11 +156,13 @@
       "phonemes": [
         {
           "text": "i",
-          "audioKey": "engp.i_e"
+          "audioKey": "engp.i_e",
+          "unitType": "single"
         },
         {
           "text": "ce",
-          "audioKey": "engp.ce"
+          "audioKey": "engp.ce",
+          "unitType": "digraph"
         }
       ]
     },
@@ -101,15 +174,18 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "engp.a_e"
+          "audioKey": "engp.a_e",
+          "unitType": "single"
         },
         {
           "text": "ge",
-          "audioKey": "engp.ge"
+          "audioKey": "engp.ge",
+          "unitType": "digraph"
         }
       ]
     },
@@ -121,11 +197,13 @@
       "phonemes": [
         {
           "text": "kn",
-          "audioKey": "engp.kn"
+          "audioKey": "engp.kn",
+          "unitType": "digraph"
         },
         {
           "text": "ee",
-          "audioKey": "engp.ee"
+          "audioKey": "engp.ee",
+          "unitType": "digraph"
         }
       ]
     },
@@ -137,15 +215,18 @@
       "phonemes": [
         {
           "text": "l",
-          "audioKey": "engp.l"
+          "audioKey": "engp.l",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "mb",
-          "audioKey": "engp.mb"
+          "audioKey": "engp.mb",
+          "unitType": "digraph"
         }
       ]
     }
@@ -256,19 +337,23 @@
   "examples": [
     {
       "label": "Soft C — ice (i - ce)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "Soft G — cage (c - a - ge)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "kn — knee (k صامتة)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "mb — lamb (b صامتة)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -276,13 +361,13 @@
       "skillId": "eng.fnd.sc.soft_c",
       "prompt": "ما صوت حرف c في كلمتَي city و ice؟",
       "options": [
-        "Hard c (cat)",
-        "Soft s (sun)",
-        "Silent",
-        "Like z"
+        "c قاسية مثل cat",
+        "s ناعمة مثل sun",
+        "صامت",
+        "مثل z"
       ],
       "answerIndex": 1,
-      "explain": "Before e, i, or y, c sounds soft like s.",
+      "explain": "قبل الحروف e و i و y يُنطق حرف c ناعمًا مثل s.",
       "audioKey": "eng16s.w.city"
     },
     {
@@ -295,7 +380,7 @@
         "r"
       ],
       "answerIndex": 2,
-      "explain": "In kn words like knee, the k is silent.",
+      "explain": "في كلمات kn مثل knee حرف k صامت لا يُنطق.",
       "audioKey": "eng16s.w.knee"
     },
     {
@@ -308,7 +393,7 @@
         "w"
       ],
       "answerIndex": 3,
-      "explain": "In wr words like write, the w is silent.",
+      "explain": "في كلمات wr مثل write حرف w صامت لا يُنطق.",
       "audioKey": "eng16s.w.write"
     },
     {
@@ -321,7 +406,7 @@
         "lamb"
       ],
       "answerIndex": 0,
-      "explain": "kn + ee blends to knee.",
+      "explain": "عندما ندمج kn ثم ee نحصل على كلمة knee (ركبة).",
       "audioSequence": [
         "engp.kn",
         "engp.ee"
@@ -344,10 +429,75 @@
     "eng16s.w.cage": "cage",
     "eng16s.w.knee": "knee",
     "eng16s.w.write": "write",
-    "eng16s.w.lamb": "lamb"
+    "eng16s.w.lamb": "lamb",
+    "eng16s.sent1": "Write in the big city.",
+    "eng16s.sent2": "The lamb is in the cage.",
+    "engsw.see": "see"
   },
   "ttsSay": {
     "eng16s.s1": "لو جه بعد c أو g حرف e أو i أو y بتبقى ناعمة زي city و giraffe و cage! وفي knee و write و lamb في حرف ساكت مش بننطقه!",
     "eng16s.lab": "اسمع الكلمات واختار الوحدة الصوتية الصح!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A lamb is in the city.",
+      "meaningAr": "خروف صغير في المدينة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "lamb",
+          "audioKey": "eng16s.w.lamb"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "in",
+          "audioKey": "engsw.in"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "city.",
+          "audioKey": "eng16s.w.city"
+        }
+      ]
+    },
+    {
+      "text": "I see ice and a cage.",
+      "meaningAr": "أرى ثلجًا وقفصًا.",
+      "words": [
+        {
+          "text": "I",
+          "audioKey": "eng17s.w.i_word"
+        },
+        {
+          "text": "see",
+          "audioKey": "engsw.see"
+        },
+        {
+          "text": "ice",
+          "audioKey": "eng16s.w.ice"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "cage.",
+          "audioKey": "eng16s.w.cage"
+        }
+      ]
+    }
+  ]
 }

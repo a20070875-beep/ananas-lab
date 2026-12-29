@@ -1,18 +1,23 @@
 /**
- * محرك الصوت والـ SFX — مختبر البطل أناناس V8
+ * محرك الصوت والـ SFX — مختبر البطل أناناس V9-D
  * - ممنوع الموسيقى الخلفية تمامًا (مؤثرات Web Audio بسيطة ونطق صوتي مسجل فقط).
  * - ممنوع Web Speech API نهائيًا.
  * - ممنوع توليد أو نطق أي آية قرآنية بصوت آلي (تلاوة يدوية عبر audioPath فقط).
  * - يدعم كسر كاش GitHub Pages عبر ?v=<hash> لكل ملف MP3 من audio/manifest.json.
  * - يدعم فتح قفل الصوت على الموبايل (Android/iOS) عبر unlockAudio().
+ * - يُرجِع playAudioKey(key) وعدًا (Promise) يُحل فعليًا عند انتهاء التشغيل (onended/onerror/timeout)
+ *   لدعم تظليل الجملة كلمةً بكلمة داخل readSentence مع الإبقاء على عنصر <audio> واحد مشترك لـ iOS Safari.
  */
 import { showToast } from './utils.js';
+
+const ASSET_VER = '9d';
 
 let sfxEnabled = true;
 let audioUnlocked = false;
 let audioCtx = null;
 let sharedPlayer = null;
 let sequenceToken = 0;
+let activeResolve = null;
 let manifestCache = null;
 let phonemesMapCache = null;
 
@@ -48,7 +53,6 @@ export function unlockAudio() {
       osc.start();
       osc.stop(ctx.currentTime + 0.02);
     }
-    // Also prime the single shared <audio> element on user gesture for iOS Safari
     const p = getSharedPlayer();
     if (p && p.paused && !p.currentSrc) {
       p.muted = true;
@@ -109,8 +113,15 @@ export function playBoop() { tone(220, 0, 0.16, 0.07, 'sawtooth'); }
 
 export function stopAudio() {
   sequenceToken += 1;
+  if (typeof activeResolve === 'function') {
+    const fn = activeResolve;
+    activeResolve = null;
+    fn(false);
+  }
   if (sharedPlayer) {
     try {
+      sharedPlayer.onended = null;
+      sharedPlayer.onerror = null;
       sharedPlayer.pause();
       sharedPlayer.currentTime = 0;
     } catch {
@@ -122,7 +133,7 @@ export function stopAudio() {
 export async function loadAudioManifest() {
   if (manifestCache !== null) return manifestCache;
   try {
-    const res = await fetch(`audio/manifest.json?v=9c2`, { cache: 'no-store' });
+    const res = await fetch(`audio/manifest.json?v=${ASSET_VER}`, { cache: 'no-store' });
     if (res.ok) {
       manifestCache = await res.json();
     } else {
@@ -137,7 +148,7 @@ export async function loadAudioManifest() {
 export async function loadPhonemesMap() {
   if (phonemesMapCache !== null) return phonemesMapCache;
   try {
-    const res = await fetch(`data/phonemes-map.json?v=9c2`, { cache: 'no-store' });
+    const res = await fetch(`data/phonemes-map.json?v=${ASSET_VER}`, { cache: 'no-store' });
     if (res.ok) {
       phonemesMapCache = await res.json();
     } else {
@@ -171,11 +182,11 @@ function resolveKeyToSrc(key, manifest, pmap) {
   const entries = manifest?.entries || {};
   const meta = entries[key];
   if (meta?.file) {
-    return meta.hash ? `${meta.file}?v=${encodeURIComponent(meta.hash)}` : `${meta.file}?v=9c2`;
+    return meta.hash ? `${meta.file}?v=${encodeURIComponent(meta.hash)}` : `${meta.file}?v=${ASSET_VER}`;
   }
   const hb = pmap?.humanBase?.[key];
-  if (hb?.file) return `${hb.file}?v=9c2`;
-  return `audio/${String(key).replace(/[^a-zA-Z0-9_-]+/g, '_')}.mp3?v=9c2`;
+  if (hb?.file) return `${hb.file}?v=${ASSET_VER}`;
+  return `audio/${String(key).replace(/[^a-zA-Z0-9_-]+/g, '_')}.mp3?v=${ASSET_VER}`;
 }
 
 function showTapToPlayFallback(audioKey) {
@@ -189,102 +200,163 @@ function showTapToPlayFallback(audioKey) {
   }, { once: true });
 }
 
-export async function playAudioKey(audioKey, { examMode = false } = {}) {
-  if (!audioKey) return;
+function playSingleSrc(player, src, { myToken, timeoutMs = 4500, onMissing } = {}) {
+  return new Promise((resolve) => {
+    if (myToken !== sequenceToken) {
+      resolve(false);
+      return;
+    }
+    let done = false;
+    let safety = null;
+    const finish = (ok) => {
+      if (done) return;
+      done = true;
+      if (safety) clearTimeout(safety);
+      if (activeResolve === finish) activeResolve = null;
+      if (player.onended === onEnded) player.onended = null;
+      if (player.onerror === onError) player.onerror = null;
+      resolve(Boolean(ok));
+    };
+    const onEnded = () => finish(true);
+    const onError = () => {
+      if (typeof onMissing === 'function') onMissing();
+      finish(false);
+    };
+
+    activeResolve = finish;
+    safety = setTimeout(() => finish(false), timeoutMs);
+
+    player.muted = false;
+    player.onended = onEnded;
+    player.onerror = onError;
+    player.src = src;
+    try { player.currentTime = 0; } catch { /* ignore */ }
+
+    const playPromise = player.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch((err) => {
+        finish(false);
+        if (err && (err.name === 'NotAllowedError' || err.name === 'AbortError')) {
+          if (err.name === 'NotAllowedError' && typeof onMissing === 'function') onMissing('blocked');
+        }
+      });
+    }
+  });
+}
+
+/**
+ * يشغّل مفتاحًا صوتيًا واحدًا (أو متسلسلًا إن كان sequence) عبر عنصر <audio> مشترك.
+ * يُرجِع Promise<boolean> يُحل دائمًا عند انتهاء التشغيل (onended / onerror / timeout / stopAudio).
+ */
+export async function playAudioKey(audioKey, { examMode = false, silentToast = false, silentPop = false, timeoutMs = 4500, keepSequence = false } = {}) {
+  const quiet = silentToast || silentPop;
+  if (!audioKey) return false;
   if (String(audioKey).startsWith('quran.')) {
     showToast('📖 هذه سورة قرآنية — شغّل التلاوة اليدوية من مشغّل السورة.');
-    return;
+    return false;
   }
-  playPop();
-  stopAudio();
+  if (!quiet) playPop();
+  if (!keepSequence) stopAudio();
 
+  const myToken = sequenceToken;
   const [manifest, pmap] = await Promise.all([loadAudioManifest(), loadPhonemesMap()]);
+  if (myToken !== sequenceToken) return false;
+
   const expanded = expandAudioKeys([audioKey], pmap);
   if (expanded.length > 1) {
-    return playAudioSequence(expanded, { gapMs: 140, examMode });
+    return playAudioSequence(expanded, { gapMs: 140, examMode, silentToast: quiet, keepSequence });
   }
   const resolvedKey = expanded[0] || audioKey;
   const src = resolveKeyToSrc(resolvedKey, manifest, pmap);
-  const myToken = sequenceToken;
+  const player = getSharedPlayer();
 
-  try {
-    const player = getSharedPlayer();
-    player.muted = false;
-    player.src = src;
-    player.onended = () => {
-      if (myToken === sequenceToken) player.onended = null;
-    };
-    player.onerror = () => {
-      if (myToken === sequenceToken) {
-        player.onerror = null;
+  const ok = await playSingleSrc(player, src, {
+    myToken,
+    timeoutMs,
+    onMissing: (reason) => {
+      if (quiet || myToken !== sequenceToken) return;
+      if (reason === 'blocked') {
+        showTapToPlayFallback(audioKey);
+      } else {
         showToast('🎙️ ملف الصوت غير موجود بعد.');
       }
-    };
-    await player.play();
-    if (examMode) {
-      showToast('📝 استمع جيدًا ثم حاول القراءة بنفسك!');
     }
-  } catch (err) {
-    if (err && (err.name === 'NotAllowedError' || err.name === 'AbortError')) {
-      showTapToPlayFallback(audioKey);
-    } else {
-      showToast('🎙️ اضغط زر الصوت مرة أخرى للتشغيل.');
-    }
+  });
+
+  if (ok && myToken === sequenceToken && examMode && !quiet) {
+    showToast('📝 استمع جيدًا ثم حاول القراءة بنفسك!');
   }
+  return ok;
 }
 
 /** يشغّل سلسلة مفاتيح صوتية متتابعة بفاصل زمني واضح عبر عنصر <audio> واحد مشترك (متوافق مع iOS Safari). */
-export async function playAudioSequence(audioKeys, { gapMs = 350, examMode = false } = {}) {
+export async function playAudioSequence(audioKeys, { gapMs = 350, examMode = false, silentToast = false, keepSequence = false } = {}) {
   const raw = Array.isArray(audioKeys) ? audioKeys.filter(Boolean) : [];
-  if (!raw.length) return;
+  if (!raw.length) return false;
   if (raw.some((k) => String(k).startsWith('quran.'))) {
     showToast('📖 هذه سورة قرآنية — شغّل التلاوة اليدوية من مشغّل السورة.');
-    return;
+    return false;
   }
-  playPop();
-  stopAudio();
+  if (!silentToast) playPop();
+  if (!keepSequence) stopAudio();
   const myToken = sequenceToken;
   const [manifest, pmap] = await Promise.all([loadAudioManifest(), loadPhonemesMap()]);
+  if (myToken !== sequenceToken) return false;
+
   const keys = expandAudioKeys(raw, pmap);
   const player = getSharedPlayer();
-  player.muted = false;
 
   for (let i = 0; i < keys.length; i += 1) {
-    if (myToken !== sequenceToken) return;
+    if (myToken !== sequenceToken) return false;
     const key = keys[i];
     const src = resolveKeyToSrc(key, manifest, pmap);
-    await new Promise((resolve) => {
-      let done = false;
-      const finish = () => {
-        if (!done) {
-          done = true;
-          player.onended = null;
-          player.onerror = null;
-          resolve();
-        }
-      };
-      const safety = setTimeout(finish, 4500);
-      player.onended = () => { clearTimeout(safety); finish(); };
-      player.onerror = () => { clearTimeout(safety); finish(); };
-      player.src = src;
-      player.currentTime = 0;
-      const playPromise = player.play();
-      if (playPromise && typeof playPromise.catch === 'function') {
-        playPromise.catch((err) => {
-          clearTimeout(safety);
-          if (err && err.name === 'NotAllowedError') {
-            showTapToPlayFallback(key);
-          }
-          finish();
-        });
+    await playSingleSrc(player, src, {
+      myToken,
+      timeoutMs: 4500,
+      onMissing: (reason) => {
+        if (!silentToast && reason === 'blocked') showTapToPlayFallback(key);
       }
     });
-    if (myToken !== sequenceToken) return;
+    if (myToken !== sequenceToken) return false;
     if (i < keys.length - 1 && gapMs > 0) {
       await new Promise((r) => setTimeout(r, gapMs));
     }
   }
-  if (myToken === sequenceToken && examMode) {
+  if (myToken === sequenceToken && examMode && !silentToast) {
     showToast('📝 استمع للأصوات وادمجها بنفسك!');
   }
+  return true;
+}
+
+/** يقرأ جملة كلمةً بكلمة مع استدعاء onWord(index) لتظليل كل كلمة أثناء نطقها بالتتابع. */
+export async function readSentence(words, { onWord, gapMs = 150, examMode = false } = {}) {
+  const list = Array.isArray(words) ? words : [];
+  if (!list.length) return false;
+  stopAudio();
+  const myToken = sequenceToken;
+
+  for (let i = 0; i < list.length; i += 1) {
+    if (myToken !== sequenceToken) {
+      if (typeof onWord === 'function') onWord(-1);
+      return false;
+    }
+    if (typeof onWord === 'function') onWord(i);
+    const w = list[i];
+    const key = typeof w === 'string' ? w : w?.audioKey;
+    if (key) {
+      await playAudioKey(key, { examMode, silentToast: true, keepSequence: true, timeoutMs: 2800 });
+    } else {
+      await new Promise((r) => setTimeout(r, 420));
+    }
+    if (myToken !== sequenceToken) {
+      if (typeof onWord === 'function') onWord(-1);
+      return false;
+    }
+    if (i < list.length - 1 && gapMs > 0) {
+      await new Promise((r) => setTimeout(r, gapMs));
+    }
+  }
+
+  if (typeof onWord === 'function') onWord(-1);
+  return true;
 }

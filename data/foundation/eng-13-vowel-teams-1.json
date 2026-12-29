@@ -29,7 +29,32 @@
       "tipAr": "ai في الوسط، و ay في آخر الكلمة!",
       "nameAudioKey": "eng13v.w.rain",
       "soundAudioKey": "engp.ai",
-      "exampleAudioKey": "eng13v.w.play"
+      "exampleAudioKey": "eng13v.w.play",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "rain",
+          "meaningAr": "مطر",
+          "icon": "🌧️",
+          "audioKey": "eng13v.w.rain"
+        },
+        {
+          "word": "play",
+          "meaningAr": "يلعب (ay في الآخر)",
+          "icon": "🌧️",
+          "audioKey": "eng13v.w.play"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "rain",
+          "audioKey": "eng13v.w.rain"
+        },
+        {
+          "word": "play",
+          "audioKey": "eng13v.w.play"
+        }
+      ]
     },
     {
       "symbol": "ee / ea",
@@ -40,7 +65,32 @@
       "tipAr": "صوت e طويل وواضح!",
       "nameAudioKey": "eng13v.w.tree",
       "soundAudioKey": "engp.ee",
-      "exampleAudioKey": "eng13v.w.read"
+      "exampleAudioKey": "eng13v.w.read",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "tree",
+          "meaningAr": "شجرة",
+          "icon": "🌳",
+          "audioKey": "eng13v.w.tree"
+        },
+        {
+          "word": "read",
+          "meaningAr": "يقرأ",
+          "icon": "🌳",
+          "audioKey": "eng13v.w.read"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "tree",
+          "audioKey": "eng13v.w.tree"
+        },
+        {
+          "word": "read",
+          "audioKey": "eng13v.w.read"
+        }
+      ]
     },
     {
       "symbol": "igh / ie",
@@ -51,7 +101,32 @@
       "tipAr": "في igh الحرفان g و h صامتان فننطق long i فقط!",
       "nameAudioKey": "eng13v.w.light",
       "soundAudioKey": "engp.igh",
-      "exampleAudioKey": "eng13v.w.pie"
+      "exampleAudioKey": "eng13v.w.pie",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "light",
+          "meaningAr": "ضوء",
+          "icon": "💡",
+          "audioKey": "eng13v.w.light"
+        },
+        {
+          "word": "pie",
+          "meaningAr": "فطيرة",
+          "icon": "💡",
+          "audioKey": "eng13v.w.pie"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "light",
+          "audioKey": "eng13v.w.light"
+        },
+        {
+          "word": "pie",
+          "audioKey": "eng13v.w.pie"
+        }
+      ]
     },
     {
       "symbol": "oa / ow",
@@ -62,7 +137,32 @@
       "tipAr": "oa في الوسط و ow في آخر الكلمة!",
       "nameAudioKey": "eng13v.w.boat",
       "soundAudioKey": "engp.oa",
-      "exampleAudioKey": "eng13v.w.snow"
+      "exampleAudioKey": "eng13v.w.snow",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "boat",
+          "meaningAr": "قارب",
+          "icon": "⛵",
+          "audioKey": "eng13v.w.boat"
+        },
+        {
+          "word": "snow",
+          "meaningAr": "ثلج",
+          "icon": "⛵",
+          "audioKey": "eng13v.w.snow"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "boat",
+          "audioKey": "eng13v.w.boat"
+        },
+        {
+          "word": "snow",
+          "audioKey": "eng13v.w.snow"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -74,15 +174,18 @@
       "phonemes": [
         {
           "text": "r",
-          "audioKey": "engp.r"
+          "audioKey": "engp.r",
+          "unitType": "single"
         },
         {
           "text": "ai",
-          "audioKey": "engp.ai"
+          "audioKey": "engp.ai",
+          "unitType": "digraph"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -94,11 +197,13 @@
       "phonemes": [
         {
           "text": "tr",
-          "audioKey": "engp.tr"
+          "audioKey": "engp.tr",
+          "unitType": "blend"
         },
         {
           "text": "ee",
-          "audioKey": "engp.ee"
+          "audioKey": "engp.ee",
+          "unitType": "digraph"
         }
       ]
     },
@@ -110,15 +215,18 @@
       "phonemes": [
         {
           "text": "l",
-          "audioKey": "engp.l"
+          "audioKey": "engp.l",
+          "unitType": "single"
         },
         {
           "text": "igh",
-          "audioKey": "engp.igh"
+          "audioKey": "engp.igh",
+          "unitType": "digraph"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -130,15 +238,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "oa",
-          "audioKey": "engp.oa"
+          "audioKey": "engp.oa",
+          "unitType": "digraph"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -150,11 +261,13 @@
       "phonemes": [
         {
           "text": "sn",
-          "audioKey": "engp.sn"
+          "audioKey": "engp.sn",
+          "unitType": "blend"
         },
         {
           "text": "ow",
-          "audioKey": "engp.ow_long"
+          "audioKey": "engp.ow_long",
+          "unitType": "digraph"
         }
       ]
     }
@@ -266,19 +379,23 @@
   "examples": [
     {
       "label": "rain (r - ai - n)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "tree (tr - ee)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "light (l - igh - t)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "boat (b - oa - t)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -292,7 +409,7 @@
         "ay"
       ],
       "answerIndex": 3,
-      "explain": "ai sits inside rain, and ay sits at the end of play.",
+      "explain": "نكتب ai في وسط الكلمة (rain)، ونكتب ay في آخر الكلمة (play).",
       "audioKey": "eng13v.w.play"
     },
     {
@@ -305,7 +422,7 @@
         "snow"
       ],
       "answerIndex": 0,
-      "explain": "tr + ee blends to tree.",
+      "explain": "عندما ندمج tr ثم ee نحصل على كلمة tree (شجرة).",
       "audioSequence": [
         "engp.tr",
         "engp.ee"
@@ -321,8 +438,7 @@
         "play"
       ],
       "answerIndex": 1,
-      "explain": "light uses igh for long i.",
-      "audioKey": "eng13v.w.light"
+      "explain": "في كلمة light يكتب المقطع igh صوت i الطويل."
     },
     {
       "skillId": "eng.fnd.vt1.oa_boat",
@@ -334,7 +450,7 @@
         "igh"
       ],
       "answerIndex": 2,
-      "explain": "b-oa-t uses oa for long o.",
+      "explain": "في كلمة boat يكتب المقطع oa صوت o الطويل.",
       "audioKey": "eng13v.w.boat"
     }
   ],
@@ -355,10 +471,66 @@
     "eng13v.w.light": "light",
     "eng13v.w.pie": "pie",
     "eng13v.w.boat": "boat",
-    "eng13v.w.snow": "snow"
+    "eng13v.w.snow": "snow",
+    "eng13v.sent1": "We play in the rain.",
+    "eng13v.sent2": "The boat has a light."
   },
   "ttsSay": {
     "eng13v.s1": "فريقين من حروف العلة بيشتغلوا سوا! ai في rain، ay في play، ee في tree، igh في light، و oa في boat!",
     "eng13v.lab": "اسمع صوت كل فريق كامل وجرّب الإملاء بالوحدات!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "We play in the rain.",
+      "meaningAr": "نلعب في المطر.",
+      "words": [
+        {
+          "text": "We",
+          "audioKey": "eng11y.w.we"
+        },
+        {
+          "text": "play",
+          "audioKey": "eng13v.w.play"
+        },
+        {
+          "text": "in",
+          "audioKey": "engsw.in"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "rain.",
+          "audioKey": "eng13v.w.rain"
+        }
+      ]
+    },
+    {
+      "text": "A boat and a tree.",
+      "meaningAr": "قارب وشجرة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "boat",
+          "audioKey": "eng13v.w.boat"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "tree.",
+          "audioKey": "eng13v.w.tree"
+        }
+      ]
+    }
+  ]
 }

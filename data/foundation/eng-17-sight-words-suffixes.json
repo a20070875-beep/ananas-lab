@@ -3,9 +3,9 @@
   "subject": "foundation",
   "unit": "english_foundation",
   "dir": "ltr",
-  "childTitle": "24 Sight Words & Suffixes (-ing, -ed) ⭐",
-  "parentTitle": "تأسيس الإنجليزي ١٧: أهم ٢٤ كلمة بصرية شائعة + اللواحق الأساسية (-ing و -ed)",
-  "goal": "أن يحفظ البطل ٢٤ كلمة بصرية أساسية ويستخدم اللواحق (-ing للمستمر و -ed للماضي) داخل كلمات وجمل.",
+  "childTitle": "24 Sight Words + 4 Verbs (-ing, -ed) ⭐",
+  "parentTitle": "تأسيس الإنجليزي ١٧: ٢٤ كلمة بصرية + ٤ أفعال باللواحق (-ing و -ed)",
+  "goal": "أن يحفظ البطل ٢٤ كلمة بصرية أساسية ويقرأ ٤ أفعال باللواحق (-ing للمستمر و -ed للماضي).",
   "paperTask": "Write 6 sight words and two suffix pairs: play → playing / played | jump → jumping / jumped.",
   "teachMePrompt": "اقرأ لبابا أو ماما مجموعات الكلمات البصرية، وقل لهم الفرق بين playing (الآن) و played (في الماضي)!",
   "dadQuestion": "سؤال مقترح للأب: «إيه الفرق بين كلمة was وكلمة were؟»",
@@ -30,215 +30,219 @@
       "word": "the",
       "icon": "📘",
       "meaningAr": "مجموعة ١ — الـ",
-      "hintAr": "The sun is bright.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.the"
     },
     {
       "word": "a",
       "icon": "🍎",
       "meaningAr": "مجموعة ١ — أداة نكرة",
-      "hintAr": "I see a cat.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.a"
     },
     {
       "word": "I",
-      "icon": "🙋",
+      "icon": "👤",
       "meaningAr": "مجموعة ١ — أنا (كبير دائمًا)",
-      "hintAr": "I am happy.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.i_word"
     },
     {
       "word": "is",
       "icon": "✨",
       "meaningAr": "مجموعة ١ — يكون (مفرد)",
-      "hintAr": "He is smart.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.is"
     },
     {
       "word": "are",
       "icon": "🤝",
       "meaningAr": "مجموعة ١ — يكونون (جمع)",
-      "hintAr": "We are friends.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.are"
     },
     {
       "word": "was",
       "icon": "⏳",
       "meaningAr": "مجموعة ١ — كان (مفرد ماضٍ)",
-      "hintAr": "It was sunny.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.was"
     },
     {
       "word": "were",
       "icon": "⏪",
       "meaningAr": "مجموعة ٢ — كانوا (جمع ماضٍ)",
-      "hintAr": "They were ready.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.were"
     },
     {
       "word": "he",
-      "icon": "👦",
+      "icon": "🧒",
       "meaningAr": "مجموعة ٢ — هو",
-      "hintAr": "He can read.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.he"
     },
     {
       "word": "she",
-      "icon": "👧",
+      "icon": "👤",
       "meaningAr": "مجموعة ٢ — هي",
-      "hintAr": "She likes art.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.she"
     },
     {
       "word": "we",
-      "icon": "👨‍👦",
+      "icon": "👥",
       "meaningAr": "مجموعة ٢ — نحن",
-      "hintAr": "We love school.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.we"
     },
     {
       "word": "they",
       "icon": "👥",
       "meaningAr": "مجموعة ٢ — هم",
-      "hintAr": "They play together.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.they"
     },
     {
       "word": "you",
       "icon": "👉",
       "meaningAr": "مجموعة ٢ — أنت / أنتم",
-      "hintAr": "You are great!",
+      "hintAr": "___",
       "audioKey": "eng17s.w.you"
     },
     {
       "word": "my",
       "icon": "🎒",
       "meaningAr": "مجموعة ٣ — ملكي",
-      "hintAr": "This is my bag.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.my"
     },
     {
       "word": "said",
       "icon": "💬",
       "meaningAr": "مجموعة ٣ — قال",
-      "hintAr": "Dad said hello.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.said"
     },
     {
       "word": "have",
       "icon": "🎁",
       "meaningAr": "مجموعة ٣ — أملك / لدي",
-      "hintAr": "I have a pen.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.have"
     },
     {
       "word": "do",
       "icon": "⚡",
       "meaningAr": "مجموعة ٣ — يفعل",
-      "hintAr": "Do your best.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.do"
     },
     {
       "word": "to",
       "icon": "➡️",
       "meaningAr": "مجموعة ٣ — إلى",
-      "hintAr": "I go to school.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.to"
     },
     {
       "word": "of",
       "icon": "🧩",
       "meaningAr": "مجموعة ٣ — مِن",
-      "hintAr": "A cup of milk.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.of"
     },
     {
       "word": "one",
       "icon": "1️⃣",
       "meaningAr": "مجموعة ٤ — واحد",
-      "hintAr": "One red apple.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.one"
     },
     {
       "word": "two",
       "icon": "2️⃣",
       "meaningAr": "مجموعة ٤ — اثنان",
-      "hintAr": "Two blue pens.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.two"
     },
     {
       "word": "come",
       "icon": "🏃",
       "meaningAr": "مجموعة ٤ — تعال / يأتي",
-      "hintAr": "Come here please.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.come"
     },
     {
       "word": "some",
       "icon": "🧺",
       "meaningAr": "مجموعة ٤ — بعض",
-      "hintAr": "Some fresh fruit.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.some"
     },
     {
       "word": "what",
       "icon": "❓",
       "meaningAr": "مجموعة ٤ — ما / ماذا",
-      "hintAr": "What is this?",
+      "hintAr": "___",
       "audioKey": "eng17s.w.what"
     },
     {
       "word": "where",
       "icon": "📍",
       "meaningAr": "مجموعة ٤ — أين",
-      "hintAr": "Where is my book?",
+      "hintAr": "___",
       "audioKey": "eng17s.w.where"
     },
     {
       "word": "playing",
       "icon": "⚽",
       "meaningAr": "لاحقة -ing (يلعب الآن)",
-      "hintAr": "He is playing now.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.playing"
     },
     {
       "word": "played",
       "icon": "⏪",
       "meaningAr": "لاحقة -ed (لعب في الماضي)",
-      "hintAr": "We played yesterday.",
+      "hintAr": "___",
       "audioKey": "eng17s.w.played"
     },
     {
       "word": "jumped",
       "icon": "🦘",
       "meaningAr": "لاحقة -ed بصوت t (قفز)",
-      "hintAr": "ننطق -ed هنا مثل t: jumpt!",
+      "hintAr": "ننطق -ed هنا مثل صوت t في آخر الفعل!",
       "audioKey": "eng17s.w.jumped"
     },
     {
       "word": "wanted",
       "icon": "🙏",
       "meaningAr": "لاحقة -ed بصوت id (أراد)",
-      "hintAr": "بعد t أو d ننطق -ed مقطعًا كاملًا: want-id!",
+      "hintAr": "بعد t أو d ننطق -ed مقطعًا كاملًا: -id!",
       "audioKey": "eng17s.w.wanted"
     }
   ],
   "examples": [
     {
       "label": "the, a, I, is, are, was",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "were, he, she, we, they, you",
-      "wordIndex": 6
+      "wordIndex": 6,
+      "blendIdx": 6
     },
     {
       "label": "playing (-ing = now)",
-      "wordIndex": 24
+      "wordIndex": 24,
+      "blendIdx": 24
     },
     {
       "label": "played (-ed = past)",
-      "wordIndex": 25
+      "wordIndex": 25,
+      "blendIdx": 25
     }
   ],
   "questions": [
@@ -252,7 +256,7 @@
         "are"
       ],
       "answerIndex": 1,
-      "explain": "Plural past uses were with they and we."
+      "explain": "مع الجمع في الماضي (they / we) نستخدم were."
     },
     {
       "skillId": "eng.fnd.sight.said_past",
@@ -264,7 +268,7 @@
         "two"
       ],
       "answerIndex": 2,
-      "explain": "said means spoke in the past."
+      "explain": "كلمة said معناها «قال» في الماضي."
     },
     {
       "skillId": "eng.fnd.suf.ing_now",
@@ -276,8 +280,7 @@
         "playing"
       ],
       "answerIndex": 3,
-      "explain": "Add -ing for an action happening right now.",
-      "audioKey": "eng17s.w.playing"
+      "explain": "نضيف اللاحقة -ing للفعل الذي يحدث الآن (playing)."
     },
     {
       "skillId": "eng.fnd.suf.ed_past",
@@ -289,8 +292,7 @@
         "one"
       ],
       "answerIndex": 0,
-      "explain": "Add -ed for an action in the past.",
-      "audioKey": "eng17s.w.played"
+      "explain": "نضيف اللاحقة -ed للفعل في الماضي (played)."
     }
   ],
   "audioKeys": {
@@ -299,8 +301,8 @@
     "labHint": "eng17s.lab"
   },
   "ttsTexts": {
-    "eng17s.title": "Twenty-four sight words and suffixes i n g and e d.",
-    "eng17s.goal": "Build twenty-four sight words and read verbs with -ing and -ed endings.",
+    "eng17s.title": "Twenty-four sight words plus four verbs with i n g and e d.",
+    "eng17s.goal": "Build twenty-four sight words and four verbs with ing and ed endings.",
     "eng17s.lab": "اسمع الكلمة ثم ركّب حروفها من اليسار لليمين.",
     "eng17s.s1": "الكلمات البصرية نحفظها بالعين والأذن، ومع اللواحق ing للآن و ed للماضي نقرأ جملًا أكثر.",
     "eng17s.w.the": "the",
@@ -331,11 +333,60 @@
     "eng17s.w.played": "played",
     "eng17s.s2": "لللاحقة e d ثلاثة أصوات: صوت t في jumped، وصوت d في played، ومقطع id في wanted.",
     "eng17s.w.jumped": "jumped",
-    "eng17s.w.wanted": "wanted"
+    "eng17s.w.wanted": "wanted",
+    "eng17s.sent1": "They were playing in the sun.",
+    "eng17s.sent2": "Where is my blue book?",
+    "engsw.with": "with"
   },
   "ttsSay": {
     "eng17s.s1": "دول ٢٤ كلمة كاميرا بنشوفهم في كل قصة، وكمان playing يعني بيلعب دلوقتي و played يعني لعب إمبارح!",
     "eng17s.lab": "اضغط Listen عشان تسمع الكلمة وبعدها ركّب حروفها من الشمال لليمين!",
     "eng17s.s2": "خد بالك! اللاحقة e d في الماضي ليها ٣ أصوات: بتتنطق t في jumped، و d في played، و id في wanted بعد t أو d!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "They were playing.",
+      "meaningAr": "كانوا يلعبون.",
+      "words": [
+        {
+          "text": "They",
+          "audioKey": "eng17s.w.they"
+        },
+        {
+          "text": "were",
+          "audioKey": "eng17s.w.were"
+        },
+        {
+          "text": "playing.",
+          "audioKey": "eng17s.w.playing"
+        }
+      ]
+    },
+    {
+      "text": "We played with a pen.",
+      "meaningAr": "لعبنا بقلم جاف.",
+      "words": [
+        {
+          "text": "We",
+          "audioKey": "eng11y.w.we"
+        },
+        {
+          "text": "played",
+          "audioKey": "eng17s.w.played"
+        },
+        {
+          "text": "with",
+          "audioKey": "engsw.with"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "pen.",
+          "audioKey": "eng05t.w.pen"
+        }
+      ]
+    }
+  ]
 }

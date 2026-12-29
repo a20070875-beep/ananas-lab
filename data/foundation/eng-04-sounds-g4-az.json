@@ -29,7 +29,14 @@
       "tipAr": "صوت j قوي مثل جـ في جام.",
       "nameAudioKey": "engn.j",
       "soundAudioKey": "engp.j",
-      "exampleAudioKey": "eng04.w.jam"
+      "exampleAudioKey": "eng04.w.jam",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "jam",
+          "audioKey": "eng04.w.jam"
+        }
+      ]
     },
     {
       "symbol": "v",
@@ -40,7 +47,14 @@
       "tipAr": "اهتزاز مثل النحلة بين الأسنان والشفة.",
       "nameAudioKey": "engn.v",
       "soundAudioKey": "engp.v",
-      "exampleAudioKey": "eng04.w.van"
+      "exampleAudioKey": "eng04.w.van",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "van",
+          "audioKey": "eng04.w.van"
+        }
+      ]
     },
     {
       "symbol": "w",
@@ -51,7 +65,14 @@
       "tipAr": "ضمّ شفتيك كدائرة ثم افتحها بسرعة.",
       "nameAudioKey": "engn.w",
       "soundAudioKey": "engp.w",
-      "exampleAudioKey": "eng04.w.web"
+      "exampleAudioKey": "eng04.w.web",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "web",
+          "audioKey": "eng04.w.web"
+        }
+      ]
     },
     {
       "symbol": "x",
@@ -62,7 +83,14 @@
       "tipAr": "في آخر الكلمة يُنطق مثل k + s معًا.",
       "nameAudioKey": "engn.x",
       "soundAudioKey": "engp.x",
-      "exampleAudioKey": "eng04.w.box"
+      "exampleAudioKey": "eng04.w.box",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "box",
+          "audioKey": "eng04.w.box"
+        }
+      ]
     },
     {
       "symbol": "y",
@@ -73,7 +101,14 @@
       "tipAr": "في أول الكلمة يُنطق مثل يـَ.",
       "nameAudioKey": "engn.y",
       "soundAudioKey": "engp.y",
-      "exampleAudioKey": "eng04.w.yes"
+      "exampleAudioKey": "eng04.w.yes",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "yes",
+          "audioKey": "eng04.w.yes"
+        }
+      ]
     },
     {
       "symbol": "z",
@@ -84,7 +119,14 @@
       "tipAr": "صوت النحلة الحقيقي: زززز.",
       "nameAudioKey": "engn.z",
       "soundAudioKey": "engp.z",
-      "exampleAudioKey": "eng04.w.zip"
+      "exampleAudioKey": "eng04.w.zip",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "zip",
+          "audioKey": "eng04.w.zip"
+        }
+      ]
     },
     {
       "symbol": "qu",
@@ -95,7 +137,14 @@
       "tipAr": "حرف q و u صديقان دائمًا!",
       "nameAudioKey": "engn.q",
       "soundAudioKey": "engp.qu",
-      "exampleAudioKey": "eng04.w.quiz"
+      "exampleAudioKey": "eng04.w.quiz",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "quiz",
+          "audioKey": "eng04.w.quiz"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -107,15 +156,18 @@
       "phonemes": [
         {
           "text": "j",
-          "audioKey": "engp.j"
+          "audioKey": "engp.j",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "m",
-          "audioKey": "engp.m"
+          "audioKey": "engp.m",
+          "unitType": "single"
         }
       ]
     },
@@ -127,15 +179,18 @@
       "phonemes": [
         {
           "text": "v",
-          "audioKey": "engp.v"
+          "audioKey": "engp.v",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -147,15 +202,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "o",
-          "audioKey": "en.human.v.o"
+          "audioKey": "en.human.v.o",
+          "unitType": "single"
         },
         {
           "text": "x",
-          "audioKey": "engp.x"
+          "audioKey": "engp.x",
+          "unitType": "blend"
         }
       ]
     },
@@ -167,15 +225,18 @@
       "phonemes": [
         {
           "text": "z",
-          "audioKey": "engp.z"
+          "audioKey": "engp.z",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -187,15 +248,18 @@
       "phonemes": [
         {
           "text": "qu",
-          "audioKey": "engp.qu"
+          "audioKey": "engp.qu",
+          "unitType": "blend"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "z",
-          "audioKey": "engp.z"
+          "audioKey": "engp.z",
+          "unitType": "single"
         }
       ]
     }
@@ -297,9 +361,9 @@
       ],
       "missingIndex": 0,
       "missingOptions": [
-        "kw",
         "qu",
-        "wh"
+        "k",
+        "w"
       ],
       "audioKey": "eng04.w.quiz"
     }
@@ -308,20 +372,24 @@
     {
       "label": "jam — A jar of jam.",
       "wordIndex": 0,
-      "audioKey": "eng04.az"
+      "audioKey": "eng04.az",
+      "blendIdx": 0
     },
     {
       "label": "van — A box is in a van.",
       "wordIndex": 1,
-      "audioKey": "eng04.sent1"
+      "audioKey": "eng04.sent1",
+      "blendIdx": 1
     },
     {
       "label": "box (b - o - x)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "quiz (qu - i - z)",
-      "wordIndex": 4
+      "wordIndex": 4,
+      "blendIdx": 4
     }
   ],
   "questions": [
@@ -335,7 +403,7 @@
         "e"
       ],
       "answerIndex": 2,
-      "explain": "q and u work together in quiz and queen.",
+      "explain": "حرف q لا يأتي وحده، بل يتبعه حرف u دائمًا مثل quiz.",
       "audioKey": "eng04.w.quiz"
     },
     {
@@ -348,7 +416,7 @@
         "k + s"
       ],
       "answerIndex": 3,
-      "explain": "At the end of box, x sounds like k + s.",
+      "explain": "حرف x في آخر كلمة box يُنطق صوتين معًا: k + s.",
       "audioKey": "eng04.w.box"
     },
     {
@@ -361,7 +429,7 @@
         "b"
       ],
       "answerIndex": 0,
-      "explain": "van starts with the buzzing v sound.",
+      "explain": "كلمة van تبدأ بصوت v المهتز مثل النحلة.",
       "audioKey": "eng04.w.van"
     },
     {
@@ -374,7 +442,7 @@
         "30"
       ],
       "answerIndex": 1,
-      "explain": "The English alphabet has 26 letters from A to Z.",
+      "explain": "عدد حروف اللغة الإنجليزية الكاملة ٢٦ حرفًا من A إلى Z.",
       "audioKey": "eng04.az"
     }
   ],
@@ -403,10 +471,72 @@
     "eng04.w.box": "box",
     "eng04.w.yes": "yes",
     "eng04.w.zip": "zip",
-    "eng04.w.quiz": "quiz"
+    "eng04.w.quiz": "quiz",
+    "eng04.sw.in": "in",
+    "eng04.sent2": "Zip the red bag.",
+    "engsw.in": "in",
+    "engsw.it": "it"
   },
   "ttsSay": {
     "eng04.s1": "بالمجموعة الرابعة دي نبقى خلّصنا أصوات الـ ٢٦ حرف كلهم! وخلي بالك إن حرف q دايمًا ماشي ماسك إيد حرف u!",
     "eng04.lab": "اسمع اسم الحرف وصوته النقي، وركّز في صوت v و z و x و qu!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A box is in a van.",
+      "meaningAr": "صندوق داخل شاحنة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "box",
+          "audioKey": "eng04.w.box"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "in",
+          "audioKey": "engsw.in"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "van.",
+          "audioKey": "eng04.w.van"
+        }
+      ]
+    },
+    {
+      "text": "Yes, it is a quiz.",
+      "meaningAr": "نعم، هذا اختبار قصير.",
+      "words": [
+        {
+          "text": "Yes,",
+          "audioKey": "eng04.w.yes"
+        },
+        {
+          "text": "it",
+          "audioKey": "engsw.it"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "quiz.",
+          "audioKey": "eng04.w.quiz"
+        }
+      ]
+    }
+  ]
 }

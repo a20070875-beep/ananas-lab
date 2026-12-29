@@ -29,7 +29,32 @@
       "tipAr": "شكّل كلمة bed: حرف b أولًا ببطن ناحية اليمين، وحرف d في الآخر!",
       "nameAudioKey": "eng05t.w.bed",
       "soundAudioKey": "eng05t.w.dad",
-      "exampleAudioKey": "eng05t.w.bed"
+      "exampleAudioKey": "eng05t.w.bed",
+      "cardType": "compare",
+      "cardWords": [
+        {
+          "word": "bed",
+          "meaningAr": "سرير",
+          "icon": "🛏️",
+          "audioKey": "eng05t.w.bed"
+        },
+        {
+          "word": "dad",
+          "meaningAr": "أب",
+          "icon": "🛏️",
+          "audioKey": "eng02.w.dad"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "bed",
+          "audioKey": "eng05t.w.bed"
+        },
+        {
+          "word": "dad",
+          "audioKey": "eng02.w.dad"
+        }
+      ]
     },
     {
       "symbol": "p vs q",
@@ -40,7 +65,32 @@
       "tipAr": "في حرف p الدائرة ناحية اليمين، وفي q الدائرة ناحية اليسار!",
       "nameAudioKey": "eng05t.w.pan",
       "soundAudioKey": "eng05t.w.quiz",
-      "exampleAudioKey": "eng05t.w.pan"
+      "exampleAudioKey": "eng05t.w.pan",
+      "cardType": "compare",
+      "cardWords": [
+        {
+          "word": "pan",
+          "meaningAr": "مقلاة",
+          "icon": "🍳",
+          "audioKey": "eng01.w.pan"
+        },
+        {
+          "word": "quiz",
+          "meaningAr": "اختبار",
+          "icon": "🍳",
+          "audioKey": "eng04.w.quiz"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "pan",
+          "audioKey": "eng01.w.pan"
+        },
+        {
+          "word": "quiz",
+          "audioKey": "eng04.w.quiz"
+        }
+      ]
     },
     {
       "symbol": "p vs b",
@@ -51,7 +101,32 @@
       "tipAr": "ضع ورقة أمام فمك: p تحرك الورقة بهواء قوي!",
       "nameAudioKey": "eng05t.w.pat",
       "soundAudioKey": "eng05t.w.bat",
-      "exampleAudioKey": "eng05t.w.pat"
+      "exampleAudioKey": "eng05t.w.pat",
+      "cardType": "compare",
+      "cardWords": [
+        {
+          "word": "pat",
+          "meaningAr": "يربّت",
+          "icon": "💨",
+          "audioKey": "eng05t.w.pat"
+        },
+        {
+          "word": "bat",
+          "meaningAr": "مضرب",
+          "icon": "💨",
+          "audioKey": "eng05t.w.bat"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "pat",
+          "audioKey": "eng05t.w.pat"
+        },
+        {
+          "word": "bat",
+          "audioKey": "eng05t.w.bat"
+        }
+      ]
     },
     {
       "symbol": "f vs v",
@@ -62,7 +137,32 @@
       "tipAr": "المس حلقك: مع v ستشعر باهتزاز خفيف!",
       "nameAudioKey": "eng05t.w.fan",
       "soundAudioKey": "eng05t.w.van",
-      "exampleAudioKey": "eng05t.w.van"
+      "exampleAudioKey": "eng05t.w.van",
+      "cardType": "compare",
+      "cardWords": [
+        {
+          "word": "fan",
+          "meaningAr": "مروحة",
+          "icon": "🚐",
+          "audioKey": "eng03.w.fan"
+        },
+        {
+          "word": "van",
+          "meaningAr": "شاحنة",
+          "icon": "🚐",
+          "audioKey": "eng04.w.van"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "fan",
+          "audioKey": "eng03.w.fan"
+        },
+        {
+          "word": "van",
+          "audioKey": "eng04.w.van"
+        }
+      ]
     },
     {
       "symbol": "i vs e",
@@ -73,7 +173,32 @@
       "tipAr": "i كسرة قصيرة سريعة (pin)، و e ابتسامة متوسطة (pen)!",
       "nameAudioKey": "eng05t.w.pin",
       "soundAudioKey": "eng05t.w.pen",
-      "exampleAudioKey": "eng05t.w.pen"
+      "exampleAudioKey": "eng05t.w.pen",
+      "cardType": "compare",
+      "cardWords": [
+        {
+          "word": "pin",
+          "meaningAr": "دبوس",
+          "icon": "🖊️",
+          "audioKey": "eng01.w.pin"
+        },
+        {
+          "word": "pen",
+          "meaningAr": "قلم جاف",
+          "icon": "🖊️",
+          "audioKey": "eng05t.w.pen"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "pin",
+          "audioKey": "eng01.w.pin"
+        },
+        {
+          "word": "pen",
+          "audioKey": "eng05t.w.pen"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -85,15 +210,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         }
       ]
     },
@@ -105,15 +233,18 @@
       "phonemes": [
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -125,15 +256,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -145,15 +279,18 @@
       "phonemes": [
         {
           "text": "v",
-          "audioKey": "engp.v"
+          "audioKey": "engp.v",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -165,15 +302,18 @@
       "phonemes": [
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -185,15 +325,18 @@
       "phonemes": [
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     }
@@ -314,19 +457,23 @@
     {
       "label": "bed — A pen is on the bed.",
       "wordIndex": 0,
-      "audioKey": "eng05t.sent1"
+      "audioKey": "eng05t.sent1",
+      "blendIdx": 0
     },
     {
       "label": "pat vs bat (p / b)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "van vs fan (v / f)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     },
     {
       "label": "pen vs pin (e / i)",
-      "wordIndex": 4
+      "wordIndex": 4,
+      "blendIdx": 4
     }
   ],
   "questions": [
@@ -340,7 +487,7 @@
         "q"
       ],
       "answerIndex": 0,
-      "explain": "b comes first with its belly to the right, and d comes last."
+      "explain": "في كلمة bed يأتي حرف b أولًا وبطنه لليمين، ثم e، ثم d."
     },
     {
       "skillId": "eng.fnd.pairs.pb_ear",
@@ -352,7 +499,7 @@
         "f"
       ],
       "answerIndex": 1,
-      "explain": "bat starts with the voiced b sound.",
+      "explain": "كلمة bat تبدأ بصوت b الثقيل من الحنجرة.",
       "audioKey": "eng05t.w.bat"
     },
     {
@@ -365,7 +512,7 @@
         "b"
       ],
       "answerIndex": 2,
-      "explain": "fan starts with soft air f (no buzzing).",
+      "explain": "كلمة fan تبدأ بهواء ناعم f بدون اهتزاز.",
       "audioKey": "eng05t.w.fan"
     },
     {
@@ -378,7 +525,7 @@
         "e"
       ],
       "answerIndex": 3,
-      "explain": "pen has the short e vowel.",
+      "explain": "في وسط كلمة pen صوت e القصير.",
       "audioKey": "eng05t.w.pen"
     }
   ],
@@ -402,10 +549,75 @@
     "eng05t.w.fan": "fan",
     "eng05t.w.van": "van",
     "eng05t.w.pin": "pin",
-    "eng05t.w.pen": "pen"
+    "eng05t.w.pen": "pen",
+    "eng05t.sw.on": "on",
+    "eng05t.sw.has": "has",
+    "eng05t.sent2": "Pat has a bat."
   },
   "ttsSay": {
     "eng05t.s1": "خد بالك من التريك الحلو ده: في كلمة bed، حرف b في الأول وحرف d في الآخر! و p فيها نفخة هوا قوية، و v فيها زنّة زي النحلة!",
     "eng05t.lab": "جرّب مختبر الأذن الذكية واسمع الفرق بين p و b و f و v و i و e!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A pen is on the bed.",
+      "meaningAr": "قلم جاف على السرير.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "pen",
+          "audioKey": "eng05t.w.pen"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "on",
+          "audioKey": "engsw.on"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "bed.",
+          "audioKey": "eng05t.w.bed"
+        }
+      ]
+    },
+    {
+      "text": "A fan is in the van.",
+      "meaningAr": "مروحة داخل الشاحنة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "fan",
+          "audioKey": "eng03.w.fan"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "in",
+          "audioKey": "engsw.in"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "van.",
+          "audioKey": "eng04.w.van"
+        }
+      ]
+    }
+  ]
 }

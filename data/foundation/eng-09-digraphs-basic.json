@@ -29,7 +29,14 @@
       "tipAr": "صوت الهدوء الناعم: ششش!",
       "nameAudioKey": "eng09d.w.ship",
       "soundAudioKey": "engp.sh",
-      "exampleAudioKey": "eng09d.w.ship"
+      "exampleAudioKey": "eng09d.w.ship",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "ship",
+          "audioKey": "eng09d.w.ship"
+        }
+      ]
     },
     {
       "symbol": "ch",
@@ -40,7 +47,32 @@
       "tipAr": "صوت القطار الخاطف: تش!",
       "nameAudioKey": "eng09d.w.chat",
       "soundAudioKey": "engp.ch",
-      "exampleAudioKey": "eng09d.w.chip"
+      "exampleAudioKey": "eng09d.w.chip",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "chat",
+          "meaningAr": "دردشة",
+          "icon": "💬",
+          "audioKey": "eng09d.w.chat"
+        },
+        {
+          "word": "chip",
+          "meaningAr": "شريحة (مقابل cat)",
+          "icon": "💬",
+          "audioKey": "eng09d.w.chip"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "chat",
+          "audioKey": "eng09d.w.chat"
+        },
+        {
+          "word": "chip",
+          "audioKey": "eng09d.w.chip"
+        }
+      ]
     },
     {
       "symbol": "th (ث)",
@@ -51,7 +83,32 @@
       "tipAr": "أخرج طرف لسانك قليلًا مع هواء ناعم فقط.",
       "nameAudioKey": "eng09d.w.thumb",
       "soundAudioKey": "engp.th_unv",
-      "exampleAudioKey": "eng09d.w.thin"
+      "exampleAudioKey": "eng09d.w.thin",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "thumb",
+          "meaningAr": "إبهام",
+          "icon": "👍",
+          "audioKey": "eng09d.w.thumb"
+        },
+        {
+          "word": "thin",
+          "meaningAr": "رفيع (هواء بدون اهتزاز)",
+          "icon": "👍",
+          "audioKey": "eng09d.w.thin"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "thumb",
+          "audioKey": "eng09d.w.thumb"
+        },
+        {
+          "word": "thin",
+          "audioKey": "eng09d.w.thin"
+        }
+      ]
     },
     {
       "symbol": "th (ذ)",
@@ -62,7 +119,32 @@
       "tipAr": "أخرج طرف لسانك قليلًا مع صوت مهتز.",
       "nameAudioKey": "eng09d.w.this",
       "soundAudioKey": "engp.th_v",
-      "exampleAudioKey": "eng09d.w.this"
+      "exampleAudioKey": "eng09d.w.this",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "this",
+          "meaningAr": "هذا",
+          "icon": "👉",
+          "audioKey": "eng09d.w.this"
+        },
+        {
+          "word": "that",
+          "meaningAr": "ذلك (مع اهتزاز الحلق)",
+          "icon": "👉",
+          "audioKey": "eng18g.w.that"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "this",
+          "audioKey": "eng09d.w.this"
+        },
+        {
+          "word": "that",
+          "audioKey": "eng18g.w.that"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -74,15 +156,18 @@
       "phonemes": [
         {
           "text": "sh",
-          "audioKey": "engp.sh"
+          "audioKey": "engp.sh",
+          "unitType": "digraph"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -94,15 +179,18 @@
       "phonemes": [
         {
           "text": "ch",
-          "audioKey": "engp.ch"
+          "audioKey": "engp.ch",
+          "unitType": "digraph"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -114,15 +202,18 @@
       "phonemes": [
         {
           "text": "th",
-          "audioKey": "engp.th_unv"
+          "audioKey": "engp.th_unv",
+          "unitType": "digraph"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -134,15 +225,18 @@
       "phonemes": [
         {
           "text": "th",
-          "audioKey": "engp.th_v"
+          "audioKey": "engp.th_v",
+          "unitType": "digraph"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         }
       ]
     },
@@ -154,15 +248,18 @@
       "phonemes": [
         {
           "text": "ch",
-          "audioKey": "engp.ch"
+          "audioKey": "engp.ch",
+          "unitType": "digraph"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     }
@@ -273,19 +370,23 @@
     {
       "label": "sh — ship",
       "wordIndex": 0,
-      "audioKey": "eng09d.sent1"
+      "audioKey": "eng09d.sent1",
+      "blendIdx": 0
     },
     {
       "label": "ch — chip",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "th (ث) — thin",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "th (ذ) — this",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -299,7 +400,7 @@
         "thin"
       ],
       "answerIndex": 2,
-      "explain": "sh + i + p blends to ship.",
+      "explain": "عندما ندمج sh ثم i ثم p نحصل على كلمة ship (سفينة).",
       "audioSequence": [
         "engp.sh",
         "en.human.v.i",
@@ -316,8 +417,7 @@
         "this"
       ],
       "answerIndex": 3,
-      "explain": "this uses the buzzing th sound.",
-      "audioKey": "eng09d.w.this"
+      "explain": "في كلمة this نسمع صوت th المجهور مع اهتزاز الحلق (مثل ذ)."
     },
     {
       "skillId": "eng.fnd.dg1.listen_chip",
@@ -329,7 +429,7 @@
         "st"
       ],
       "answerIndex": 0,
-      "explain": "chip starts with ch.",
+      "explain": "كلمة chip تبدأ بالصوت المركّب ch (تش).",
       "audioKey": "eng09d.w.chip"
     },
     {
@@ -342,7 +442,7 @@
         "chat"
       ],
       "answerIndex": 1,
-      "explain": "th + i + n blends to thin.",
+      "explain": "عندما ندمج th المهموسة ثم i ثم n نحصل على كلمة thin (رفيع).",
       "audioSequence": [
         "engp.th_unv",
         "en.human.v.i",
@@ -366,10 +466,67 @@
     "eng09d.w.chat": "chat",
     "eng09d.w.thumb": "thumb",
     "eng09d.w.thin": "thin",
-    "eng09d.w.this": "this"
+    "eng09d.w.this": "this",
+    "eng09d.sent1r": "This chip is thin.",
+    "eng09d.sent2": "We chat on the ship.",
+    "engsw.big": "big"
   },
   "ttsSay": {
     "eng09d.s1": "اتنين حروف يمسكوا إيد بعض يعملوا صوت واحد! sh صوت ش، و ch صوت تش، و th صوت ث في thumb و ذ في this!",
     "eng09d.lab": "قارن بودانك بين s و sh، و c و ch، و t و th!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "This ship is big.",
+      "meaningAr": "هذه السفينة كبيرة.",
+      "words": [
+        {
+          "text": "This",
+          "audioKey": "eng09d.w.this"
+        },
+        {
+          "text": "ship",
+          "audioKey": "eng09d.w.ship"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "big.",
+          "audioKey": "engsw.big"
+        }
+      ]
+    },
+    {
+      "text": "A chip is in a bag.",
+      "meaningAr": "شريحة بطاطس في حقيبة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "chip",
+          "audioKey": "eng09d.w.chip"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "in",
+          "audioKey": "engsw.in"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "bag.",
+          "audioKey": "eng03.w.bag"
+        }
+      ]
+    }
+  ]
 }

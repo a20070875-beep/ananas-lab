@@ -1,33 +1,18 @@
 /**
- * معمل تركيب الكلمات الإنجليزية من بطاقات الحروف (Word Builder Lab) — V9-A
- * يسمع أنس الكلمة الإنجليزية (بصوت Charon) ثم يركّبها بالترتيب الصحيح من بطاقات الحروف (LTR).
+ * معمل تركيب الكلمات الإنجليزية من بطاقات الحروف (Word Builder Lab) — V9-D
+ * - خلط عشوائي حقيقي (Fisher-Yates) يُنفَّذ مرة واحدة لكل كلمة مع ضمان عدم تطابق الترتيب الأصلي (وطول ٢ يعكس العنصرين).
+ * - الإطار dir="rtl" وبطاقات الحروف/الكلمات فقط dir="ltr".
+ * - لا يكرر استدعاء onComplete/onBlendComplete، ويتكامل مع بوابة الإتقان الحقيقي (إكمال + اختبار ≥ ٨٠٪).
  */
 import { toAr, escHtml, renderSpeakBtn, renderLabeledSpeakBtn } from '../utils.js';
 import { playPop, playChime, playBoop, playAudioKey } from '../audio.js';
+import { fisherYatesDerange } from './phonics-lab.js';
+import { showCoach } from '../coach.js';
 
-function shuffleDeterministic(letters, seed = 1) {
-  const arr = letters.map((ch, idx) => ({ ch, idx }));
-  if (arr.length <= 1) return arr;
-  // Deterministic scramble so every reload is stable and genuinely shuffled
-  const out = [];
-  const copy = [...arr];
-  let s = seed;
-  while (copy.length) {
-    s = (s * 7 + 3) % copy.length;
-    out.push(copy.splice(s, 1)[0]);
-  }
-  if (out.map((x) => x.ch).join('') === letters.join('') && out.length >= 2) {
-    const tmp = out[0];
-    out[0] = out[out.length - 1];
-    out[out.length - 1] = tmp;
-  }
-  return out;
-}
-
-export function renderWordBuilderLab(container, { lesson, examMode = false, onComplete } = {}) {
+export function renderWordBuilderLab(container, { lesson, examMode = false, onBlendComplete, onComplete } = {}) {
   const words = Array.isArray(lesson.builderWords) ? lesson.builderWords : [];
   if (!words.length) {
-    container.innerHTML = `<p class="text-center" style="font-weight:800; color:#475569;">No words configured yet.</p>`;
+    container.innerHTML = `<p class="text-center" style="font-weight:800; color:#475569;">لا توجد كلمات مضافة بعد.</p>`;
     return;
   }
 
@@ -35,11 +20,22 @@ export function renderWordBuilderLab(container, { lesson, examMode = false, onCo
   let pickedCardIndices = [];
   let status = ''; // '' | 'ok' | 'bad'
   let solvedWords = new Set();
+  let notifiedPractice = false;
+  let notifiedLegacyDone = false;
+  const shuffleCache = new Map();
+
+  const getCardsForWord = (idx) => {
+    if (!shuffleCache.has(idx)) {
+      const letters = String(words[idx]?.word || '').toLowerCase().split('');
+      shuffleCache.set(idx, fisherYatesDerange(letters).map((x) => ({ ch: x.item, idx: x.origIdx })));
+    }
+    return shuffleCache.get(idx);
+  };
 
   const draw = () => {
     const item = words[wordIdx];
     const letters = String(item.word || '').toLowerCase().split('');
-    const cards = shuffleDeterministic(letters, wordIdx + 2);
+    const cards = getCardsForWord(wordIdx);
 
     container.innerHTML = `
       <div class="lab-header" dir="rtl">
@@ -50,8 +46,8 @@ export function renderWordBuilderLab(container, { lesson, examMode = false, onCo
       <div class="noor-word-strip" dir="ltr">
         ${words.map((w, i) => `
           <button class="noor-word-pill ${i === wordIdx ? 'active' : ''}" type="button" data-wb-idx="${i}">
-            <span>${escHtml(w.icon || '🔤')}</span>
-            <strong>${solvedWords.has(i) ? escHtml(w.word) : `Word ${i + 1}`}</strong>
+            <span aria-hidden="true">${escHtml(w.icon || '🔤')}</span>
+            <strong>${solvedWords.has(i) ? escHtml(w.word) : `${toAr(i + 1)}`}</strong>
           </button>
         `).join('')}
       </div>
@@ -60,9 +56,9 @@ export function renderWordBuilderLab(container, { lesson, examMode = false, onCo
         <div class="wb-emoji" aria-hidden="true">${escHtml(item.icon || '🎧')}</div>
         <div class="wb-meaning">
           <strong>${escHtml(item.meaningAr || '')}</strong>
-          <small>${escHtml(item.hintAr || 'اضغط الزر لتسمع الكلمة ثم رتّب الحروف من اليسار لليمين.')}</small>
+          <small dir="ltr" style="display:inline-block; text-align:start;">${escHtml(item.hintAr || 'اضغط الزر لتسمع الكلمة ثم رتّب الحروف من اليسار لليمين.')}</small>
         </div>
-        ${item.audioKey ? renderLabeledSpeakBtn(item.audioKey, 'Listen', 'btn btn-purple btn-sm') : ''}
+        ${item.audioKey ? `<button class="btn btn-purple btn-sm" id="wbListenBtn" type="button" data-audio-key="${escHtml(item.audioKey)}">🔊 Listen</button>` : ''}
       </div>
 
       <div class="elkonin-row" dir="ltr">
@@ -87,7 +83,7 @@ export function renderWordBuilderLab(container, { lesson, examMode = false, onCo
         <button class="btn btn-green btn-sm" type="button" id="wbCheckBtn" ${pickedCardIndices.length < letters.length ? 'disabled' : ''}>✅ تحقّق</button>
       </div>
 
-      ${status === 'ok' ? `<div class="quiz-feedback ok" dir="rtl">🌟 ممتاز يا بطل! ركّبت كلمة <strong>${escHtml(item.word)}</strong> بشكل صحيح! ✍️ اكتبها مرة في كراستك.</div>` : ''}
+      ${status === 'ok' ? `<div class="quiz-feedback ok" dir="rtl">🌟 ممتاز يا بطل! ركّبت كلمة <strong dir="ltr">${escHtml(item.word)}</strong> بشكل صحيح! ✍️ اكتبها مرة في كراستك.</div>` : ''}
       ${status === 'bad' ? `<div class="quiz-feedback bad" dir="rtl">💪 استمع للكلمة مرة أخرى وحاول إعادة ترتيب الحروف!</div>` : ''}
 
       <div class="noor-actions" dir="rtl" style="margin-top:12px;">
@@ -96,6 +92,11 @@ export function renderWordBuilderLab(container, { lesson, examMode = false, onCo
         <button class="btn btn-primary btn-sm" type="button" id="wbNextBtn" ${wordIdx === words.length - 1 ? 'disabled' : ''}>التالية ⬅️</button>
       </div>
     `;
+
+    const listenBtn = container.querySelector('#wbListenBtn');
+    if (listenBtn && wordIdx === 0 && !solvedWords.size) {
+      showCoach('listen', listenBtn, { autoAudio: !examMode });
+    }
 
     container.querySelectorAll('[data-wb-idx]').forEach((b) => {
       b.addEventListener('click', () => {
@@ -136,8 +137,19 @@ export function renderWordBuilderLab(container, { lesson, examMode = false, onCo
         status = 'ok';
         solvedWords.add(wordIdx);
         playChime();
-        if (solvedWords.size >= Math.min(2, words.length)) {
-          onComplete?.({ score: Math.round((solvedWords.size / words.length) * 100), starsEarned: 3 });
+        const needed = Math.min(2, words.length);
+        if (solvedWords.size >= needed) {
+          if (!notifiedPractice) {
+            notifiedPractice = true;
+            onBlendComplete?.({ solvedCount: solvedWords.size });
+            if (lesson.subject === 'foundation') {
+              onComplete?.({ kind: 'lab_blend_done', solvedCount: solvedWords.size });
+            }
+          }
+          if (!notifiedLegacyDone && typeof onComplete === 'function' && lesson.subject !== 'foundation') {
+            notifiedLegacyDone = true;
+            onComplete({ score: Math.round((solvedWords.size / words.length) * 100), starsEarned: 3 });
+          }
         }
       } else {
         status = 'bad';

@@ -27,6 +27,8 @@ import { renderWordBuilderLab } from './labs/word-builder.js';
 import { renderQuranPlayer, stopQuranPlayer } from './labs/quran-player.js';
 import { renderJourneyView, renderTeachMeCard } from './journey.js';
 import { computeOverallLeitnerStats } from './leitner.js';
+import { renderEnglishPathMap } from './ui/path-map.js';
+import { showCoach, clearCoach, isCoachStepDone } from './coach.js';
 
 let indexData = null;
 let lessonCache = new Map();
@@ -34,6 +36,8 @@ let activeStoryIdx = 0;
 let activeExampleIdx = 0;
 let activeManualExample = null;
 let currentLessonObj = null;
+let lessonMastery = { id: '', mergedDone: false, celebrated: false };
+let coachLabObserver = null;
 
 const PROFILE_STORAGE_KEY = 'ananas:profile:v1';
 const HELP_TIPS = {
@@ -253,7 +257,7 @@ const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=9c3', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9d', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -262,7 +266,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=9c3`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9d`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -552,6 +556,17 @@ function renderSubjectView(subjectId) {
     // Strictly hide any incomplete lesson without a real data path
     const readyLessons = (u.lessons || []).filter((l) => Boolean(l.path));
     if (!readyLessons.length) return '';
+    if (subjectId === 'foundation' && u.code === 'english_foundation') {
+      return `
+        <section class="unit-box unit-english-path">
+          <div class="unit-header">
+            <h3>${escHtml(u.title)}</h3>
+            ${u.note ? `<small style="font-weight:800; color:#0f766e;">${escHtml(u.note)}</small>` : ''}
+          </div>
+          ${renderEnglishPathMap(readyLessons, st.lessonProgress)}
+        </section>
+      `;
+    }
     const lessonsHtml = readyLessons.map((l) => {
       const prog = st.lessonProgress?.[l.id];
       const isDone = Boolean(prog?.completed);
@@ -722,11 +737,13 @@ async function renderLessonView(route) {
   appEl.innerHTML = `<div class="loading-card">جارٍ فتح الدرس...</div>`;
   const lesson = await loadLessonByPath(meta.lesson.path);
   currentLessonObj = lesson;
+  lessonMastery = { id: lesson.id, mergedDone: false, celebrated: false };
   activeStoryIdx = 0;
   activeExampleIdx = 0;
   activeManualExample = null;
 
-  const isLtr = lesson.subject === 'english' || lesson.dir === 'ltr';
+  // أبقِ الصفحة dir="rtl" في دروس تأسيس الإنجليزي كلها حتى لا تنقلب علامات الترقيم العربية
+  const isLtr = lesson.subject === 'english';
   document.documentElement.dir = isLtr ? 'ltr' : 'rtl';
   document.documentElement.lang = isLtr ? 'en' : 'ar';
 
@@ -898,14 +915,62 @@ function bindExampleControls(lesson) {
   }
 }
 
-function handleLessonComplete(lesson, result) {
+function handleLessonComplete(lesson, result = {}) {
   const st = getState();
-  const starsEarned = result.starsEarned || (result.score >= 85 ? 3 : result.score >= 60 ? 2 : 1);
+  const isPhonicsLike = lesson.labType === 'phonics' || lesson.labType === 'wordbuilder';
+  const hasQuiz = Array.isArray(lesson.questions) && lesson.questions.length > 0;
+  const hasBlend = (Array.isArray(lesson.blendingWords) && lesson.blendingWords.length > 0)
+    || (Array.isArray(lesson.builderWords) && lesson.builderWords.length > 0);
   const doneMount = document.getElementById('lessonDoneMount');
+
+  // لا يُحتسب درس القراءة/الدمج مكتملًا بمجرد تقليب البطاقات؛ اشترط إكمال الدمج + ≥ 80% في الاختبار
+  if (result.kind === 'lab_blend_done') {
+    if (lessonMastery.id === lesson.id) {
+      lessonMastery.mergedDone = true;
+    }
+    if (!lessonMastery.celebrated) {
+      showToast('👏 ممتاز! أتممت الدمج — أكمل الاختبار بدرجة ٨٠٪ فأكثر لإتقان الدرس!');
+    }
+    return;
+  }
+
+  if (lessonMastery.id === lesson.id && lessonMastery.celebrated) {
+    return;
+  }
+
+  const scoreVal = Number(result.score ?? 100);
+  if (isPhonicsLike && hasQuiz && hasBlend && (!lessonMastery.mergedDone || scoreVal < 80)) {
+    playPop();
+    const missingMerge = !lessonMastery.mergedDone;
+    const missingScore = scoreVal < 80;
+    const tips = [];
+    if (missingMerge) tips.push('أكمل سحب شريط الدمج في المعمل حتى تلتصق الحروف');
+    if (missingScore) tips.push(`حقّق ٨٠٪ فأكثر في الاختبار (درجتك الحالية: ${toAr(scoreVal)}٪)`);
+    if (doneMount) {
+      doneMount.innerHTML = `
+        <section class="card lesson-pending-card mt-16" dir="rtl">
+          <div style="font-size:2rem;">💪</div>
+          <h3>اقتربت جدًا من الإتقان!</h3>
+          <p style="font-weight:800; color:#475569; margin:6px 0 0;">لإكمال الدرس والحصول على النجوم، بقي عليك:</p>
+          <ul class="pending-checklist">
+            ${tips.map((t) => `<li>⬜ ${escHtml(t)}</li>`).join('')}
+          </ul>
+        </section>
+      `;
+    }
+    showToast('💪 أكمل الدمج ودرجة ٨٠٪ في الاختبار لإتقان الدرس!');
+    return;
+  }
+
+  if (lessonMastery.id === lesson.id) {
+    lessonMastery.celebrated = true;
+  }
+
+  const starsEarned = result.starsEarned || (scoreVal >= 85 ? 3 : scoreVal >= 60 ? 2 : 1);
 
   if (!st.parentTestMode) {
     recordLessonResult(lesson.id, {
-      score: result.score ?? 100,
+      score: scoreVal,
       completed: true,
       starsEarned
     });
@@ -923,12 +988,12 @@ function handleLessonComplete(lesson, result) {
       ? `<button class="btn btn-orange btn-sm mt-10" type="button" id="doneReturnBtn">↩️ ارجع الآن إلى: ${escHtml(st.foundationReturn.title)}</button>`
       : '';
     doneMount.innerHTML = `
-      <section class="card lesson-done-card celebrate-card mt-16">
+      <section class="card lesson-done-card celebrate-card mt-16" dir="rtl">
         ${!st.parentTestMode ? `<img class="hero-img hero-celebrate" src="assets/images/anas_celebrate.webp" alt="البطل أنس يحتفل بالإنجاز" width="200" height="200" />` : `<div style="font-size:2.6rem;">🧪</div>`}
         <div style="font-size:2.2rem;">${'⭐'.repeat(starsEarned)}</div>
         <h3>${st.parentTestMode ? 'انتهت تجربة ولي الأمر! 🧪' : 'أحسنت يا بطل أناناس! 🎉'}</h3>
         <p style="font-weight:800; margin:6px 0;">
-          النتيجة: <strong>${toAr(result.score ?? 100)}٪</strong>
+          النتيجة: <strong>${toAr(scoreVal)}٪</strong>
           ${st.parentTestMode ? ' (غير محتسبة)' : ' • تم الحفظ التلقائي محليًا'}
         </p>
         <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:10px;">
@@ -947,6 +1012,34 @@ function handleLessonComplete(lesson, result) {
         navigate(ret?.route || '#/');
       });
     }
+  }
+}
+
+function attachLessonCoach(lesson) {
+  if (coachLabObserver) {
+    coachLabObserver.disconnect();
+    coachLabObserver = null;
+  }
+  const syncCoach = () => {
+    const zipTrack = document.getElementById('zipTrack');
+    if (zipTrack && !isCoachStepDone('blend')) {
+      showCoach('blend', zipTrack);
+      return;
+    }
+    const listenTarget = document.querySelector('.ear-subcard [data-audio-key], .quiz-question-card [data-audio-seq="1"], .quiz-question-card [data-audio-key]');
+    if (listenTarget && !isCoachStepDone('listen') && (!zipTrack || isCoachStepDone('blend'))) {
+      showCoach('listen', listenTarget);
+    }
+  };
+  if (lesson.labType === 'phonics' || lesson.labType === 'wordbuilder') {
+    const labMount = document.getElementById('labMount');
+    if (labMount && typeof MutationObserver !== 'undefined') {
+      coachLabObserver = new MutationObserver(() => {
+        requestAnimationFrame(syncCoach);
+      });
+      coachLabObserver.observe(labMount, { childList: true, subtree: true });
+    }
+    setTimeout(syncCoach, 250);
   }
 }
 
@@ -1063,6 +1156,7 @@ function mountLessonLab(lesson) {
     extraMount.hidden = true;
     renderQuizLab(labMount, ctx);
   }
+  attachLessonCoach(lesson);
 }
 
 function renderReportView() {
@@ -1079,7 +1173,7 @@ function renderReportView() {
     : 0;
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-C3`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-D`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
     `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | اكتشف: ${discoverPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
@@ -1168,6 +1262,11 @@ function renderReportView() {
 async function handleRouteChange() {
   stopAudio();
   stopQuranPlayer();
+  clearCoach();
+  if (coachLabObserver) {
+    coachLabObserver.disconnect();
+    coachLabObserver = null;
+  }
   const route = parseRoute(window.location.hash);
   renderQuickNav(route);
   updateHeaderUI();
@@ -1176,7 +1275,12 @@ async function handleRouteChange() {
     if (route.name === 'home') renderHomeView();
     else if (route.name === 'journey') await renderJourneyView(appEl, { indexData, loadLessonByPath, onFinish: () => { updateHeaderUI(); scheduleAutoSave('journey', indexData); } });
     else if (route.name === 'report') renderReportView();
-    else if (route.name === 'subject') renderSubjectView(route.subject);
+    else if (route.name === 'subject') {
+      renderSubjectView(route.subject);
+      if (route.subject === 'foundation') {
+        requestAnimationFrame(() => showCoach('path', '[data-coach-target="path-current"]'));
+      }
+    }
     else if (route.name === 'lesson' || route.name === 'foundation') await renderLessonView(route);
     else renderHomeView();
   } catch (err) {
@@ -1359,7 +1463,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ananas-v9c3-backup-${localDateStr()}.json`;
+    a.download = `ananas-v9d-backup-${localDateStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -1443,7 +1547,7 @@ async function init() {
     loadFromCloud(false);
   }
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-    navigator.serviceWorker.register('./sw.js?v=9c3').catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=9d').catch(() => {});
   }
 }
 

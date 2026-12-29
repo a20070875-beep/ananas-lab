@@ -29,7 +29,32 @@
       "tipAr": "باب المقطع مفتوح، فينطق e اسمه الطويل!",
       "nameAudioKey": "eng11y.w.me",
       "soundAudioKey": "engp.e_e",
-      "exampleAudioKey": "eng11y.w.we"
+      "exampleAudioKey": "eng11y.w.we",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "me",
+          "meaningAr": "أنا",
+          "icon": "👋",
+          "audioKey": "eng11y.w.me"
+        },
+        {
+          "word": "we",
+          "meaningAr": "نحن",
+          "icon": "👋",
+          "audioKey": "eng11y.w.we"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "me",
+          "audioKey": "eng11y.w.me"
+        },
+        {
+          "word": "we",
+          "audioKey": "eng11y.w.we"
+        }
+      ]
     },
     {
       "symbol": "go / no / hi",
@@ -40,7 +65,32 @@
       "tipAr": "في go و no يقول o اسمه، وفي hi يقول i اسمه!",
       "nameAudioKey": "eng11y.w.go",
       "soundAudioKey": "engp.o_e",
-      "exampleAudioKey": "eng11y.w.hi"
+      "exampleAudioKey": "eng11y.w.hi",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "go",
+          "meaningAr": "اذهب",
+          "icon": "🚦",
+          "audioKey": "eng11y.w.go"
+        },
+        {
+          "word": "hi",
+          "meaningAr": "أهلًا",
+          "icon": "🚦",
+          "audioKey": "eng11y.w.hi"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "go",
+          "audioKey": "eng11y.w.go"
+        },
+        {
+          "word": "hi",
+          "audioKey": "eng11y.w.hi"
+        }
+      ]
     },
     {
       "symbol": "y → long i",
@@ -51,7 +101,32 @@
       "tipAr": "في كلمة قصيرة من مقطع واحد يُنطق y مثل I!",
       "nameAudioKey": "eng11y.w.my",
       "soundAudioKey": "engp.y_long_i",
-      "exampleAudioKey": "eng11y.w.fly"
+      "exampleAudioKey": "eng11y.w.fly",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "my",
+          "meaningAr": "ملكي",
+          "icon": "🦋",
+          "audioKey": "eng11y.w.my"
+        },
+        {
+          "word": "fly",
+          "meaningAr": "يطير",
+          "icon": "🦋",
+          "audioKey": "eng11y.w.fly"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "my",
+          "audioKey": "eng17s.w.my"
+        },
+        {
+          "word": "fly",
+          "audioKey": "eng11y.w.fly"
+        }
+      ]
     },
     {
       "symbol": "y → long e",
@@ -62,23 +137,50 @@
       "tipAr": "في كلمة من مقطعين أو أكثر يُنطق y مثل E!",
       "nameAudioKey": "eng11y.w.happy",
       "soundAudioKey": "engp.y_long_e",
-      "exampleAudioKey": "eng11y.w.sunny"
+      "exampleAudioKey": "eng11y.w.sunny",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "happy",
+          "meaningAr": "سعيد",
+          "icon": "😊",
+          "audioKey": "eng11y.w.happy"
+        },
+        {
+          "word": "sunny",
+          "meaningAr": "مشمس",
+          "icon": "😊",
+          "audioKey": "eng11y.w.sunny"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "happy",
+          "audioKey": "eng11y.w.happy"
+        },
+        {
+          "word": "sunny",
+          "audioKey": "eng11y.w.sunny"
+        }
+      ]
     }
   ],
   "blendingWords": [
     {
       "word": "me",
-      "icon": "🙋",
+      "icon": "⭐",
       "meaningAr": "أنا (مفعول)",
       "audioKey": "eng11y.w.me",
       "phonemes": [
         {
           "text": "m",
-          "audioKey": "engp.m"
+          "audioKey": "engp.m",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "engp.e_e"
+          "audioKey": "engp.e_e",
+          "unitType": "single"
         }
       ]
     },
@@ -90,11 +192,13 @@
       "phonemes": [
         {
           "text": "g",
-          "audioKey": "engp.g"
+          "audioKey": "engp.g",
+          "unitType": "single"
         },
         {
           "text": "o",
-          "audioKey": "engp.o_e"
+          "audioKey": "engp.o_e",
+          "unitType": "single"
         }
       ]
     },
@@ -106,11 +210,13 @@
       "phonemes": [
         {
           "text": "h",
-          "audioKey": "engp.h"
+          "audioKey": "engp.h",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "engp.i_e"
+          "audioKey": "engp.i_e",
+          "unitType": "single"
         }
       ]
     },
@@ -122,11 +228,13 @@
       "phonemes": [
         {
           "text": "m",
-          "audioKey": "engp.m"
+          "audioKey": "engp.m",
+          "unitType": "single"
         },
         {
           "text": "y",
-          "audioKey": "engp.y_long_i"
+          "audioKey": "engp.y_long_i",
+          "unitType": "single"
         }
       ]
     },
@@ -138,11 +246,13 @@
       "phonemes": [
         {
           "text": "fl",
-          "audioKey": "engp.fl"
+          "audioKey": "engp.fl",
+          "unitType": "blend"
         },
         {
           "text": "y",
-          "audioKey": "engp.y_long_i"
+          "audioKey": "engp.y_long_i",
+          "unitType": "single"
         }
       ]
     }
@@ -172,8 +282,8 @@
       "promptAr": "اسمع الكلمة: أي صوت لـ y في آخر happy؟",
       "audioKey": "eng11y.w.happy",
       "options": [
-        "long i",
-        "long e"
+        "طويل مثل I (my)",
+        "طويل مثل E (me)"
       ],
       "answerIndex": 1,
       "explainAr": "في الكلمة من مقطعين يُنطق حرف y مثل long e."
@@ -233,20 +343,24 @@
     {
       "label": "me — Come with me.",
       "wordIndex": 0,
-      "audioKey": "eng11y.sent1"
+      "audioKey": "eng11y.sent1",
+      "blendIdx": 0
     },
     {
       "label": "go — We go.",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "my — It is my dog.",
       "wordIndex": 3,
-      "audioKey": "eng11y.sent2"
+      "audioKey": "eng11y.sent2",
+      "blendIdx": 3
     },
     {
       "label": "fly (fl - y)",
-      "wordIndex": 4
+      "wordIndex": 4,
+      "blendIdx": 4
     }
   ],
   "questions": [
@@ -254,39 +368,39 @@
       "skillId": "eng.fnd.open.go_long",
       "prompt": "في كلمة go، لماذا ينطق حرف o اسمه الطويل؟",
       "options": [
-        "It is an open syllable",
-        "It has Magic E",
-        "It is silent",
-        "It has a double letter"
+        "مقطع مفتوح (آخره حرف علة)",
+        "فيه حرف e سحري",
+        "حرف صامت",
+        "حرف مضاعف"
       ],
       "answerIndex": 0,
-      "explain": "When a vowel stands open at the end of a short word, it says its name.",
+      "explain": "لأن حرف العلة o يقف في آخر مقطع مفتوح فينطق اسمه الطويل.",
       "audioKey": "eng11y.w.go"
     },
     {
       "skillId": "eng.fnd.open.y_my",
       "prompt": "ما صوت حرف y في آخر كلمتَي my و fly؟",
       "options": [
-        "Like short u",
-        "Like long i",
-        "Like z",
-        "Like k"
+        "مثل u القصيرة (sun)",
+        "مثل i الطويلة (I)",
+        "مثل z",
+        "مثل k"
       ],
       "answerIndex": 1,
-      "explain": "In short one-syllable words, final y sounds like long i.",
+      "explain": "في الكلمات القصيرة من مقطع واحد مثل my و fly ينطق y مثل i الطويلة.",
       "audioKey": "eng11y.w.fly"
     },
     {
       "skillId": "eng.fnd.open.y_happy",
       "prompt": "ما صوت حرف y في آخر كلمتَي happy و sunny؟",
       "options": [
-        "Like short a",
-        "Like long o",
-        "Like long e",
-        "Silent"
+        "مثل a القصيرة (ant)",
+        "مثل o الطويلة (go)",
+        "مثل e الطويلة (me)",
+        "صامت"
       ],
       "answerIndex": 2,
-      "explain": "In two-syllable words like happy and sunny, final y sounds like long e.",
+      "explain": "في الكلمات الأطول مثل happy و sunny ينطق y مثل e الطويلة.",
       "audioKey": "eng11y.w.happy"
     },
     {
@@ -299,7 +413,7 @@
         "fly"
       ],
       "answerIndex": 3,
-      "explain": "fl + long y blends to fly.",
+      "explain": "عندما ندمج fl ثم y الطويلة نحصل على كلمة fly (يطير).",
       "audioSequence": [
         "engp.fl",
         "engp.y_long_i"
@@ -327,10 +441,71 @@
     "eng11y.w.my": "my",
     "eng11y.w.fly": "fly",
     "eng11y.w.happy": "happy",
-    "eng11y.w.sunny": "sunny"
+    "eng11y.w.sunny": "sunny",
+    "eng11y.sent1r": "We go and fly.",
+    "eng11y.sent2r": "My dog is happy.",
+    "engsw.am": "am"
   },
   "ttsSay": {
     "eng11y.s1": "لما الباب يكون مفتوح في آخر كلمة قصيرة زي go و me، حرف العلة بيقول اسمه! وحرف y في my و fly بيقول I، وفي happy و sunny بيقول E!",
     "eng11y.lab": "ركّز في صوت y في آخر الكلمة القصيرة والطويلة!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "It is sunny and I am happy.",
+      "meaningAr": "الجو مشمس وأنا سعيد.",
+      "words": [
+        {
+          "text": "It",
+          "audioKey": "engsw.it"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "sunny",
+          "audioKey": "eng11y.w.sunny"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "I",
+          "audioKey": "eng17s.w.i_word"
+        },
+        {
+          "text": "am",
+          "audioKey": "engsw.am"
+        },
+        {
+          "text": "happy.",
+          "audioKey": "eng11y.w.happy"
+        }
+      ]
+    },
+    {
+      "text": "We go and fly.",
+      "meaningAr": "نحن نذهب ونطير.",
+      "words": [
+        {
+          "text": "We",
+          "audioKey": "eng11y.w.we"
+        },
+        {
+          "text": "go",
+          "audioKey": "eng11y.w.go"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "fly.",
+          "audioKey": "eng11y.w.fly"
+        }
+      ]
+    }
+  ]
 }

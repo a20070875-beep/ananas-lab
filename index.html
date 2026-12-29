@@ -7,15 +7,15 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="البطل أنس" />
-  <link rel="manifest" href="manifest.webmanifest?v=9c3" />
+  <link rel="manifest" href="manifest.webmanifest?v=9d" />
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/icon-512.png" />
   <link rel="apple-touch-icon" sizes="192x192" href="assets/icons/icon-192.png" />
-  <title>مختبر البطل أناناس V9-C3 — الصف الثالث الابتدائي</title>
+  <title>مختبر البطل أناناس V9-D — الصف الثالث الابتدائي</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=9c3" />
+  <link rel="stylesheet" href="css/styles.css?v=9d" />
 </head>
 <body>
   <header class="sticky-header" id="siteHeader">
@@ -36,7 +36,7 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong>مختبر البطل أناناس <span class="ver-tag">V9-C3</span></strong>
+          <strong>مختبر البطل أناناس <span class="ver-tag">V9-D</span></strong>
           <small id="heroStudentSub">الصف الثالث الابتدائي • الفيوم ٢٠٢٦ / ٢٠٢٧</small>
         </span>
       </a>
@@ -65,7 +65,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>مختبر البطل أناناس V9-C3 • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
+    <p>مختبر البطل أناناس V9-D • الصف الثالث الابتدائي المصري (الترم الأول ٢٠٢٦ / ٢٠٢٧ — الفيوم)</p>
     <p class="footer-note">بدون موسيقى خلفية • بدون Web Speech API • تلاوة القرآن بصوت الحصري والمنشاوي (المعلّم) فقط</p>
   </footer>
 
@@ -144,6 +144,20 @@
           <button class="pill-btn sfx-btn parent-ctrl-btn" id="sfxBtn" type="button" aria-label="تبديل المؤثرات الصوتية">🔊 المؤثرات الصوتية</button>
           <button class="help-q-btn" type="button" data-help-key="parent.sfx" aria-label="شرح المؤثرات الصوتية">❓</button>
         </div>
+      </div>
+
+      <div class="parent-daily-guide mt-10" dir="rtl">
+        <h4>⏱️ دليل ولي الأمر السريع (٥ دقائق يوميًا)</h4>
+        <table class="history-table guide-table">
+          <thead>
+            <tr><th>الوقت</th><th>ماذا تفعل؟</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>دقيقة</strong></td><td>افتح «أكمل رحلتي» معه</td></tr>
+            <tr><td><strong>٣ دقائق</strong></td><td>دعه يدمج ويقرأ ولا تسبقه بالنطق</td></tr>
+            <tr><td><strong>دقيقة</strong></td><td>اسأله سؤال اليوم <code>dadQuestion</code> وصفّق له</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </div>
@@ -236,6 +250,22 @@
               <tr><td><strong>🔗 مشاركة التطبيق النظيف</strong></td><td>نسخ رابط نظيف (دون بيانات أو رابط سحابة) لمشاركته مع طفل آخر.</td></tr>
               <tr><td><strong>👤 تغيير المسار/الاسم</strong></td><td>تعديل اسم الطفل أو التبديل بين التأسيس فقط ومنهج الصف الثالث.</td></tr>
               <tr><td><strong>🔄 تصفير الجلسة</strong></td><td>بدء جلسة جديدة مع حفظ نسخة احتياطية محلية تلقائيًا.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="guide-section mt-16">
+        <h4 class="guide-sec-title">⏱️ دليل ولي الأمر السريع (٥ دقائق يوميًا)</h4>
+        <div class="guide-table-wrap">
+          <table class="history-table guide-table">
+            <thead>
+              <tr><th>الوقت</th><th>ماذا تفعل؟</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>دقيقة</strong></td><td>افتح «أكمل رحلتي» معه</td></tr>
+              <tr><td><strong>٣ دقائق</strong></td><td>دعه يدمج ويقرأ ولا تسبقه بالنطق</td></tr>
+              <tr><td><strong>دقيقة</strong></td><td>اسأله سؤال اليوم <code>dadQuestion</code> وصفّق له</td></tr>
             </tbody>
           </table>
         </div>
@@ -335,6 +365,6 @@
   <div class="toast-bar" id="toastBar" role="status" aria-live="polite"></div>
   <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
 
-  <script type="module" src="js/app.js?v=9c3"></script>
+  <script type="module" src="js/app.js?v=9d"></script>
 </body>
 </html>

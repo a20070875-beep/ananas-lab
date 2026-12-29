@@ -1,5 +1,5 @@
 {
-  "version": "9-c3",
+  "version": "9-d",
   "term": "الترم الأول ٢٠٢٦ / ٢٠٢٧",
   "grade": "الصف الثالث الابتدائي المصري",
   "governorate": "محافظة الفيوم",
@@ -793,9 +793,9 @@
               "id": "foundation.eng-12-magic-e",
               "slug": "eng-12-magic-e",
               "subject": "foundation",
-              "title": "12. Magic E (a_e, e_e, i_e, o_e, u_e)",
+              "title": "12. Magic E (a…e, e…e, i…e, o…e, u…e)",
               "path": "data/foundation/eng-12-magic-e.json",
-              "note": "cap/cape • Pete • kit/kite • hop/hope • tub/tube",
+              "note": "cap/cape • Pete • kit/kite • hop/hope • cub/cube",
               "audioKey": "eng12m.title"
             },
             {
@@ -838,9 +838,9 @@
               "id": "foundation.eng-17-sight-words-suffixes",
               "slug": "eng-17-sight-words-suffixes",
               "subject": "foundation",
-              "title": "17. 24 Sight Words & Suffixes (-ing, -ed)",
+              "title": "17. ٢٤ كلمة بصرية + ٤ أفعال (-ing, -ed)",
               "path": "data/foundation/eng-17-sight-words-suffixes.json",
-              "note": "the..where + playing / played",
+              "note": "٢٤ كلمة بصرية + ٤ أفعال (playing / played / jumped / wanted)",
               "audioKey": "eng17s.title"
             },
             {

@@ -7653,22 +7653,6 @@
       "engine": "gemini:gemini-3.1-flash-tts-preview",
       "durationSec": 0.64
     },
-    "eng17s.goal": {
-      "hash": "02a9bef43c40e0028720",
-      "file": "audio/eng17s_goal.mp3",
-      "text": "Build twenty-four sight words and read verbs with -ing and -ed endings.",
-      "voice": "Charon",
-      "engine": "gemini:gemini-3.1-flash-tts-preview",
-      "durationSec": 5.6
-    },
-    "eng17s.title": {
-      "hash": "3566f68747f54a37de17",
-      "file": "audio/eng17s_title.mp3",
-      "text": "Twenty-four sight words and suffixes i n g and e d.",
-      "voice": "Charon",
-      "engine": "gemini:gemini-3.1-flash-tts-preview",
-      "durationSec": 4.17
-    },
     "eng17s.w.a": {
       "hash": "faa59ad97f73a865a140",
       "file": "audio/eng17s_w_a.mp3",
@@ -8244,6 +8228,598 @@
       "voice": "Charon",
       "engine": "gemini:gemini-3.8-flash-tts",
       "durationSec": 0.53
+    },
+    "coach.blend": {
+      "hash": "5b018a4c90d26bcb31cd",
+      "file": "audio/coach_blend.mp3",
+      "text": "اسحب صباعك بالراحة من الشمال لليمين عشان تدمج الأصوات!",
+      "voice": "Orus",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 3.78
+    },
+    "coach.listen": {
+      "hash": "ffdcbca882f93a66d7e6",
+      "file": "audio/coach_listen.mp3",
+      "text": "اضغط على زر الصوت الأول عشان تسمع، وبعدها اختار الإجابة!",
+      "voice": "Orus",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 4.26
+    },
+    "coach.path": {
+      "hash": "f12a6daa50890a70b8f1",
+      "file": "audio/coach_path.mp3",
+      "text": "اضغط هنا يا بطل عشان تبدأ أول محطة!",
+      "voice": "Orus",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.33
+    },
+    "eng01.sent1": {
+      "hash": "18c9dd713dadee0b705c",
+      "file": "audio/eng01_sent1.mp3",
+      "text": "Pat sat.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.23
+    },
+    "eng01.sent2": {
+      "hash": "118f53e1792c5fabd204",
+      "file": "audio/eng01_sent2.mp3",
+      "text": "Sit, Pat.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.13
+    },
+    "eng02.sent2r": {
+      "hash": "5e05ca8b0e5940204efe",
+      "file": "audio/eng02_sent2r.mp3",
+      "text": "Dad had a red hat.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.56
+    },
+    "eng02.sw.had": {
+      "hash": "7c5377f6106cd12002d5",
+      "file": "audio/eng02_sw_had.mp3",
+      "text": "had",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.52
+    },
+    "eng03.sent2r": {
+      "hash": "00f361a304bea9ff34db",
+      "file": "audio/eng03_sent2r.mp3",
+      "text": "A red bus is fun.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.56
+    },
+    "eng03.sw.fun": {
+      "hash": "41583601b817f4336bc3",
+      "file": "audio/eng03_sw_fun.mp3",
+      "text": "fun",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.5
+    },
+    "eng04.sent2": {
+      "hash": "44322750a98264ff4bac",
+      "file": "audio/eng04_sent2.mp3",
+      "text": "Zip the red bag.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.39
+    },
+    "eng04.sw.in": {
+      "hash": "8ee21fe62acd034b71dd",
+      "file": "audio/eng04_sw_in.mp3",
+      "text": "in",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.73
+    },
+    "eng05t.sent2": {
+      "hash": "fc0aa4c63332f6701169",
+      "file": "audio/eng05t_sent2.mp3",
+      "text": "Pat has a bat.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.55
+    },
+    "eng05t.sw.has": {
+      "hash": "191af6be24b17e144f21",
+      "file": "audio/eng05t_sw_has.mp3",
+      "text": "has",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.66
+    },
+    "eng05t.sw.on": {
+      "hash": "b6526f5e9bd28fdfcb8b",
+      "file": "audio/eng05t_sw_on.mp3",
+      "text": "on",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.62
+    },
+    "eng06v.sent2r": {
+      "hash": "c09b68fa9a00803213c4",
+      "file": "audio/eng06v_sent2r.mp3",
+      "text": "Pat the red pet.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.68
+    },
+    "eng06v.sw.and": {
+      "hash": "9967ea42b5895886960e",
+      "file": "audio/eng06v_sw_and.mp3",
+      "text": "and",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.48
+    },
+    "eng06v.sw.hut": {
+      "hash": "a6fe47924a6b2b33e345",
+      "file": "audio/eng06v_sw_hut.mp3",
+      "text": "hut",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.26
+    },
+    "eng07b.sent1": {
+      "hash": "14a8891f3b06fc37a742",
+      "file": "audio/eng07b_sent1.mp3",
+      "text": "Stop the red frog.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.29
+    },
+    "eng07b.sent2": {
+      "hash": "d5a16eae58633971737d",
+      "file": "audio/eng07b_sent2.mp3",
+      "text": "Clap for the big flag.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.62
+    },
+    "eng07b.sw.big": {
+      "hash": "98e7d25796ffda0a9806",
+      "file": "audio/eng07b_sw_big.mp3",
+      "text": "big",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.55
+    },
+    "eng07b.sw.for": {
+      "hash": "afc4d065a29c332b03fe",
+      "file": "audio/eng07b_sw_for.mp3",
+      "text": "for",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.7
+    },
+    "eng07b.sw.plan": {
+      "hash": "e87eb0cb162e0d104cee",
+      "file": "audio/eng07b_sw_plan.mp3",
+      "text": "plan",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.61
+    },
+    "eng08b.sent1r": {
+      "hash": "b04bf759c678e0176d0f",
+      "file": "audio/eng08b_sent1r.mp3",
+      "text": "The lamp is in the tent.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.49
+    },
+    "eng08b.sent2": {
+      "hash": "ebd2052586a88e1a0e51",
+      "file": "audio/eng08b_sent2.mp3",
+      "text": "A pink duck is by the bell.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.74
+    },
+    "eng08b.sw.by": {
+      "hash": "14d465af7502138f04aa",
+      "file": "audio/eng08b_sw_by.mp3",
+      "text": "by",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.47
+    },
+    "eng09d.sent1r": {
+      "hash": "bd123e5922c3ce926974",
+      "file": "audio/eng09d_sent1r.mp3",
+      "text": "This chip is thin.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.77
+    },
+    "eng09d.sent2": {
+      "hash": "a0d7c933a42c51e9f660",
+      "file": "audio/eng09d_sent2.mp3",
+      "text": "We chat on the ship.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.37
+    },
+    "eng10d.sent1": {
+      "hash": "a0ad4b69bbf8d747f174",
+      "file": "audio/eng10d_sent1.mp3",
+      "text": "The king has a ring.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.63
+    },
+    "eng10d.sent2": {
+      "hash": "5b651561b1a287e63637",
+      "file": "audio/eng10d_sent2.mp3",
+      "text": "Catch the badge!",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.03
+    },
+    "eng10d.sw.watch": {
+      "hash": "af601676aea54a6d7765",
+      "file": "audio/eng10d_sw_watch.mp3",
+      "text": "watch",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.67
+    },
+    "eng11y.sent1r": {
+      "hash": "32c2a2ca8d9e61610602",
+      "file": "audio/eng11y_sent1r.mp3",
+      "text": "We go and fly.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.64
+    },
+    "eng11y.sent2r": {
+      "hash": "82901545da01a048a199",
+      "file": "audio/eng11y_sent2r.mp3",
+      "text": "My dog is happy.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.79
+    },
+    "eng12m.sent1": {
+      "hash": "4d07c79e98f61d79c594",
+      "file": "audio/eng12m_sent1.mp3",
+      "text": "Pete has a red cape.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.52
+    },
+    "eng12m.sent2": {
+      "hash": "f5824a4181db57f458a6",
+      "file": "audio/eng12m_sent2.mp3",
+      "text": "I hope for a kite.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.37
+    },
+    "eng13v.sent1": {
+      "hash": "81d107ac5d06102efd38",
+      "file": "audio/eng13v_sent1.mp3",
+      "text": "We play in the rain.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.58
+    },
+    "eng13v.sent2": {
+      "hash": "b039dfcf6563a75a2aa8",
+      "file": "audio/eng13v_sent2.mp3",
+      "text": "The boat has a light.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.4
+    },
+    "eng14v.sent1": {
+      "hash": "b203d4322c067b38a0ce",
+      "file": "audio/eng14v_sent1.mp3",
+      "text": "Look at the blue moon.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.57
+    },
+    "eng14v.sent2": {
+      "hash": "ba59985a11ad18f57f1e",
+      "file": "audio/eng14v_sent2.mp3",
+      "text": "I see a coin in the book.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 2.23
+    },
+    "eng14v.sw.at": {
+      "hash": "5a428cea96ef1934449a",
+      "file": "audio/eng14v_sw_at.mp3",
+      "text": "at",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.53
+    },
+    "eng14v.sw.food": {
+      "hash": "a4b46ba7717c3736bcd0",
+      "file": "audio/eng14v_sw_food.mp3",
+      "text": "food",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.71
+    },
+    "eng14v.sw.look": {
+      "hash": "40882ad53a8d5009e3e8",
+      "file": "audio/eng14v_sw_look.mp3",
+      "text": "look",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.6
+    },
+    "eng14v.sw.see": {
+      "hash": "56cabc6c8fcd1d91b652",
+      "file": "audio/eng14v_sw_see.mp3",
+      "text": "see",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.79
+    },
+    "eng14v.w.bay": {
+      "hash": "902b140444042e0dc794",
+      "file": "audio/eng14v_w_bay.mp3",
+      "text": "bay",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.72
+    },
+    "eng14v.w.fool": {
+      "hash": "7df73b0326e2e4e6248d",
+      "file": "audio/eng14v_w_fool.mp3",
+      "text": "fool",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.76
+    },
+    "eng14v.w.full": {
+      "hash": "777a8859b0b998fd1b75",
+      "file": "audio/eng14v_w_full.mp3",
+      "text": "full",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.69
+    },
+    "eng14v.w.pool": {
+      "hash": "74627c6a7caffc1a1b81",
+      "file": "audio/eng14v_w_pool.mp3",
+      "text": "pool",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.51
+    },
+    "eng14v.w.pull": {
+      "hash": "6960f5d868ff83602129",
+      "file": "audio/eng14v_w_pull.mp3",
+      "text": "pull",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.53
+    },
+    "eng15r.sent1": {
+      "hash": "7c0a1ad376cf1c319d0d",
+      "file": "audio/eng15r_sent1.mp3",
+      "text": "The bird is in the car.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.29
+    },
+    "eng15r.sent2": {
+      "hash": "77a18829535862e68369",
+      "file": "audio/eng15r_sent2.mp3",
+      "text": "I eat hot corn.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.18
+    },
+    "eng15r.sw.eat": {
+      "hash": "84b6efc75b22c096b74f",
+      "file": "audio/eng15r_sw_eat.mp3",
+      "text": "eat",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.36
+    },
+    "eng15r.w.bard": {
+      "hash": "e77cbd7f105575472518",
+      "file": "audio/eng15r_w_bard.mp3",
+      "text": "bard",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.62
+    },
+    "eng15r.w.core": {
+      "hash": "aedb050e6358bd6c1e62",
+      "file": "audio/eng15r_w_core.mp3",
+      "text": "core",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.51
+    },
+    "eng15r.w.for": {
+      "hash": "c38bdcd19130f5f1935f",
+      "file": "audio/eng15r_w_for.mp3",
+      "text": "for",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.83
+    },
+    "eng16s.sent1": {
+      "hash": "164041c2185ac5412f87",
+      "file": "audio/eng16s_sent1.mp3",
+      "text": "Write in the big city.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.37
+    },
+    "eng16s.sent2": {
+      "hash": "d62fb48da283c3d00163",
+      "file": "audio/eng16s_sent2.mp3",
+      "text": "The lamb is in the cage.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.68
+    },
+    "eng17s.goal": {
+      "hash": "253c74dee202ac83ec6c",
+      "file": "audio/eng17s_goal.mp3",
+      "text": "Build twenty-four sight words and four verbs with ing and ed endings.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.96
+    },
+    "eng17s.sent1": {
+      "hash": "7954ac2cc2506f43e364",
+      "file": "audio/eng17s_sent1.mp3",
+      "text": "They were playing in the sun.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.42
+    },
+    "eng17s.sent2": {
+      "hash": "eb68e8079fed29910e5e",
+      "file": "audio/eng17s_sent2.mp3",
+      "text": "Where is my blue book?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.21
+    },
+    "eng17s.title": {
+      "hash": "cdd569f8a6f797e98fbc",
+      "file": "audio/eng17s_title.mp3",
+      "text": "Twenty-four sight words plus four verbs with i n g and e d.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 4.29
+    },
+    "eng18g.sent1": {
+      "hash": "fcb5f12795d0586ac526",
+      "file": "audio/eng18g_sent1.mp3",
+      "text": "I am Anas. I have a red bag.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.61
+    },
+    "eng18g.sent2": {
+      "hash": "cfd686c5b5c1a3fc9b10",
+      "file": "audio/eng18g_sent2.mp3",
+      "text": "Where are my boxes?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.69
+    },
+    "eng18g.sw.am": {
+      "hash": "23caff32bbadf1bfef57",
+      "file": "audio/eng18g_sw_am.mp3",
+      "text": "am",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.53
+    },
+    "eng18g.sw.anas": {
+      "hash": "ed1aa967219c7ed3ea0f",
+      "file": "audio/eng18g_sw_anas.mp3",
+      "text": "Anas",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.73
+    },
+    "engsw.am": {
+      "hash": "1ee33cbe40cc6fa2b305",
+      "file": "audio/engsw_am.mp3",
+      "text": "am",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.0
+    },
+    "engsw.anas": {
+      "hash": "ed1aa967219c7ed3ea0f",
+      "file": "audio/engsw_anas.mp3",
+      "text": "Anas",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.89
+    },
+    "engsw.and": {
+      "hash": "bea0a327555e5fdc6c45",
+      "file": "audio/engsw_and.mp3",
+      "text": "and",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.92
+    },
+    "engsw.big": {
+      "hash": "3dfdff61d62cd68ed470",
+      "file": "audio/engsw_big.mp3",
+      "text": "big",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.91
+    },
+    "engsw.had": {
+      "hash": "a4a1843298e71e3428e7",
+      "file": "audio/engsw_had.mp3",
+      "text": "had",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.71
+    },
+    "engsw.has": {
+      "hash": "191af6be24b17e144f21",
+      "file": "audio/engsw_has.mp3",
+      "text": "has",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.81
+    },
+    "engsw.in": {
+      "hash": "8ee21fe62acd034b71dd",
+      "file": "audio/engsw_in.mp3",
+      "text": "in",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.52
+    },
+    "engsw.it": {
+      "hash": "9f3dd86dd90d1fe02716",
+      "file": "audio/engsw_it.mp3",
+      "text": "it",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.48
+    },
+    "engsw.on": {
+      "hash": "b6526f5e9bd28fdfcb8b",
+      "file": "audio/engsw_on.mp3",
+      "text": "on",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.44
+    },
+    "engsw.see": {
+      "hash": "9331eaa623176d698454",
+      "file": "audio/engsw_see.mp3",
+      "text": "see",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.89
+    },
+    "engsw.with": {
+      "hash": "a599bd75b1965868e77a",
+      "file": "audio/engsw_with.mp3",
+      "text": "with",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.94
     }
   },
   "engine": "gemini-4voice-batch"

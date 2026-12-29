@@ -62,9 +62,10 @@ export function renderQuizLab(container, { lesson, heading = '🎯 هيا نخت
         ${shuffledOpts.map((item, idx) => {
           const optText = typeof item.opt === 'string' ? item.opt : item.opt.text;
           const optAudio = typeof item.opt === 'object' ? item.opt.audioKey : '';
+          const optHasAr = /[\u0600-\u06FF]/.test(String(optText || ''));
           return `
             <div class="quiz-opt-row">
-              <button class="quiz-opt-btn" type="button" data-opt-idx="${idx}" data-is-ok="${item.isCorrect ? '1' : '0'}">${escHtml(optText)}</button>
+              <button class="quiz-opt-btn" type="button" dir="${optHasAr ? 'rtl' : 'ltr'}" data-opt-idx="${idx}" data-is-ok="${item.isCorrect ? '1' : '0'}">${escHtml(optText)}</button>
               ${!lesson.audioPath && optAudio ? renderSpeakBtn(optAudio, `استمع: ${optText}`) : ''}
             </div>
           `;

@@ -29,7 +29,32 @@
       "tipAr": "نسمع الصوتين بوضوح في آخر الكلمة!",
       "nameAudioKey": "eng08b.w.hand",
       "soundAudioKey": "engp.nd",
-      "exampleAudioKey": "eng08b.w.tent"
+      "exampleAudioKey": "eng08b.w.tent",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "hand",
+          "meaningAr": "يد",
+          "icon": "✋",
+          "audioKey": "eng08b.w.hand"
+        },
+        {
+          "word": "tent",
+          "meaningAr": "خيمة",
+          "icon": "✋",
+          "audioKey": "eng08b.w.tent"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "hand",
+          "audioKey": "eng08b.w.hand"
+        },
+        {
+          "word": "tent",
+          "audioKey": "eng08b.w.tent"
+        }
+      ]
     },
     {
       "symbol": "mp / nk",
@@ -40,7 +65,32 @@
       "tipAr": "mp مثل lamp، و nk مثل pink!",
       "nameAudioKey": "eng08b.w.lamp",
       "soundAudioKey": "engp.mp",
-      "exampleAudioKey": "eng08b.w.pink"
+      "exampleAudioKey": "eng08b.w.pink",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "lamp",
+          "meaningAr": "مصباح",
+          "icon": "💡",
+          "audioKey": "eng08b.w.lamp"
+        },
+        {
+          "word": "pink",
+          "meaningAr": "وردي",
+          "icon": "💡",
+          "audioKey": "eng08b.w.pink"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "lamp",
+          "audioKey": "eng08b.w.lamp"
+        },
+        {
+          "word": "pink",
+          "audioKey": "eng08b.w.pink"
+        }
+      ]
     },
     {
       "symbol": "ff / ll / ss / zz",
@@ -51,7 +101,42 @@
       "tipAr": "حرفان متشابهان في الآخر = صوت واحد فقط!",
       "nameAudioKey": "eng08b.w.bell",
       "soundAudioKey": "engp.l",
-      "exampleAudioKey": "eng08b.w.buzz"
+      "exampleAudioKey": "eng08b.w.buzz",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "bell",
+          "meaningAr": "جرس",
+          "icon": "🔔",
+          "audioKey": "eng08b.w.bell"
+        },
+        {
+          "word": "kiss",
+          "meaningAr": "قُبلة",
+          "icon": "🔔",
+          "audioKey": "eng08b.w.kiss"
+        },
+        {
+          "word": "buzz",
+          "meaningAr": "طنين",
+          "icon": "🔔",
+          "audioKey": "eng08b.w.buzz"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "bell",
+          "audioKey": "eng08b.w.bell"
+        },
+        {
+          "word": "kiss",
+          "audioKey": "eng08b.w.kiss"
+        },
+        {
+          "word": "buzz",
+          "audioKey": "eng08b.w.buzz"
+        }
+      ]
     },
     {
       "symbol": "ck",
@@ -62,7 +147,14 @@
       "tipAr": "بعد حركة قصيرة في آخر الكلمة نكتب ck وتُنطق صوت k واحدًا!",
       "nameAudioKey": "eng08b.w.duck",
       "soundAudioKey": "engp.k",
-      "exampleAudioKey": "eng08b.w.duck"
+      "exampleAudioKey": "eng08b.w.duck",
+      "cardType": "rule",
+      "wordButtons": [
+        {
+          "word": "duck",
+          "audioKey": "eng08b.w.duck"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -74,15 +166,18 @@
       "phonemes": [
         {
           "text": "h",
-          "audioKey": "engp.h"
+          "audioKey": "engp.h",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "nd",
-          "audioKey": "engp.nd"
+          "audioKey": "engp.nd",
+          "unitType": "blend"
         }
       ]
     },
@@ -94,15 +189,18 @@
       "phonemes": [
         {
           "text": "l",
-          "audioKey": "engp.l"
+          "audioKey": "engp.l",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "mp",
-          "audioKey": "engp.mp"
+          "audioKey": "engp.mp",
+          "unitType": "blend"
         }
       ]
     },
@@ -114,15 +212,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "ll",
-          "audioKey": "engp.l"
+          "audioKey": "engp.l",
+          "unitType": "digraph"
         }
       ]
     },
@@ -134,15 +235,18 @@
       "phonemes": [
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         },
         {
           "text": "u",
-          "audioKey": "en.human.v.u"
+          "audioKey": "en.human.v.u",
+          "unitType": "single"
         },
         {
           "text": "ck",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "digraph"
         }
       ]
     },
@@ -154,15 +258,18 @@
       "phonemes": [
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "nt",
-          "audioKey": "engp.nt"
+          "audioKey": "engp.nt",
+          "unitType": "blend"
         }
       ]
     },
@@ -174,15 +281,18 @@
       "phonemes": [
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "nk",
-          "audioKey": "engp.nk"
+          "audioKey": "engp.nk",
+          "unitType": "blend"
         }
       ]
     }
@@ -295,20 +405,24 @@
   "examples": [
     {
       "label": "nd / nt — hand",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "mp / nk — lamp",
       "wordIndex": 1,
-      "audioKey": "eng08b.sent1"
+      "audioKey": "eng08b.sent1",
+      "blendIdx": 1
     },
     {
       "label": "ff / ll / ss / zz — bell",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "ck — duck",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -322,20 +436,20 @@
         "nk"
       ],
       "answerIndex": 1,
-      "explain": "lamp ends with m + p (mp).",
+      "explain": "كلمة lamp تنتهي بصوتَي m و p معًا (mp).",
       "audioKey": "eng08b.w.lamp"
     },
     {
       "skillId": "eng.fnd.fb.double_bell",
       "prompt": "كم صوتًا ينطق الحرفان ll في آخر كلمة bell؟",
       "options": [
-        "Two sounds",
-        "Three sounds",
-        "One sound",
-        "Silent"
+        "صوتان",
+        "ثلاثة أصوات",
+        "صوت واحد",
+        "صامت"
       ],
       "answerIndex": 2,
-      "explain": "Double letters ff, ll, ss, zz, and ck make one single sound."
+      "explain": "الحروف المضاعفة ff, ll, ss, zz, ck تُنطق صوتًا واحدًا فقط."
     },
     {
       "skillId": "eng.fnd.fb.ck_duck",
@@ -347,7 +461,7 @@
         "ck"
       ],
       "answerIndex": 3,
-      "explain": "After a short vowel at the end of a short word, we write ck.",
+      "explain": "بعد حركة قصيرة في آخر الكلمة نكتب ck لصوت k الواحد.",
       "audioKey": "eng08b.w.duck"
     },
     {
@@ -360,7 +474,7 @@
         "pink"
       ],
       "answerIndex": 0,
-      "explain": "t + e + nt blends to tent.",
+      "explain": "عندما ندمج t ثم e ثم nt نحصل على كلمة tent (خيمة).",
       "audioSequence": [
         "engp.t",
         "en.human.v.e",
@@ -386,10 +500,75 @@
     "eng08b.w.bell": "bell",
     "eng08b.w.duck": "duck",
     "eng08b.w.kiss": "kiss",
-    "eng08b.w.buzz": "buzz"
+    "eng08b.w.buzz": "buzz",
+    "eng08b.sent1r": "The lamp is in the tent.",
+    "eng08b.sw.by": "by",
+    "eng08b.sent2": "A pink duck is by the bell."
   },
   "ttsSay": {
     "eng08b.s1": "في آخر الكلمة زي nd و mp بنسمع الصوتين، إنما التوأم زي ll و ss و ff و zz و ck بننطقهم صوت واحد بس!",
     "eng08b.lab": "اسمع النهاية كويس واختار الوحدة الصوتية الصح!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A pink lamp is in the tent.",
+      "meaningAr": "مصباح وردي داخل الخيمة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "pink",
+          "audioKey": "eng08b.w.pink"
+        },
+        {
+          "text": "lamp",
+          "audioKey": "eng08b.w.lamp"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "in",
+          "audioKey": "engsw.in"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "tent.",
+          "audioKey": "eng08b.w.tent"
+        }
+      ]
+    },
+    {
+      "text": "A duck and a bell.",
+      "meaningAr": "بطة وجرس.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "duck",
+          "audioKey": "eng08b.w.duck"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "bell.",
+          "audioKey": "eng08b.w.bell"
+        }
+      ]
+    }
+  ]
 }

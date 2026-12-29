@@ -71,6 +71,9 @@ UI_TTS_TEXTS: Dict[str, str] = {
     "ui.rel.u1l4": "عام الحزن.",
     "ui.rel.u1l5": "نبي الله زكريا عليه السلام.",
     "ui.rel.u1l6": "الثقة بالله.",
+    "coach.path": "اضغط هنا يا بطل عشان تبدأ أول محطة!",
+    "coach.blend": "اسحب صباعك بالراحة من الشمال لليمين عشان تدمج الأصوات!",
+    "coach.listen": "اضغط على زر الصوت الأول عشان تسمع، وبعدها اختار الإجابة!",
 }
 
 QURAN_BRACKET_RE = re.compile(r"[﴿﴾]")
@@ -163,6 +166,7 @@ def assign_voice(key: str, text: str) -> str:
     # 3. القصص، الإرشادات، الأمثلة، الشرح المصري، المواقف، والترحيب → Orus
     if (
         key == "ui.home.welcome"
+        or key.startswith("coach.")
         or re.search(r"\.s\d+$", key)
         or re.search(r"\.sc\d+$", key)
         or key.endswith(".lab")

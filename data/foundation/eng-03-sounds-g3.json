@@ -29,7 +29,32 @@
       "tipAr": "صوت g مثل الجيم المصرية في جمل.",
       "nameAudioKey": "engn.g",
       "soundAudioKey": "engp.g",
-      "exampleAudioKey": "eng03.w.dog"
+      "exampleAudioKey": "eng03.w.dog",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "dog",
+          "meaningAr": "كلب",
+          "icon": "🐕",
+          "audioKey": "eng03.w.dog"
+        },
+        {
+          "word": "leg",
+          "meaningAr": "رِجْل",
+          "icon": "🐕",
+          "audioKey": "eng03.w.leg"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "dog",
+          "audioKey": "eng03.w.dog"
+        },
+        {
+          "word": "leg",
+          "audioKey": "eng03.w.leg"
+        }
+      ]
     },
     {
       "symbol": "o",
@@ -40,7 +65,14 @@
       "tipAr": "صوت بشري نقي لحرف o الدائري القصير.",
       "nameAudioKey": "engn.o",
       "soundAudioKey": "en.human.v.o",
-      "exampleAudioKey": "eng03.w.dog"
+      "exampleAudioKey": "eng03.w.dog",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "dog",
+          "audioKey": "eng03.w.dog"
+        }
+      ]
     },
     {
       "symbol": "u",
@@ -51,7 +83,32 @@
       "tipAr": "صوت بشري نقي لحرف u القصير المريح.",
       "nameAudioKey": "engn.u",
       "soundAudioKey": "en.human.v.u",
-      "exampleAudioKey": "eng03.w.bus"
+      "exampleAudioKey": "eng03.w.bus",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "bus",
+          "meaningAr": "حافلة",
+          "icon": "🚌",
+          "audioKey": "eng03.w.bus"
+        },
+        {
+          "word": "sun",
+          "meaningAr": "شمس",
+          "icon": "🚌",
+          "audioKey": "eng03.w.sun"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "bus",
+          "audioKey": "eng03.w.bus"
+        },
+        {
+          "word": "sun",
+          "audioKey": "eng03.w.sun"
+        }
+      ]
     },
     {
       "symbol": "l",
@@ -62,7 +119,14 @@
       "tipAr": "ارفع طرف لسانك لسقف الفم بصوت مستمر: لللل.",
       "nameAudioKey": "engn.l",
       "soundAudioKey": "engp.l",
-      "exampleAudioKey": "eng03.w.leg"
+      "exampleAudioKey": "eng03.w.leg",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "leg",
+          "audioKey": "eng03.w.leg"
+        }
+      ]
     },
     {
       "symbol": "f",
@@ -73,7 +137,14 @@
       "tipAr": "هواء ناعم يمر بين الأسنان العليا والشفة السفلى.",
       "nameAudioKey": "engn.f",
       "soundAudioKey": "engp.f",
-      "exampleAudioKey": "eng03.w.fan"
+      "exampleAudioKey": "eng03.w.fan",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "fan",
+          "audioKey": "eng03.w.fan"
+        }
+      ]
     },
     {
       "symbol": "b",
@@ -84,7 +155,32 @@
       "tipAr": "صوت ثقيل من الحنجرة (عكس نفخة p الهوائية).",
       "nameAudioKey": "engn.b",
       "soundAudioKey": "engp.b",
-      "exampleAudioKey": "eng03.w.bag"
+      "exampleAudioKey": "eng03.w.bag",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "bag",
+          "meaningAr": "حقيبة",
+          "icon": "🎒",
+          "audioKey": "eng03.w.bag"
+        },
+        {
+          "word": "bus",
+          "meaningAr": "حافلة",
+          "icon": "🎒",
+          "audioKey": "eng03.w.bus"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "bag",
+          "audioKey": "eng03.w.bag"
+        },
+        {
+          "word": "bus",
+          "audioKey": "eng03.w.bus"
+        }
+      ]
     },
     {
       "symbol": "a / the / is",
@@ -95,7 +191,42 @@
       "tipAr": "هذه الكلمات الصغيرة تتكرر كثيرًا في الجمل — احفظ شكلها!",
       "nameAudioKey": "eng02.sw.a",
       "soundAudioKey": "eng02.sw.the",
-      "exampleAudioKey": "eng02.sw.is"
+      "exampleAudioKey": "eng02.sw.is",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "a",
+          "meaningAr": "أداة نكرة",
+          "icon": "📘",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "word": "the",
+          "meaningAr": "الـ",
+          "icon": "📙",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "word": "is",
+          "meaningAr": "يكون",
+          "icon": "✨",
+          "audioKey": "eng02.sw.is"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "word": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "word": "is",
+          "audioKey": "eng02.sw.is"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -107,15 +238,18 @@
       "phonemes": [
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         },
         {
           "text": "o",
-          "audioKey": "en.human.v.o"
+          "audioKey": "en.human.v.o",
+          "unitType": "single"
         },
         {
           "text": "g",
-          "audioKey": "engp.g"
+          "audioKey": "engp.g",
+          "unitType": "single"
         }
       ]
     },
@@ -127,15 +261,18 @@
       "phonemes": [
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         },
         {
           "text": "u",
-          "audioKey": "en.human.v.u"
+          "audioKey": "en.human.v.u",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -147,15 +284,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "u",
-          "audioKey": "en.human.v.u"
+          "audioKey": "en.human.v.u",
+          "unitType": "single"
         },
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         }
       ]
     },
@@ -167,15 +307,18 @@
       "phonemes": [
         {
           "text": "l",
-          "audioKey": "engp.l"
+          "audioKey": "engp.l",
+          "unitType": "single"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "g",
-          "audioKey": "engp.g"
+          "audioKey": "engp.g",
+          "unitType": "single"
         }
       ]
     },
@@ -187,15 +330,18 @@
       "phonemes": [
         {
           "text": "f",
-          "audioKey": "engp.f"
+          "audioKey": "engp.f",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -207,15 +353,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "g",
-          "audioKey": "engp.g"
+          "audioKey": "engp.g",
+          "unitType": "single"
         }
       ]
     }
@@ -227,7 +376,7 @@
       "options": [
         "rag",
         "bag",
-        "pag"
+        "tag"
       ],
       "answerIndex": 1,
       "explainAr": "سمعت صوت b الثقيل في بداية bag."
@@ -237,7 +386,7 @@
       "audioKey": "eng03.w.fan",
       "options": [
         "pan",
-        "van",
+        "man",
         "fan"
       ],
       "answerIndex": 2,
@@ -329,20 +478,24 @@
     {
       "label": "dog — A dog is hot.",
       "wordIndex": 0,
-      "audioKey": "eng03.sent1"
+      "audioKey": "eng03.sent1",
+      "blendIdx": 0
     },
     {
       "label": "sun (s - u - n)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "bus — A red bus.",
       "wordIndex": 2,
-      "audioKey": "eng03.sent2"
+      "audioKey": "eng03.sent2",
+      "blendIdx": 2
     },
     {
       "label": "leg — رِجْل",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -356,7 +509,7 @@
         "dog"
       ],
       "answerIndex": 2,
-      "explain": "b + u + s blends to bus.",
+      "explain": "عندما ندمج b ثم u ثم s نحصل على كلمة bus (حافلة).",
       "audioSequence": [
         "engp.b",
         "en.human.v.u",
@@ -373,7 +526,7 @@
         "f"
       ],
       "answerIndex": 3,
-      "explain": "fan starts with the soft f sound.",
+      "explain": "كلمة fan تبدأ بصوت f الناعم.",
       "audioKey": "eng03.w.fan"
     },
     {
@@ -386,7 +539,7 @@
         "u"
       ],
       "answerIndex": 0,
-      "explain": "dog has the short round vowel o.",
+      "explain": "في وسط كلمة dog صوت o الدائري القصير.",
       "audioKey": "eng03.w.dog"
     },
     {
@@ -399,7 +552,7 @@
         "f"
       ],
       "answerIndex": 1,
-      "explain": "leg ends with g.",
+      "explain": "كلمة leg تنتهي بصوت g الواضح.",
       "audioKey": "eng03.w.leg"
     }
   ],
@@ -426,10 +579,71 @@
     "eng03.w.fan": "fan",
     "eng03.w.bag": "bag",
     "eng03.sent1": "A dog is hot.",
-    "eng03.sent2": "A red bus."
+    "eng03.sent2": "A red bus.",
+    "eng03.sw.fun": "fun",
+    "eng03.sent2r": "A red bus is fun.",
+    "engsw.on": "on"
   },
   "ttsSay": {
     "eng03.s1": "مع أصوات g و o و u و l و f و b هنقرأ كلمات يومية زي dog و sun و bus و leg وجمل قصيرة حلوة!",
     "eng03.lab": "ركّز في صوت b التقيل وصوت f الناعم، وادمج الكلمات من الشمال لليمين!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A dog is on a bus.",
+      "meaningAr": "كلب على الحافلة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "dog",
+          "audioKey": "eng03.w.dog"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "on",
+          "audioKey": "engsw.on"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "bus.",
+          "audioKey": "eng03.w.bus"
+        }
+      ]
+    },
+    {
+      "text": "A red bag is hot.",
+      "meaningAr": "حقيبة حمراء ساخنة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "red",
+          "audioKey": "eng02.w.red"
+        },
+        {
+          "text": "bag",
+          "audioKey": "eng03.w.bag"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "hot.",
+          "audioKey": "eng06v.w.hot"
+        }
+      ]
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-أداة التحقق الشامل — مختبر البطل أناناس V9-C2 (tools/validate.py)
+أداة التحقق الشامل — مختبر البطل أناناس V9-D (tools/validate.py)
 تفحص:
 1. صحة صياغة كل ملفات JSON داخل data/.
 2. عدم تكرار معرّفات الدروس (id) واكتمال الحقول الإلزامية.
@@ -197,7 +197,7 @@ def collect_strict_lesson_checks(rel: str, data: dict, all_declared_keys: set[st
         if joined != str(dw.get("word", "")).strip().lower():
             errors.append(f"[تفكك phonemes] {rel} dictationWords[{i}]: مجموع phonemes '{joined}' لا يطابق الكلمة '{dw.get('word')}'")
 
-    # 3. audioSequence, blendingWords[].phonemes[].audioKey, minimalPairs[].audioKey exist in ttsTexts or audio/human/
+    # 3. audioSequence, blendingWords[].phonemes[].audioKey, minimalPairs[].audioKey, sentences[] audioKeys exist
     for qi, q in enumerate(data.get("questions") or []):
         for k in q.get("audioSequence") or []:
             if k not in all_declared_keys:
@@ -205,11 +205,32 @@ def collect_strict_lesson_checks(rel: str, data: dict, all_declared_keys: set[st
     for bi, bw in enumerate(blending):
         for pi, ph in enumerate(bw.get("phonemes") or []):
             if isinstance(ph, dict):
+                txt = str(ph.get("text", ""))
+                if "_" in txt:
+                    errors.append(f"[شرطة سفلية في بلاطة دمج] {rel} blendingWords[{bi}] ({bw.get('word')}).phonemes[{pi}]: '{txt}' — اعرض الحروف الطبيعية بدون شرطة سفلية!")
                 ak = ph.get("audioKey", "")
-                if not ak:
+                is_silent = bool(ph.get("silent")) or ph.get("unitType") == "silent"
+                if not ak and not is_silent:
                     errors.append(f"[صوت مقطع ناقص] {rel} blendingWords[{bi}] ({bw.get('word')}).phonemes[{pi}] بدون audioKey")
-                elif ak not in all_declared_keys:
+                elif ak and ak not in all_declared_keys:
                     errors.append(f"[مفتاح مقطع مفقود] {rel} blendingWords[{bi}].phonemes[{pi}]: '{ak}' غير موجود في ttsTexts أو audio/human/")
+    for i, ex in enumerate(examples):
+        if "blendIdx" in ex:
+            bxi = ex["blendIdx"]
+            if isinstance(bxi, bool) or not isinstance(bxi, int) or bxi < 0 or bxi >= len(target_list):
+                errors.append(f"[blendIdx خارج النطاق] {rel} examples[{i}]: blendIdx={bxi} (المتاح 0..{max(0, len(target_list)-1)})")
+    for si, sent in enumerate(data.get("sentences") or []):
+        sak = sent.get("audioKey", "")
+        if sak and sak not in all_declared_keys:
+            errors.append(f"[مفتاح جملة مفقود] {rel} sentences[{si}]: '{sak}' غير موجود في ttsTexts")
+        for ti, tok in enumerate(sent.get("tokens") or []):
+            tak = tok.get("audioKey", "")
+            if tak and tak not in all_declared_keys:
+                errors.append(f"[مفتاح كلمة جملة مفقود] {rel} sentences[{si}].tokens[{ti}]: '{tak}' غير موجود في ttsTexts أو audio/human/")
+        for wi, tok in enumerate(sent.get("words") or []):
+            tak = tok.get("audioKey", "") if isinstance(tok, dict) else ""
+            if tak and tak not in all_declared_keys:
+                errors.append(f"[مفتاح كلمة جملة مفقود] {rel} sentences[{si}].words[{wi}]: '{tak}' غير موجود في ttsTexts أو audio/human/")
     for mi, mp in enumerate(data.get("minimalPairs") or []):
         ak = mp.get("audioKey", "")
         if ak and ak not in all_declared_keys:
@@ -426,6 +447,23 @@ def validate_all() -> tuple[List[str], List[str], dict]:
                 errors.append(f"[قاعدة صارمة] تم العثور على Web Speech API في {rel_js}")
             if "toISOString(" in src:
                 errors.append(f"[توقيت غير محلي] تم العثور على toISOString() في {rel_js} — استخدم localDateStr().")
+            for bad_ico in ("👧", "🙋"):
+                if bad_ico in src:
+                    errors.append(f"[أيقونة محظورة] تم العثور على {bad_ico} في {rel_js}")
+
+    for fp in json_files:
+        rel_f = fp.relative_to(ROOT).as_posix()
+        raw_f = fp.read_text(encoding="utf-8")
+        for bad_ico in ("👧", "🙋"):
+            if bad_ico in raw_f:
+                errors.append(f"[أيقونة محظورة] تم العثور على {bad_ico} في {rel_f}")
+
+    index_html = ROOT / "index.html"
+    if index_html.exists():
+        ih_txt = index_html.read_text(encoding="utf-8")
+        for bad_ico in ("👧", "🙋"):
+            if bad_ico in ih_txt:
+                errors.append(f"[أيقونة محظورة] تم العثور على {bad_ico} في index.html")
 
     validate_images_and_secrets(errors)
     return errors, warnings, stats
@@ -433,7 +471,7 @@ def validate_all() -> tuple[List[str], List[str], dict]:
 
 def main() -> int:
     errors, warnings, stats = validate_all()
-    print("=== تقرير التحقق — مختبر البطل أناناس V9-C3 ===")
+    print("=== تقرير التحقق — مختبر البطل أناناس V9-D ===")
     print(f"الدروس: {stats['lessons_count']} | الأسئلة المفحوصة: {stats['questions_count']}")
     print(f"ملفات الصوت في manifest: {stats['manifest_count']} | تم فحص مدتها: {stats['duration_checked']} | تنبيهات مدة: {stats['duration_flagged']}")
     for w in warnings:

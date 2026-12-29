@@ -29,7 +29,42 @@
       "tipAr": "انزلق بسرعة نحو حرف l بدون فتحة أو كسرة!",
       "nameAudioKey": "eng07b.w.clap",
       "soundAudioKey": "engp.fl",
-      "exampleAudioKey": "eng07b.w.flag"
+      "exampleAudioKey": "eng07b.w.flag",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "flag",
+          "meaningAr": "علم",
+          "icon": "🚩",
+          "audioKey": "eng07b.w.flag"
+        },
+        {
+          "word": "clap",
+          "meaningAr": "يصفق",
+          "icon": "🚩",
+          "audioKey": "eng07b.w.clap"
+        },
+        {
+          "word": "plan",
+          "meaningAr": "خطة",
+          "icon": "🚩",
+          "audioKey": "eng07b.sw.plan"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "flag",
+          "audioKey": "eng07b.w.flag"
+        },
+        {
+          "word": "clap",
+          "audioKey": "eng07b.w.clap"
+        },
+        {
+          "word": "plan",
+          "audioKey": "eng07b.sw.plan"
+        }
+      ]
     },
     {
       "symbol": "R-Blends",
@@ -40,7 +75,42 @@
       "tipAr": "الصق الحرف الأول بحرف r مباشرة!",
       "nameAudioKey": "eng07b.w.crab",
       "soundAudioKey": "engp.fr",
-      "exampleAudioKey": "eng07b.w.frog"
+      "exampleAudioKey": "eng07b.w.frog",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "crab",
+          "meaningAr": "سلطعون",
+          "icon": "🐸",
+          "audioKey": "eng07b.w.crab"
+        },
+        {
+          "word": "drum",
+          "meaningAr": "طبلة",
+          "icon": "🐸",
+          "audioKey": "eng07b.w.drum"
+        },
+        {
+          "word": "frog",
+          "meaningAr": "ضفدع",
+          "icon": "🐸",
+          "audioKey": "eng07b.w.frog"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "crab",
+          "audioKey": "eng07b.w.crab"
+        },
+        {
+          "word": "drum",
+          "audioKey": "eng07b.w.drum"
+        },
+        {
+          "word": "frog",
+          "audioKey": "eng07b.w.frog"
+        }
+      ]
     },
     {
       "symbol": "S-Blends",
@@ -51,7 +121,42 @@
       "tipAr": "ابدأ بـ s الناعمة ثم انتقل فورًا للحرف التالي!",
       "nameAudioKey": "eng07b.w.star",
       "soundAudioKey": "engp.st",
-      "exampleAudioKey": "eng07b.w.swim"
+      "exampleAudioKey": "eng07b.w.swim",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "star",
+          "meaningAr": "نجمة",
+          "icon": "⭐",
+          "audioKey": "eng07b.w.star"
+        },
+        {
+          "word": "stop",
+          "meaningAr": "قف",
+          "icon": "⭐",
+          "audioKey": "eng07b.w.stop"
+        },
+        {
+          "word": "swim",
+          "meaningAr": "يسبح",
+          "icon": "⭐",
+          "audioKey": "eng07b.w.swim"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "star",
+          "audioKey": "eng07b.w.star"
+        },
+        {
+          "word": "stop",
+          "audioKey": "eng07b.w.stop"
+        },
+        {
+          "word": "swim",
+          "audioKey": "eng07b.w.swim"
+        }
+      ]
     },
     {
       "symbol": "str",
@@ -62,7 +167,14 @@
       "tipAr": "ثلاثة سواكن متتالية سريعة في البداية: str!",
       "nameAudioKey": "eng07b.w.strap",
       "soundAudioKey": "engp.str",
-      "exampleAudioKey": "eng07b.w.strap"
+      "exampleAudioKey": "eng07b.w.strap",
+      "cardType": "rule",
+      "wordButtons": [
+        {
+          "word": "strap",
+          "audioKey": "eng07b.w.strap"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -74,15 +186,18 @@
       "phonemes": [
         {
           "text": "fl",
-          "audioKey": "engp.fl"
+          "audioKey": "engp.fl",
+          "unitType": "blend"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "g",
-          "audioKey": "engp.g"
+          "audioKey": "engp.g",
+          "unitType": "single"
         }
       ]
     },
@@ -94,15 +209,18 @@
       "phonemes": [
         {
           "text": "dr",
-          "audioKey": "engp.dr"
+          "audioKey": "engp.dr",
+          "unitType": "blend"
         },
         {
           "text": "u",
-          "audioKey": "en.human.v.u"
+          "audioKey": "en.human.v.u",
+          "unitType": "single"
         },
         {
           "text": "m",
-          "audioKey": "engp.m"
+          "audioKey": "engp.m",
+          "unitType": "single"
         }
       ]
     },
@@ -114,15 +232,18 @@
       "phonemes": [
         {
           "text": "st",
-          "audioKey": "engp.st"
+          "audioKey": "engp.st",
+          "unitType": "blend"
         },
         {
           "text": "o",
-          "audioKey": "en.human.v.o"
+          "audioKey": "en.human.v.o",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -134,15 +255,18 @@
       "phonemes": [
         {
           "text": "str",
-          "audioKey": "engp.str"
+          "audioKey": "engp.str",
+          "unitType": "blend"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -154,15 +278,18 @@
       "phonemes": [
         {
           "text": "cl",
-          "audioKey": "engp.cl"
+          "audioKey": "engp.cl",
+          "unitType": "blend"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -174,15 +301,18 @@
       "phonemes": [
         {
           "text": "fr",
-          "audioKey": "engp.fr"
+          "audioKey": "engp.fr",
+          "unitType": "blend"
         },
         {
           "text": "o",
-          "audioKey": "en.human.v.o"
+          "audioKey": "en.human.v.o",
+          "unitType": "single"
         },
         {
           "text": "g",
-          "audioKey": "engp.g"
+          "audioKey": "engp.g",
+          "unitType": "single"
         }
       ]
     }
@@ -285,8 +415,8 @@
       ],
       "missingIndex": 0,
       "missingOptions": [
-        "st",
         "sp",
+        "sl",
         "str"
       ],
       "audioKey": "eng07b.w.strap"
@@ -295,19 +425,23 @@
   "examples": [
     {
       "label": "L-Blends — flag (fl - a - g)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "R-Blends — drum (dr - u - m)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "S-Blends — stop (st - o - p)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "str — strap (str - a - p)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -321,7 +455,7 @@
         "stop"
       ],
       "answerIndex": 0,
-      "explain": "fl + a + g blends to flag.",
+      "explain": "عندما ندمج fl ثم a ثم g نحصل على كلمة flag (علم).",
       "audioSequence": [
         "engp.fl",
         "en.human.v.a",
@@ -338,7 +472,7 @@
         "sk"
       ],
       "answerIndex": 1,
-      "explain": "star starts with st.",
+      "explain": "كلمة star تبدأ بدمج الحرفين st.",
       "audioKey": "eng07b.w.star"
     },
     {
@@ -351,7 +485,7 @@
         "gr"
       ],
       "answerIndex": 2,
-      "explain": "frog starts with fr.",
+      "explain": "كلمة frog تبدأ بدمج الحرفين fr.",
       "audioKey": "eng07b.w.frog"
     },
     {
@@ -364,7 +498,7 @@
         "str"
       ],
       "answerIndex": 3,
-      "explain": "strap starts with str.",
+      "explain": "كلمة strap تبدأ بدمج الحروف الثلاثة str.",
       "audioKey": "eng07b.w.strap"
     }
   ],
@@ -386,10 +520,77 @@
     "eng07b.w.star": "star",
     "eng07b.w.stop": "stop",
     "eng07b.w.swim": "swim",
-    "eng07b.w.strap": "strap"
+    "eng07b.w.strap": "strap",
+    "eng07b.sw.plan": "plan",
+    "eng07b.sent1": "Stop the red frog.",
+    "eng07b.sw.for": "for",
+    "eng07b.sw.big": "big",
+    "eng07b.sent2": "Clap for the big flag."
   },
   "ttsSay": {
     "eng07b.s1": "لما ساكنين أو تلاتة يجوا في أول الكلمة زي fl و dr و st و str بنتزحلق بسرعة من غير ما نحط فتحة ولا كسرة بينهم!",
     "eng07b.lab": "اسمع الكلمة واسحب السحّاب بسرعة عشان تنطق الدمج صح!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "Stop! A frog is on the drum.",
+      "meaningAr": "قف! ضفدع على الطبلة.",
+      "words": [
+        {
+          "text": "Stop!",
+          "audioKey": "eng07b.w.stop"
+        },
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "frog",
+          "audioKey": "eng07b.w.frog"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "on",
+          "audioKey": "engsw.on"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "drum.",
+          "audioKey": "eng07b.w.drum"
+        }
+      ]
+    },
+    {
+      "text": "A flag and a star.",
+      "meaningAr": "علم ونجمة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "flag",
+          "audioKey": "eng07b.w.flag"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "star.",
+          "audioKey": "eng07b.w.star"
+        }
+      ]
+    }
+  ]
 }

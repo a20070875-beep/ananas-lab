@@ -29,18 +29,32 @@
       "tipAr": "افتح فمك لصوت ar الواضح!",
       "nameAudioKey": "eng15r.w.car",
       "soundAudioKey": "engp.ar",
-      "exampleAudioKey": "eng15r.w.car"
+      "exampleAudioKey": "eng15r.w.car",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "car",
+          "audioKey": "eng15r.w.car"
+        }
+      ]
     },
     {
       "symbol": "er",
       "soundLabel": "er (her)",
-      "icon": "👧",
+      "icon": "👤",
       "exampleWord": "her",
       "exampleAr": "لها",
       "tipAr": "نفس صوت er و ir و ur!",
       "nameAudioKey": "eng15r.w.her",
       "soundAudioKey": "engp.er",
-      "exampleAudioKey": "eng15r.w.her"
+      "exampleAudioKey": "eng15r.w.her",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "her",
+          "audioKey": "eng15r.w.her"
+        }
+      ]
     },
     {
       "symbol": "ir",
@@ -51,7 +65,14 @@
       "tipAr": "صوت er/ir/ur في وسط bird!",
       "nameAudioKey": "eng15r.w.bird",
       "soundAudioKey": "engp.ir",
-      "exampleAudioKey": "eng15r.w.bird"
+      "exampleAudioKey": "eng15r.w.bird",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "bird",
+          "audioKey": "eng15r.w.bird"
+        }
+      ]
     },
     {
       "symbol": "or",
@@ -62,7 +83,14 @@
       "tipAr": "ضمّ شفتيك دائريًا لصوت or!",
       "nameAudioKey": "eng15r.w.corn",
       "soundAudioKey": "engp.or",
-      "exampleAudioKey": "eng15r.w.corn"
+      "exampleAudioKey": "eng15r.w.corn",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "corn",
+          "audioKey": "eng15r.w.corn"
+        }
+      ]
     },
     {
       "symbol": "ur",
@@ -73,7 +101,32 @@
       "tipAr": "ur مثل fur و turn لها نفس صوت er و ir!",
       "nameAudioKey": "eng15r.w.fur",
       "soundAudioKey": "engp.ur",
-      "exampleAudioKey": "eng15r.w.turn"
+      "exampleAudioKey": "eng15r.w.turn",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "fur",
+          "meaningAr": "فرو",
+          "icon": "🐱",
+          "audioKey": "eng15r.w.fur"
+        },
+        {
+          "word": "turn",
+          "meaningAr": "يدور",
+          "icon": "🐱",
+          "audioKey": "eng15r.w.turn"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "fur",
+          "audioKey": "eng15r.w.fur"
+        },
+        {
+          "word": "turn",
+          "audioKey": "eng15r.w.turn"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -85,27 +138,31 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "ar",
-          "audioKey": "engp.ar"
+          "audioKey": "engp.ar",
+          "unitType": "digraph"
         }
       ]
     },
     {
       "word": "her",
-      "icon": "👧",
+      "icon": "👤",
       "meaningAr": "لها / هي",
       "audioKey": "eng15r.w.her",
       "phonemes": [
         {
           "text": "h",
-          "audioKey": "engp.h"
+          "audioKey": "engp.h",
+          "unitType": "single"
         },
         {
           "text": "er",
-          "audioKey": "engp.er"
+          "audioKey": "engp.er",
+          "unitType": "digraph"
         }
       ]
     },
@@ -117,15 +174,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "ir",
-          "audioKey": "engp.ir"
+          "audioKey": "engp.ir",
+          "unitType": "digraph"
         },
         {
           "text": "d",
-          "audioKey": "engp.d"
+          "audioKey": "engp.d",
+          "unitType": "single"
         }
       ]
     },
@@ -137,15 +197,18 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "or",
-          "audioKey": "engp.or"
+          "audioKey": "engp.or",
+          "unitType": "digraph"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -157,47 +220,47 @@
       "phonemes": [
         {
           "text": "f",
-          "audioKey": "engp.f"
+          "audioKey": "engp.f",
+          "unitType": "single"
         },
         {
           "text": "ur",
-          "audioKey": "engp.ur"
+          "audioKey": "engp.ur",
+          "unitType": "digraph"
         }
       ]
     }
   ],
   "minimalPairs": [
     {
-      "promptAr": "اسمع: هل هي car (ar) أم corn (or)؟",
-      "audioKey": "eng15r.w.corn",
+      "promptAr": "اسمع: هل هي car (ar) أم core (or)؟",
+      "audioKey": "eng15r.w.core",
       "options": [
         "car",
-        "corn"
+        "core"
       ],
       "answerIndex": 1,
-      "explainAr": "سمعت صوت or في corn."
+      "explainAr": "سمعت صوت or في core."
     },
     {
-      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "promptAr": "اسمع: هل هي bird (ir) أم bard (ar)؟",
       "audioKey": "eng15r.w.bird",
       "options": [
         "bird",
-        "car",
-        "fur"
+        "bard"
       ],
       "answerIndex": 0,
-      "explainAr": "bird فيها مقطع ir."
+      "explainAr": "سمعت صوت ir في bird."
     },
     {
-      "promptAr": "اسمع الكلمة واختر ما سمعته:",
+      "promptAr": "اسمع: هل هي fur (ur) أم for (or)؟",
       "audioKey": "eng15r.w.fur",
       "options": [
-        "car",
-        "corn",
+        "for",
         "fur"
       ],
-      "answerIndex": 2,
-      "explainAr": "fur فيها مقطع ur."
+      "answerIndex": 1,
+      "explainAr": "سمعت صوت ur في fur."
     }
   ],
   "dictationWords": [
@@ -271,19 +334,23 @@
   "examples": [
     {
       "label": "car (c - ar)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "her (h - er)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "bird (b - ir - d)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "corn (c - or - n)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -297,7 +364,7 @@
         "her"
       ],
       "answerIndex": 1,
-      "explain": "c + ar blends to car.",
+      "explain": "عندما ندمج c ثم ar نحصل على كلمة car (سيارة).",
       "audioSequence": [
         "engp.k",
         "engp.ar"
@@ -313,7 +380,7 @@
         "er"
       ],
       "answerIndex": 2,
-      "explain": "b-ir-d uses ir.",
+      "explain": "كلمة bird تحتوي مقطع ir في وسطها.",
       "audioKey": "eng15r.w.bird"
     },
     {
@@ -326,7 +393,7 @@
         "er, ir, ur"
       ],
       "answerIndex": 3,
-      "explain": "er (her), ir (bird), and ur (fur/turn) share the same sound."
+      "explain": "المقاطع er و ir و ur تشترك في نفس الصوت تقريبًا."
     },
     {
       "skillId": "eng.fnd.br.or_corn",
@@ -338,7 +405,7 @@
         "er"
       ],
       "answerIndex": 0,
-      "explain": "c-or-n uses or.",
+      "explain": "كلمة corn تحتوي مقطع or في وسطها.",
       "audioKey": "eng15r.w.corn"
     }
   ],
@@ -357,10 +424,70 @@
     "eng15r.w.bird": "bird",
     "eng15r.w.corn": "corn",
     "eng15r.w.fur": "fur",
-    "eng15r.w.turn": "turn"
+    "eng15r.w.turn": "turn",
+    "eng15r.w.core": "core",
+    "eng15r.w.bard": "bard",
+    "eng15r.w.for": "for",
+    "eng15r.sent1": "The bird is in the car.",
+    "eng15r.sw.eat": "eat",
+    "eng15r.sent2": "I eat hot corn."
   },
   "ttsSay": {
     "eng15r.s1": "حرف R المسيطر بيغيّر صوت حرف العلة اللي قبله! ar في car، or في corn، و er و ir و ur ليهم نفس الصوت زي her و bird و fur!",
     "eng15r.lab": "اسمع كل مقطع كامل وجرّب الإملاء!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A bird is on the car.",
+      "meaningAr": "طائر فوق السيارة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "bird",
+          "audioKey": "eng15r.w.bird"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "on",
+          "audioKey": "engsw.on"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "car.",
+          "audioKey": "eng15r.w.car"
+        }
+      ]
+    },
+    {
+      "text": "Her cat has corn.",
+      "meaningAr": "قطتها لديها ذرة.",
+      "words": [
+        {
+          "text": "Her",
+          "audioKey": "eng15r.w.her"
+        },
+        {
+          "text": "cat",
+          "audioKey": "eng02.w.cat"
+        },
+        {
+          "text": "has",
+          "audioKey": "engsw.has"
+        },
+        {
+          "text": "corn.",
+          "audioKey": "eng15r.w.corn"
+        }
+      ]
+    }
+  ]
 }

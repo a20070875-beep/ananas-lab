@@ -29,7 +29,14 @@
       "tipAr": "الحرفان ph معًا صوتهما مثل f!",
       "nameAudioKey": "eng10d.w.phone",
       "soundAudioKey": "engp.f",
-      "exampleAudioKey": "eng10d.w.phone"
+      "exampleAudioKey": "eng10d.w.phone",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "phone",
+          "audioKey": "eng10d.w.phone"
+        }
+      ]
     },
     {
       "symbol": "wh",
@@ -40,7 +47,32 @@
       "tipAr": "في معظم الكلمات يُنطق wh مثل w!",
       "nameAudioKey": "eng10d.w.whale",
       "soundAudioKey": "engp.w",
-      "exampleAudioKey": "eng10d.w.when"
+      "exampleAudioKey": "eng10d.w.when",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "whale",
+          "meaningAr": "حوت",
+          "icon": "🐋",
+          "audioKey": "eng10d.w.whale"
+        },
+        {
+          "word": "when",
+          "meaningAr": "متى",
+          "icon": "🐋",
+          "audioKey": "eng10d.w.when"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "whale",
+          "audioKey": "eng10d.w.whale"
+        },
+        {
+          "word": "when",
+          "audioKey": "eng10d.w.when"
+        }
+      ]
     },
     {
       "symbol": "ng",
@@ -51,7 +83,32 @@
       "tipAr": "صوت أنفي خفيف في آخر الكلمة!",
       "nameAudioKey": "eng10d.w.ring",
       "soundAudioKey": "engp.ng",
-      "exampleAudioKey": "eng10d.w.king"
+      "exampleAudioKey": "eng10d.w.king",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "ring",
+          "meaningAr": "خاتم",
+          "icon": "💍",
+          "audioKey": "eng10d.w.ring"
+        },
+        {
+          "word": "king",
+          "meaningAr": "ملك",
+          "icon": "💍",
+          "audioKey": "eng10d.w.king"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "ring",
+          "audioKey": "eng10d.w.ring"
+        },
+        {
+          "word": "king",
+          "audioKey": "eng10d.w.king"
+        }
+      ]
     },
     {
       "symbol": "tch",
@@ -62,7 +119,32 @@
       "tipAr": "بعد حركة قصيرة نكتب tch بصوت ch واحد!",
       "nameAudioKey": "eng10d.w.catch",
       "soundAudioKey": "engp.tch",
-      "exampleAudioKey": "eng10d.w.catch"
+      "exampleAudioKey": "eng10d.w.catch",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "catch",
+          "meaningAr": "يمسك",
+          "icon": "⚾",
+          "audioKey": "eng10d.w.catch"
+        },
+        {
+          "word": "watch",
+          "meaningAr": "ساعة يد",
+          "icon": "⚾",
+          "audioKey": "eng10d.sw.watch"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "catch",
+          "audioKey": "eng10d.w.catch"
+        },
+        {
+          "word": "watch",
+          "audioKey": "eng10d.sw.watch"
+        }
+      ]
     },
     {
       "symbol": "dge",
@@ -73,7 +155,32 @@
       "tipAr": "بعد حركة قصيرة في الآخر نكتب dge بصوت j واحد!",
       "nameAudioKey": "eng10d.w.bridge",
       "soundAudioKey": "engp.dge",
-      "exampleAudioKey": "eng10d.w.badge"
+      "exampleAudioKey": "eng10d.w.badge",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "bridge",
+          "meaningAr": "جسر",
+          "icon": "🌉",
+          "audioKey": "eng10d.w.bridge"
+        },
+        {
+          "word": "badge",
+          "meaningAr": "شارة",
+          "icon": "🌉",
+          "audioKey": "eng10d.w.badge"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "bridge",
+          "audioKey": "eng10d.w.bridge"
+        },
+        {
+          "word": "badge",
+          "audioKey": "eng10d.w.badge"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -85,15 +192,18 @@
       "phonemes": [
         {
           "text": "k",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "ng",
-          "audioKey": "engp.ng"
+          "audioKey": "engp.ng",
+          "unitType": "digraph"
         }
       ]
     },
@@ -105,15 +215,18 @@
       "phonemes": [
         {
           "text": "wh",
-          "audioKey": "engp.w"
+          "audioKey": "engp.w",
+          "unitType": "digraph"
         },
         {
           "text": "e",
-          "audioKey": "en.human.v.e"
+          "audioKey": "en.human.v.e",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -125,15 +238,18 @@
       "phonemes": [
         {
           "text": "r",
-          "audioKey": "engp.r"
+          "audioKey": "engp.r",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "ng",
-          "audioKey": "engp.ng"
+          "audioKey": "engp.ng",
+          "unitType": "digraph"
         }
       ]
     },
@@ -145,15 +261,18 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "tch",
-          "audioKey": "engp.tch"
+          "audioKey": "engp.tch",
+          "unitType": "digraph"
         }
       ]
     },
@@ -165,15 +284,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "dge",
-          "audioKey": "engp.dge"
+          "audioKey": "engp.dge",
+          "unitType": "digraph"
         }
       ]
     }
@@ -286,19 +408,23 @@
   "examples": [
     {
       "label": "wh — when",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "ng — ring",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "tch — catch",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     },
     {
       "label": "dge — badge",
-      "wordIndex": 4
+      "wordIndex": 4,
+      "blendIdx": 4
     }
   ],
   "questions": [
@@ -312,7 +438,7 @@
         "tch"
       ],
       "answerIndex": 1,
-      "explain": "ph together sounds like f in phone.",
+      "explain": "الحرفان ph معًا يصنعان صوت f في كلمة phone.",
       "audioKey": "eng10d.w.phone"
     },
     {
@@ -325,7 +451,7 @@
         "dge"
       ],
       "answerIndex": 2,
-      "explain": "Both ring and king end with ng.",
+      "explain": "كلمتا ring و king تنتهيان بالصوت الأنفي ng.",
       "audioKey": "eng10d.w.ring"
     },
     {
@@ -338,7 +464,7 @@
         "tch"
       ],
       "answerIndex": 3,
-      "explain": "catch ends with tch.",
+      "explain": "كلمة catch تنتهي بـ tch وتُنطق تش.",
       "audioKey": "eng10d.w.catch"
     },
     {
@@ -351,7 +477,7 @@
         "wh"
       ],
       "answerIndex": 0,
-      "explain": "dge makes one j sound after a short vowel.",
+      "explain": "بعد حركة قصيرة نكتب dge لصوت j واحد كما في badge و bridge.",
       "audioKey": "eng10d.w.badge"
     }
   ],
@@ -372,10 +498,60 @@
     "eng10d.w.king": "king",
     "eng10d.w.catch": "catch",
     "eng10d.w.bridge": "bridge",
-    "eng10d.w.badge": "badge"
+    "eng10d.w.badge": "badge",
+    "eng10d.sw.watch": "watch",
+    "eng10d.sent1": "The king has a ring.",
+    "eng10d.sent2": "Catch the badge!",
+    "engsw.has": "has"
   },
   "ttsSay": {
     "eng10d.s1": "ph صوتها f زي phone، و wh صوتها w زي whale، و tch صوتها تش زي catch، و dge صوتها جـ زي bridge!",
     "eng10d.lab": "اختار الوحدة الصوتية الكاملة من غير ما تفكها!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "The king has a ring.",
+      "meaningAr": "الملك لديه خاتم.",
+      "words": [
+        {
+          "text": "The",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "king",
+          "audioKey": "eng10d.w.king"
+        },
+        {
+          "text": "has",
+          "audioKey": "engsw.has"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "ring.",
+          "audioKey": "eng10d.w.ring"
+        }
+      ]
+    },
+    {
+      "text": "Catch the badge.",
+      "meaningAr": "امسك بالشارة.",
+      "words": [
+        {
+          "text": "Catch",
+          "audioKey": "eng10d.w.catch"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "badge.",
+          "audioKey": "eng10d.w.badge"
+        }
+      ]
+    }
+  ]
 }

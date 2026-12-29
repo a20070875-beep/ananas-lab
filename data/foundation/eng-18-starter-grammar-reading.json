@@ -35,7 +35,42 @@
       "tipAr": "I مع am، المفرد مع is، والجمع مع are!",
       "nameAudioKey": "eng18g.ex1",
       "soundAudioKey": "eng18g.ex2",
-      "exampleAudioKey": "eng18g.ex3"
+      "exampleAudioKey": "eng18g.ex3",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "I am",
+          "meaningAr": "أنا أكون",
+          "icon": "🤝",
+          "audioKey": "eng18g.ex1"
+        },
+        {
+          "word": "He is",
+          "meaningAr": "هو يكون",
+          "icon": "🤝",
+          "audioKey": "eng18g.ex2"
+        },
+        {
+          "word": "They are",
+          "meaningAr": "هم يكونون",
+          "icon": "🤝",
+          "audioKey": "eng18g.ex3"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "I am",
+          "audioKey": "eng18g.ex1"
+        },
+        {
+          "word": "He is",
+          "audioKey": "eng18g.ex3"
+        },
+        {
+          "word": "They are",
+          "audioKey": "eng18g.ex3"
+        }
+      ]
     },
     {
       "symbol": "a / an",
@@ -46,7 +81,32 @@
       "tipAr": "استخدم an قبل الكلمة التي تبدأ بصوت علة!",
       "nameAudioKey": "eng18g.ex4",
       "soundAudioKey": "eng18g.ex5",
-      "exampleAudioKey": "eng18g.ex5"
+      "exampleAudioKey": "eng18g.ex5",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "an apple",
+          "meaningAr": "an قبل أصوات a, e, i, o, u",
+          "icon": "🍎",
+          "audioKey": "eng18g.ex4"
+        },
+        {
+          "word": "an egg",
+          "meaningAr": "",
+          "icon": "🍎",
+          "audioKey": "eng18g.ex5"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "an apple",
+          "audioKey": "eng18g.ex4"
+        },
+        {
+          "word": "an egg",
+          "audioKey": "eng18g.ex5"
+        }
+      ]
     },
     {
       "symbol": "-s / -es",
@@ -57,7 +117,42 @@
       "tipAr": "الجمع العادي يأخذ s، وبعد s/sh/ch/x/o نضيف es!",
       "nameAudioKey": "eng18g.w.cats",
       "soundAudioKey": "eng18g.w.boxes",
-      "exampleAudioKey": "eng18g.w.buses"
+      "exampleAudioKey": "eng18g.w.buses",
+      "cardType": "rule",
+      "cardWords": [
+        {
+          "word": "cats",
+          "meaningAr": "نضيف -es بعد s, sh, ch, x, o",
+          "icon": "📦",
+          "audioKey": "eng18g.w.cats"
+        },
+        {
+          "word": "buses",
+          "meaningAr": "",
+          "icon": "📦",
+          "audioKey": "eng18g.w.buses"
+        },
+        {
+          "word": "boxes",
+          "meaningAr": "",
+          "icon": "📦",
+          "audioKey": "eng18g.w.boxes"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "cats",
+          "audioKey": "eng18g.w.cats"
+        },
+        {
+          "word": "buses",
+          "audioKey": "eng18g.w.buses"
+        },
+        {
+          "word": "boxes",
+          "audioKey": "eng18g.w.boxes"
+        }
+      ]
     },
     {
       "symbol": "This / That",
@@ -68,7 +163,14 @@
       "tipAr": "للقريب This وللبعيد That!",
       "nameAudioKey": "eng18g.ex6",
       "soundAudioKey": "eng18g.ex7",
-      "exampleAudioKey": "eng18g.ex6"
+      "exampleAudioKey": "eng18g.ex6",
+      "cardType": "rule",
+      "wordButtons": [
+        {
+          "word": "This is my pen.",
+          "audioKey": "eng18g.ex6"
+        }
+      ]
     },
     {
       "symbol": ". / ?",
@@ -79,7 +181,14 @@
       "tipAr": "السؤال ينتهي بـ (?) والجملة العادية تنتهي بـ (.).",
       "nameAudioKey": "eng18g.ex8",
       "soundAudioKey": "eng18g.ex9",
-      "exampleAudioKey": "eng18g.ex9"
+      "exampleAudioKey": "eng18g.ex9",
+      "cardType": "rule",
+      "wordButtons": [
+        {
+          "word": "Where is my book?",
+          "audioKey": "eng18g.ex9"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -91,19 +200,23 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         },
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         }
       ]
     },
@@ -115,15 +228,18 @@
       "phonemes": [
         {
           "text": "th",
-          "audioKey": "engp.th_v"
+          "audioKey": "engp.th_v",
+          "unitType": "digraph"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         }
       ]
     },
@@ -135,15 +251,18 @@
       "phonemes": [
         {
           "text": "th",
-          "audioKey": "engp.th_v"
+          "audioKey": "engp.th_v",
+          "unitType": "digraph"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -155,19 +274,23 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "o",
-          "audioKey": "en.human.v.o"
+          "audioKey": "en.human.v.o",
+          "unitType": "single"
         },
         {
           "text": "x",
-          "audioKey": "engp.x"
+          "audioKey": "engp.x",
+          "unitType": "blend"
         },
         {
           "text": "es",
-          "audioKey": "eng18g.p.es"
+          "audioKey": "eng18g.p.es",
+          "unitType": "blend"
         }
       ]
     }
@@ -177,8 +300,8 @@
       "promptAr": "اسمع الجملة: هل هي خبرية (.) أم سؤال (؟)؟",
       "audioKey": "eng18g.ex9",
       "options": [
-        ". (Statement)",
-        "? (Question)"
+        ". (جملة عادية)",
+        "? (سؤال)"
       ],
       "answerIndex": 1,
       "explainAr": "بدأت بـ Where فهي سؤال ينتهي بـ (?)."
@@ -251,21 +374,25 @@
   "examples": [
     {
       "label": "cats (-s plural)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "this (near)",
       "wordIndex": 1,
-      "audioKey": "eng18g.ex6"
+      "audioKey": "eng18g.ex6",
+      "blendIdx": 1
     },
     {
       "label": "that (far)",
       "wordIndex": 2,
-      "audioKey": "eng18g.ex7"
+      "audioKey": "eng18g.ex7",
+      "blendIdx": 2
     },
     {
       "label": "boxes (-es plural)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -279,7 +406,7 @@
         "was"
       ],
       "answerIndex": 2,
-      "explain": "Plural pronoun We takes are."
+      "explain": "الضمير We (جمع) يأخذ دائمًا are."
     },
     {
       "skillId": "eng.fnd.gram.a_an",
@@ -289,7 +416,7 @@
         "an"
       ],
       "answerIndex": 1,
-      "explain": "egg starts with a vowel sound, so we use an."
+      "explain": "كلمة egg تبدأ بصوت علة، لذلك نستخدم معها an."
     },
     {
       "skillId": "eng.fnd.gram.plural_es",
@@ -299,7 +426,7 @@
         "boxes"
       ],
       "answerIndex": 1,
-      "explain": "Words ending in x, s, sh, ch, or o add -es."
+      "explain": "الكلمات المنتهية بـ x نضيف لها es في الجمع: boxes."
     },
     {
       "skillId": "eng.fnd.gram.reading_story",
@@ -311,7 +438,7 @@
         "a pear"
       ],
       "answerIndex": 0,
-      "explain": "The story says: I have a red bag and an apple.",
+      "explain": "ذكرت القصة أن مع أنس تفاحة: an apple.",
       "audioKey": "eng18g.s2"
     }
   ],
@@ -340,10 +467,83 @@
     "eng18g.w.buses": "buses",
     "eng18g.w.boxes": "boxes",
     "eng18g.w.this": "this",
-    "eng18g.w.that": "that"
+    "eng18g.w.that": "that",
+    "eng18g.sw.am": "am",
+    "eng18g.sw.anas": "Anas",
+    "eng18g.sent1": "I am Anas. I have a red bag.",
+    "eng18g.sent2": "Where are my boxes?",
+    "engsw.anas": "Anas"
   },
   "ttsSay": {
     "eng18g.s1": "يلا نقرأ جمل كاملة! I معاها am، المفرد معاه is، والجمع معاه are! و an قبل أصوات العلة، و This للقريب و That للبعيد!",
     "eng18g.lab": "اسمع الجمل الكاملة والفقرة القصيرة وجرّب الإملاء!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "I am Anas.",
+      "meaningAr": "أنا أنس.",
+      "words": [
+        {
+          "text": "I",
+          "audioKey": "eng17s.w.i_word"
+        },
+        {
+          "text": "am",
+          "audioKey": "engsw.am"
+        },
+        {
+          "text": "Anas.",
+          "audioKey": "engsw.anas"
+        }
+      ]
+    },
+    {
+      "text": "This is my red bag.",
+      "meaningAr": "هذه حقيبتي الحمراء.",
+      "words": [
+        {
+          "text": "This",
+          "audioKey": "eng09d.w.this"
+        },
+        {
+          "text": "is",
+          "audioKey": "eng02.sw.is"
+        },
+        {
+          "text": "my",
+          "audioKey": "eng17s.w.my"
+        },
+        {
+          "text": "red",
+          "audioKey": "eng02.w.red"
+        },
+        {
+          "text": "bag.",
+          "audioKey": "eng03.w.bag"
+        }
+      ]
+    },
+    {
+      "text": "Where are my boxes?",
+      "meaningAr": "أين صناديقي؟",
+      "words": [
+        {
+          "text": "Where",
+          "audioKey": "eng17s.w.where"
+        },
+        {
+          "text": "are",
+          "audioKey": "eng17s.w.are"
+        },
+        {
+          "text": "my",
+          "audioKey": "eng17s.w.my"
+        },
+        {
+          "text": "boxes?",
+          "audioKey": "eng18g.w.boxes"
+        }
+      ]
+    }
+  ]
 }

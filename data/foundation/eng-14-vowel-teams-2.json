@@ -29,7 +29,32 @@
       "tipAr": "صوت oo طويل في آخر الكلمة غالبًا.",
       "nameAudioKey": "eng14v.w.blue",
       "soundAudioKey": "engp.ue",
-      "exampleAudioKey": "eng14v.w.new"
+      "exampleAudioKey": "eng14v.w.new",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "blue",
+          "meaningAr": "أزرق",
+          "icon": "💙",
+          "audioKey": "eng14v.w.blue"
+        },
+        {
+          "word": "new",
+          "meaningAr": "جديد",
+          "icon": "💙",
+          "audioKey": "eng14v.w.new"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "blue",
+          "audioKey": "eng14v.w.blue"
+        },
+        {
+          "word": "new",
+          "audioKey": "eng14v.w.new"
+        }
+      ]
     },
     {
       "symbol": "oo (short)",
@@ -40,7 +65,32 @@
       "tipAr": "oo قصيرة وخفيفة كما في book!",
       "nameAudioKey": "eng14v.w.book",
       "soundAudioKey": "engp.oo_short",
-      "exampleAudioKey": "eng14v.w.book"
+      "exampleAudioKey": "eng14v.w.book",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "book",
+          "meaningAr": "كتاب",
+          "icon": "📘",
+          "audioKey": "eng14v.w.book"
+        },
+        {
+          "word": "look",
+          "meaningAr": "ينظر",
+          "icon": "📘",
+          "audioKey": "eng14v.sw.look"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "book",
+          "audioKey": "eng14v.w.book"
+        },
+        {
+          "word": "look",
+          "audioKey": "eng14v.sw.look"
+        }
+      ]
     },
     {
       "symbol": "oo (long)",
@@ -51,7 +101,32 @@
       "tipAr": "oo طويلة وعميقة كما في moon!",
       "nameAudioKey": "eng14v.w.moon",
       "soundAudioKey": "engp.oo_long",
-      "exampleAudioKey": "eng14v.w.moon"
+      "exampleAudioKey": "eng14v.w.moon",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "moon",
+          "meaningAr": "قمر",
+          "icon": "🌙",
+          "audioKey": "eng14v.w.moon"
+        },
+        {
+          "word": "food",
+          "meaningAr": "طعام",
+          "icon": "🌙",
+          "audioKey": "eng14v.sw.food"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "moon",
+          "audioKey": "eng14v.w.moon"
+        },
+        {
+          "word": "food",
+          "audioKey": "eng14v.sw.food"
+        }
+      ]
     },
     {
       "symbol": "ou / ow",
@@ -62,7 +137,32 @@
       "tipAr": "صوت آو في cloud و cow!",
       "nameAudioKey": "eng14v.w.cloud",
       "soundAudioKey": "engp.ou",
-      "exampleAudioKey": "eng14v.w.cow"
+      "exampleAudioKey": "eng14v.w.cow",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "cloud",
+          "meaningAr": "سحابة",
+          "icon": "☁️",
+          "audioKey": "eng14v.w.cloud"
+        },
+        {
+          "word": "cow",
+          "meaningAr": "بقرة",
+          "icon": "☁️",
+          "audioKey": "eng14v.w.cow"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "cloud",
+          "audioKey": "eng14v.w.cloud"
+        },
+        {
+          "word": "cow",
+          "audioKey": "eng14v.w.cow"
+        }
+      ]
     },
     {
       "symbol": "oi / oy",
@@ -73,7 +173,32 @@
       "tipAr": "oi في الوسط (coin)، و oy في الآخر (boy)!",
       "nameAudioKey": "eng14v.w.coin",
       "soundAudioKey": "engp.oi",
-      "exampleAudioKey": "eng14v.w.boy"
+      "exampleAudioKey": "eng14v.w.boy",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "coin",
+          "meaningAr": "عملة",
+          "icon": "🪙",
+          "audioKey": "eng14v.w.coin"
+        },
+        {
+          "word": "boy",
+          "meaningAr": "ولد",
+          "icon": "🪙",
+          "audioKey": "eng14v.w.boy"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "coin",
+          "audioKey": "eng14v.w.coin"
+        },
+        {
+          "word": "boy",
+          "audioKey": "eng14v.w.boy"
+        }
+      ]
     },
     {
       "symbol": "aw / au",
@@ -84,7 +209,32 @@
       "tipAr": "صوت مفتوح طويل في saw و draw!",
       "nameAudioKey": "eng14v.w.saw",
       "soundAudioKey": "engp.aw",
-      "exampleAudioKey": "eng14v.w.draw"
+      "exampleAudioKey": "eng14v.w.draw",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "saw",
+          "meaningAr": "رأى",
+          "icon": "✏️",
+          "audioKey": "eng14v.w.saw"
+        },
+        {
+          "word": "draw",
+          "meaningAr": "يرسم",
+          "icon": "✏️",
+          "audioKey": "eng14v.w.draw"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "saw",
+          "audioKey": "eng14v.w.saw"
+        },
+        {
+          "word": "draw",
+          "audioKey": "eng14v.w.draw"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -96,11 +246,13 @@
       "phonemes": [
         {
           "text": "bl",
-          "audioKey": "engp.bl"
+          "audioKey": "engp.bl",
+          "unitType": "blend"
         },
         {
           "text": "ue",
-          "audioKey": "engp.ue"
+          "audioKey": "engp.ue",
+          "unitType": "digraph"
         }
       ]
     },
@@ -112,15 +264,18 @@
       "phonemes": [
         {
           "text": "b",
-          "audioKey": "engp.b"
+          "audioKey": "engp.b",
+          "unitType": "single"
         },
         {
           "text": "oo",
-          "audioKey": "engp.oo_short"
+          "audioKey": "engp.oo_short",
+          "unitType": "digraph"
         },
         {
           "text": "k",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         }
       ]
     },
@@ -132,15 +287,18 @@
       "phonemes": [
         {
           "text": "m",
-          "audioKey": "engp.m"
+          "audioKey": "engp.m",
+          "unitType": "single"
         },
         {
           "text": "oo",
-          "audioKey": "engp.oo_long"
+          "audioKey": "engp.oo_long",
+          "unitType": "digraph"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -152,15 +310,18 @@
       "phonemes": [
         {
           "text": "c",
-          "audioKey": "engp.k"
+          "audioKey": "engp.k",
+          "unitType": "single"
         },
         {
           "text": "oi",
-          "audioKey": "engp.oi"
+          "audioKey": "engp.oi",
+          "unitType": "digraph"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -172,47 +333,48 @@
       "phonemes": [
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         },
         {
           "text": "aw",
-          "audioKey": "engp.aw"
+          "audioKey": "engp.aw",
+          "unitType": "digraph"
         }
       ]
     }
   ],
   "minimalPairs": [
     {
-      "promptAr": "اسمع: هل هي oo قصيرة (book) أم طويلة (moon)؟",
-      "audioKey": "eng14v.w.moon",
+      "promptAr": "اسمع: هل هي pull (oo قصيرة) أم pool (oo طويلة)؟",
+      "audioKey": "eng14v.w.pool",
       "options": [
-        "book",
-        "moon"
+        "pull",
+        "pool"
       ],
       "answerIndex": 1,
-      "explainAr": "moon فيها صوت oo الطويل."
+      "explainAr": "سمعت صوت oo الطويل في pool."
     },
     {
-      "promptAr": "اسمع الكلمة واختر ما سمعته:",
-      "audioKey": "eng14v.w.coin",
+      "promptAr": "اسمع: هل هي full (oo قصيرة) أم fool (oo طويلة)؟",
+      "audioKey": "eng14v.w.full",
       "options": [
-        "coin",
-        "cow",
-        "cloud"
+        "full",
+        "fool"
       ],
       "answerIndex": 0,
-      "explainAr": "coin فيها صوت oi."
+      "explainAr": "سمعت صوت oo القصير في full."
     },
     {
-      "promptAr": "اسمع الكلمة واختر ما سمعته:",
-      "audioKey": "eng14v.w.blue",
+      "promptAr": "اسمع الكلمة واختر ما سمعته بدقة:",
+      "audioKey": "eng14v.w.coin",
       "options": [
-        "book",
-        "boy",
-        "blue"
+        "cone",
+        "can",
+        "coin"
       ],
       "answerIndex": 2,
-      "explainAr": "blue فيها فريق ue."
+      "explainAr": "سمعت صوت oi في coin."
     }
   ],
   "dictationWords": [
@@ -287,19 +449,23 @@
   "examples": [
     {
       "label": "blue (bl - ue)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "book (short oo)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "moon (long oo)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "coin (c - oi - n)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -313,7 +479,7 @@
         "blue"
       ],
       "answerIndex": 1,
-      "explain": "book has short oo, while moon and food have long oo."
+      "explain": "في book صوت oo قصير وخفيف، أما moon و food و blue فطويل."
     },
     {
       "skillId": "eng.fnd.vt2.oy_boy",
@@ -325,7 +491,7 @@
         "ew"
       ],
       "answerIndex": 2,
-      "explain": "oy comes at the end of boy, while oi comes inside coin.",
+      "explain": "نكتب oy في آخر الكلمة مثل boy، و oi في الوسط مثل coin.",
       "audioKey": "eng14v.w.boy"
     },
     {
@@ -338,7 +504,7 @@
         "aw"
       ],
       "answerIndex": 3,
-      "explain": "saw uses aw at the end.",
+      "explain": "كلمة saw تنتهي بمقطع العلة aw.",
       "audioKey": "eng14v.w.saw"
     },
     {
@@ -351,7 +517,7 @@
         "blue"
       ],
       "answerIndex": 0,
-      "explain": "m + long oo + n blends to moon.",
+      "explain": "عندما ندمج m ثم oo الطويلة ثم n نحصل على كلمة moon (قمر).",
       "audioSequence": [
         "engp.m",
         "engp.oo_long",
@@ -378,10 +544,79 @@
     "eng14v.w.coin": "coin",
     "eng14v.w.boy": "boy",
     "eng14v.w.saw": "saw",
-    "eng14v.w.draw": "draw"
+    "eng14v.w.draw": "draw",
+    "eng14v.w.pull": "pull",
+    "eng14v.w.pool": "pool",
+    "eng14v.w.full": "full",
+    "eng14v.w.fool": "fool",
+    "eng14v.w.bay": "bay",
+    "eng14v.sw.look": "look",
+    "eng14v.sw.food": "food",
+    "eng14v.sw.at": "at",
+    "eng14v.sent1": "Look at the blue moon.",
+    "eng14v.sw.see": "see",
+    "eng14v.sent2": "I see a coin in the book."
   },
   "ttsSay": {
     "eng14v.s1": "ركّز في الفرق الجميل بين book القصيرة و moon الطويلة، ومعاهم blue و coin و cloud و saw!",
     "eng14v.lab": "اضغط على الأذن الذكية وفرّق بين oo القصيرة والطويلة!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "A boy saw the moon.",
+      "meaningAr": "ولد رأى القمر.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "boy",
+          "audioKey": "eng14v.w.boy"
+        },
+        {
+          "text": "saw",
+          "audioKey": "eng14v.w.saw"
+        },
+        {
+          "text": "the",
+          "audioKey": "eng02.sw.the"
+        },
+        {
+          "text": "moon.",
+          "audioKey": "eng14v.w.moon"
+        }
+      ]
+    },
+    {
+      "text": "A blue book and a coin.",
+      "meaningAr": "كتاب أزرق وعملة.",
+      "words": [
+        {
+          "text": "A",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "blue",
+          "audioKey": "eng14v.w.blue"
+        },
+        {
+          "text": "book",
+          "audioKey": "eng14v.w.book"
+        },
+        {
+          "text": "and",
+          "audioKey": "engsw.and"
+        },
+        {
+          "text": "a",
+          "audioKey": "eng02.sw.a"
+        },
+        {
+          "text": "coin.",
+          "audioKey": "eng14v.w.coin"
+        }
+      ]
+    }
+  ]
 }

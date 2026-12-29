@@ -35,7 +35,14 @@
       "tipAr": "صوت الثعبان الناعم المستمر: سسس.",
       "nameAudioKey": "engn.s",
       "soundAudioKey": "engp.s",
-      "exampleAudioKey": "eng01.w.sat"
+      "exampleAudioKey": "eng01.w.sat",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "sat",
+          "audioKey": "eng01.w.sat"
+        }
+      ]
     },
     {
       "symbol": "a",
@@ -46,7 +53,14 @@
       "tipAr": "صوت بشري نقي لحرف a القصير المفتوح قليلًا.",
       "nameAudioKey": "engn.a",
       "soundAudioKey": "en.human.v.a",
-      "exampleAudioKey": "eng01.w.ant"
+      "exampleAudioKey": "eng01.w.ant",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "ant",
+          "audioKey": "eng01.w.ant"
+        }
+      ]
     },
     {
       "symbol": "t",
@@ -57,7 +71,14 @@
       "tipAr": "نقر خفيف وسريع بطرف اللسان خلف الأسنان.",
       "nameAudioKey": "engn.t",
       "soundAudioKey": "engp.t",
-      "exampleAudioKey": "eng01.w.tap"
+      "exampleAudioKey": "eng01.w.tap",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "tap",
+          "audioKey": "eng01.w.tap"
+        }
+      ]
     },
     {
       "symbol": "p",
@@ -68,7 +89,14 @@
       "tipAr": "نفخة هواء قوية من الشفتين بدون صوت ثقيل.",
       "nameAudioKey": "engn.p",
       "soundAudioKey": "engp.p",
-      "exampleAudioKey": "eng01.w.pan"
+      "exampleAudioKey": "eng01.w.pan",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "pan",
+          "audioKey": "eng01.w.pan"
+        }
+      ]
     },
     {
       "symbol": "i",
@@ -79,7 +107,14 @@
       "tipAr": "صوت بشري نقي لكسرة قصيرة سريعة.",
       "nameAudioKey": "engn.i",
       "soundAudioKey": "en.human.v.i",
-      "exampleAudioKey": "eng01.w.pin"
+      "exampleAudioKey": "eng01.w.pin",
+      "cardType": "sound",
+      "wordButtons": [
+        {
+          "word": "pin",
+          "audioKey": "eng01.w.pin"
+        }
+      ]
     },
     {
       "symbol": "n",
@@ -90,7 +125,32 @@
       "tipAr": "صوت أنفي مستمر: نننن.",
       "nameAudioKey": "engn.n",
       "soundAudioKey": "engp.n",
-      "exampleAudioKey": "eng01.w.pan"
+      "exampleAudioKey": "eng01.w.pan",
+      "cardType": "sound",
+      "cardWords": [
+        {
+          "word": "pan",
+          "meaningAr": "مقلاة",
+          "icon": "🕸️",
+          "audioKey": "eng01.w.pan"
+        },
+        {
+          "word": "ant",
+          "meaningAr": "نملة",
+          "icon": "🕸️",
+          "audioKey": "eng01.w.ant"
+        }
+      ],
+      "wordButtons": [
+        {
+          "word": "pan",
+          "audioKey": "eng01.w.pan"
+        },
+        {
+          "word": "ant",
+          "audioKey": "eng01.w.ant"
+        }
+      ]
     }
   ],
   "blendingWords": [
@@ -102,15 +162,18 @@
       "phonemes": [
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -122,15 +185,18 @@
       "phonemes": [
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     },
@@ -142,15 +208,18 @@
       "phonemes": [
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         }
       ]
     },
@@ -162,15 +231,18 @@
       "phonemes": [
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -182,15 +254,18 @@
       "phonemes": [
         {
           "text": "s",
-          "audioKey": "engp.s"
+          "audioKey": "engp.s",
+          "unitType": "single"
         },
         {
           "text": "i",
-          "audioKey": "en.human.v.i"
+          "audioKey": "en.human.v.i",
+          "unitType": "single"
         },
         {
           "text": "t",
-          "audioKey": "engp.t"
+          "audioKey": "engp.t",
+          "unitType": "single"
         }
       ]
     },
@@ -202,15 +277,18 @@
       "phonemes": [
         {
           "text": "p",
-          "audioKey": "engp.p"
+          "audioKey": "engp.p",
+          "unitType": "single"
         },
         {
           "text": "a",
-          "audioKey": "en.human.v.a"
+          "audioKey": "en.human.v.a",
+          "unitType": "single"
         },
         {
           "text": "n",
-          "audioKey": "engp.n"
+          "audioKey": "engp.n",
+          "unitType": "single"
         }
       ]
     }
@@ -323,19 +401,23 @@
   "examples": [
     {
       "label": "sat (s - a - t)",
-      "wordIndex": 0
+      "wordIndex": 0,
+      "blendIdx": 0
     },
     {
       "label": "pin (p - i - n)",
-      "wordIndex": 1
+      "wordIndex": 1,
+      "blendIdx": 1
     },
     {
       "label": "tap (t - a - p)",
-      "wordIndex": 2
+      "wordIndex": 2,
+      "blendIdx": 2
     },
     {
       "label": "ant (a - n - t)",
-      "wordIndex": 3
+      "wordIndex": 3,
+      "blendIdx": 3
     }
   ],
   "questions": [
@@ -349,7 +431,7 @@
         "tap"
       ],
       "answerIndex": 0,
-      "explain": "s + a + t blends to sat.",
+      "explain": "عندما ندمج s ثم a ثم t نحصل على كلمة sat (جلس).",
       "audioSequence": [
         "engp.s",
         "en.human.v.a",
@@ -366,7 +448,7 @@
         "sit"
       ],
       "answerIndex": 1,
-      "explain": "p + i + n blends to pin.",
+      "explain": "عندما ندمج p ثم i ثم n نحصل على كلمة pin (دبوس).",
       "audioSequence": [
         "engp.p",
         "en.human.v.i",
@@ -383,7 +465,7 @@
         "t"
       ],
       "answerIndex": 2,
-      "explain": "ant starts with the short a sound.",
+      "explain": "كلمة ant تبدأ بصوت a القصير.",
       "audioKey": "eng01.w.ant"
     },
     {
@@ -396,7 +478,7 @@
         "p"
       ],
       "answerIndex": 3,
-      "explain": "pan starts with the p sound.",
+      "explain": "كلمة pan تبدأ بصوت p بنفخة هواء خفيفة.",
       "audioKey": "eng01.w.pan"
     }
   ],
@@ -422,11 +504,43 @@
     "eng01.w.tap": "tap",
     "eng01.w.ant": "ant",
     "eng01.w.sit": "sit",
-    "eng01.w.pan": "pan"
+    "eng01.w.pan": "pan",
+    "eng01.sent1": "Pat sat.",
+    "eng01.sent2": "Sit, Pat."
   },
   "ttsSay": {
     "eng01.s1": "في الإنجليزي بنبدأ بصوت الحرف النقي الأول قبل اسمه.. عشان كده هنقرأ الكلمات بسرعة أوي!",
     "eng01.s2": "بست أصوات بس: s و a و t و p و i و n، هنقرأ ست كلمات كاملة دلوقتي!",
     "eng01.lab": "اضغط على كل بطاقة عشان تسمع صوتها النقي، وبعدها اسحب السحّاب من الشمال لليمين!"
-  }
+  },
+  "sentences": [
+    {
+      "text": "Pat sat.",
+      "meaningAr": "بات جلس.",
+      "words": [
+        {
+          "text": "Pat",
+          "audioKey": "eng05t.w.pat"
+        },
+        {
+          "text": "sat.",
+          "audioKey": "eng01.w.sat"
+        }
+      ]
+    },
+    {
+      "text": "Sit, Pat.",
+      "meaningAr": "اجلس يا بات.",
+      "words": [
+        {
+          "text": "Sit,",
+          "audioKey": "eng01.w.sit"
+        },
+        {
+          "text": "Pat.",
+          "audioKey": "eng05t.w.pat"
+        }
+      ]
+    }
+  ]
 }
