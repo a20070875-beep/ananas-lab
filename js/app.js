@@ -24,6 +24,7 @@ import { renderNoorLab } from './labs/noor-lab.js';
 import { renderPhonicsLab } from './labs/phonics-lab.js';
 import { renderMathInteractiveLab } from './labs/math-interactive.js';
 import { renderWordBuilderLab } from './labs/word-builder.js';
+import { renderQuranPlayer, stopQuranPlayer } from './labs/quran-player.js';
 import { renderJourneyView, renderTeachMeCard } from './journey.js';
 import { computeOverallLeitnerStats } from './leitner.js';
 
@@ -252,7 +253,7 @@ const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=9c2', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9c3', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -261,7 +262,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=9c2`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9c3`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -563,7 +564,7 @@ function renderSubjectView(subjectId) {
         : isStartHere
           ? `<span class="lesson-badge start-here">👈 ابدأ من هنا</span>`
           : l.isQuran
-            ? `<span class="lesson-badge quran">📖 تلاوة يدوية</span>`
+            ? `<span class="lesson-badge quran">📖 مصحف معلّم</span>`
             : `<span class="lesson-badge ready">🎯 جاهز الآن</span>`;
       return `
         <article class="lesson-item ${isDone ? 'is-done' : isStartHere ? 'is-start-here' : 'is-ready'}">
@@ -639,18 +640,8 @@ function renderStoryBlock(lesson) {
 }
 
 function renderQuranBlock(lesson) {
-  if (!lesson.audioPath) return '';
-  const verses = Array.isArray(lesson.versesPreview) ? lesson.versesPreview : [];
-  return `
-    <section class="card quran-card">
-      <h3>📖 التلاوة اليدوية لسورة الغاشية (ممنوع الصوت الآلي)</h3>
-      ${verses.length ? `<div class="quran-text">${verses.map((v) => `<div>${escHtml(v)}</div>`).join('')}</div>` : ''}
-      <audio class="quran-audio" id="quranAudioPlayer" controls preload="metadata" src="${escHtml(lesson.audioPath)}"></audio>
-      <div class="quran-note" id="quranAudioStatus">
-        📂 مسار التلاوة المعتمد: <code>${escHtml(lesson.audioPath)}</code> — ضع ملف تلاوة قارئ أو تسجيلك الشخصي بهذا المسار وسيعمل مباشرة.
-      </div>
-    </section>
-  `;
+  if (!lesson?.quran?.ayahs?.length) return '';
+  return `<div id="quranPlayerMount"></div>`;
 }
 
 function renderLetterFormsBlock(lesson) {
@@ -791,15 +782,9 @@ async function renderLessonView(route) {
     <div id="lessonDoneMount"></div>
   `;
 
-  // Handle Quran audio file missing gracefully
-  const qPlayer = document.getElementById('quranAudioPlayer');
-  if (qPlayer) {
-    qPlayer.addEventListener('error', () => {
-      const status = document.getElementById('quranAudioStatus');
-      if (status) {
-        status.innerHTML = `ℹ️ لم يُضَف ملف التلاوة بعد في <code>${escHtml(lesson.audioPath)}</code> — يمكنك إضافة تسجيل قارئ أو تسجيلك الشخصي بأي وقت (ممنوع توليد القرآن بصوت آلي).`;
-      }
-    });
+  const qMount = document.getElementById('quranPlayerMount');
+  if (qMount && lesson?.quran?.ayahs?.length) {
+    renderQuranPlayer(qMount, lesson);
   }
 
   bindLessonChromeEvents(lesson, route);
@@ -1094,7 +1079,7 @@ function renderReportView() {
     : 0;
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-C2`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-C3`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
     `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | اكتشف: ${discoverPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
@@ -1182,6 +1167,7 @@ function renderReportView() {
 
 async function handleRouteChange() {
   stopAudio();
+  stopQuranPlayer();
   const route = parseRoute(window.location.hash);
   renderQuickNav(route);
   updateHeaderUI();
@@ -1373,7 +1359,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ananas-v9c2-backup-${localDateStr()}.json`;
+    a.download = `ananas-v9c3-backup-${localDateStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -1457,7 +1443,7 @@ async function init() {
     loadFromCloud(false);
   }
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-    navigator.serviceWorker.register('./sw.js?v=9c2').catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=9c3').catch(() => {});
   }
 }
 

@@ -1,5 +1,5 @@
 {
-  "version": "9-c2",
+  "version": "9-c3",
   "term": "الترم الأول ٢٠٢٦ / ٢٠٢٧",
   "grade": "الصف الثالث الابتدائي المصري",
   "governorate": "محافظة الفيوم",
@@ -7,7 +7,7 @@
     {
       "id": "religion",
       "title": "التربية الدينية الإسلامية",
-      "subtitle": "٤ وحدات مكتملة (٩ دروس) • نسبة النجاح المطلوبة ٧٠٪",
+      "subtitle": "٤ وحدات مكتملة (١١ درسًا منها ٣ سور بالمصحف المعلّم) • نسبة النجاح ٧٠٪",
       "examDate": "٣ يناير",
       "audioKey": "ui.subj.religion",
       "units": [
@@ -26,10 +26,10 @@
             {
               "id": "religion.u1.l2",
               "code": "l2",
-              "title": "سورة الغاشية",
+              "title": "سورة الغاشية (المصحف المعلّم)",
               "path": "data/religion/u1-l2.json",
               "isQuran": true,
-              "note": "تلاوة يدوية (audio/quran/ghashiya.mp3)"
+              "note": "٢٦ آية • الحصري والمنشاوي + تكرار ووقفة ترديد"
             },
             {
               "id": "religion.u1.l3",
@@ -73,6 +73,14 @@
               "path": "data/religion/u2-l1.json",
               "note": "رتّب خطوات الوضوء والصلاة",
               "audioKey": "rel.u2l1.title"
+            },
+            {
+              "id": "religion.u2.l2",
+              "code": "l2",
+              "title": "سورة الأعلى (المصحف المعلّم)",
+              "path": "data/religion/u2-l2.json",
+              "isQuran": true,
+              "note": "١٩ آية • الحصري والمنشاوي + تكرار ووقفة ترديد"
             }
           ]
         },
@@ -88,6 +96,14 @@
               "path": "data/religion/u3-l1.json",
               "note": "رتّب محطات السيرة النبوية",
               "audioKey": "rel.u3l1.title"
+            },
+            {
+              "id": "religion.u3.l2",
+              "code": "l2",
+              "title": "سورة الطارق (المصحف المعلّم)",
+              "path": "data/religion/u3-l2.json",
+              "isQuran": true,
+              "note": "١٧ آية • الحصري والمنشاوي + تكرار ووقفة ترديد"
             }
           ]
         },

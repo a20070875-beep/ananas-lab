@@ -304,7 +304,24 @@ def validate_all() -> tuple[List[str], List[str], dict]:
                 if isinstance(v, str) and QURAN_BRACKET_RE.search(v):
                     errors.append(f"[أمان قرآني] نص يحتوي أقواس آية قرآنية داخل TTS ({k}) في {rel}")
 
-        if data.get("audioPath"):
+        if data.get("quran"):
+            qdata = data["quran"]
+            snum = int(qdata.get("surahNumber") or 0)
+            exp = {88: 26, 87: 19, 86: 17}.get(snum)
+            ayahs = qdata.get("ayahs") or []
+            if not exp or len(ayahs) != exp:
+                errors.append(f"[عدد آيات خاطئ] {rel}: سورة {snum} تحتوي {len(ayahs)} آية (المتوقع {exp})")
+            if ayahs and snum != 1 and "بِسْمِ" in str(ayahs[0].get("text", "")):
+                errors.append(f"[بسملة مكررة] {rel}: البسملة ملتصقة ببداية الآية الأولى!")
+            for rec in ("husary", "minshawi"):
+                bas_fp = ROOT / "audio" / "quran" / rec / "001_001.mp3"
+                if not bas_fp.exists() or bas_fp.stat().st_size <= 3000:
+                    errors.append(f"[صوت بسملة مفقود/تالف] {bas_fp.relative_to(ROOT).as_posix()}")
+                for a_num in range(1, (exp or 0) + 1):
+                    afp = ROOT / "audio" / "quran" / rec / f"{snum:03d}_{a_num:03d}.mp3"
+                    if not afp.exists() or afp.stat().st_size <= 3000:
+                        errors.append(f"[صوت آية مفقود/تالف] {afp.relative_to(ROOT).as_posix()}")
+        elif data.get("audioPath"):
             qpath = ROOT / data["audioPath"]
             if not qpath.exists():
                 warnings.append(f"[تلاوة يدوية معلّقة] {rel}: ضع ملف القارئ في {data['audioPath']}")
@@ -416,7 +433,7 @@ def validate_all() -> tuple[List[str], List[str], dict]:
 
 def main() -> int:
     errors, warnings, stats = validate_all()
-    print("=== تقرير التحقق — مختبر البطل أناناس V9-C2 ===")
+    print("=== تقرير التحقق — مختبر البطل أناناس V9-C3 ===")
     print(f"الدروس: {stats['lessons_count']} | الأسئلة المفحوصة: {stats['questions_count']}")
     print(f"ملفات الصوت في manifest: {stats['manifest_count']} | تم فحص مدتها: {stats['duration_checked']} | تنبيهات مدة: {stats['duration_flagged']}")
     for w in warnings:

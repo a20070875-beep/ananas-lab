@@ -6130,14 +6130,6 @@
       "engine": "gemini:gemini-2.5-flash-preview-tts",
       "durationSec": 7.62
     },
-    "ar.u2l2.c4": {
-      "hash": "74a5f6c443c4cec41c5d",
-      "file": "audio/ar_u2l2_c4.mp3",
-      "text": "سَعَادَةً، تَنْوِينٌ بِالْفَتْحِ.",
-      "voice": "Puck",
-      "engine": "gemini:gemini-2.5-flash-preview-tts",
-      "durationSec": 1.55
-    },
     "ar.u2l2.c7": {
       "hash": "3c16cc955dc3ff744801",
       "file": "audio/ar_u2l2_c7.mp3",
@@ -7348,6 +7340,910 @@
       "voice": "Charon",
       "engine": "gemini:gemini-3.8-flash-tts",
       "durationSec": 10.52
+    },
+    "ar.u2l2.c4": {
+      "hash": "834088ac4ee01c803ae2",
+      "file": "audio/ar_u2l2_c4.mp3",
+      "text": "سَعَادَةً، تَنْوِينٌ بِالْفَتْحِ.",
+      "voice": "Puck",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.54
+    },
+    "eng13v.title": {
+      "hash": "63f938d655497c07f1a3",
+      "file": "audio/eng13v_title.mp3",
+      "text": "Long vowel teams part one: a i, a y, e e, e a, i g h, i e, o a, and o w.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 11.39
+    },
+    "eng13v.w.boat": {
+      "hash": "dbc568d519d68472c132",
+      "file": "audio/eng13v_w_boat.mp3",
+      "text": "boat",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.75
+    },
+    "eng13v.w.light": {
+      "hash": "dfe805b82aa4b7c37a68",
+      "file": "audio/eng13v_w_light.mp3",
+      "text": "light",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.85
+    },
+    "eng13v.w.pie": {
+      "hash": "b5f34f0cb076584e9bcc",
+      "file": "audio/eng13v_w_pie.mp3",
+      "text": "pie",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.85
+    },
+    "eng13v.w.play": {
+      "hash": "a892d1bdb9ae4645291e",
+      "file": "audio/eng13v_w_play.mp3",
+      "text": "play",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.68
+    },
+    "eng13v.w.rain": {
+      "hash": "1cda3e65ff6eac5add7b",
+      "file": "audio/eng13v_w_rain.mp3",
+      "text": "rain",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.72
+    },
+    "eng13v.w.read": {
+      "hash": "4ca88edd499ea9619517",
+      "file": "audio/eng13v_w_read.mp3",
+      "text": "read",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 1.08
+    },
+    "eng13v.w.snow": {
+      "hash": "7ec73d3a700f07d605db",
+      "file": "audio/eng13v_w_snow.mp3",
+      "text": "snow",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.9
+    },
+    "eng13v.w.tree": {
+      "hash": "8117f2665de6f1ce2728",
+      "file": "audio/eng13v_w_tree.mp3",
+      "text": "tree",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.55
+    },
+    "eng14v.goal": {
+      "hash": "122ba846bb016b22fbcb",
+      "file": "audio/eng14v_goal.mp3",
+      "text": "Learn ue, ew, short and long oo, ou, ow, oi, oy, aw, and au.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 9.43
+    },
+    "eng14v.title": {
+      "hash": "2a81c9817808315f094a",
+      "file": "audio/eng14v_title.mp3",
+      "text": "Vowel teams part two and diphthongs.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 3.47
+    },
+    "eng14v.w.blue": {
+      "hash": "11abc8c1196c88362d8a",
+      "file": "audio/eng14v_w_blue.mp3",
+      "text": "blue",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.63
+    },
+    "eng14v.w.book": {
+      "hash": "2bc8c3dac79e7f1f43b6",
+      "file": "audio/eng14v_w_book.mp3",
+      "text": "book",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.61
+    },
+    "eng14v.w.boy": {
+      "hash": "80212502ec5478ed5fa4",
+      "file": "audio/eng14v_w_boy.mp3",
+      "text": "boy",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.82
+    },
+    "eng14v.w.cloud": {
+      "hash": "9fc701b1ff7cb5664eae",
+      "file": "audio/eng14v_w_cloud.mp3",
+      "text": "cloud",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.88
+    },
+    "eng14v.w.coin": {
+      "hash": "6d38e289cae25eb75ce9",
+      "file": "audio/eng14v_w_coin.mp3",
+      "text": "coin",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.68
+    },
+    "eng14v.w.cow": {
+      "hash": "85d2811e81121349d221",
+      "file": "audio/eng14v_w_cow.mp3",
+      "text": "cow",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.66
+    },
+    "eng14v.w.draw": {
+      "hash": "24ca63492372fbb657e5",
+      "file": "audio/eng14v_w_draw.mp3",
+      "text": "draw",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.66
+    },
+    "eng14v.w.moon": {
+      "hash": "f4363485d404b7ac5b61",
+      "file": "audio/eng14v_w_moon.mp3",
+      "text": "moon",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.67
+    },
+    "eng14v.w.new": {
+      "hash": "dc0ebbd9dee415315d8f",
+      "file": "audio/eng14v_w_new.mp3",
+      "text": "new",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.52
+    },
+    "eng14v.w.saw": {
+      "hash": "b0832960e5cd4f3d13d4",
+      "file": "audio/eng14v_w_saw.mp3",
+      "text": "saw",
+      "voice": "Charon",
+      "engine": "gemini:gemini-2.5-flash-preview-tts",
+      "durationSec": 0.82
+    },
+    "eng15r.goal": {
+      "hash": "5cd0557b3c26c589928c",
+      "file": "audio/eng15r_goal.mp3",
+      "text": "Read Bossy R words like car, her, bird, corn, fur, and turn.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 9.82
+    },
+    "eng15r.title": {
+      "hash": "c0c0bb343c8575595ea1",
+      "file": "audio/eng15r_title.mp3",
+      "text": "Bossy R: a r, e r, i r, o r, and u r.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 6.42
+    },
+    "eng15r.w.bird": {
+      "hash": "21e2b6a54b25b0a6f409",
+      "file": "audio/eng15r_w_bird.mp3",
+      "text": "bird",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 1.35
+    },
+    "eng15r.w.car": {
+      "hash": "526865cfbda6d112202e",
+      "file": "audio/eng15r_w_car.mp3",
+      "text": "car",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.53
+    },
+    "eng15r.w.corn": {
+      "hash": "e38490e18ad61650a6c0",
+      "file": "audio/eng15r_w_corn.mp3",
+      "text": "corn",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.69
+    },
+    "eng15r.w.fur": {
+      "hash": "cfc17d45047c6e608d60",
+      "file": "audio/eng15r_w_fur.mp3",
+      "text": "fur",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.68
+    },
+    "eng15r.w.her": {
+      "hash": "ba0966eee854ed366ae2",
+      "file": "audio/eng15r_w_her.mp3",
+      "text": "her",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.59
+    },
+    "eng15r.w.turn": {
+      "hash": "41cc2a6420b24cc0096f",
+      "file": "audio/eng15r_w_turn.mp3",
+      "text": "turn",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.52
+    },
+    "eng16s.goal": {
+      "hash": "f34d46a01444ff890320",
+      "file": "audio/eng16s_goal.mp3",
+      "text": "Read soft c and g words and recognize silent letters in kn, wr, and mb.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 6.35
+    },
+    "eng16s.title": {
+      "hash": "c1e6fe13dded9994e944",
+      "file": "audio/eng16s_title.mp3",
+      "text": "Soft C, soft G, and silent letters.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.59
+    },
+    "eng16s.w.cage": {
+      "hash": "ef1aa3b6f1175087c2ef",
+      "file": "audio/eng16s_w_cage.mp3",
+      "text": "cage",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.69
+    },
+    "eng16s.w.city": {
+      "hash": "1677c2e1d125a6b7a27c",
+      "file": "audio/eng16s_w_city.mp3",
+      "text": "city",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.6
+    },
+    "eng16s.w.giraffe": {
+      "hash": "4a551dbd3e73a3bd787e",
+      "file": "audio/eng16s_w_giraffe.mp3",
+      "text": "giraffe",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.83
+    },
+    "eng16s.w.ice": {
+      "hash": "8dbc58d0a4dfe1991ea9",
+      "file": "audio/eng16s_w_ice.mp3",
+      "text": "ice",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.57
+    },
+    "eng16s.w.knee": {
+      "hash": "a7294684a65f55c46ff5",
+      "file": "audio/eng16s_w_knee.mp3",
+      "text": "knee",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.93
+    },
+    "eng16s.w.lamb": {
+      "hash": "ed99e9cecea7515d8eab",
+      "file": "audio/eng16s_w_lamb.mp3",
+      "text": "lamb",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.78
+    },
+    "eng16s.w.write": {
+      "hash": "b70e3e9c384cf1791e29",
+      "file": "audio/eng16s_w_write.mp3",
+      "text": "write",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.64
+    },
+    "eng17s.goal": {
+      "hash": "02a9bef43c40e0028720",
+      "file": "audio/eng17s_goal.mp3",
+      "text": "Build twenty-four sight words and read verbs with -ing and -ed endings.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 5.6
+    },
+    "eng17s.title": {
+      "hash": "3566f68747f54a37de17",
+      "file": "audio/eng17s_title.mp3",
+      "text": "Twenty-four sight words and suffixes i n g and e d.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 4.17
+    },
+    "eng17s.w.a": {
+      "hash": "faa59ad97f73a865a140",
+      "file": "audio/eng17s_w_a.mp3",
+      "text": "a",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.42
+    },
+    "eng17s.w.are": {
+      "hash": "6eed88bedcb79449743e",
+      "file": "audio/eng17s_w_are.mp3",
+      "text": "are",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.7
+    },
+    "eng17s.w.come": {
+      "hash": "d11a7f82979a8b505851",
+      "file": "audio/eng17s_w_come.mp3",
+      "text": "come",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.71
+    },
+    "eng17s.w.do": {
+      "hash": "9bdb9e85cccc89c408ab",
+      "file": "audio/eng17s_w_do.mp3",
+      "text": "do",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.62
+    },
+    "eng17s.w.have": {
+      "hash": "bc0ba0e732a6045a7965",
+      "file": "audio/eng17s_w_have.mp3",
+      "text": "have",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.67
+    },
+    "eng17s.w.he": {
+      "hash": "c0e5c23775e2908ef314",
+      "file": "audio/eng17s_w_he.mp3",
+      "text": "he",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.54
+    },
+    "eng17s.w.i_word": {
+      "hash": "7c8d1b085bdc5bfaec40",
+      "file": "audio/eng17s_w_i_word.mp3",
+      "text": "I",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.51
+    },
+    "eng17s.w.is": {
+      "hash": "656842e075f562b786d7",
+      "file": "audio/eng17s_w_is.mp3",
+      "text": "is",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.59
+    },
+    "eng17s.w.jumped": {
+      "hash": "a8235cfac943872e2716",
+      "file": "audio/eng17s_w_jumped.mp3",
+      "text": "jumped",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.99
+    },
+    "eng17s.w.my": {
+      "hash": "bac66307fd61461fc0e2",
+      "file": "audio/eng17s_w_my.mp3",
+      "text": "my",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.85
+    },
+    "eng17s.w.of": {
+      "hash": "058ea29307632784d2c4",
+      "file": "audio/eng17s_w_of.mp3",
+      "text": "of",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.6
+    },
+    "eng17s.w.one": {
+      "hash": "7902f3538a6c9dd1dab2",
+      "file": "audio/eng17s_w_one.mp3",
+      "text": "one",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.6
+    },
+    "eng17s.w.played": {
+      "hash": "2d71398e9493a0c0202e",
+      "file": "audio/eng17s_w_played.mp3",
+      "text": "played",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.69
+    },
+    "eng17s.w.playing": {
+      "hash": "498f7325378a9d4fa2a3",
+      "file": "audio/eng17s_w_playing.mp3",
+      "text": "playing",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.66
+    },
+    "eng17s.w.said": {
+      "hash": "5fb7bddff7110937a323",
+      "file": "audio/eng17s_w_said.mp3",
+      "text": "said",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.62
+    },
+    "eng17s.w.she": {
+      "hash": "7547a9d6848a0e59d7e7",
+      "file": "audio/eng17s_w_she.mp3",
+      "text": "she",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.91
+    },
+    "eng17s.w.some": {
+      "hash": "96ab1d87ecad49d94da6",
+      "file": "audio/eng17s_w_some.mp3",
+      "text": "some",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.81
+    },
+    "eng17s.w.the": {
+      "hash": "10f310c43550bd8e0605",
+      "file": "audio/eng17s_w_the.mp3",
+      "text": "the",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.51
+    },
+    "eng17s.w.they": {
+      "hash": "63fb8e2d4ed63b08e75c",
+      "file": "audio/eng17s_w_they.mp3",
+      "text": "they",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.48
+    },
+    "eng17s.w.to": {
+      "hash": "ee4d816c1b20af461923",
+      "file": "audio/eng17s_w_to.mp3",
+      "text": "to",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.48
+    },
+    "eng17s.w.two": {
+      "hash": "516b5a70012a853b4e0c",
+      "file": "audio/eng17s_w_two.mp3",
+      "text": "two",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.49
+    },
+    "eng17s.w.wanted": {
+      "hash": "cb079aebef3169ea8df6",
+      "file": "audio/eng17s_w_wanted.mp3",
+      "text": "wanted",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.77
+    },
+    "eng17s.w.was": {
+      "hash": "67e66da9b31e39b2a332",
+      "file": "audio/eng17s_w_was.mp3",
+      "text": "was",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.1-flash-tts-preview",
+      "durationSec": 0.94
+    },
+    "eng17s.w.we": {
+      "hash": "76d2ed78375403e1254c",
+      "file": "audio/eng17s_w_we.mp3",
+      "text": "we",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.34
+    },
+    "eng17s.w.were": {
+      "hash": "6d027b81d0fcfe7de4c6",
+      "file": "audio/eng17s_w_were.mp3",
+      "text": "were",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.28
+    },
+    "eng17s.w.what": {
+      "hash": "770a0c61d450b73a25dd",
+      "file": "audio/eng17s_w_what.mp3",
+      "text": "what",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.57
+    },
+    "eng17s.w.where": {
+      "hash": "d9d10818f80d84c04b31",
+      "file": "audio/eng17s_w_where.mp3",
+      "text": "where",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.6
+    },
+    "eng17s.w.you": {
+      "hash": "aded59a004bda857f500",
+      "file": "audio/eng17s_w_you.mp3",
+      "text": "you",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.57
+    },
+    "eng18g.ex1": {
+      "hash": "dc533ca03e918062f33f",
+      "file": "audio/eng18g_ex1.mp3",
+      "text": "I am happy.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.01
+    },
+    "eng18g.ex2": {
+      "hash": "e3e0b18a8bb06f20b3b5",
+      "file": "audio/eng18g_ex2.mp3",
+      "text": "He is smart.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.02
+    },
+    "eng18g.ex3": {
+      "hash": "debd41cca2ca72720907",
+      "file": "audio/eng18g_ex3.mp3",
+      "text": "They are friends.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.25
+    },
+    "eng18g.ex4": {
+      "hash": "b7782bc40dc517d40b9e",
+      "file": "audio/eng18g_ex4.mp3",
+      "text": "a cat.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.67
+    },
+    "eng18g.ex5": {
+      "hash": "4b0fd24015d4594370d4",
+      "file": "audio/eng18g_ex5.mp3",
+      "text": "an apple and an egg.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.21
+    },
+    "eng18g.ex6": {
+      "hash": "5210d812788d37ee849e",
+      "file": "audio/eng18g_ex6.mp3",
+      "text": "This is my pen.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.19
+    },
+    "eng18g.ex7": {
+      "hash": "2ba2582d1404014ed999",
+      "file": "audio/eng18g_ex7.mp3",
+      "text": "That is a big tree.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.54
+    },
+    "eng18g.ex8": {
+      "hash": "982264acbd50991544fc",
+      "file": "audio/eng18g_ex8.mp3",
+      "text": "Anas reads a book.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.25
+    },
+    "eng18g.ex9": {
+      "hash": "cb60d75be0426482aae1",
+      "file": "audio/eng18g_ex9.mp3",
+      "text": "Where is my book?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 1.17
+    },
+    "eng18g.goal": {
+      "hash": "1ace0ed4621a5f70a72d",
+      "file": "audio/eng18g_goal.mp3",
+      "text": "Build sentences with pronouns, am, is, are, a, an, plurals, this, that, and read a short story.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 10.87
+    },
+    "eng18g.p.es": {
+      "hash": "dcb30aa220e8b35245f5",
+      "file": "audio/eng18g_p_es.mp3",
+      "text": "iz",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.66
+    },
+    "eng18g.s2": {
+      "hash": "5d4947039d633b4cb74b",
+      "file": "audio/eng18g_s2.mp3",
+      "text": "I am Anas. I have a red bag and an apple. My books are in the bag. That is my school bus! Where is my friend?",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 8.52
+    },
+    "eng18g.title": {
+      "hash": "4d1dfaac7a551f093672",
+      "file": "audio/eng18g_title.mp3",
+      "text": "Starter grammar and short connected reading.",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 2.2
+    },
+    "eng18g.w.boxes": {
+      "hash": "973739d53fd000bc3f41",
+      "file": "audio/eng18g_w_boxes.mp3",
+      "text": "boxes",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 1.08
+    },
+    "eng18g.w.buses": {
+      "hash": "9f43d9b598c69644a64e",
+      "file": "audio/eng18g_w_buses.mp3",
+      "text": "buses",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.69
+    },
+    "eng18g.w.cats": {
+      "hash": "01451c9e6db38bae7ff1",
+      "file": "audio/eng18g_w_cats.mp3",
+      "text": "cats",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.65
+    },
+    "eng18g.w.that": {
+      "hash": "756fd882e1aff3c89832",
+      "file": "audio/eng18g_w_that.mp3",
+      "text": "that",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.64
+    },
+    "eng18g.w.this": {
+      "hash": "851347aab4d7dac5a560",
+      "file": "audio/eng18g_w_this.mp3",
+      "text": "this",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.71
+    },
+    "engn.a": {
+      "hash": "4d9b029c0f7e780728e4",
+      "file": "audio/engn_a.mp3",
+      "text": "A",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.52
+    },
+    "engn.b": {
+      "hash": "6eb11fe2eb682bdd87cd",
+      "file": "audio/engn_b.mp3",
+      "text": "B",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.47
+    },
+    "engn.c": {
+      "hash": "7fdf3fc69f52bf2d3936",
+      "file": "audio/engn_c.mp3",
+      "text": "C",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.59
+    },
+    "engn.d": {
+      "hash": "196028addc39a29e0ee8",
+      "file": "audio/engn_d.mp3",
+      "text": "D",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.51
+    },
+    "engn.e": {
+      "hash": "4216ff50350f42f39489",
+      "file": "audio/engn_e.mp3",
+      "text": "E",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.43
+    },
+    "engn.f": {
+      "hash": "a1582fd9826da4660d57",
+      "file": "audio/engn_f.mp3",
+      "text": "F",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.51
+    },
+    "engn.g": {
+      "hash": "32f3fb63428d0dd3cbaf",
+      "file": "audio/engn_g.mp3",
+      "text": "G",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.72
+    },
+    "engn.h": {
+      "hash": "db683305900d02f7af45",
+      "file": "audio/engn_h.mp3",
+      "text": "H",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.64
+    },
+    "engn.i": {
+      "hash": "d465a6b9bba3970ae37b",
+      "file": "audio/engn_i.mp3",
+      "text": "I",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.59
+    },
+    "engn.j": {
+      "hash": "ec258769122c842091f9",
+      "file": "audio/engn_j.mp3",
+      "text": "J",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.62
+    },
+    "engn.k": {
+      "hash": "ad54655b86a4fbcb801b",
+      "file": "audio/engn_k.mp3",
+      "text": "K",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.56
+    },
+    "engn.l": {
+      "hash": "20af3e7bc48146f1fb80",
+      "file": "audio/engn_l.mp3",
+      "text": "L",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.46
+    },
+    "engn.m": {
+      "hash": "4e6d82948ca688337938",
+      "file": "audio/engn_m.mp3",
+      "text": "M",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.44
+    },
+    "engn.n": {
+      "hash": "e573ced4dcf7bf4940d4",
+      "file": "audio/engn_n.mp3",
+      "text": "N",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.78
+    },
+    "engn.o": {
+      "hash": "a12e09a6e042a57fbb5f",
+      "file": "audio/engn_o.mp3",
+      "text": "O",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.45
+    },
+    "engn.p": {
+      "hash": "dda79eecfad1010a711a",
+      "file": "audio/engn_p.mp3",
+      "text": "P",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.42
+    },
+    "engn.q": {
+      "hash": "db30c085d7e247611454",
+      "file": "audio/engn_q.mp3",
+      "text": "Q",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.52
+    },
+    "engn.r": {
+      "hash": "e9874f75742f415d81b6",
+      "file": "audio/engn_r.mp3",
+      "text": "R",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.48
+    },
+    "engn.s": {
+      "hash": "72c16832591682e2b167",
+      "file": "audio/engn_s.mp3",
+      "text": "S",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-lite-tts",
+      "durationSec": 0.49
+    },
+    "engn.t": {
+      "hash": "05a81275f8d0d9a9e102",
+      "file": "audio/engn_t.mp3",
+      "text": "T",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.46
+    },
+    "engn.u": {
+      "hash": "2238f69261796c4ca8c9",
+      "file": "audio/engn_u.mp3",
+      "text": "U",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.51
+    },
+    "engn.v": {
+      "hash": "3945f38cf32200354782",
+      "file": "audio/engn_v.mp3",
+      "text": "V",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.55
+    },
+    "engn.w": {
+      "hash": "6570ebe2895db2e5697d",
+      "file": "audio/engn_w.mp3",
+      "text": "W",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.65
+    },
+    "engn.x": {
+      "hash": "da4f7fa25e61da8b4b8b",
+      "file": "audio/engn_x.mp3",
+      "text": "X",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.62
+    },
+    "engn.y": {
+      "hash": "cfabc29ce5a31a4475e7",
+      "file": "audio/engn_y.mp3",
+      "text": "Y",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.58
+    },
+    "engn.z": {
+      "hash": "13c6ab11595a3c8b8ff8",
+      "file": "audio/engn_z.mp3",
+      "text": "Z",
+      "voice": "Charon",
+      "engine": "gemini:gemini-3.8-flash-tts",
+      "durationSec": 0.53
     }
   },
   "engine": "gemini-4voice-batch"
