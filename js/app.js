@@ -24,6 +24,7 @@ import { renderNoorLab } from './labs/noor-lab.js';
 import { renderPhonicsLab } from './labs/phonics-lab.js';
 import { renderMathInteractiveLab } from './labs/math-interactive.js';
 import { renderWordBuilderLab } from './labs/word-builder.js';
+import { renderWritingLab } from './labs/writing-lab.js';
 import { renderQuranPlayer, stopQuranPlayer } from './labs/quran-player.js';
 import { renderJourneyView, renderTeachMeCard } from './journey.js';
 import { computeOverallLeitnerStats } from './leitner.js';
@@ -38,6 +39,7 @@ let activeManualExample = null;
 let currentLessonObj = null;
 let lessonMastery = { id: '', mergedDone: false, celebrated: false };
 let coachLabObserver = null;
+let activeWritingLab = null;
 
 const PROFILE_STORAGE_KEY = 'ananas:profile:v1';
 const HELP_TIPS = {
@@ -125,6 +127,11 @@ const HELP_TIPS = {
     icon: '🔊',
     title: 'المؤثرات الصوتية',
     text: 'يشغّل أو يوقف المؤثرات الصوتية الخفيفة للنقر والتشجيع دون التأثير على صوت الدروس.'
+  },
+  'parent.writeRec': {
+    icon: '🛠️',
+    title: 'معايرة رخصة القلم',
+    text: 'أداة خاصة بولي الأمر لتسجيل إحداثيات أي حرف أو رمز جديد ونسخها بصيغة JSON.'
   }
 };
 
@@ -257,7 +264,7 @@ const appEl = document.getElementById('app');
 
 async function loadIndex() {
   if (indexData) return indexData;
-  const res = await fetch('data/index.json?v=9d', { cache: 'no-store' });
+  const res = await fetch('data/index.json?v=9e', { cache: 'no-store' });
   if (!res.ok) throw new Error('تعذر تحميل فهرس المنهج data/index.json');
   indexData = await res.json();
   return indexData;
@@ -266,7 +273,7 @@ async function loadIndex() {
 async function loadLessonByPath(path) {
   if (lessonCache.has(path)) return lessonCache.get(path);
   const sep = path.includes('?') ? '&' : '?';
-  const res = await fetch(`${path}${sep}v=9d`, { cache: 'no-store' });
+  const res = await fetch(`${path}${sep}v=9e`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`تعذر تحميل الدرس: ${path}`);
   const data = await res.json();
   lessonCache.set(path, data);
@@ -494,6 +501,7 @@ function renderHomeView() {
         <button class="btn btn-guide btn-lg" type="button" id="openGuideHomeBtn">🧭 كيف أبدأ؟ (خريطة الاستخدام)</button>
       </div>
       <div class="welcome-actions">
+        <a class="btn btn-primary btn-sm" href="#/foundation/writing-01-exam-basics">✍️ رخصة القلم</a>
         <a class="btn btn-primary btn-sm" href="#/math/u5/l1">⏰ الساعة ٦٠ دقيقة</a>
         <a class="btn btn-blue btn-sm" href="#/math/u1/l1">🔢 مصفوفات الضرب</a>
         <a class="btn btn-purple btn-sm" href="#/english/u1/l1">🧩 English Word Builder</a>
@@ -728,6 +736,29 @@ function renderExampleBar(lesson) {
 }
 
 async function renderLessonView(route) {
+  // مسار خاص بولي الأمر لفتح أداة معايرة «رخصة القلم» مباشرة
+  if (route.name === 'foundation' && route.slug === 'write-rec') {
+    document.documentElement.dir = 'rtl';
+    document.documentElement.lang = 'ar';
+    currentLessonObj = { id: 'foundation.write-rec', subject: 'foundation', labType: 'writing', recordMode: true };
+    appEl.innerHTML = `
+      <div class="lesson-toolbar">
+        <a class="btn btn-outline btn-sm" href="#/foundation/writing-01-exam-basics">↩️ العودة لرخصة القلم</a>
+      </div>
+      <section class="card lab-box" id="labMount"></section>
+    `;
+    const labMount = document.getElementById('labMount');
+    if (labMount) {
+      if (activeWritingLab?.destroy) activeWritingLab.destroy();
+      activeWritingLab = renderWritingLab(labMount, {
+        lesson: currentLessonObj,
+        recordOnly: true,
+        examMode: false
+      });
+    }
+    return;
+  }
+
   const meta = findLessonMeta(route);
   if (!meta || !meta.lesson.path) {
     appEl.innerHTML = `<div class="card text-center"><h2>الدرس قيد التجهيز</h2><p>يمكنك العودة واختيار درس آخر متاح الآن.</p><a class="btn btn-primary" href="#/${escHtml(route.subject || '')}">العودة للمادة</a></div>`;
@@ -763,8 +794,14 @@ async function renderLessonView(route) {
     <div class="exam-paper-box">
       📝 <strong>تذكير وضع الامتحان:</strong> حاول قراءة السؤال أولًا قبل الضغط على الصوت.
       ${lesson.paperTask ? `<br/>✍️ مهمة ورقية قصيرة: ${escHtml(lesson.paperTask)}` : '<br/>✍️ اكتب إجابة سؤال واحد على الأقل بخط يدك في كراستك.'}
+      ${lesson.labType !== 'writing' ? `<div class="mt-10"><a class="btn btn-outline btn-sm paper-helper-btn" href="#/foundation/writing-01-exam-basics">✍️ تدرّب على اتجاه الكتابة أولًا</a></div>` : ''}
     </div>
-  ` : '';
+  ` : (lesson.paperTask && lesson.labType !== 'writing' ? `
+    <div class="exam-paper-box paper-soft-box">
+      ✍️ <strong>ورقة وقلم:</strong> ${escHtml(lesson.paperTask)}
+      <div class="mt-10"><a class="btn btn-outline btn-sm paper-helper-btn" href="#/foundation/writing-01-exam-basics">✍️ تدرّب على اتجاه الكتابة أولًا</a></div>
+    </div>
+  ` : '');
 
   const foundationBtnHtml = (!isFoundationLesson && foundationMeta && foundationMeta.slug) ? `
     <button class="btn btn-orange btn-sm" type="button" id="stepDownFoundationBtn" data-target-slug="${escHtml(foundationMeta.slug)}">
@@ -1047,6 +1084,10 @@ function mountLessonLab(lesson) {
   const labMount = document.getElementById('labMount');
   const extraMount = document.getElementById('extraQuizMount');
   if (!labMount) return;
+  if (activeWritingLab?.destroy) {
+    activeWritingLab.destroy();
+    activeWritingLab = null;
+  }
 
   const activeEx = activeManualExample || (lesson.examples || [])[activeExampleIdx] || null;
   const ctx = {
@@ -1140,6 +1181,18 @@ function mountLessonLab(lesson) {
     } else {
       extraMount.hidden = true;
     }
+  } else if (lesson.labType === 'writing') {
+    activeWritingLab = renderWritingLab(labMount, ctx);
+    if (Array.isArray(lesson.questions) && lesson.questions.length) {
+      extraMount.hidden = false;
+      renderQuizLab(extraMount, {
+        ...ctx,
+        heading: '🎯 تحقق سريع — رخصة القلم',
+        onComplete: (res) => handleLessonComplete(lesson, res)
+      });
+    } else {
+      extraMount.hidden = true;
+    }
   } else if (lesson.labType === 'wordbuilder') {
     renderWordBuilderLab(labMount, ctx);
     if (Array.isArray(lesson.questions) && lesson.questions.length) {
@@ -1173,7 +1226,7 @@ function renderReportView() {
     : 0;
 
   const reportText = [
-    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-D`,
+    `تقرير تقدم البطل: ${cfg.studentName} — مختبر البطل أناناس V9-E`,
     `المعدل العام: ${m.overallPct}% | النجوم: ${m.stars}`,
     `الدين: ${m.religionPct}% | العربي: ${m.arabicPct}% | الرياضيات: ${m.mathPct}% | الإنجليزي: ${m.englishPct}% | اكتشف: ${discoverPct}% | التأسيس: ${m.writingPct}%`,
     `عدد الدروس المكتملة: ${m.completedCount}`
@@ -1263,6 +1316,10 @@ async function handleRouteChange() {
   stopAudio();
   stopQuranPlayer();
   clearCoach();
+  if (activeWritingLab?.destroy) {
+    activeWritingLab.destroy();
+    activeWritingLab = null;
+  }
   if (coachLabObserver) {
     coachLabObserver.disconnect();
     coachLabObserver = null;
@@ -1369,6 +1426,10 @@ function bindGlobalEvents() {
     if (e.target.id === 'parentModal') closeParentModal();
   });
   document.getElementById('parentReportLink')?.addEventListener('click', () => {
+    playPop();
+    closeParentModal();
+  });
+  document.getElementById('parentWriteRecLink')?.addEventListener('click', () => {
     playPop();
     closeParentModal();
   });
@@ -1547,7 +1608,7 @@ async function init() {
     loadFromCloud(false);
   }
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-    navigator.serviceWorker.register('./sw.js?v=9d').catch(() => {});
+    navigator.serviceWorker.register('./sw.js?v=9e').catch(() => {});
   }
 }
 

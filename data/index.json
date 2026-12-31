@@ -1,5 +1,5 @@
 {
-  "version": "9-d",
+  "version": "9-e",
   "term": "الترم الأول ٢٠٢٦ / ٢٠٢٧",
   "grade": "الصف الثالث الابتدائي المصري",
   "governorate": "محافظة الفيوم",
@@ -515,7 +515,7 @@
     {
       "id": "foundation",
       "title": "مسار التأسيس الموازي",
-      "subtitle": "٣ مسارات متدرجة من الصفر: عربي (نور البيان) • حساب (سنغافورة واليابان) • إنجليزي (Phonics)",
+      "subtitle": "٤ مسارات متدرجة: عربي (نور البيان) • حساب (سنغافورة واليابان) • إنجليزي (Phonics) • رخصة القلم",
       "audioKey": "ui.subj.foundation",
       "units": [
         {
@@ -851,6 +851,37 @@
               "path": "data/foundation/eng-18-starter-grammar-reading.json",
               "note": "am/is/are • a/an • -s/-es • This/That • . ?",
               "audioKey": "eng18g.title"
+            }
+          ]
+        },
+        {
+          "code": "writing",
+          "title": "✍️ رخصة القلم (تأسيس الكتابة والخط التفاعلي)",
+          "note": "النسخة الأولى MVP • الرتب: متدرب ← قائد ← خطّاط",
+          "lessons": [
+            {
+              "id": "foundation.writing-01-exam-basics",
+              "slug": "writing-01-exam-basics",
+              "subject": "foundation",
+              "title": "١. الإحماء ورموز الامتحان وعلامات الترقيم",
+              "path": "data/foundation/writing-01-exam-basics.json",
+              "note": "تجهيز القلم + الإحماء + رموز الامتحان والترقيم"
+            },
+            {
+              "id": "foundation.writing-02-arabic-pillars",
+              "slug": "writing-02-arabic-pillars",
+              "subject": "foundation",
+              "title": "٢. ركائز الحروف العربية (ا / ب / ت / ث / د / ذ / ر / ز)",
+              "path": "data/foundation/writing-02-arabic-pillars.json",
+              "note": "رتبة قائد • قاعدة السطر ونقاط الحروف"
+            },
+            {
+              "id": "foundation.writing-03-arabic-curves",
+              "slug": "writing-03-arabic-curves",
+              "subject": "foundation",
+              "title": "٣. منحنيات الحروف وتحدّي الخطّاط (ل / ن / و / س / م / هـ)",
+              "path": "data/foundation/writing-03-arabic-curves.json",
+              "note": "رتبة خطّاط • الأقواس والكتابة الحرة"
             }
           ]
         }

@@ -1,18 +1,19 @@
 /**
- * Service Worker خفيف وآمن — مختبر البطل أناناس (V9-D)
+ * Service Worker خفيف وآمن — مختبر البطل أناناس (V9-E)
  * - استراتيجية Network-First لملفات الموقع (HTML / JS / CSS / JSON) حتى تصل التحديثات فورًا دون تعليق الكاش.
  * - تجاهل تام لأي طلب خارجي (وخاصة script.google.com) حتى لا يتدخل في مزامنة Google Sheets أبدًا.
  */
-const CACHE_NAME = 'ananas-lab-v9d';
+const CACHE_NAME = 'ananas-lab-v9e2';
 const APP_SHELL = [
   './',
   './index.html',
-  './manifest.webmanifest?v=9d',
-  './css/styles.css?v=9d',
-  './js/app.js?v=9d',
+  './manifest.webmanifest?v=9e',
+  './css/styles.css?v=9e',
+  './js/app.js?v=9e',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
-  './assets/images/anas_ready.webp'
+  './assets/images/anas_ready.webp',
+  './assets/fonts/noto-naskh-arabic.woff2'
 ];
 
 self.addEventListener('install', (event) => {

@@ -42,7 +42,7 @@ SECRET_PATTERNS = [
 ALLOWED_LABS = {
     "quiz", "order", "array", "noor", "phonics",
     "division", "placevalue", "perimeter", "clock", "fractions", "wordbuilder",
-    "numbersense", "scenario"
+    "numbersense", "scenario", "writing"
 }
 MAX_IMAGE_BYTES = 60 * 1024  # 60 KB
 
@@ -471,7 +471,7 @@ def validate_all() -> tuple[List[str], List[str], dict]:
 
 def main() -> int:
     errors, warnings, stats = validate_all()
-    print("=== تقرير التحقق — مختبر البطل أناناس V9-D ===")
+    print("=== تقرير التحقق — مختبر البطل أناناس V9-E ===")
     print(f"الدروس: {stats['lessons_count']} | الأسئلة المفحوصة: {stats['questions_count']}")
     print(f"ملفات الصوت في manifest: {stats['manifest_count']} | تم فحص مدتها: {stats['duration_checked']} | تنبيهات مدة: {stats['duration_flagged']}")
     for w in warnings:

@@ -5189,3 +5189,722 @@ button, input, textarea, select {
   .pl-zipper-track { min-height: 34px; }
   .pl-zipper-thumb { width: 42px; height: 42px; }
 }
+
+/* ===== V9-E: وحدة «رخصة القلم» (writing-lab.js) ===== */
+.wl-shell {
+  text-align: right;
+}
+
+.wl-rank-card {
+  background: linear-gradient(135deg, #f0fdfa 0%, #eff6ff 100%);
+  border: 2px solid #99f6e4;
+  border-radius: 18px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+
+.wl-rank-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.wl-rank-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wl-rank-title strong {
+  display: block;
+  font-size: 0.98rem;
+  color: #0f172a;
+}
+
+.wl-rank-title small {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+.wl-rank-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 2px solid #5eead4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.wl-rank-score {
+  font-weight: 900;
+  font-size: 0.92rem;
+  color: #0f766e;
+  background: #ffffff;
+  border: 2px solid #99f6e4;
+  border-radius: 999px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.wl-tier-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.wl-tier-pill {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  background: #e2e8f0;
+  color: #475569;
+  border: 2px solid transparent;
+}
+
+.wl-tier-pill.is-reached {
+  background: #ccfbf1;
+  color: #0f766e;
+  border-color: #5eead4;
+}
+
+.wl-tier-pill.is-current {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #115e59;
+}
+
+.wl-tier-arrow {
+  color: #64748b;
+  font-weight: 900;
+  font-size: 0.88rem;
+}
+
+.wl-glyph-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 10px 0 12px;
+}
+
+.wl-glyph-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  color: #1e293b;
+  border: 2px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 7px 12px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.wl-glyph-btn:hover {
+  border-color: #0f766e;
+}
+
+.wl-glyph-btn.is-active {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #115e59;
+  transform: translateY(-1px);
+}
+
+.wl-glyph-btn.is-mastered:not(.is-active) {
+  background: #dcfce7;
+  border-color: #22c55e;
+  color: #14532d;
+}
+
+.wl-g-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.08);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.wl-glyph-btn.is-active .wl-g-mark {
+  background: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.wl-mode-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.wl-board-wrap {
+  max-width: 380px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.wl-board-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+.wl-board-head strong {
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.wl-canvas-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(180deg, #fffef8 0%, #f8fafc 100%);
+  border: 2px solid #94a3b8;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* قاعدة اللمس الصارمة: touch-action: none على عنصر SVG فقط */
+.wl-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: crosshair;
+}
+
+.wl-line-asc,
+.wl-line-mid,
+.wl-line-desc {
+  stroke: #cbd5e1;
+  stroke-width: 1.2;
+  stroke-dasharray: 5 5;
+}
+
+.wl-line-base {
+  stroke: #0f766e;
+  stroke-width: 2.2;
+  opacity: 0.72;
+}
+
+.wl-base-lbl {
+  fill: #0f766e;
+  font-size: 10px;
+  font-weight: 800;
+  opacity: 0.75;
+}
+
+.wl-guide-path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wl-guide-path.is-next {
+  stroke: rgba(15, 118, 110, 0.28);
+  stroke-width: 18;
+}
+
+.wl-guide-path.is-later {
+  stroke: rgba(148, 163, 184, 0.34);
+  stroke-width: 14;
+  stroke-dasharray: 8 8;
+}
+
+.wl-guide-path-faint {
+  fill: none;
+  stroke: rgba(100, 116, 139, 0.2);
+  stroke-width: 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wl-guide-dot-faint {
+  fill: rgba(100, 116, 139, 0.25);
+}
+
+.wl-guide-dot-ring {
+  fill: rgba(245, 158, 11, 0.2);
+  stroke: #f59e0b;
+  stroke-width: 2.5;
+  stroke-dasharray: 4 3;
+}
+
+.wl-start-halo {
+  fill: rgba(245, 158, 11, 0.28);
+  stroke: #d97706;
+  stroke-width: 2;
+}
+
+.wl-start-core {
+  fill: #d97706;
+}
+
+.wl-start-num {
+  fill: #ffffff;
+  font-size: 10px;
+  font-weight: 900;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.wl-end-dot {
+  fill: #0f766e;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+}
+
+.wl-done-path {
+  fill: none;
+  stroke: #0f766e;
+  stroke-width: 14;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wl-done-dot {
+  fill: #0f766e;
+}
+
+.wl-live-ink {
+  stroke: #0284c7;
+  stroke-width: 13;
+  pointer-events: none;
+}
+
+.wl-live-ink.is-ok {
+  stroke: #0284c7;
+}
+
+.wl-live-ink.is-bad {
+  stroke: #dc2626;
+}
+
+.wl-live-ink.is-record {
+  stroke: #7c3aed;
+  stroke-width: 8;
+}
+
+.wl-demo-bead {
+  fill: #f59e0b;
+  stroke: #ffffff;
+  stroke-width: 2.5;
+  pointer-events: none;
+}
+
+.wl-hint-flash {
+  fill: none;
+  stroke: #f59e0b;
+  stroke-width: 4;
+  animation: wlPulseRing 0.65s ease-out forwards;
+}
+
+.is-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wlGentlePulse 1.4s ease-in-out infinite;
+}
+
+@keyframes wlGentlePulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.14); opacity: 0.55; }
+}
+
+@keyframes wlPulseRing {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(1.55); opacity: 0; }
+}
+
+.wl-status {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-align: center;
+  background: #f1f5f9;
+  color: #334155;
+  border: 2px solid #cbd5e1;
+}
+
+.wl-status-ok {
+  background: #dcfce7;
+  color: #166534;
+  border-color: #22c55e;
+}
+
+.wl-status-warn {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #f59e0b;
+}
+
+.wl-status-bad {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #ef4444;
+}
+
+.wl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.wl-record-panel {
+  margin-top: 14px;
+  padding: 12px;
+  background: #f5f3ff;
+  border: 2px solid #c4b5fd;
+  border-radius: 16px;
+}
+
+.wl-rec-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.wl-check-lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #4c1d95;
+}
+
+.wl-rec-stroke {
+  stroke: #7c3aed;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wl-rec-dot {
+  fill: #7c3aed;
+}
+
+.wl-rec-pt-start {
+  fill: #d97706;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+}
+
+.wl-rec-pt {
+  fill: #7c3aed;
+}
+
+.wl-rec-json {
+  min-height: 78px;
+  font-size: 0.78rem;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+@media (max-width: 420px) {
+  .wl-rank-head { flex-direction: column; align-items: flex-start; }
+  .wl-board-wrap { padding: 10px; }
+  .wl-glyph-btn { padding: 6px 10px; font-size: 0.82rem; }
+}
+
+/* ===== V9-E (تتمة): الخط المحلي Noto Naskh Arabic + تجهيز القلم + تأكيد الورقة ===== */
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../assets/fonts/noto-naskh-arabic.woff2') format('woff2');
+}
+
+.wl-naskh-txt {
+  font-family: 'Noto Naskh Arabic', 'Cairo', 'Tajawal', serif;
+}
+
+.wl-head-sample {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: #f0fdfa;
+  border: 2px solid #5eead4;
+  color: #0f766e;
+  font-family: 'Noto Naskh Arabic', 'Cairo', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.wl-base-lbl {
+  font-family: 'Noto Naskh Arabic', 'Cairo', serif;
+}
+
+.wl-prep-card {
+  background: linear-gradient(135deg, #fffbeb 0%, #f0fdfa 100%);
+  border: 2px solid #fcd34d;
+  border-radius: 18px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.wl-prep-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.wl-prep-head h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #78350f;
+}
+
+.wl-prep-head h3 small {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.wl-hand-toggle {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.wl-tricks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.wl-trick-item {
+  background: #ffffff;
+  border: 2px solid #fde68a;
+  border-radius: 14px;
+  padding: 8px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wl-trick-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f59e0b;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wl-trick-item strong {
+  font-size: 0.84rem;
+  color: #0f172a;
+}
+
+.wl-trick-item small {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #475569;
+  line-height: 1.35;
+}
+
+.wl-prep-note {
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 7px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #334155;
+  line-height: 1.45;
+}
+
+.wl-prefs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+}
+
+.wl-pref-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.wl-pref-lbl {
+  font-size: 0.8rem;
+  font-weight: 900;
+  color: #334155;
+}
+
+.wl-chip-btn {
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.wl-chip-btn.is-active {
+  background: #0f766e;
+  border-color: #115e59;
+  color: #ffffff;
+}
+
+.wl-paper-gate {
+  margin-top: 14px;
+  background: linear-gradient(135deg, #f0fdf4 0%, #fffbeb 100%);
+  border: 3px solid #16a34a;
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(22, 163, 74, 0.14);
+}
+
+.wl-paper-gate-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: right;
+}
+
+.wl-paper-sample {
+  min-width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 2px solid #86efac;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Noto Naskh Arabic', 'Cairo', serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #0f766e;
+  flex-shrink: 0;
+}
+
+.wl-paper-gate-head strong {
+  display: block;
+  font-size: 1rem;
+  color: #14532d;
+}
+
+.wl-paper-gate-head p {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.45;
+}
+
+.wl-paper-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.wl-paper-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 2px solid #bbf7d0;
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #14532d;
+  cursor: pointer;
+}
+
+.wl-paper-check input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #16a34a;
+  cursor: pointer;
+}
+
+.wl-paper-gate button:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+.paper-soft-box {
+  background: #f0fdfa;
+  border-color: #5eead4;
+  color: #115e59;
+}
+
+.paper-helper-btn {
+  background: #ffffff;
+  border-color: #0f766e;
+  color: #0f766e;
+}
+
+@media (max-width: 480px) {
+  .wl-tricks-grid {
+    grid-template-columns: 1fr;
+  }
+  .wl-prep-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .wl-prefs-bar {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
